@@ -55,6 +55,15 @@ function track(goal) {
     var h = document.querySelector("header");
     var parts = h ? h.textContent.split(" · ") : [];
     var subject = parts.length === 2 ? parts[1].trim() + " — " + parts[0].trim() : "SlotCatch";
+    /* Русский — дословно по слову Владельца 16.12.2026: «Здравствуйте,
+       хочу узнать подробнее об услуге поимки слота: "Туристическая виза" в консульстве Италии в Белграде». */
+    if (lang === "ru" && parts.length === 2) {
+      var place = parts[0].trim()
+        .replace(/^Генеральное консульство/, "генеральном консульстве")
+        .replace(/^Консульство/, "консульстве")
+        .replace(/^Посольство/, "посольстве");
+      return "Здравствуйте,\nхочу узнать подробнее об услуге поимки слота: \"" + parts[1].trim() + "\" в " + place;
+    }
     return (GREET[lang] || GREET.en) + subject + " (" + location.host + location.pathname + ")";
   }
 
