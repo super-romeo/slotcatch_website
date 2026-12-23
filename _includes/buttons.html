@@ -1,0 +1,10 @@
+{%- comment %} Кнопки связи и подпись под ними; position — top или bottom {% endcomment -%}
+<div class="cta-pair">
+{%- for id in page.buttons %}
+{%- assign m = site.data.messengers[id] %}
+{%- assign label_key = "label_" | append: id %}
+{%- capture message %}{{ site.title }} — {{ page.h1 }} ({{ page.url | absolute_url }}){% endcapture %}
+<a class="cta" id="{{ id }}-{{ include.position }}" href="{{ m.href }}{% if id == "tg" %}?text={{ message | cgi_escape | replace: "+", "%20" }}{% endif %}" rel="noopener" onclick="try{track('{{ id }}_{{ page.goal }}')}catch(e){}" aria-label="{{ include.texts[label_key] | escape }}" title="{{ include.texts[label_key] | escape }}"><span>{{ m.name }}</span></a>
+{%- endfor %}
+</div>
+<p class="cta-note">{{ include.texts.note }}</p>

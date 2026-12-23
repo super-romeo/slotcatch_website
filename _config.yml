@@ -1,0 +1,5 @@
+title: SlotCatch
+url: https://slotcatch.app
+defaults:
+  - scope: {path: ""}
+    values: {buttons: [wa, tg, fb]}   # порядок кнопок; у страницы свой — строкой buttons

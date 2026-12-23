@@ -1,0 +1,4 @@
+# Отличия от pt.yml; чего здесь нет — берётся оттуда.
+sub: "Apanhamos a vaga por si: o nosso robô vigia o Prenot@mi 24 horas por dia e marca a vaga que se liberta em seu nome, na sua própria conta. Pagamento só depois da marcação."
+honest_text: "Não vendemos vagas prontas: agendamos no seu nome, na sua própria conta do Prenot@mi. Paga só depois da marcação, quando vê a vaga na sua própria conta do Prenot@mi."
+price: "Paga só depois da marcação, quando vê a vaga na sua própria conta do Prenot@mi. Se a conta foi criada por nós, enviamos a data e o horário do agendamento e entregamos o acesso à conta e ao e-mail depois do pagamento."

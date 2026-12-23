@@ -1,58 +1,11 @@
+---
+layout: null
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://slotcatch.app/</loc></url>
-  <url><loc>https://slotcatch.app/de/zuerich/reisepass/</loc></url>
-  <url><loc>https://slotcatch.app/de/frankfurt/reisepass/</loc></url>
-  <url><loc>https://slotcatch.app/en/dubai/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/dublin/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/dublin/schengen-visa/</loc></url>
-  <url><loc>https://slotcatch.app/en/london/id-card/</loc></url>
-  <url><loc>https://slotcatch.app/en/london/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/manchester/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/melbourne/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/miami/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/sydney/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/toronto/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/usa/digital-nomad-visa/</loc></url>
-  <url><loc>https://slotcatch.app/es/barcelona/pasaporte/</loc></url>
-  <url><loc>https://slotcatch.app/es/buenos-aires/ciudadania/</loc></url>
-  <url><loc>https://slotcatch.app/es/buenos-aires/pasaporte/</loc></url>
-  <url><loc>https://slotcatch.app/es/cordoba/pasaporte/</loc></url>
-  <url><loc>https://slotcatch.app/es/la-plata/ciudadania/</loc></url>
-  <url><loc>https://slotcatch.app/es/mar-del-plata/ciudadania/</loc></url>
-  <url><loc>https://slotcatch.app/es/mendoza/ciudadania/</loc></url>
-  <url><loc>https://slotcatch.app/es/montevideo/pasaporte/</loc></url>
-  <url><loc>https://slotcatch.app/es/moron/ciudadania/</loc></url>
-  <url><loc>https://slotcatch.app/es/rosario/ciudadania/</loc></url>
-  <url><loc>https://slotcatch.app/fr/paris/passeport/</loc></url>
-  <url><loc>https://slotcatch.app/he/tel-aviv/passport/</loc></url>
-  <url><loc>https://slotcatch.app/ka/tbilisi/study-visa/</loc></url>
-  <url><loc>https://slotcatch.app/ko/seoul/visa/</loc></url>
-  <url><loc>https://slotcatch.app/pt/lisboa/passaporte/</loc></url>
-  <url><loc>https://slotcatch.app/pt/sao-paulo/cidadania-filhos/</loc></url>
-  <url><loc>https://slotcatch.app/pt/sao-paulo/passaporte/</loc></url>
-  <url><loc>https://slotcatch.app/pt/curitiba/passaporte/</loc></url>
-  <url><loc>https://slotcatch.app/pt/sao-paulo/renovacao-passaporte/</loc></url>
-  <url><loc>https://slotcatch.app/ru/nikosiya/shengen/</loc></url>
-  <url><loc>https://slotcatch.app/ru/tbilisi/uchebnaya-viza/</loc></url>
-  <url><loc>https://slotcatch.app/pt/rio-de-janeiro/passaporte/</loc></url>
-  <url><loc>https://slotcatch.app/pt/belo-horizonte/passaporte/</loc></url>
-  <url><loc>https://slotcatch.app/pt/recife/passaporte/</loc></url>
-  <url><loc>https://slotcatch.app/es/rosario/pasaporte/</loc></url>
-  <url><loc>https://slotcatch.app/es/mendoza/pasaporte/</loc></url>
-  <url><loc>https://slotcatch.app/es/la-plata/pasaporte/</loc></url>
-  <url><loc>https://slotcatch.app/es/lomas-de-zamora/pasaporte/</loc></url>
-  <url><loc>https://slotcatch.app/es/caracas/pasaporte/</loc></url>
-  <url><loc>https://slotcatch.app/de/stuttgart/reisepass/</loc></url>
-  <url><loc>https://slotcatch.app/de/koeln/reisepass/</loc></url>
-  <url><loc>https://slotcatch.app/de/muenchen/reisepass/</loc></url>
-  <url><loc>https://slotcatch.app/de/basel/reisepass/</loc></url>
-  <url><loc>https://slotcatch.app/fr/marseille/passeport/</loc></url>
-  <url><loc>https://slotcatch.app/fr/nice/passeport/</loc></url>
-  <url><loc>https://slotcatch.app/fr/bruxelles/passeport/</loc></url>
-  <url><loc>https://slotcatch.app/fr/geneve/passeport/</loc></url>
-  <url><loc>https://slotcatch.app/en/new-york/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/chicago/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/edinburgh/passport/</loc></url>
-  <url><loc>https://slotcatch.app/en/manchester/id-card/</loc></url>
+  <url><loc>{{ site.url }}/</loc></url>
+{%- assign directions = site.html_pages | where: "layout", "direction" | sort: "url" %}
+{%- for p in directions %}
+  <url><loc>{{ site.url }}{{ p.url }}</loc></url>
+{%- endfor %}
 </urlset>

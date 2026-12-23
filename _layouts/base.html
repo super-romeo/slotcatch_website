@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+{%- assign short = page.lang | slice: 0, 2 %}
+<html lang="{{ page.lang }}"{% if site.data.texts[short].dir %} dir="{{ site.data.texts[short].dir }}"{% endif %}>
+<head>
+{% include head.html %}</head>
+<body>
+<div class="wrap">
+
+<div class="brandbar"><span class="logo">Slot<span>Catch</span></span></div>
+{{ content }}
+</div>
+<script src="/smoke.js?v=6"></script>
+</body>
+</html>

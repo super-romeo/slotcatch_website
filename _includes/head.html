@@ -1,0 +1,23 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+{%- capture full_title %}{{ page.title }}{% if page.layout == "direction" %} | {{ site.title }}{% endif %}{% endcapture %}
+{%- capture og_title %}{% if page.h1 %}{{ page.h1 }} | {{ site.title }}{% else %}{{ page.title }}{% endif %}{% endcapture %}
+{%- assign address = page.url | replace: "index.html", "" | absolute_url %}
+<title>{{ full_title | escape }}</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ address }}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ og_title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ address }}">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css?v=8">
+{%- capture org %}{"@type": "Organization", "name": {{ site.title | jsonify }}, "url": "{{ site.url }}/", "logo": "{{ site.url }}/apple-touch-icon.png"}{% endcapture %}
+{%- if page.layout == "direction" %}
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": {{ og_title | jsonify }}, "description": {{ page.description | jsonify }}, "url": "{{ address }}", "inLanguage": "{{ page.lang }}", "provider": {{ org }}}</script>
+{%- else %}
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{{ org }}, {"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": "{{ site.url }}/", "inLanguage": "{{ page.lang }}", "description": {{ page.description | jsonify }}}]}</script>
+{%- endif %}
