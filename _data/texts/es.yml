@@ -1,6 +1,5 @@
 sub: "Cazamos el turno por usted: nuestro bot vigila Prenot@mi las 24 horas y reserva el turno que se libera a su nombre, en su propia cuenta. Se paga solo después de reservar."
 passport_q: "¿Necesita el pasaporte y no la ciudadanía?"
-passport_link: "Vea la página del turno de pasaporte"
 honest_title: "Turno a su nombre."
 honest_text: "No vendemos turnos ya sacados: reservamos a su nombre, en su propia cuenta de Prenot@mi. Usted paga solo después de la reserva, cuando ve el turno en su propia cuenta de Prenot@mi."
 private_title: "Servicio privado."

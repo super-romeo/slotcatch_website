@@ -75,8 +75,6 @@ header:has(.logo){display:block;background:none;color:var(--fg);padding:0;border
 /* Выноски */
 .honest,.note{background:var(--soft);border-radius:12px;padding:16px 20px;margin:24px 0;color:var(--fg)}
 .honest p:last-child{margin-bottom:0}
-/* Оговорка «частная услуга» на страницах спроса (модерация Google, 04.12.2026) */
-.honest .private{margin-top:10px;padding-top:10px;border-top:1px solid var(--digit)}
 
 /* Справочники */
 code{font:14px/1.4 ui-monospace,Consolas,monospace;background:var(--alt);border:1px solid var(--border);
@@ -114,4 +112,14 @@ footer a{color:#fff}
 .langs a,.langs b{padding:6px 0}
 
 /* «Нужен паспорт, а не гражданство?» вверху страниц гражданства */
-.other{border:1px solid var(--border);border-left:4px solid var(--primary);border-radius:10px;background:var(--card);padding:12px 16px;margin:0 0 20px}
+.other{margin:0 0 8px;font-size:15px}.other a{display:inline-block;padding:8px 0}
+
+/* Телефон: кнопки мессенджеров — на первом экране, без прокрутки */
+@media(max-width:600px){
+  .brandbar{margin-top:12px}
+  .brandbar + header{margin-top:8px;padding:4px 14px;font-size:11px;letter-spacing:.8px}
+  .brandbar ~ h1{font-size:24px;margin:12px 0 8px}
+  .brandbar ~ .sub{font-size:16px;line-height:1.45;margin-bottom:12px}
+  .brandbar ~ .honest{margin:12px 0;padding:12px 16px;font-size:14px;line-height:1.45}
+  .brandbar ~ .cta-pair{gap:8px;margin:12px 0 8px}
+}

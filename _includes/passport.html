@@ -4,6 +4,6 @@
 {%- assign two = page.lang | slice: 0, 2 -%}
 {%- assign versions = site.html_pages | where: "group", passport_group -%}
 {%- for p in versions -%}{%- assign code = p.lang | slice: 0, 2 -%}{%- if code == two %}
-<p class="other"><b>{{ include.texts.passport_q }}</b> <a href="{{ p.url | replace: "index.html", "" }}">{{ include.texts.passport_link }}</a></p>
+<p class="other"><a href="{{ p.url | replace: "index.html", "" }}">{{ include.texts.passport_q }} →</a></p>
 {%- break -%}{%- endif -%}{%- endfor -%}
 {%- endif -%}

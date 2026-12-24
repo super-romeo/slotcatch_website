@@ -1,6 +1,5 @@
 sub: "Nous attrapons le créneau pour vous : notre bot surveille Prenot@mi 24 h/24 et réserve le rendez-vous libéré à votre nom, dans votre propre compte. Payé seulement après la réservation."
 passport_q: "Il vous faut un passeport, pas la citoyenneté ?"
-passport_link: "Voir la page du rendez-vous passeport"
 honest_title: "Rendez-vous à votre nom."
 honest_text: "Nous ne vendons pas de rendez-vous déjà pris : nous réservons à votre nom, dans votre propre compte Prenot@mi. Vous payez seulement après la réservation, une fois le rendez-vous visible dans votre propre compte Prenot@mi."
 private_title: "Service privé."
