@@ -18,7 +18,7 @@ layout: base
 <ol><li>{{ t.step1 }}</li><li>{{ v.step2 | default: t.step2 }}</li><li>{{ page.step3 | default: v.step3 | default: t.step3 }}</li></ol>
 
 <h2>{{ v.h_when | default: t.h_when }}</h2>
-<p>{% if page.unpublished %}{{ t.unpublished[page.unpublished] }}{% endif %}{{ page.release }}</p>
+<p>{% if page.unpublished %}{{ v.unpublished[page.unpublished] | default: t.unpublished[page.unpublished] }}{% endif %}{{ page.release }}</p>
 {% if page.law %}<p>{{ t.law }}</p>
 {% endif %}
 <h2>{{ t.h_price }}</h2>

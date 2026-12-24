@@ -15,3 +15,5 @@ note: "Konsolosluğu, işlemi ve kaç kişi olduğunuzu yazın."
 label_wa: "WhatsApp'tan yazın"
 label_tg: "Telegram'dan yazın"
 label_fb: "Facebook'tan yazın"
+unpublished:
+  embassy: "Büyükelçilik randevuları ne zaman açtığını yayımlamaz; randevular farklı saatlerde çıkar ve iptallerden sonra geri gelir, bu yüzden programımız portalı bütün gün kontrol eder. "

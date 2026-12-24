@@ -1,18 +1,10 @@
 ---
-layout: base
+layout: home
 lang: en
+group: home
 title: SlotCatch — Prenot@mi appointments at Italian consulates
 description: SlotCatch books Prenot@mi appointments at Italian consulates in your name. Choose your consulate.
+h1: Prenot@mi appointments at Italian consulates
+intro: "We book in your name, in your own Prenot@mi account. Choose your consulate:"
+h_languages: Other languages
 ---
-<div class="intro">
-  <h1>Prenot@mi appointments at Italian consulates</h1>
-  <p>We book in your name, in your own Prenot@mi account. Choose your consulate:</p>
-</div>
-<section>
-  <ul class="directions">
-  {%- assign directions = site.html_pages | where: "layout", "direction" | sort: "url" %}
-  {%- for p in directions %}
-    <li><a href="{{ p.url }}" lang="{{ p.lang }}">{{ p.h1 }}</a></li>
-  {%- endfor %}
-  </ul>
-</section>

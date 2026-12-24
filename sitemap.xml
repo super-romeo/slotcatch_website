@@ -4,6 +4,7 @@ layout: null
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>{{ site.url }}/</loc></url>
+  <url><loc>{{ site.url }}/it/</loc></url>
 {%- assign directions = site.html_pages | where: "layout", "direction" | sort: "url" %}
 {%- for p in directions %}
   <url><loc>{{ site.url }}{{ p.url }}</loc></url>

@@ -1,0 +1,9 @@
+{%- comment %} Переключатель: страницы той же группы (одна услуга на разных языках); порядок — _data/languages.yml {% endcomment %}
+{%- assign versions = site.html_pages | where: "group", page.group %}
+{%- if versions.size > 1 %}
+<nav class="langs" aria-label="Languages">
+{%- for l in site.data.languages %}{% for p in versions %}{% assign code = p.lang | slice: 0, 2 %}{% if p.lang == l[0] or code == l[0] %}
+{% if p.url == page.url %}<b lang="{{ p.lang }}">{{ l[1] }}</b>{% else %}<a href="{{ p.url | replace: "index.html", "" }}" lang="{{ p.lang }}" hreflang="{{ p.lang }}">{{ l[1] }}</a>{% endif %}
+{%- endif %}{% endfor %}{% endfor %}
+</nav>
+{%- endif %}

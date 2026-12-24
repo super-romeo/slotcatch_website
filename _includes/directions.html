@@ -1,0 +1,6 @@
+{%- comment %} Список страниц одного языка; code — ключ из _data/languages.yml, all — все страницы направлений {% endcomment -%}
+<ul class="directions">
+{%- for p in all %}{% assign two = p.lang | slice: 0, 2 %}{% if p.lang == code or two == code %}
+<li><a href="{{ p.url | replace: "index.html", "" }}" lang="{{ p.lang }}">{{ p.h1 }}</a></li>
+{%- endif %}{% endfor %}
+</ul>

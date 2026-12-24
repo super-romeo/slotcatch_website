@@ -44,7 +44,19 @@ function track(goal) {
     ka: "შეტყობინება დაკოპირდა — ჩასვით ჩატში.",
     it: "Messaggio copiato: lo incolli nella chat.", zh: "消息已复制，请粘贴到聊天中。",
     ja: "メッセージをコピーしました。チャットに貼り付けてください。", sq: "Mesazhi u kopjua — ngjiteni në bisedë.",
-    tr: "Mesaj kopyalandı — sohbete yapıştırın."
+    tr: "Mesaj kopyalandı — sohbete yapıştırın.",
+    ar: "نُسخت الرسالة — الصقها في المحادثة.",
+    el: "Το μήνυμα αντιγράφηκε — επικολλήστε το στη συνομιλία.",
+    nl: "Bericht gekopieerd — plak het in de chat.",
+    bn: "বার্তা কপি হয়েছে — চ্যাটে পেস্ট করুন।",
+    hi: "संदेश कॉपी हो गया — इसे चैट में पेस्ट करें।",
+    si: "පණිවිඩය පිටපත් විය — එය කතාබහට අලවන්න.",
+    ta: "செய்தி நகலெடுக்கப்பட்டது — அதை உரையாடலில் ஒட்டுங்கள்.",
+    mt: "Il-messaġġ ġie kkupjat — waħħlu fiċ-chat.",
+    tk: "Habar göçürildi — ony söhbete goýuň.",
+    sr: "Poruka je kopirana — nalepite je u ćaskanje.",
+    be: "Паведамленне скапіравана — устаўце яго ў чат.",
+    ms: "Mesej telah disalin — tampalkan dalam sembang."
   };
 
   /* Текст по образцу Владельца 16.12.2026, на всех страницах и языках: «Здравствуйте,
@@ -76,7 +88,7 @@ function track(goal) {
         (/^Botschaft/.test(place) ? "bei der " : "beim ") + place;
     },
     he: function (svc, place) {
-      return "שלום,\nאשמח לשמוע עוד על שירות תפיסת התורים: \"" + svc + "\" ב" + place;
+      return "שלום,\nאשמח לשמוע עוד על שירות תפיסת התורים: \"" + svc + "\" ב" + place.replace(/^ה/, "");
     },
     ko: function (svc, place) {
       return "안녕하세요,\n" + place + "의 \"" + svc + "\" 예약 슬롯 확보 서비스에 대해 더 알고 싶습니다.";
@@ -101,10 +113,27 @@ function track(goal) {
     }
   };
 
+  /* Языки, где хватает общего порядка слов: приветствие, затем «услуга» — консульство */
+  var GREETING = {
+    ar: "مرحبًا،\nأودّ معرفة المزيد عن خدمة التقاط المواعيد: ",
+    el: "Γεια σας,\nθα ήθελα να μάθω περισσότερα για την υπηρεσία εύρεσης ραντεβού: ",
+    nl: "Hallo,\nik wil graag meer weten over de dienst voor het bemachtigen van afspraken: ",
+    bn: "হ্যালো,\nআমি অ্যাপয়েন্টমেন্ট ধরার সেবা সম্পর্কে আরও জানতে চাই: ",
+    hi: "नमस्ते,\nमुझे अपॉइंटमेंट पकड़ने की सेवा के बारे में और जानकारी चाहिए: ",
+    si: "ආයුබෝවන්,\nවේලාවන් වෙන් කර දෙන සේවාව ගැන වැඩිදුර දැනගැනීමට කැමැත්තෙමි: ",
+    ta: "வணக்கம்,\nசந்திப்பு நேரம் பிடித்துத் தரும் சேவை பற்றி மேலும் அறிய விரும்புகிறேன்: ",
+    mt: "Bonġu,\nnixtieq inkun naf aktar dwar is-servizz li jaqbad l-appuntamenti: ",
+    tk: "Salam,\nnobat tutmak hyzmaty barada has giňişleýin bilmek isleýärin: ",
+    sr: "Dobar dan,\nželim da saznam više o usluzi hvatanja termina: ",
+    be: "Добры дзень,\nхачу даведацца больш пра паслугу лоўлі запісу: ",
+    ms: "Helo,\nsaya ingin mengetahui lebih lanjut tentang perkhidmatan mendapatkan slot janji temu: "
+  };
+
   function message(lang) {
     var h = document.querySelector("header");
     var parts = h ? h.textContent.split(" · ") : [];
     if (parts.length !== 2) return "SlotCatch (" + location.host + location.pathname + ")";
+    if (GREETING[lang]) return GREETING[lang] + "\"" + parts[1].trim() + "\" — " + parts[0].trim();
     return (TEMPLATE[lang] || TEMPLATE.en)(parts[1].trim(), parts[0].trim());
   }
 

@@ -6,6 +6,14 @@
 <title>{{ full_title | escape }}</title>
 <meta name="description" content="{{ page.description | escape }}">
 <link rel="canonical" href="{{ address }}">
+{%- assign versions = site.html_pages | where: "group", page.group %}
+{%- if versions.size > 1 %}{% for p in versions %}
+{%- assign code = p.lang | slice: 0, 2 %}
+{%- assign version_url = p.url | replace: "index.html", "" | absolute_url %}
+<link rel="alternate" hreflang="{{ p.lang }}" href="{{ version_url }}">
+{%- if code == "en" %}
+<link rel="alternate" hreflang="x-default" href="{{ version_url }}">
+{%- endif %}{% endfor %}{% endif %}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.title }}">
 <meta property="og:title" content="{{ og_title | escape }}">
@@ -14,7 +22,7 @@
 <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/style.css?v=8">
+<link rel="stylesheet" href="/style.css?v=9">
 {%- capture org %}{"@type": "Organization", "name": {{ site.title | jsonify }}, "url": "{{ site.url }}/", "logo": "{{ site.url }}/apple-touch-icon.png"}{% endcapture %}
 {%- if page.layout == "direction" %}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": {{ og_title | jsonify }}, "description": {{ page.description | jsonify }}, "url": "{{ address }}", "inLanguage": "{{ page.lang }}", "provider": {{ org }}}</script>

@@ -1,0 +1,28 @@
+# Названия языков в переключателе и на главной; ключ — lang страницы или его первые две буквы, порядок — порядок показа.
+en: English
+it: Italiano
+es: Español
+pt: Português
+fr: Français
+de: Deutsch
+nl: Nederlands
+ru: Русский
+be: Беларуская
+sr-Latn-RS: Srpski
+sr-Latn-ME: Crnogorski
+sq: Shqip
+el: Ελληνικά
+tr: Türkçe
+mt: Malti
+ka: ქართული
+tk: Türkmençe
+ar: العربية
+he: עברית
+hi: हिन्दी
+bn: বাংলা
+si: සිංහල
+ta: தமிழ்
+ms: Bahasa Melayu
+zh: 中文
+ja: 日本語
+ko: 한국어

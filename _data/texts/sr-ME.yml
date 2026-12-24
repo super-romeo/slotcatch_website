@@ -1,0 +1,8 @@
+# Отличия от sr.yml; чего здесь нет — берётся оттуда.
+sub: "Hvatamo termin za vas: naš bot danonoćno prati Prenot@mi i oslobođeni termin rezerviše na vaše ime, na vašem Prenot@mi nalogu. Plaćate tek poslije rezervacije."
+honest_text: "Ne prodajemo gotove termine: rezervišemo na vaše ime, na vašem sopstvenom Prenot@mi nalogu. Plaćate tek poslije rezervacije, kada termin vidite na svom Prenot@mi nalogu."
+private_text: "Nijesmo povezani sa konzulatom, ambasadom ni vladom Italije. Zakazivanje na Prenot@mi je besplatno: možete i sami da zakažete na [portal]. Naša cijena je za praćenje portala i rezervaciju umjesto vas."
+price: "Plaćate tek poslije rezervacije, kada termin vidite na svom Prenot@mi nalogu. Ako smo nalog otvorili mi, šaljemo vam datum i vrijeme termina, a pristup nalogu i mejlu predajemo poslije plaćanja."
+h_price: "Cijena"
+unpublished:
+  embassy: "Ambasada ne objavljuje kada otvara termine; oni se pojavljuju i vraćaju poslije otkazivanja u različito vrijeme, zato naš program prati portal cijeli dan. "
