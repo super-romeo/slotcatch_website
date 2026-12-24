@@ -1,4 +1,6 @@
 sub: "Prendiamo noi il posto per Lei: il nostro bot controlla Prenot@mi 24 ore su 24 e prenota l'appuntamento che si libera a Suo nome, nel Suo account. Si paga solo dopo la prenotazione."
+passport_q: "Le serve il passaporto e non la cittadinanza?"
+passport_link: "Ecco la pagina per il passaporto"
 honest_title: "Appuntamento a Suo nome."
 honest_text: "Non vendiamo appuntamenti già presi: prenotiamo a Suo nome, nel Suo account Prenot@mi. Paga solo dopo la prenotazione, quando vede l'appuntamento nel Suo account Prenot@mi."
 private_title: "Servizio privato."

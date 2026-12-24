@@ -10,6 +10,7 @@ layout: base
 
 <h1>{{ page.h1 }}</h1>
 <p class="sub">{{ v.sub | default: t.sub }}</p>
+{% include passport.html texts=t %}
 
 <div class="honest"><p><b>{{ v.honest_title | default: t.honest_title }}</b> {{ v.honest_text | default: t.honest_text }}</p><p class="private"><b>{{ t.private_title }}</b> {{ v.private_text | default: t.private_text | replace: "[portal]", portal }}</p></div>
 

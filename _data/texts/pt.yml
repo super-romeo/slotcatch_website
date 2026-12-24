@@ -1,4 +1,6 @@
 sub: "Pegamos a vaga por você: nosso robô vigia o Prenot@mi 24 horas por dia e agenda a vaga que se abre em seu nome, na sua própria conta. Pagamento só depois do agendamento."
+passport_q: "Precisa do passaporte, e não da cidadania?"
+passport_link: "Veja a página do agendamento de passaporte"
 honest_title: "Agendamento no seu nome."
 honest_text: "Não vendemos vagas prontas: agendamos no seu nome, na sua própria conta do Prenot@mi. Você paga só depois do agendamento, quando vê a vaga na sua própria conta do Prenot@mi."
 private_title: "Serviço privado."

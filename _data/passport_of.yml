@@ -1,0 +1,16 @@
+# Страница гражданства (group) → страница паспорта того же консульства (group). По ней вверху страницы гражданства
+# стоит строка «Нужен паспорт, а не гражданство?» со ссылкой на том же языке. Появилась страница паспорта — добавить пару.
+ba_ciudadania: ba_pasaporte
+bahiablanca_ciudadania: bahiablanca_pasaporte
+chicago_citizenship: chicago_passport
+laplata_ciudadania: laplata_pasaporte
+lomas_ciudadania: lomas_pasaporte
+london_citizenship: london_passport
+mendoza_ciudadania: mendoza_pasaporte
+rio_cidadania: rio_passaporte
+rosario_ciudadania: rosario_pasaporte
+sanfrancisco_citizenship: sanfrancisco_passport
+saopaulo_cidadania: sp_passaporte
+sp_cidadania_filhos: sp_passaporte
+sydney_citizenship_minors: sydney_passport
+toronto_citizenship: toronto_passport
