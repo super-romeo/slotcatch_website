@@ -1,10 +1,10 @@
 """google_open.py: какие массовые страницы открыты Google — в _data/google_open.yml (ключи group).
 
-python _tools/google_open.py [сколько страниц, по умолчанию 200]
+python _tools/google_open.py [сколько страниц | all; по умолчанию all — слово Владельца 26.12.2026 «Делай все сейчас»]
 Остальным массовым страницам (mass: true) head.html ставит googlebot noindex, карта сайта их не называет; Яндекс и Bing видят всё.
 Порядок: оглавления, одиночные страницы с выгодой от 3 в passport_extra.py, затем визовые страницы консульств по числу заявлений.
 Материковый Китай пропущен: Google там закрыт. Открытое остаётся открытым: список только дополняется до нужного числа. Открыть следующую часть — запустить с большим числом
-после сборщиков страниц. Очереди (QUEUE в consulate_pages.py) не открываются: ловить там нечего.
+после сборщиков страниц. Очереди (QUEUE в consulate_pages.py) числом не открываются: ловить там нечего; all открывает и их — текст там честный.
 """
 import re
 import sys
@@ -15,7 +15,8 @@ from consulate_pages import QUEUE
 from passport_extra import EXTRA
 
 W = Path(__file__).resolve().parent.parent
-LIMIT = int(sys.argv[1]) if len(sys.argv) > 1 else 200
+ALL = sys.argv[1:] in ([], ["all"])
+LIMIT = 10**9 if ALL else int(sys.argv[1])
 CHINA = set("beijing shanghai guangzhou chengdu wuhan shenyang chongqing shenzhen hangzhou jinan nanjing xian xi-an changsha kunming fuzhou".split())
 pages, applied = defaultdict(list), {}
 for p in W.rglob("index.html"):
@@ -34,7 +35,7 @@ LIST = W / "_data" / "google_open.yml"
 before = re.findall(r"^- (\S+)", LIST.read_text(encoding="utf-8"), re.M) if LIST.exists() else []
 chosen = [g for g in before if g in pages]
 count = sum(len(pages[g]) for g in chosen)
-for g in dict.fromkeys(hubs + scarce + sorted(applied, key=lambda g: -applied[g])):
+for g in dict.fromkeys(hubs + scarce + sorted(applied, key=lambda g: -applied[g]) + (sorted(pages) if ALL else [])):
     if g in pages and g not in chosen and count + len(pages[g]) <= LIMIT:
         chosen.append(g)
         count += len(pages[g])
