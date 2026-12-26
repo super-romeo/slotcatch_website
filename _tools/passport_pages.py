@@ -35,7 +35,12 @@ def slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.replace("'", "")).strip("-")
 
 
+IT_CITY = dict(milan="Milano", rome="Roma", naples="Napoli", turin="Torino", genoa="Genova", florence="Firenze")
+
+
 def name(lang, c):
+    if lang == "it":
+        return IT_CITY.get(c, CITY[c]["en"])
     return FR.get(c, CITY[c]["en"]) if lang == "fr" else CITY[c][{"ru": "ru", "pt": "pt", "de": "de", "es": "es"}.get(lang, "en")]
 
 
@@ -61,6 +66,7 @@ def em(c):
 
 # что пишет общая часть: язык → отдельные тексты
 STEP1 = {
+    "it": "Ci scriva quali date Le vanno bene e per quante persone. Prima verifichiamo come il Comune distribuisce i posti e se possiamo prenotare lì; poi Le diciamo il prezzo e i dati necessari.",
     "ru": "Напишите нам, какие даты подходят и сколько человек. Сначала мы проверим, как это консульство раздаёт места и можем ли мы вас там записать, затем назовём цену и скажем, какие данные нужны.",
     "pt": "Escreva para nós: quais datas servem e quantas pessoas. Primeiro verificamos como este órgão distribui as vagas e se podemos agendar lá; depois informamos o preço e os dados necessários.",
     "de": "Schreiben Sie uns, welche Tage passen und für wie viele Personen. Wir prüfen zuerst, wie diese Vertretung Termine vergibt und ob wir dort für Sie buchen können. Danach nennen wir Preis und nötige Angaben.",
@@ -69,6 +75,7 @@ STEP1 = {
     "en": "Write to us: which dates suit you and how many people. We first check how this office gives out appointments and whether we can book there, then tell you the price and which details the booking needs.",
 }
 CLOSE = {
+    "it": "Tra un'apertura e l'altra tornano liberi i posti disdetti, perciò dopo la vostra richiesta controlliamo il sito tutto il giorno.",
     "de": "Dazwischen werden stornierte Termine wieder frei, deshalb prüfen wir den Kalender nach Ihrer Anfrage den ganzen Tag.",
     "es": "Entre una apertura y otra vuelven a salir citas canceladas, por eso, después de su pedido, revisamos el sitio todo el día.",
     "fr": "Entre deux ouvertures, des places annulées réapparaissent : après votre demande, nous vérifions donc le site toute la journée.",
@@ -77,8 +84,26 @@ CLOSE = {
 }
 EXAM = dict(sub="We follow the opening day and register you in your name as soon as registration opens. You pay only after the registration is confirmed.",
             step2="On the opening day we register you in your name. If seats come back later, we try again.", step3="You get the date and the confirmation and go to the exam with your ID.")
-EXAM_NEW = "Seats usually go on the opening day and rarely come back, so write to us before it: we check the rules of this exam centre and tell you whether we can register you."
-MORE = {"ru": "Другие города", "pt": "Outras cidades", "de": "Andere Städte", "es": "Otras ciudades", "fr": "Autres villes", "en": "Other cities"}
+EXAM_BACK = "So once you order, we check the booking site all day."
+EXAM_OPEN = "Write to us and we will register you for a date that is still open."
+EXAM_WATCH = dict(sub="We watch for returned seats and for the opening day and register you in your name. You pay only after the registration is confirmed.",
+                  step2="When a seat comes back or registration opens, we register you in your name.", step3=EXAM["step3"])
+EXTRA_CLOSE = {
+    "it": "I posti disdetti tornano nel calendario: dopo la Sua richiesta controlliamo il sito tutto il giorno.",
+    "pt": "Também voltam a aparecer vagas canceladas; depois do seu pedido, verificamos o site o dia todo.",
+    "de": "Stornierte Termine werden wieder frei; nach Ihrer Anfrage prüfen wir den Kalender den ganzen Tag.",
+    "es": "Las citas canceladas vuelven a salir; después de su pedido revisamos el sitio todo el día.",
+}
+EXAM_NEW = "Seats usually go on the opening day and rarely come back, so write to us before it."
+DE_TEXT = dict(title="{h} — Hilfe bei der Buchung", desc="{h}: Wir beobachten das offizielle Portal und buchen auf Ihren Namen. Zahlung erst nach der Buchung.")
+IT_TEXT = dict(title="{h} — aiuto con la prenotazione", desc="{h}: seguiamo il sito ufficiale e prenotiamo a Suo nome. Si paga solo dopo la prenotazione.")
+ES_TEXT = dict(title="{h} — ayuda con la cita", desc="{h}: vigilamos la web oficial y reservamos a su nombre. Se paga solo después de la reserva.")
+RU_TEXT = dict(title="{h} — помощь с записью", desc="{h}: следим за сайтом экзаменационного центра и записываем на ваше имя. Оплата только после записи.")
+EXAM_RU = dict(sub="Следим за датой открытия записи и записываем вас, как только она откроется. Оплата только после подтверждения.",
+               step2="В день открытия записываем вас на ваше имя. Если места вернутся позже, пробуем ещё раз.",
+               step3="Вы получаете дату и подтверждение и идёте на экзамен со своим документом.")
+EXAM_NEW_RU = "Места обычно уходят в день открытия и возвращаются редко, поэтому напишите нам до него."
+MORE = {"it": "Altre città", "ru": "Другие города", "pt": "Outras cidades", "de": "Andere Städte", "es": "Otras ciudades", "fr": "Autres villes", "en": "Other cities"}
 
 S = {
     "ru": dict(lang="ru", path="zagranpasport-rf", of="России", service_ru="Загранпаспорт РФ", service="Загранпаспорт РФ", portal=lambda x: f"{x}.kdmid.ru/queue", site=lambda x: f"https://{x}.kdmid.ru/queue/",
@@ -224,7 +249,7 @@ POSTS = {
     "ma": SAME("paris lyon marseille bordeaux strasbourg toulouse lille montpellier orly villemomble pontoise colombes mantes-la-jolie bastia dijon orleans rennes"),
     "mae": SAME("madrid barcelona bilbao valencia algeciras almeria tarragona murcia"),
     "tn": dict(x.split(":") for x in "berlin:ber genoa:gen grenoble:gre london:lon lyon:lyo madrid:mad marseille:mar milan:mil munich:mun naples:nap palermo:pal paris:par rome:rom strasbourg:str toulouse:tou vienna:vie".split()),
-    "ptc": dict(x.split(":") for x in "london:londres manchester:manchester paris:paris lyon:lyon bordeaux:bordeus strasbourg:estrasburgo marseille:marselha toulouse:toulouse luxembourg:luxemburgo geneva:genebra zurich:zurique stuttgart:estugarda dusseldorf:dusseldorf hamburg:hamburgo newark:newark new-york:novaiorque boston:boston san-francisco:saofrancisco toronto:toronto montreal:montreal vancouver:vancouver luanda:luanda maputo:maputo barcelona:barcelona sydney:sydney curitiba:curitiba belo-horizonte:belohorizonte porto-alegre:portoalegre sao-paulo:saopaulo rio-de-janeiro:riodejaneiro recife:recife".split()),
+    "ptc": dict(x.split(":") for x in "london:londres manchester:manchester paris:paris lyon:lyon bordeaux:bordeus strasbourg:estrasburgo marseille:marselha toulouse:toulouse luxembourg:luxemburgo zurich:zurique stuttgart:estugarda dusseldorf:dusseldorf hamburg:hamburgo newark:newark new-york:novaiorque boston:boston san-francisco:saofrancisco toronto:toronto montreal:montreal vancouver:vancouver luanda:luanda maputo:maputo barcelona:barcelona belo-horizonte:belohorizonte porto-alegre:portoalegre sao-paulo:saopaulo rio-de-janeiro:riodejaneiro recife:recife".split()),
     "ve": SAME("lima"),
     "am": dict(x.split(":") for x in "washington:usa budapest:hungary rome:italy london:uk brussels:belgium sofia:bulgaria tbilisi:georgia athens:greece bucharest:romania warsaw:poland the-hague:netherlands tel-aviv:israel kuwait-city:kuwait abu-dhabi:uae".split()),
 }
@@ -379,11 +404,11 @@ def main():
             stat["visa"] += 1
     lang_of = {(x[0], x[1]): x[14] if len(x) > 14 else "en" for x in EXTRA}
     for c, part, place, service, h, url, fact, cons, serv, group, scarcity, blockers, src, profit, *_ in EXTRA:
-        exam, lang = any(w in part for w in ("exam", "-test", "sproochentest")), lang_of[c, part]
-        texts = S["br"] if lang == "pt" else S["pl"]
+        exam, lang = any(w in part for w in ("exam", "-test", "sproochentest", "ekzamen")), lang_of[c, part]
+        texts = {"it": IT_TEXT, "de": DE_TEXT, "ru": RU_TEXT, "es": ES_TEXT}[lang] if lang in ("it", "de", "ru", "es") else S["br"] if lang == "pt" else S["pl"]
         path = f"{lang}/{city_slug(lang, c)}/{part}"
         head = dict(layout="direction", lang="pt-BR" if lang == "pt" else lang, title=texts["title"].format(h=h), description=texts["desc"].format(h=h), place=place, service=service, h1=h, goal="visa_page", group=f"{part}_{c}".replace("-", "_"),
-                    variant=f"other-{lang}", portal=re.sub(r"^https://([^/]+).*", r"\1", url), portal_url=url, step1=STEP1[lang], release=f"{fact} {EXAM_NEW if exam else NEW if lang == 'en' else CLOSE[lang]}", **(EXAM if exam else {}))
+                    variant=f"other-{lang}", portal=re.sub(r"^https://([^/]+).*", r"\1", url), portal_url=url, step1=STEP1[lang].replace("это консульство", "этот центр").replace("diese Vertretung", "das Standesamt").replace("este consulado", "esta oficina"), release=f"{fact} {EXAM_NEW_RU if exam and lang == 'ru' else EXAM_BACK if exam and 'come back' in fact else EXAM_OPEN if exam and re.search('(still|are) open', fact) else EXAM_NEW if exam else EXTRA_CLOSE[lang] if lang in EXTRA_CLOSE else EXAM_BACK if re.search('cancel|once a month|two weeks ahead', fact) else NEW}", **((EXAM_RU if lang == 'ru' else EXAM_WATCH if 'come back' in fact else EXAM) if exam else {}))
         twins = [(f"{lang}/{city_slug(lang, x[0])}/{x[1]}", x[4]) for x in EXTRA if x[1] == part and x[0] != c]
         made[W / path / "index.html"] = page(head, links(lang, twins))
         rows.append(row(CITY[c]["country"], cons, serv, group, scarcity, blockers, "источник прочитан 26.12.2026 или приведён в выдаче поиска; выгода — оценка до замера спроса", f"страница для органики slotcatch.app/{path}/ с {TODAY}; рекламы и ловли нет", src, profit))

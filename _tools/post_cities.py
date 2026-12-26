@@ -93,6 +93,7 @@ edmonton|Канада|Edmonton|Эдмонтон|Эдмонтоне|||
 el-paso|США|El Paso|Эль-Пасо|Эль-Пасо|||
 encarnacion|Парагвай|Encarnación|Энкарнасьон|Энкарнасьоне||Encarnación|
 faro|Португалия|Faro|Фару|Фару|||
+cagliari|Италия|Cagliari|Кальяри|Кальяри|||
 florence|Италия|Florence|Флоренция|Флоренции|Florenz|Florencia|Florença
 florianopolis|Бразилия|Florianópolis|Флорианополис|Флорианополисе|||
 frankfurt|Германия|Frankfurt|Франкфурт|Франкфурте||Fráncfort|
@@ -256,7 +257,7 @@ sofia|Болгария|Sofia|София|Софии||Sofía|
 st-paul|США|Saint Paul|Сент-Пол|Сент-Поле|||
 st-petersburg|Россия|St Petersburg|Санкт-Петербург|Санкт-Петербурге|Sankt Petersburg|San Petersburgo|
 stockholm|Швеция|Stockholm|Стокгольм|Стокгольме||Estocolmo|Estocolmo
-strasbourg|Франция|Strasbourg|Страсбург|Страсбурге|Straßburg|Estrasburgo|
+strasbourg|Франция|Strasbourg|Страсбург|Страсбурге|Straßburg|Estrasburgo|Estrasburgo
 stuttgart|Германия|Stuttgart|Штутгарт|Штутгарте|||
 sydney|Австралия|Sydney|Сидней|Сиднее||Sídney|
 taipei|Тайвань|Taipei|Тайбэй|Тайбэе|Taipeh||
@@ -283,6 +284,22 @@ uruguaiana|Бразилия|Uruguaiana|Уругваяна|Уругваяне||Ur
 valencia|Испания|Valencia|Валенсия|Валенсии|||
 valparaiso|Чили|Valparaíso|Вальпараисо|Вальпараисо||Valparaíso|
 vancouver|Канада|Vancouver|Ванкувер|Ванкувере|||
+victoria-bc|Канада|Victoria|Виктория|Виктории|||
+lodz|Польша|Łódź|Лодзь|Лодзи|||
+bydgoszcz|Польша|Bydgoszcz|Быдгощ|Быдгоще|||
+zielona-gora|Польша|Zielona Góra|Зелёна-Гура|Зелёна-Гуре|||
+chiba|Япония|Chiba|Тиба|Тибе|||
+kobe|Япония|Kobe|Кобе|Кобе|||
+yokohama|Япония|Yokohama|Иокогама|Иокогаме|||
+saitama|Япония|Saitama|Сайтама|Сайтаме|||
+brampton|Канада|Brampton|Брамптон|Брамптоне|||
+mississauga|Канада|Mississauga|Миссиссага|Миссиссаге|||
+mainz|Германия|Mainz|Майнц|Майнце|||
+brescia|Италия|Brescia|Брешиа|Брешии|||
+longueuil|Канада|Longueuil|Лонгёй|Лонгёе|||
+manaus|Бразилия|Manaus|Манаус|Манаусе|||
+vitoria-es|Бразилия|Vitória|Витория|Витории|||
+ancona|Италия|Ancona|Анкона|Анконе|||
 vienna|Австрия|Vienna|Вена|Вене|Wien|Viena|
 vientiane|Лаос|Vientiane|Вьентьян|Вьентьяне|||
 vigo|Испания|Vigo|Виго|Виго|||
