@@ -27,6 +27,7 @@ layout: base
 <p>{% if page.unpublished %}{{ v.unpublished[page.unpublished] | default: t.unpublished[page.unpublished] }}{% endif %}{{ page.release }}</p>
 {% if page.law %}<p>{{ t.law }}</p>
 {% endif %}
+{{ content }}
 <h2>{{ t.h_price }}</h2>
 <div class="card">{{ page.price | default: v.price | default: t.price }}</div>
 

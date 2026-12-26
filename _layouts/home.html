@@ -5,7 +5,7 @@ layout: base
 {%- comment %} portal есть только у страниц вне Prenot@mi {% endcomment -%}
 {%- assign every = site.html_pages | where: "layout", "direction" | sort: "url" -%}
 {%- assign all = every | where_exp: "p", "p.portal == nil" -%}
-{%- assign other = every | where_exp: "p", "p.portal" -%}
+{%- assign other = every | where_exp: "p", "p.portal" | where_exp: "p", "p.mass == nil" -%}
 <div class="intro">
   <h1>{{ page.h1 }}</h1>
   <p>{{ page.intro }}</p>
@@ -19,6 +19,7 @@ layout: base
 <li><a href="{{ p.url | replace: "index.html", "" }}" lang="{{ p.lang }}">{{ p.h1 }}</a></li>
 {%- endif %}{% endfor %}
 </ul>
+<p><a href="/en/schengen-visa-appointments/">Schengen visa appointments by city →</a></p>
 <h2>{{ page.h_languages }}</h2>
 {%- for l in site.data.languages %}{% unless l[0] == page.lang %}
 {%- assign code = l[0] %}
