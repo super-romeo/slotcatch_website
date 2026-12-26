@@ -1,0 +1,4682 @@
+[
+{
+"part": "rendez-vous-retraite",
+"lang": "fr",
+"h1": "Rendez-vous retraite avec un conseiller à {city}",
+"place": "Assurance retraite, {city}",
+"service": "Rendez-vous conseiller retraite",
+"release": "Le rendez-vous avec un conseiller se demande en ligne depuis l'espace personnel de l'Assurance retraite. Le site indique que de nouveaux créneaux sont proposés régulièrement. Un seul rendez-vous à venir est possible à la fois.",
+"portal_url": "https://www.lassuranceretraite.fr/",
+"ru_office": "Пенсионная касса Франции (L'Assurance retraite / Carsat)",
+"ru_service": "Приём у консультанта по государственной пенсии (в офисе, по телефону, по видео)",
+"ru_client": "Жители Франции, оформляющие пенсию",
+"ru_scarcity": "Жалоба 28.08.2026 из Верхней Гаронны: свободных мест нет; касса ответила, что места порой уходят очень быстро. Есть упоминания таких же жалоб 2026 года в других департаментах, сами они не открывались. По остальным городам дефицит не проверен.",
+"ru_blockers": "Нужен личный кабинет пенсионера; обязателен ли FranceConnect — не проверено. Предлагаемые приёмы определяет касса, где лежит дело, город свободно не выбрать. Адрес «Париж» в справочнике — Нуази-ле-Гран. Правил о третьих лицах не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Strasbourg",
+"slug": "strasbourg",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Bordeaux",
+"slug": "bordeaux",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Clermont-Ferrand",
+"slug": "clermont-ferrand",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Dijon",
+"slug": "dijon",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Rennes",
+"slug": "rennes",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Limoges",
+"slug": "limoges",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Orléans",
+"slug": "orleans",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Montpellier",
+"slug": "montpellier",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Toulouse",
+"slug": "toulouse",
+"country": "Франция",
+"fact": "En août 2026, un usager de Haute-Garonne a signalé sur le site public Services Publics + qu'aucun créneau n'était disponible pour préparer sa retraite.",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Nancy",
+"slug": "nancy",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Villeneuve-d'Ascq",
+"slug": "villeneuve-dascq",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Rouen",
+"slug": "rouen",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Nantes",
+"slug": "nantes",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Marseille",
+"slug": "marseille",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+}
+]
+},
+{
+"part": "rendez-vous-passeport-carte-identite",
+"lang": "fr",
+"h1": "Rendez-vous passeport et carte d'identité à {city}",
+"place": "Mairies d'arrondissement de {city}",
+"service": "Passeport et carte d'identité",
+"release": "Le rendez-vous se réserve en ligne sur le site de la Ville. Selon la Ville, les créneaux à trois semaines sont ouverts dans la nuit de dimanche à lundi, ceux du jour même du lundi au vendredi entre 9 h et 10 h, et ceux du lendemain du lundi au jeudi entre 11 h 30 et 12 h 30.",
+"portal_url": "https://www.paris.fr/pages/carte-nationale-d-identite-et-passeport-4825",
+"ru_office": "Мэрии округов",
+"ru_service": "Подача на французский паспорт и удостоверение личности",
+"ru_client": "Граждане Франции, живущие в Париже и рядом",
+"ru_scarcity": "Сезонный дефицит: жалоба 16.04.2026 (два месяца без записи) и вторая 07.05.2026 (девять недель без мест). Зимой мест больше: на 14.12.2026 среднее ожидание около 13 дней (не перепроверено).",
+"ru_blockers": "Нужны вход MonParis и номер предварительной заявки ANTS. Запрета на третьих лиц не видно; город пишет, что сам никогда не берёт денег за запись. Подать можно в любой мэрии Франции.",
+"profit": 3,
+"cities": [
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://www.paris.fr/pages/carte-nationale-d-identite-et-passeport-4825",
+"fact": "En avril 2026, un usager a signalé sur le site public Services Publics + qu'il cherchait en vain depuis deux mois un rendez-vous pour un passeport à Paris.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7330710_refaire-un-passeport-pour-notre-fils-rdv-impossible-sauf-en-grande-banlieue"
+}
+]
+},
+{
+"part": "goethe-zertifikat-b1-pruefung",
+"lang": "de",
+"h1": "Goethe-Zertifikat B1 Prüfung in {city}",
+"place": "Goethe-Institut {city}",
+"service": "Goethe-Zertifikat B1",
+"release": "Die Anmeldung zur Prüfung erfolgt online auf der Seite des Goethe-Instituts, für jeden Termin mit eigener Anmeldefrist. Nach Angaben des Instituts können die Plätze für externe Teilnehmende schon Wochen vor Ablauf der Frist ausgebucht sein. Für die Termine im Januar 2027 begann die Anmeldung am 23. September 2026.",
+"portal_url": "https://www.goethe.de/ins/de/de/prf/ort/ber/gzb1.cfm",
+"ru_office": "Гёте-институт",
+"ru_service": "Экзамен Goethe-Zertifikat B1 для внешних участников",
+"ru_client": "Иностранцы в Германии, кому нужен немецкий B1 для ВНЖ или гражданства",
+"ru_scarcity": "Частичный дефицит доказан: 26.12.2026 дата 13.01.2027 была распродана при открытой регистрации, другие даты января ещё были.",
+"ru_blockers": "Правила экзамена о записи другим лицом не проверены. Сайт отвечает 403 на автоматическое открытие, в браузере работает. Проверить, нужна ли учётная запись.",
+"profit": 3,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.goethe.de/ins/de/de/prf/ort/ber/gzb1.cfm",
+"fact": "Im Dezember 2026 war der B1-Termin am 13. Januar 2027 laut Goethe-Institut in Berlin bereits ausgebucht, obwohl die Anmeldefrist noch lief.",
+"source": "https://www.goethe.de/ins/de/de/m/prf/ort/ber/gzb1.cfm"
+}
+]
+},
+{
+"part": "hunyin-dengji-yuyue",
+"lang": "zh",
+"h1": "{city}婚姻登記處遞交擬結婚通知書網上預約",
+"place": "{city}入境事務處婚姻登記處",
+"service": "遞交擬結婚通知書",
+"release": "遞交擬結婚通知書可於政府網站網上預約。預約在婚期前三個月期限之前的14天內接受申請，先到先得；亦可預約12個工作天內只遞交通知書的時段。各婚姻登記處的名額有限。",
+"portal_url": "https://www.gov.hk/tc/residents/immigration/bdmreg/marriage/bookgivingmarriage.htm",
+"ru_office": "Регистрация браков, Иммиграционный департамент Гонконга",
+"ru_service": "Подача уведомления о намерении вступить в брак",
+"ru_client": "Пары, которые женятся в Гонконге, в том числе ради удачной даты",
+"ru_scarcity": "Дефицит не проверен: статья Bowtie от 21.05.2026 лишь советует бронировать хорошие даты через сайт; квота у каждого отдела ограничена.",
+"ru_blockers": "Нужны даты рождения, номера документов и свой код из 4 цифр; одна запись на пару, один из пары приходит лично. Правил о том, кто бронирует, не найдено. Страницы gov.hk проверить в браузере.",
+"profit": 2,
+"cities": [
+{
+"name": "香港",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://www.gov.hk/marriagebooking"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Embassy of India in {city}",
+"service": "Indian passport and consular services",
+"release": "Appointments for passport and consular services are booked online on the embassy's own website.",
+"portal_url": "https://www.mea.gov.in/",
+"ru_office": "Посольство Индии",
+"ru_service": "Индийский паспорт и консульские услуги",
+"ru_client": "Граждане Индии, живущие в стране посольства",
+"ru_scarcity": "Дефицит не проверен; в Будапеште новые места открывают каждую неделю.",
+"ru_blockers": "Вход не нужен. Правил о третьих лицах не найдено. У каждого посольства своя форма: в Вильнюсе отдельная запись на каждого члена семьи, на 30 дней вперёд; в Бейруте до трёх человек в записи, перенос невозможен. Общая ссылка семьи — МИД Индии, запись — по ссылке города.",
+"profit": 2,
+"cities": [
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://www.eoibudapest.gov.in/apt/appointment.php",
+"fact": "In December 2026 the Embassy of India in Budapest stated on its booking page that new appointment slots are opened every week."
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://www.eoivilnius.gov.in/appointment.php"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://www.indianembassybeirut.gov.in/online-appointment"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian Consular Application Centre in {city}",
+"service": "Indian passport and consular services",
+"release": "Appointments for Indian passport, OCI and other consular services are booked online on the application centre's website, after registering an account.",
+"portal_url": "https://duicac.dudigitalglobal.com/th/",
+"ru_office": "Индийский консульский центр приёма заявлений (DU Digital Global)",
+"ru_service": "Индийский паспорт, OCI, справки, заверение документов",
+"ru_client": "Граждане Индии и держатели OCI в Таиланде",
+"ru_scarcity": "Дефицит не проверен; в Бангкоке есть приём без записи по будням 15:00–16:00, это снижает спрос.",
+"ru_blockers": "Нужна учётная запись на сайте DU Digital; календарь за входом не видели. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://duicac.dudigitalglobal.com/th/"
+},
+{
+"name": "Chiang Mai",
+"slug": "chiang-mai",
+"country": "Таиланд",
+"url": "https://duicac.dudigitalglobal.com/th/"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian Consular Application Centre in {city}",
+"service": "Indian passport and consular services",
+"release": "Appointments are booked online on the official Consular Seva portal. According to the Embassy of India, new slots are released every day at 9 AM and 9 PM. Tatkal passports, newborns, emergency certificates and applicants aged 60 or over can also be handled without an appointment.",
+"portal_url": "https://consularsevainuae.com",
+"ru_office": "Индийский консульский центр приёма заявлений (Al Hind, с 22.07.2026)",
+"ru_service": "Индийский паспорт, виза, заверение и прочие консульские услуги",
+"ru_client": "Граждане Индии в ОАЭ",
+"ru_scarcity": "По нынешним центрам дефицит не проверен. Khaleej Times в июле 2026 писала об ограниченных местах при временной прямой записи до передачи центрам.",
+"ru_blockers": "Gulf News 12.07.2026: посольство предупреждало о неуполномоченных посредниках, запись на официальном сайте бесплатна; официального запрета или отмены чужих записей не найдено. Сайт при проверке показал только оболочку — форму и вход проверить. Заверение в эмирате Абу-Даби — только Al Danah и Al Ain.",
+"profit": 2,
+"cities": [
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com",
+"fact": "Appointments are booked online on the official Consular Seva portal. According to the Embassy of India, new slots are released every day at 9 AM and 9 PM. Tatkal passports, newborns, emergency certificates and applicants aged 60 or over can also be handled without an appointment."
+},
+{
+"name": "Al Ain",
+"slug": "al-ain",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com"
+},
+{
+"name": "Madinat Zayed",
+"slug": "madinat-zayed",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com"
+},
+{
+"name": "Ghayathi",
+"slug": "ghayathi",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com"
+},
+{
+"name": "Sharjah",
+"slug": "sharjah",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com"
+},
+{
+"name": "Ajman",
+"slug": "ajman",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com"
+},
+{
+"name": "Umm Al Quwain",
+"slug": "umm-al-quwain",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com"
+},
+{
+"name": "Ras Al Khaimah",
+"slug": "ras-al-khaimah",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com"
+},
+{
+"name": "Fujairah",
+"slug": "fujairah",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com"
+},
+{
+"name": "Kalba",
+"slug": "kalba",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com"
+},
+{
+"name": "Khor Fakkan",
+"slug": "khor-fakkan",
+"country": "ОАЭ",
+"url": "https://consularsevainuae.com"
+}
+]
+},
+{
+"part": "m-paspor-passport-appointment",
+"lang": "en",
+"h1": "M-Paspor passport appointment in {city}",
+"place": "Immigration office in {city}",
+"service": "Indonesian passport appointment",
+"release": "The visit date and session are chosen in the official M-Paspor app. The quota for the next month generally opens near the end of the current month, and each immigration office sets its own day and number of places.",
+"portal_url": "https://www.imigrasi.go.id/",
+"ru_office": "Иммиграционный офис Индонезии (Kantor Imigrasi)",
+"ru_service": "Новый паспорт или замена, запись в приложении M-Paspor",
+"ru_client": "Граждане Индонезии, которым нужен загранпаспорт",
+"ru_scarcity": "Suara.com 21.12.2026: квоты M-Paspor заполняются, в больших городах раньше срока; назван только Джокьякарта. По остальным городам, особенно малым, дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись в приложении: почта, пароль, код из почты, капча. Запрета на помощников не найдено, предупреждения 2023 года — о мошенниках. Большинство сайтов офисов не открывали: перед заказом проверить офис. Сурабая здесь — офис Tanjung Perak, у города есть ещё главный офис.",
+"profit": 3,
+"cities": [
+{
+"name": "Batam",
+"slug": "batam",
+"country": "Индонезия",
+"url": "https://batam.imigrasi.go.id/page/info-publik/tata-cara-penggunaan-m-paspor"
+},
+{
+"name": "Medan",
+"slug": "medan",
+"country": "Индонезия",
+"url": "https://medan.imigrasi.go.id/"
+},
+{
+"name": "Belawan",
+"slug": "belawan",
+"country": "Индонезия",
+"url": "https://belawan.imigrasi.go.id/"
+},
+{
+"name": "Soekarno-Hatta",
+"slug": "soekarno-hatta",
+"country": "Индонезия",
+"url": "https://soekarnohatta.imigrasi.go.id/"
+},
+{
+"name": "Tangerang",
+"slug": "tangerang",
+"country": "Индонезия",
+"url": "https://tangerang.imigrasi.go.id/"
+},
+{
+"name": "Badung",
+"slug": "badung",
+"country": "Индонезия",
+"url": "https://ngurahrai.imigrasi.go.id/"
+},
+{
+"name": "Denpasar",
+"slug": "denpasar",
+"country": "Индонезия",
+"url": "https://denpasar.imigrasi.go.id/"
+},
+{
+"name": "Singaraja",
+"slug": "singaraja",
+"country": "Индонезия",
+"url": "https://singaraja.imigrasi.go.id/"
+},
+{
+"name": "Makassar",
+"slug": "makassar",
+"country": "Индонезия",
+"url": "https://makassar.imigrasi.go.id/"
+},
+{
+"name": "West Jakarta",
+"slug": "west-jakarta",
+"country": "Индонезия",
+"url": "https://jakartabarat.imigrasi.go.id/"
+},
+{
+"name": "South Jakarta",
+"slug": "south-jakarta",
+"country": "Индонезия",
+"url": "https://jakartaselatan.imigrasi.go.id/"
+},
+{
+"name": "East Jakarta",
+"slug": "east-jakarta",
+"country": "Индонезия",
+"url": "https://jakartatimur.imigrasi.go.id/"
+},
+{
+"name": "North Jakarta",
+"slug": "north-jakarta",
+"country": "Индонезия",
+"url": "https://jakartautara.imigrasi.go.id/"
+},
+{
+"name": "Central Jakarta",
+"slug": "central-jakarta",
+"country": "Индонезия",
+"url": "https://jakartapusat.imigrasi.go.id/"
+},
+{
+"name": "Tanjung Priok",
+"slug": "tanjung-priok",
+"country": "Индонезия",
+"url": "https://tanjungpriok.imigrasi.go.id/"
+},
+{
+"name": "Banda Aceh",
+"slug": "banda-aceh",
+"country": "Индонезия",
+"url": "https://bandaaceh.imigrasi.go.id/"
+},
+{
+"name": "Padang",
+"slug": "padang",
+"country": "Индонезия",
+"url": "https://padang.imigrasi.go.id/"
+},
+{
+"name": "Pekanbaru",
+"slug": "pekanbaru",
+"country": "Индонезия",
+"url": "https://pekanbaru.imigrasi.go.id/"
+},
+{
+"name": "Dumai",
+"slug": "dumai",
+"country": "Индонезия",
+"url": "https://dumai.imigrasi.go.id/"
+},
+{
+"name": "Tanjungpinang",
+"slug": "tanjungpinang",
+"country": "Индонезия",
+"url": "https://tanjungpinang.imigrasi.go.id/"
+},
+{
+"name": "Jambi",
+"slug": "jambi",
+"country": "Индонезия",
+"url": "https://jambi.imigrasi.go.id/"
+},
+{
+"name": "Palembang",
+"slug": "palembang",
+"country": "Индонезия",
+"url": "https://palembang.imigrasi.go.id/"
+},
+{
+"name": "Pangkalpinang",
+"slug": "pangkalpinang",
+"country": "Индонезия",
+"url": "https://pangkalpinang.imigrasi.go.id/"
+},
+{
+"name": "Bengkulu",
+"slug": "bengkulu",
+"country": "Индонезия",
+"url": "https://bengkulu.imigrasi.go.id/"
+},
+{
+"name": "Bandar Lampung",
+"slug": "bandar-lampung",
+"country": "Индонезия",
+"url": "https://bandarlampung.imigrasi.go.id/"
+},
+{
+"name": "Bandung",
+"slug": "bandung",
+"country": "Индонезия",
+"url": "https://bandung.imigrasi.go.id/"
+},
+{
+"name": "Cirebon",
+"slug": "cirebon",
+"country": "Индонезия",
+"url": "https://cirebon.imigrasi.go.id/"
+},
+{
+"name": "Semarang",
+"slug": "semarang",
+"country": "Индонезия",
+"url": "https://semarang.imigrasi.go.id/"
+},
+{
+"name": "Surakarta",
+"slug": "surakarta",
+"country": "Индонезия",
+"url": "https://surakarta.imigrasi.go.id/"
+},
+{
+"name": "Cilacap",
+"slug": "cilacap",
+"country": "Индонезия",
+"url": "https://cilacap.imigrasi.go.id/"
+},
+{
+"name": "Surabaya",
+"slug": "surabaya",
+"country": "Индонезия",
+"url": "https://tanjungperak.imigrasi.go.id/"
+},
+{
+"name": "Malang",
+"slug": "malang",
+"country": "Индонезия",
+"url": "https://malang.imigrasi.go.id/"
+},
+{
+"name": "Jember",
+"slug": "jember",
+"country": "Индонезия",
+"url": "https://jember.imigrasi.go.id/"
+},
+{
+"name": "Singkawang",
+"slug": "singkawang",
+"country": "Индонезия",
+"url": "https://singkawang.imigrasi.go.id/"
+},
+{
+"name": "Pontianak",
+"slug": "pontianak",
+"country": "Индонезия",
+"url": "https://pontianak.imigrasi.go.id/"
+},
+{
+"name": "Balikpapan",
+"slug": "balikpapan",
+"country": "Индонезия",
+"url": "https://balikpapan.imigrasi.go.id/"
+},
+{
+"name": "Samarinda",
+"slug": "samarinda",
+"country": "Индонезия",
+"url": "https://samarinda.imigrasi.go.id/"
+},
+{
+"name": "Mataram",
+"slug": "mataram",
+"country": "Индонезия",
+"url": "https://mataram.imigrasi.go.id/"
+},
+{
+"name": "Palu",
+"slug": "palu",
+"country": "Индонезия",
+"url": "https://palu.imigrasi.go.id/"
+},
+{
+"name": "Manado",
+"slug": "manado",
+"country": "Индонезия",
+"url": "https://manado.imigrasi.go.id/"
+},
+{
+"name": "Gorontalo",
+"slug": "gorontalo",
+"country": "Индонезия",
+"url": "https://gorontalo.imigrasi.go.id/"
+},
+{
+"name": "Kendari",
+"slug": "kendari",
+"country": "Индонезия",
+"url": "https://kendari.imigrasi.go.id/"
+},
+{
+"name": "Ambon",
+"slug": "ambon",
+"country": "Индонезия",
+"url": "https://ambon.imigrasi.go.id/"
+},
+{
+"name": "Ternate",
+"slug": "ternate",
+"country": "Индонезия",
+"url": "https://ternate.imigrasi.go.id/"
+},
+{
+"name": "Jayapura",
+"slug": "jayapura",
+"country": "Индонезия",
+"url": "https://jayapura.imigrasi.go.id/"
+},
+{
+"name": "Serang",
+"slug": "serang",
+"country": "Индонезия",
+"url": "https://serang.imigrasi.go.id/"
+},
+{
+"name": "Bogor",
+"slug": "bogor",
+"country": "Индонезия",
+"url": "https://bogor.imigrasi.go.id/"
+},
+{
+"name": "Depok",
+"slug": "depok",
+"country": "Индонезия",
+"url": "https://depok.imigrasi.go.id/"
+},
+{
+"name": "Bekasi",
+"slug": "bekasi",
+"country": "Индонезия",
+"url": "https://bekasi.imigrasi.go.id/"
+},
+{
+"name": "Karawang",
+"slug": "karawang",
+"country": "Индонезия",
+"url": "https://karawang.imigrasi.go.id/"
+},
+{
+"name": "Tasikmalaya",
+"slug": "tasikmalaya",
+"country": "Индонезия",
+"url": "https://tasikmalaya.imigrasi.go.id/"
+},
+{
+"name": "Pemalang",
+"slug": "pemalang",
+"country": "Индонезия",
+"url": "https://pemalang.imigrasi.go.id/"
+},
+{
+"name": "Pati",
+"slug": "pati",
+"country": "Индонезия",
+"url": "https://pati.imigrasi.go.id/"
+},
+{
+"name": "Palangkaraya",
+"slug": "palangkaraya",
+"country": "Индонезия",
+"url": "https://palangkaraya.imigrasi.go.id/"
+},
+{
+"name": "Manokwari",
+"slug": "manokwari",
+"country": "Индонезия",
+"url": "https://manokwari.imigrasi.go.id/"
+},
+{
+"name": "Lhokseumawe",
+"slug": "lhokseumawe",
+"country": "Индонезия",
+"url": "https://lhokseumawe.imigrasi.go.id/"
+},
+{
+"name": "Langsa",
+"slug": "langsa",
+"country": "Индонезия",
+"url": "https://langsa.imigrasi.go.id/"
+},
+{
+"name": "Sabang",
+"slug": "sabang",
+"country": "Индонезия",
+"url": "https://sabang.imigrasi.go.id/"
+},
+{
+"name": "Pematang Siantar",
+"slug": "pematang-siantar",
+"country": "Индонезия",
+"url": "https://pematangsiantar.imigrasi.go.id/"
+},
+{
+"name": "Sibolga",
+"slug": "sibolga",
+"country": "Индонезия",
+"url": "https://sibolga.imigrasi.go.id/"
+},
+{
+"name": "Bengkalis",
+"slug": "bengkalis",
+"country": "Индонезия",
+"url": "https://bengkalis.imigrasi.go.id/"
+},
+{
+"name": "Siak",
+"slug": "siak",
+"country": "Индонезия",
+"url": "https://siak.imigrasi.go.id/"
+},
+{
+"name": "Belakang Padang",
+"slug": "belakang-padang",
+"country": "Индонезия",
+"url": "https://belakangpadang.imigrasi.go.id/"
+},
+{
+"name": "Tanjung Balai Karimun",
+"slug": "tanjung-balai-karimun",
+"country": "Индонезия",
+"url": "https://tanjungbalaikarimun.imigrasi.go.id/"
+},
+{
+"name": "Cilegon",
+"slug": "cilegon",
+"country": "Индонезия",
+"url": "https://cilegon.imigrasi.go.id/"
+},
+{
+"name": "Sanggau",
+"slug": "sanggau",
+"country": "Индонезия",
+"url": "https://sanggau.imigrasi.go.id/"
+},
+{
+"name": "Sambas",
+"slug": "sambas",
+"country": "Индонезия",
+"url": "https://sambas.imigrasi.go.id/"
+},
+{
+"name": "Entikong",
+"slug": "entikong",
+"country": "Индонезия",
+"url": "https://entikong.imigrasi.go.id/"
+},
+{
+"name": "Tarakan",
+"slug": "tarakan",
+"country": "Индонезия",
+"url": "https://tarakan.imigrasi.go.id/"
+},
+{
+"name": "Nunukan",
+"slug": "nunukan",
+"country": "Индонезия",
+"url": "https://nunukan.imigrasi.go.id/"
+},
+{
+"name": "Sumbawa Besar",
+"slug": "sumbawa-besar",
+"country": "Индонезия",
+"url": "https://sumbawa.imigrasi.go.id/"
+},
+{
+"name": "Maumere",
+"slug": "maumere",
+"country": "Индонезия",
+"url": "https://maumere.imigrasi.go.id/"
+},
+{
+"name": "Labuan Bajo",
+"slug": "labuan-bajo",
+"country": "Индонезия",
+"url": "https://labuanbajo.imigrasi.go.id/"
+},
+{
+"name": "Parepare",
+"slug": "parepare",
+"country": "Индонезия",
+"url": "https://parepare.imigrasi.go.id/"
+},
+{
+"name": "Bitung",
+"slug": "bitung",
+"country": "Индонезия",
+"url": "https://bitung.imigrasi.go.id/"
+},
+{
+"name": "Tual",
+"slug": "tual",
+"country": "Индонезия",
+"url": "https://tual.imigrasi.go.id/"
+},
+{
+"name": "Merauke",
+"slug": "merauke",
+"country": "Индонезия",
+"url": "https://merauke.imigrasi.go.id/"
+},
+{
+"name": "Mimika",
+"slug": "mimika",
+"country": "Индонезия",
+"url": "https://mimika.imigrasi.go.id/"
+},
+{
+"name": "Sorong",
+"slug": "sorong",
+"country": "Индонезия",
+"url": "https://sorong.imigrasi.go.id/"
+},
+{
+"name": "Agam",
+"slug": "agam",
+"country": "Индонезия",
+"url": "https://agam.imigrasi.go.id/"
+},
+{
+"name": "Kerinci",
+"slug": "kerinci",
+"country": "Индонезия",
+"url": "https://kerinci.imigrasi.go.id/"
+},
+{
+"name": "Muara Enim",
+"slug": "muara-enim",
+"country": "Индонезия",
+"url": "https://muaraenim.imigrasi.go.id/"
+},
+{
+"name": "Kotabumi",
+"slug": "kotabumi",
+"country": "Индонезия",
+"url": "https://kotabumi.imigrasi.go.id/"
+},
+{
+"name": "Sukabumi",
+"slug": "sukabumi",
+"country": "Индонезия",
+"url": "https://sukabumi.imigrasi.go.id/"
+},
+{
+"name": "Cianjur",
+"slug": "cianjur",
+"country": "Индонезия",
+"url": "https://cianjur.imigrasi.go.id/"
+},
+{
+"name": "Wonosobo",
+"slug": "wonosobo",
+"country": "Индонезия",
+"url": "https://wonosobo.imigrasi.go.id/"
+},
+{
+"name": "Madiun",
+"slug": "madiun",
+"country": "Индонезия",
+"url": "https://madiun.imigrasi.go.id/"
+},
+{
+"name": "Blitar",
+"slug": "blitar",
+"country": "Индонезия",
+"url": "https://blitar.imigrasi.go.id/"
+},
+{
+"name": "Kediri",
+"slug": "kediri",
+"country": "Индонезия",
+"url": "https://kediri.imigrasi.go.id/"
+},
+{
+"name": "Ponorogo",
+"slug": "ponorogo",
+"country": "Индонезия",
+"url": "https://ponorogo.imigrasi.go.id/"
+},
+{
+"name": "Pamekasan",
+"slug": "pamekasan",
+"country": "Индонезия",
+"url": "https://pamekasan.imigrasi.go.id/"
+},
+{
+"name": "Ketapang",
+"slug": "ketapang",
+"country": "Индонезия",
+"url": "https://ketapang.imigrasi.go.id/"
+},
+{
+"name": "Baubau",
+"slug": "baubau",
+"country": "Индонезия",
+"url": "https://baubau.imigrasi.go.id/"
+},
+{
+"name": "Tobelo",
+"slug": "tobelo",
+"country": "Индонезия",
+"url": "https://tobelo.imigrasi.go.id/"
+},
+{
+"name": "Mamuju",
+"slug": "mamuju",
+"country": "Индонезия",
+"url": "https://mamuju.imigrasi.go.id/"
+},
+{
+"name": "Polewali Mandar",
+"slug": "polewali-mandar",
+"country": "Индонезия",
+"url": "https://polewalimandar.imigrasi.go.id/"
+},
+{
+"name": "Banggai",
+"slug": "banggai",
+"country": "Индонезия",
+"url": "https://banggai.imigrasi.go.id/"
+},
+{
+"name": "Kotamobagu",
+"slug": "kotamobagu",
+"country": "Индонезия",
+"url": "https://kotamobagu.imigrasi.go.id/"
+},
+{
+"name": "Bima",
+"slug": "bima",
+"country": "Индонезия",
+"url": "https://bima.imigrasi.go.id/"
+},
+{
+"name": "Palopo",
+"slug": "palopo",
+"country": "Индонезия",
+"url": "https://palopo.imigrasi.go.id/"
+},
+{
+"name": "Wakatobi",
+"slug": "wakatobi",
+"country": "Индонезия",
+"url": "https://wakatobi.imigrasi.go.id/"
+},
+{
+"name": "Pohuwato",
+"slug": "pohuwato",
+"country": "Индонезия",
+"url": "https://pohuwato.imigrasi.go.id/"
+}
+]
+},
+{
+"part": "prison-visit",
+"lang": "en",
+"h1": "{city} prison visit booking",
+"place": "{city} prison, Irish Prison Service",
+"service": "Family prison visit",
+"release": "Family visits are requested online on the Irish Prison Service website at least 48 hours ahead, with up to two proposed dates and times. The visit is confirmed only when the prison replies by email. Each prisoner may have one visit a week, in person or by video.",
+"portal_url": "https://www.irishprisons.ie/visiting-a-prison/",
+"ru_office": "Тюремная служба Ирландии",
+"ru_service": "Семейное свидание с заключённым, очное или по видео",
+"ru_client": "Родные заключённых",
+"ru_scarcity": "За 2026 год дефицит не проверен. В 2025 году: жалобы на систему записи (апрель) и отмены свиданий в Лимерике (середина года).",
+"ru_blockers": "Это заявка с подтверждением письмом, а не мгновенная запись. Нужен номер заключённого PRIS. Правил о третьих лицах на страницах нет — проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Mountjoy",
+"slug": "mountjoy",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-family-visit-mountjoy-prison/"
+},
+{
+"name": "Dóchas Centre",
+"slug": "dochas-centre",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-family-visit-dochas-centre/"
+},
+{
+"name": "Arbour Hill",
+"slug": "arbour-hill",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-family-visit-arbour-hill-prison/"
+},
+{
+"name": "Cloverhill",
+"slug": "cloverhill",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-family-visit-cloverhill-prison/"
+},
+{
+"name": "Wheatfield",
+"slug": "wheatfield",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-family-visit-wheatfield-place-detention/"
+},
+{
+"name": "Mountjoy Training Unit",
+"slug": "mountjoy-training-unit",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-a-visit-training-unit/"
+},
+{
+"name": "Castlerea",
+"slug": "castlerea",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-family-visit-castlerea-prison/"
+},
+{
+"name": "Cork",
+"slug": "cork",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-family-visit-cork-prison/"
+},
+{
+"name": "Limerick",
+"slug": "limerick",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-family-visit-limerick-prison/",
+"fact": "Family visits are requested online on the Irish Prison Service website at least 48 hours ahead, with up to two proposed dates and times. The visit is confirmed only when the prison replies by email. Each prisoner may have one visit a week, in person or by video."
+},
+{
+"name": "Portlaoise",
+"slug": "portlaoise",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-family-visit-portlaoise-prison/"
+},
+{
+"name": "Midlands",
+"slug": "midlands",
+"country": "Ирландия",
+"url": "https://www.irishprisons.ie/requesting-a-physical-visit/requesting-family-visit-midlands-prison/"
+}
+]
+},
+{
+"part": "birth-death-registration-appointment",
+"lang": "en",
+"h1": "Birth or death registration appointment in {city}",
+"place": "HSE Civil Registration Service, {city}",
+"service": "Birth and death registration",
+"release": "Appointments to register a birth or a death are booked online through the HSE's national booking forms, linked from the page of each civil registration office.",
+"portal_url": "https://www2.hse.ie/services/civil-registration-services/",
+"ru_office": "Служба регистрации актов гражданского состояния Ирландии (HSE)",
+"ru_service": "Регистрация рождения или смерти",
+"ru_client": "Родители новорождённых и родственники умерших",
+"ru_scarcity": "Дефицит не проверен: за 2026 год сообщений нет, есть лишь сведения 2021 года об ожидании до 12 недель.",
+"ru_blockers": "Нужны телефон и почта, на форме reCAPTCHA. Список офисов в самой форме не видели. Часть офисов, например Голуэй, принимает и без записи. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Ballinasloe",
+"slug": "ballinasloe",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-ballinasloe-3/"
+},
+{
+"name": "Buncrana",
+"slug": "buncrana",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-buncrana-3/"
+},
+{
+"name": "Carlow",
+"slug": "carlow",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-carlow-3/"
+},
+{
+"name": "Carrick-on-Suir",
+"slug": "carrick-on-suir",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-carrick-on-suir-3/"
+},
+{
+"name": "Castletownbere",
+"slug": "castletownbere",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-castletownbere-3/"
+},
+{
+"name": "Cavan",
+"slug": "cavan",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-cavan-3/"
+},
+{
+"name": "Clonmel",
+"slug": "clonmel",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-clonmel-3/"
+},
+{
+"name": "Drogheda",
+"slug": "drogheda",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-drogheda-3/"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-dublin-3/"
+},
+{
+"name": "Dundalk",
+"slug": "dundalk",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-dundalk-3/"
+},
+{
+"name": "Enniscorthy",
+"slug": "enniscorthy",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-enniscorthy-3/"
+},
+{
+"name": "Wexford",
+"slug": "wexford",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-ferrybank-3/"
+},
+{
+"name": "Galway",
+"slug": "galway",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-galway-3/"
+},
+{
+"name": "Naas",
+"slug": "naas",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-kildare-3/"
+},
+{
+"name": "Kilkenny",
+"slug": "kilkenny",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-kilkenny-3/"
+},
+{
+"name": "Killarney",
+"slug": "killarney",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-killarney-3/"
+},
+{
+"name": "Portlaoise",
+"slug": "portlaoise",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-laois-3/"
+},
+{
+"name": "Carrick-on-Shannon",
+"slug": "carrick-on-shannon",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-leitrim-3/"
+},
+{
+"name": "Letterkenny",
+"slug": "letterkenny",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-letterkenny-3/"
+},
+{
+"name": "Castlebar",
+"slug": "castlebar",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-mayo-3/"
+},
+{
+"name": "Monaghan",
+"slug": "monaghan",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-monaghan-3/"
+},
+{
+"name": "New Ross",
+"slug": "new-ross",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-new-ross-3/"
+},
+{
+"name": "Tullamore",
+"slug": "tullamore",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-offaly-3/"
+},
+{
+"name": "Roscommon",
+"slug": "roscommon",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-roscommon-3/"
+},
+{
+"name": "Skibbereen",
+"slug": "skibbereen",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-skibbereen-3/"
+},
+{
+"name": "Sligo",
+"slug": "sligo",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-sligo-3/"
+},
+{
+"name": "Stranorlar",
+"slug": "stranorlar",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-stranorlar-3/"
+},
+{
+"name": "Tipperary",
+"slug": "tipperary",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-tipperary-town-3/"
+},
+{
+"name": "Waterford",
+"slug": "waterford",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-waterford-3/"
+},
+{
+"name": "Mullingar",
+"slug": "mullingar",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-westmeath-3/"
+},
+{
+"name": "Wicklow",
+"slug": "wicklow",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-wicklow-3/"
+}
+]
+},
+{
+"part": "japan-visa",
+"lang": "en",
+"h1": "Japan visa appointment in {city}",
+"place": "Consulate-General of Japan in {city}",
+"service": "Japan visa application",
+"release": "Appointments for visa applications are booked online on the consulate's own website.",
+"portal_url": "https://www.mofa.go.jp/j_info/visit/visa/index.html",
+"ru_office": "Генеральное консульство Японии",
+"ru_service": "Подача на японскую визу лично",
+"ru_client": "Жители Австралии и Новой Зеландии, кому не подходит электронная виза: учёба, работа, рабочие каникулы, семья",
+"ru_scarcity": "Датированного подтверждения нет. Сидней на своей странице (без даты) пишет, что отсутствие дат значит «всё занято»; по Брисбену и Окленду не подтверждено.",
+"ru_blockers": "Страницы консульств отвечали 403, всё узнано из выдачи поиска: открыть формы в браузере. Запрета на третьих лиц не видно, Сидней сам советует обратиться к агенту. Окленд принимает по записи с 05.01.2027. Выкладка Брисбена в 1:00 не подтверждена.",
+"profit": 2,
+"cities": [
+{
+"name": "Brisbane",
+"slug": "brisbane",
+"country": "Австралия",
+"url": "https://www.brisbane.au.emb-japan.go.jp/itpr_en/visa.applications.html"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://www.sydney.au.emb-japan.go.jp/itpr_en/visa_FAQ.html"
+},
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"url": "https://www.auckland.nz.emb-japan.go.jp/itpr_en/visa.html"
+}
+]
+},
+{
+"part": "yellow-fever-vaccination",
+"lang": "en",
+"h1": "Yellow fever vaccination in {city}",
+"place": "{city} Quarantine Station",
+"service": "Yellow fever vaccination",
+"release": "Vaccination is by reservation, online or by phone, and booking opens about one month before the vaccination date. Sessions are held on set days and the number of places is limited. As a rule, the booking must be made by the person who will be vaccinated, or by a guardian; an interpreter may book for someone who needs one.",
+"portal_url": "https://www.forth.go.jp/useful/yellowfever.html",
+"ru_office": "Карантинная станция Минздрава Японии",
+"ru_service": "Прививка от жёлтой лихорадки с международным свидетельством",
+"ru_client": "Путешественники из Японии в страны Африки и Южной Америки",
+"ru_scarcity": "Дефицит не доказан: места ограничены, Токио закрывает запись при заполнении. Предложение сократилось: Хиросима не прививает после августа 2026, больница университета Фукуоки потеряла назначение 30.09.2026.",
+"ru_blockers": "Токио принимает запись только от самого прививаемого, Иокогама и Ниигата — «в принципе» от него или опекуна; переводчик может записать. Об отмене чужих записей не сказано. Форма Минздрава при проверке дала 403.",
+"profit": 2,
+"cities": [
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.forth.go.jp/keneki/tokyo/abroad/yellow-fever-vaccination/index.html",
+"fact": "As of December 2026, the Tokyo Quarantine Station opens online booking at 9:00 on the Monday one month before the wanted date. The station accepts bookings only from the person who will be vaccinated."
+},
+{
+"name": "Yokohama",
+"slug": "yokohama",
+"country": "Япония",
+"url": "https://www.forth.go.jp/keneki/yokohama/02_vaccination/pdf/stamaril.pdf"
+},
+{
+"name": "Niigata",
+"slug": "niigata",
+"country": "Япония",
+"url": "https://www.forth.go.jp/keneki/niigata/custom11.html"
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test in {city}",
+"place": "Aichi Prefectural Police driver's licence centre, {city}",
+"service": "Driving licence written test",
+"release": "The written test for an ordinary car licence is by reservation, on the Aichi police booking site or by phone. Bookings open one month ahead. Another person, such as a family member, may enter the booking for the applicant, but the booking terms forbid business use without permission and bookings made for transfer or resale, and such bookings can be cancelled.",
+"portal_url": "https://www.pref.aichi.jp/police/menkyo/uketuke001.html",
+"ru_office": "Полиция префектуры Айти, центры водительских прав Хирабари и Хигаси-Микава",
+"ru_service": "Письменный экзамен на обычные права",
+"ru_client": "Выпускники автошкол, пересдающие, в том числе иностранцы",
+"ru_scarcity": "Доказано только для экзамена на вьетнамском: с 07.07.2026 в обоих центрах работает стойка для тех, кто не смог записаться. По прочим языкам дефицит не проверен.",
+"ru_blockers": "Условия с 10.12.2026, ст. 8: деловое использование без разрешения и запись для передачи или перепродажи запрещены, номер записи отменяется. Другой человек (например, родственник) внести запись может. На сайте капча против программ. До первого заказа решить, допустима ли наша услуга.",
+"profit": 3,
+"cities": [
+{
+"name": "Nagoya",
+"slug": "nagoya",
+"country": "Япония",
+"url": "https://www.pref.aichi.jp/police/menkyo/uketuke001.html",
+"fact": "Bookings are made on the Aichi police booking site or by phone and open one month ahead. The booking terms forbid business use without permission and bookings made for transfer or resale, and such bookings can be cancelled. In July 2026 Aichi police opened a help counter at the Hirabari centre for people who could not get a booking for the Vietnamese-language test."
+},
+{
+"name": "Toyokawa",
+"slug": "toyokawa",
+"country": "Япония",
+"url": "https://www.pref.aichi.jp/police/menkyo/uketuke001.html",
+"fact": "Bookings are made on the Aichi police booking site or by phone and open one month ahead. The booking terms forbid business use without permission and bookings made for transfer or resale, and such bookings can be cancelled. In July 2026 Aichi police opened a help counter at the Higashi-Mikawa centre for people who could not get a booking for the Vietnamese-language test."
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test in {city}",
+"place": "Hyogo Prefectural Police driver's licence centre, {city}",
+"service": "Driving licence written test",
+"release": "The written test is by reservation on the e-Hyogo system, which requires an account registered with an email address. There is a separate booking form for each calendar month; the form for January 2027 opened on 14 December 2026 at 9:00.",
+"portal_url": "https://www.police.pref.hyogo.lg.jp/traffic/license/yoyaku/acquired/index.htm",
+"ru_office": "Полиция префектуры Хёго, центр водительских прав",
+"ru_service": "Письменный экзамен на права (21 язык)",
+"ru_client": "Сдающие на права в Японии, в том числе иностранцы",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись e-Hyogo по почте. Номера форм меняются каждый месяц — ссылаться на страницу полиции. Свободные места видны только после входа. Правил о третьих лицах не найдено. Город центра Тадзима не проверен.",
+"profit": 2,
+"cities": [
+{
+"name": "Akashi",
+"slug": "akashi",
+"country": "Япония",
+"url": "https://www.police.pref.hyogo.lg.jp/traffic/license/yoyaku/acquired/index.htm"
+},
+{
+"name": "Tajima",
+"slug": "tajima",
+"country": "Япония",
+"url": "https://www.police.pref.hyogo.lg.jp/traffic/license/yoyaku/acquired/index.htm"
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test in {city}",
+"place": "Kumamoto Prefectural Police driver's licence centre, {city}",
+"service": "Written and practical licence tests",
+"release": "Written and practical licence tests require an advance online booking through the form on the prefectural police website. Test days depend on the licence class: motorcycles on Tuesday and Thursday, towing on Monday, special large vehicles on Wednesday, other classes Monday to Friday. Each examinee may hold one booking, and duplicate bookings are void.",
+"portal_url": "https://www.pref.kumamoto.jp/site/police/222225.html",
+"ru_office": "Полиция префектуры Кумамото, центр водительских прав",
+"ru_service": "Письменный и практический экзамен на права",
+"ru_client": "Сдающие на права, включая мотоцикл и спецтехнику",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Вход не нужен, форма начинается с имени экзаменуемого. Повторная запись отменяет все. Правил о третьих лицах не найдено. Дальние шаги формы и наличие мест не видели; город центра не проверен.",
+"profit": 2,
+"cities": [
+{
+"name": "Kumamoto",
+"slug": "kumamoto",
+"country": "Япония",
+"url": "https://logoform.jp/form/x4b6/843548"
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test in {city}",
+"place": "Kyoto Prefectural Police driver's licence test centre, {city}",
+"service": "Driving licence written test",
+"release": "The written test is strictly by reservation on the Kyoto Prefectural Police booking site. It can be booked up to one month ahead, and booking closes 30 minutes before the test time.",
+"portal_url": "https://www.pref.kyoto.jp/fukei/menkyo/online/yoyaku.html",
+"ru_office": "Полиция префектуры Киото, экзаменационный центр водительских прав",
+"ru_service": "Письменный экзамен на права",
+"ru_client": "Сдающие на права в Киото, в том числе иностранцы",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Сайт записи, похоже, открывается только из Японии — нужен японский адрес. Данные заявителя регистрируются заранее, отдельно от записи. Правил о третьих лицах не найдено. Продление прав возможно и без записи, на страницу не вынесено.",
+"profit": 2,
+"cities": [
+{
+"name": "Kyoto",
+"slug": "kyoto",
+"country": "Япония",
+"url": "https://unmen-yoyaku.police.pref.kyoto.lg.jp/menkyo-reservation/"
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test in {city}",
+"place": "Nara Prefectural Police driver's licence division, {city}",
+"service": "Driving licence written test",
+"release": "Written tests are booked online in the Nara Super App, which requires an account registered with an email address. Bookings can be made roughly two weeks ahead, one per person, and cancelled places reappear as they are freed.",
+"portal_url": "https://www.police.pref.nara.jp/0000006920.html",
+"ru_office": "Полиция префектуры Нара, отдел водительских прав",
+"ru_service": "Письменный экзамен на права (отдельно мопед и курс для мопеда)",
+"ru_client": "Сдающие на права в префектуре Нара",
+"ru_scarcity": "Дефицит не доказан; полиция 06.04.2026 советовала проверять страницу каждый день, потому что места меняются.",
+"ru_blockers": "Нужна учётная запись жителя по почте; календарь за входом не видели. Город взят по адресу отдела, место экзамена на странице не названо. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Kashihara",
+"slug": "kashihara",
+"country": "Япония",
+"url": "https://nsa.pref.nara.jp/gap/procedurePublic?id=a1aJ3000001mXYyIAM",
+"fact": "In April 2026 Nara Prefectural Police advised applicants to check the booking page daily because available places change and more may be added."
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test booking in {city}",
+"place": "Niigata Prefectural Police test centre in {city}",
+"service": "written driving licence test",
+"release": "Booking for each test date opens 8 days before at 20:00 and closes at 16:00 the day before; in busy periods it may open earlier. The police keep no cancellation list for full slots. Duplicate bookings and bookings under a false name are deleted.",
+"portal_url": "https://www.pref.niigata.lg.jp/site/kenkei/menkyo-siken-yoyaku-yoyaku.html",
+"ru_office": "Экзаменационный центр полиции префектуры Ниигата",
+"ru_service": "Теоретический экзамен на японские права",
+"ru_client": "Жители префектуры Ниигата, в том числе иностранцы, сдающие теорию на права",
+"ru_scarcity": "Дефицит не проверен: 26.12.2026 на единственную открытую дату (28.12) запись ещё шла во всех трёх местах",
+"ru_blockers": "Учётная запись не нужна. Повторные записи и записи на чужое имя удаляют; о записи другим человеком ничего не сказано. Практический экзамен здесь не бронируется.",
+"profit": 2,
+"cities": [
+{
+"name": "Niigata",
+"slug": "niigata",
+"country": "Япония",
+"url": "https://www.pref.niigata.lg.jp/site/kenkei/menkyo-siken-yoyaku-yoyaku.html"
+},
+{
+"name": "Nagaoka",
+"slug": "nagaoka",
+"country": "Япония",
+"url": "https://www.pref.niigata.lg.jp/site/kenkei/menkyo-siken-yoyaku-yoyaku.html"
+},
+{
+"name": "Joetsu",
+"slug": "joetsu",
+"country": "Япония",
+"url": "https://www.pref.niigata.lg.jp/site/kenkei/menkyo-siken-yoyaku-yoyaku.html"
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test booking in {city}",
+"place": "Okayama Prefectural Police licence centre in {city}",
+"service": "written driving licence test",
+"release": "Each licence centre in Okayama Prefecture has its own booking page with a calendar of test days, and a full day cannot be booked. Each person may hold one booking; if several are made, all of them may be cancelled.",
+"portal_url": "https://www.pref.okayama.lg.jp/site/kenkei/693500.html",
+"ru_office": "Центр водительских прав полиции префектуры Окаяма",
+"ru_service": "Теоретический экзамен на японские права",
+"ru_client": "Жители префектуры Окаяма, сдающие теорию на права",
+"ru_scarcity": "Дефицит не проверен; в Курасики экзамен только по вторникам, в Цуяме около двух дней в месяц",
+"ru_blockers": "Несколько записей на одного человека могут отменить все. Курасики и Цуяма принимают только выпускников автошкол и сдающих на мопед или малую спецтехнику. Для обмена иностранных прав эта запись не подходит.",
+"profit": 2,
+"cities": [
+{
+"name": "Okayama",
+"slug": "okayama",
+"country": "Япония",
+"url": "https://www.pref.okayama.jp/page/694017.html"
+},
+{
+"name": "Kurashiki",
+"slug": "kurashiki",
+"country": "Япония",
+"url": "https://www.pref.okayama.jp/page/741146.html",
+"fact": "The Kurashiki centre holds the written test on Tuesdays only, for driving school graduates and for moped and small special vehicle applicants. Each person may hold one booking; if several are made, all of them may be cancelled."
+},
+{
+"name": "Tsuyama",
+"slug": "tsuyama",
+"country": "Япония",
+"url": "https://www.pref.okayama.jp/page/741148.html",
+"fact": "The Tsuyama centre holds the written test on about two days a month, for driving school graduates and for moped and small special vehicle applicants. Each person may hold one booking; if several are made, all of them may be cancelled."
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test booking in {city}",
+"place": "Osaka Prefectural Police licence test centre in {city}",
+"service": "written driving licence test",
+"release": "The written test at the Osaka police test centres is taken by advance online booking only. Applicants must live in Osaka Prefecture. Anyone whose booking was made for transfer to or from another person, or for resale, is barred from the test.",
+"portal_url": "https://osakapolice-driverslicence.com/index",
+"ru_office": "Экзаменационный центр водительских прав полиции Осаки",
+"ru_service": "Теоретический экзамен на японские права",
+"ru_client": "Жители префектуры Осака, сдающие теорию на права",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Запись ради передачи или перепродажи запрещена, наказание — недопуск к экзамену; прямого запрета вписать данные самого заявителя нет. Условия прежней системы запрещают использование в несогласованных деловых целях; условия новой (визиты с 04.01.2027) не прочитаны — прочесть до первого заказа. Для выпускников автошкол был сбой, временно запись по телефону.",
+"profit": 2,
+"cities": [
+{
+"name": "Kadoma",
+"slug": "kadoma",
+"country": "Япония",
+"url": "https://osakapolice-driverslicence.com/index"
+},
+{
+"name": "Izumi",
+"slug": "izumi",
+"country": "Япония",
+"url": "https://osakapolice-driverslicence.com/index"
+}
+]
+},
+{
+"part": "japan-driving-licence-renewal",
+"lang": "en",
+"h1": "Japanese driving licence renewal booking in {city}",
+"place": "Osaka Prefectural Police licence test centre in {city}",
+"service": "driving licence renewal",
+"release": "Licence renewal at the Osaka police test centres is by advance booking on the official site. A renewal is accepted only from one month before to one month after the holder's birthday.",
+"portal_url": "https://osakapolice-driverslicence.com/index",
+"ru_office": "Экзаменационный центр водительских прав полиции Осаки",
+"ru_service": "Продление японских водительских прав",
+"ru_client": "Жители префектуры Осака с японскими правами, прежде всего те, кто может прийти только в воскресенье",
+"ru_scarcity": "Подтверждён только для воскресного продления в Кадоме: страница полиции (прочитана 26.12.2026) предупреждает, что желаемого времени может не быть. По Идзуми дефицит не проверен.",
+"ru_blockers": "Обычно нужна открытка о продлении. По ответам полиции запись может делать другой человек, но при проверке это не нашли. Условия новой системы (визиты с 04.01.2027) не прочитаны — прочесть до первого заказа, особенно о передаче и перепродаже.",
+"profit": 3,
+"cities": [
+{
+"name": "Kadoma",
+"slug": "kadoma",
+"country": "Япония",
+"url": "https://osakapolice-driverslicence.com/index",
+"fact": "In December 2026 the Osaka police warned that Sunday renewals at Kadoma were heavily booked and that the wanted date and time might not be available."
+},
+{
+"name": "Izumi",
+"slug": "izumi",
+"country": "Япония",
+"url": "https://osakapolice-driverslicence.com/index"
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test booking in {city}",
+"place": "Saitama Prefectural Police licence centre in {city}",
+"service": "written driving licence test",
+"release": "Driving school graduates book the ordinary car licence written test online, for weekdays from the next day up to 40 days ahead. Applicants must live in Saitama Prefecture. Each person may hold one booking; duplicate or improper bookings and the sale of slots cancel all of them.",
+"portal_url": "https://www.police.pref.saitama.lg.jp/f0130/menkyo/siteisotu-hutu.html",
+"ru_office": "Центр водительских прав полиции префектуры Сайтама",
+"ru_service": "Теоретический экзамен на права категории «легковой автомобиль» для выпускников автошкол",
+"ru_client": "Выпускники автошкол, живущие в Сайтаме, в том числе сдающие на иностранном языке",
+"ru_scarcity": "Подтверждён по живому календарю 26–27.12.2026: 28.12 и 4–8.01 заняты во всех четырёх категориях, на иностранных языках до 23.01 нет ни одного дня; отчасти может быть из-за новогодних каникул",
+"ru_blockers": "Нужны почта и номер свидетельства автошколы. Повторные и неправомерные записи и продажа мест отменяют все записи; расхождение письма с данными заявки считается нарушением. О записи другим человеком не сказано. Отмена и изменение — только по телефону.",
+"profit": 3,
+"cities": [
+{
+"name": "Konosu",
+"slug": "konosu",
+"country": "Япония",
+"url": "https://apply.e-tumo.jp/menkyo-saitama-u/reserve/offerList_detail?tempSeq=121593",
+"fact": "Driving school graduates living in Saitama Prefecture book the test online, for weekdays from the next day up to 40 days ahead. Each person may hold one booking; duplicate or improper bookings and the sale of slots cancel all of them. In late December 2026 the police booking calendar for Konosu showed 28 December and 4 to 8 January as full in all four test categories."
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test booking in {city}",
+"place": "Shizuoka Prefectural Police licence centre in {city}",
+"service": "written driving licence test",
+"release": "The written test cannot be taken without a booking, which is made on the police booking site at any hour with the examinee number. Each person may hold one booking.",
+"portal_url": "https://license-test.shizuoka-madoguchi-yoyaku.com/police-pref-shizuoka/index.html",
+"ru_office": "Центр водительских прав полиции префектуры Сидзуока",
+"ru_service": "Теоретический экзамен на японские права",
+"ru_client": "Жители префектуры Сидзуока, сдающие теорию на права",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Нужен номер экзаменуемого; одна запись на человека. Правил о записи другим человеком не нашли. Проверить на сайте записи выбор центра. Там же бронируют продление прав (номер с открытки) — отдельной страницы не делали.",
+"profit": 2,
+"cities": [
+{
+"name": "Shizuoka",
+"slug": "shizuoka",
+"country": "Япония",
+"url": "https://license-test.shizuoka-madoguchi-yoyaku.com/police-pref-shizuoka/index.html"
+},
+{
+"name": "Numazu",
+"slug": "numazu",
+"country": "Япония",
+"url": "https://license-test.shizuoka-madoguchi-yoyaku.com/police-pref-shizuoka/index.html"
+},
+{
+"name": "Hamamatsu",
+"slug": "hamamatsu",
+"country": "Япония",
+"url": "https://license-test.shizuoka-madoguchi-yoyaku.com/police-pref-shizuoka/index.html"
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test booking in {city}",
+"place": "Tochigi driver's licence centre in {city}",
+"service": "written driving licence test",
+"release": "Tests at the Tochigi licence centre are booked on the prefecture's online application service, where the calendar is shown week by week. Booking closes at 17:00 on the previous working day and is confirmed by email. Duplicate bookings are deleted, and the police warn that fraudulent bookings may be prosecuted.",
+"portal_url": "https://www.pref.tochigi.lg.jp/keisatu/n30/reservation/gakka.html",
+"ru_office": "Центр водительских прав префектуры Тотиги",
+"ru_service": "Теоретический экзамен на японские права",
+"ru_client": "Жители префектуры Тотиги, сдающие теорию на права, в том числе на иностранных языках",
+"ru_scarcity": "Дефицит не проверен; 26–27.12.2026 календарь выпускников автошкол показывал время на все рабочие дни до 15.01, похоже, мест хватает",
+"ru_blockers": "Достаточно почты. Повторные записи удаляют, за мошеннические грозят преследованием; прямого запрета записи другим нет. Календарь 11290 — для выпускников автошкол, а не экзамен; календари 11291–11293 не открывали — проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Kanuma",
+"slug": "kanuma",
+"country": "Япония",
+"url": "https://www.pref.tochigi.lg.jp/keisatu/n30/reservation/gakka.html"
+}
+]
+},
+{
+"part": "japan-written-driving-test",
+"lang": "en",
+"h1": "Japanese driving licence written test booking in {city}",
+"place": "Toyama driver's licence centre in {city}",
+"service": "written driving licence test",
+"release": "Test dates are opened for a whole month at a time on the police website, and no cancellation list is kept. Applicants must be registered as residents of Toyama Prefecture. If one person books several dates, all of the bookings may be refused.",
+"portal_url": "https://police.pref.toyama.jp/6117/untenmenkyo/20250620.html",
+"ru_office": "Центр водительских прав префектуры Тояма",
+"ru_service": "Теоретический экзамен на японские права",
+"ru_client": "Жители префектуры Тояма, сдающие теорию на права",
+"ru_scarcity": "Дефицит не проверен; полиция говорит лишь о наплыве в марте, августе и сентябре",
+"ru_blockers": "Нужна почта, на неё приходит ссылка на заявку. Несколько дат на одного человека — могут отказать во всех. О третьих лицах не сказано. Практический экзамен — на другой странице.",
+"profit": 2,
+"cities": [
+{
+"name": "Toyama",
+"slug": "toyama",
+"country": "Япония",
+"url": "https://police.pref.toyama.jp/6117/untenmenkyo/20250620.html",
+"fact": "In December 2026 the Toyama police announced that the February 2027 test dates would be posted on 15 January 2027 at 10:00. Applicants must be registered as residents of Toyama Prefecture. If one person books several dates, all of the bookings may be refused."
+}
+]
+},
+{
+"part": "japan-practical-driving-test",
+"lang": "en",
+"h1": "Japanese practical driving test booking in {city}",
+"place": "Shimane Prefectural Police licence centre in {city}",
+"service": "practical driving test",
+"release": "The practical test cannot be taken without a booking. Booking opens 14 days before the test date and closes at 15:00 on the last weekday before it. If one person books several days, the bookings are cancelled, and nobody else may take the test in place of the person booked.",
+"portal_url": "https://www.pref.shimane.lg.jp/police/03_drivers_license/license_test/test_info/shi_shikouunyou.html",
+"ru_office": "Центр водительских прав полиции префектуры Симане",
+"ru_service": "Практический экзамен по вождению",
+"ru_client": "Жители префектуры Симане, сдающие вождение в центре полиции",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Записи на несколько дней отменяют, замену экзаменуемого в день экзамена не принимают; запрета записи другим нет. В Хамаде только легковой автомобиль и малый мотоцикл, остальное — в Мацуэ.",
+"profit": 2,
+"cities": [
+{
+"name": "Matsue",
+"slug": "matsue",
+"country": "Япония",
+"url": "https://ttzk.graffer.jp/pref-shimane/booth-reserve/pages/4384211362507870064/reservation-time"
+},
+{
+"name": "Hamada",
+"slug": "hamada",
+"country": "Япония",
+"url": "https://ttzk.graffer.jp/pref-shimane/booth-reserve/pages/4623007611886192275/reservation-time"
+}
+]
+},
+{
+"part": "japan-visa",
+"lang": "en",
+"h1": "Japan visa appointment in {city}",
+"place": "Embassy of Japan in {city}",
+"service": "Japan visa application",
+"release": "Visa applications need an online appointment, which can be booked up to 4 weeks ahead. In December 2026 the embassy described appointments as limited and given on a first come, first served basis. The terms of use prohibit transferring or selling a booking to another person, and a transferred appointment is invalidated.",
+"portal_url": "https://www.uk.emb-japan.go.jp/itpr_en/visa_online.html",
+"ru_office": "Посольство Японии в Великобритании, консульский отдел",
+"ru_service": "Подача на визу в Японию",
+"ru_client": "Иностранцы, живущие в Великобритании, которым нужна японская виза",
+"ru_scarcity": "Посольство (11.12.2026) называет места ограниченными, но не пишет, что они кончаются; дефицит не проверен",
+"ru_blockers": "Условия запрещают передачу и продажу записи третьим лицам, переданная запись недействительна; о записи сразу на имя заявителя прямо не сказано — прочесть условия до первого заказа. Жители Шотландии и севера Англии подают в Эдинбурге.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.uk.emb-japan.go.jp/itpr_en/visa_online.html",
+"source": "https://www.uk.emb-japan.go.jp/itpr_en/11_000001_01692.html"
+}
+]
+},
+{
+"part": "korean-consulate-visiting-day",
+"lang": "en",
+"h1": "Korean consulate visiting day booking in {city}",
+"place": "Korean mobile consular visit in {city}",
+"service": "Korean passport and notarial services",
+"release": "The Consulate General of Korea in Vancouver serves {city} on set visiting days. Places for a visit open online at an announced time, first come, first served, with one booking per person and no walk-ins. The consulate warns that booking may close early.",
+"portal_url": "https://www.mofa.go.kr/ca-vancouver-ko/brd/m_4585/view.do?seq=1347777",
+"ru_office": "Выездной приём Генконсульства Республики Корея в Ванкувере",
+"ru_service": "Корейский паспорт и нотариальные действия на выездном приёме",
+"ru_client": "Граждане Кореи, живущие в Эдмонтоне и окрестностях",
+"ru_scarcity": "Дефицит не проверен: есть лишь предупреждение о раннем закрытии записи (октябрь 2026)",
+"ru_blockers": "Последний приём прошёл в ноябре 2026, следующая дата не объявлена — следить за объявлениями. Запись — https://www.minwonreservation.com/edmonton, есть кнопка входа, нужен ли вход, не проверено. Одна запись на человека. О третьих лицах не сказано.",
+"profit": 2,
+"cities": [
+{
+"name": "Edmonton",
+"slug": "edmonton",
+"country": "Канада",
+"url": "https://www.minwonreservation.com/edmonton",
+"fact": "For the November 2026 visit to Edmonton, the consulate opened online booking on 2 November 2026 at 10:00 local time, less than two weeks before the visit. As of December 2026 the date of the next visit had not been announced. Each person needs their own booking, and walk-ins are not accepted.",
+"source": "https://www.mofa.go.kr/ca-vancouver-ko/brd/m_4585/view.do?seq=1347777"
+}
+]
+},
+{
+"part": "latvian-passport-in-latvia",
+"lang": "en",
+"h1": "Latvian passport and eID card appointment in {city}",
+"place": "PMLP division in {city}",
+"service": "Latvian passport and eID card",
+"release": "Divisions of the Office of Citizenship and Migration Affairs (PMLP) take online bookings for a specific day and time. Each booking is for one person, so family members need separate ones.",
+"portal_url": "https://www.pmlp.gov.lv/lv/pieraksts",
+"ru_office": "Отделение Управления по делам гражданства и миграции Латвии (PMLP)",
+"ru_service": "Латвийский паспорт и удостоверение личности; там же виды на жительство",
+"ru_client": "Граждане и жители Латвии",
+"ru_scarcity": "Дефицит не проверен; в Риге 26.12.2026 на 29.12 видели одно свободное время из 23 (временный вид на жительство), другие дни не смотрели",
+"ru_blockers": "До выбора времени вход не нужен, дальше не проверяли. Запрета третьим лицам не нашли. Отделения принимают и в живой очереди, поэтому спрос слабый. Набор услуг в отделениях разный; запись в Риге проверить.",
+"profit": 2,
+"cities": [
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://book.qticket.lv/lv/locations/66"
+},
+{
+"name": "Aizkraukle",
+"slug": "aizkraukle",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/aizkraukle-division"
+},
+{
+"name": "Alūksne",
+"slug": "aluksne",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/aluksne-division"
+},
+{
+"name": "Bauska",
+"slug": "bauska",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/bauska-division"
+},
+{
+"name": "Cēsis",
+"slug": "cesis",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/cesis-division"
+},
+{
+"name": "Daugavpils",
+"slug": "daugavpils",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/daugavpils-division"
+},
+{
+"name": "Dobele",
+"slug": "dobele",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/dobele-division"
+},
+{
+"name": "Jēkabpils",
+"slug": "jekabpils",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/jekabpils-division"
+},
+{
+"name": "Jelgava",
+"slug": "jelgava",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/jelgava-division"
+},
+{
+"name": "Jūrmala",
+"slug": "jurmala",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/jurmala-division"
+},
+{
+"name": "Kuldīga",
+"slug": "kuldiga",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/kuldiga-division"
+},
+{
+"name": "Liepāja",
+"slug": "liepaja",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/liepaja-division"
+},
+{
+"name": "Limbaži",
+"slug": "limbazi",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/limbazi-division"
+},
+{
+"name": "Ludza",
+"slug": "ludza",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/ludza-division"
+},
+{
+"name": "Madona",
+"slug": "madona",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/madona-division"
+},
+{
+"name": "Ogre",
+"slug": "ogre",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/ogre-division"
+},
+{
+"name": "Rēzekne",
+"slug": "rezekne",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/rezekne-division"
+},
+{
+"name": "Saldus",
+"slug": "saldus",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/saldus-division"
+},
+{
+"name": "Talsi",
+"slug": "talsi",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/talsi-division"
+},
+{
+"name": "Tukums",
+"slug": "tukums",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/tukums-division"
+},
+{
+"name": "Valmiera",
+"slug": "valmiera",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/valmiera-division"
+},
+{
+"name": "Ventspils",
+"slug": "ventspils",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/ventspils-division"
+}
+]
+},
+{
+"part": "lds-part-2-exam",
+"lang": "en",
+"h1": "LDS Part 2 dental exam booking in {city}",
+"place": "Royal College of Surgeons of England, {city}",
+"service": "LDS Part 2 dental exam",
+"release": "The College opens booking for each sitting in a short window of about ten days, and places are booked and paid for on Eventbrite. The College says that places are limited, that the window may close early once full, and that more places may appear while it is open. Eligibility documents are due within five working days of the booking deadline.",
+"portal_url": "https://www.rcseng.ac.uk/education-and-exams/exams/search/licence-in-dental-surgery-part-2",
+"ru_office": "Королевский колледж хирургов Англии",
+"ru_service": "Экзамен LDS, часть 2, для стоматологов",
+"ru_client": "Стоматологи с зарубежным дипломом, которым нужно право работать в Великобритании",
+"ru_scarcity": "Колледж сам предупреждает, что мест мало и окно может закрыться раньше (прочитано 26.12.2026); случая, когда места кончились, не нашли",
+"ru_blockers": "Запись и оплата на Eventbrite, сбор 1 793 фунта платит клиент сразу. Документы — в кабинете колледжа, иначе снимают без возврата денег. О третьих лицах не сказано; проверить передачу билета. Ближайшее окно 19–29.01.2027.",
+"profit": 3,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.rcseng.ac.uk/education-and-exams/exams/search/licence-in-dental-surgery-part-2",
+"fact": "In December 2026 the College listed 19 to 29 January 2027 as the booking window for the sitting of 23 May to 5 June 2027.",
+"source": "https://www.rcseng.ac.uk/education-and-exams/exams/search/licence-in-dental-surgery-part-2"
+}
+]
+},
+{
+"part": "lds-part-3-exam",
+"lang": "en",
+"h1": "LDS Part 3 dental exam booking in {city}",
+"place": "Royal College of Surgeons of England, {city}",
+"service": "LDS Part 3 dental exam",
+"release": "The College opens booking for each sitting in a short announced window, with an online form and payment on Eventbrite. The College says that places are limited and that the window may close early once full. Candidates must show that they have passed Parts 1 and 2.",
+"portal_url": "https://rcseng.ac.uk/education-and-exams/exams/search/licence-in-dental-surgery-part-3",
+"ru_office": "Королевский колледж хирургов Англии",
+"ru_service": "Экзамен LDS, часть 3 (последняя), для стоматологов",
+"ru_client": "Стоматологи с зарубежным дипломом, сдавшие части 1 и 2",
+"ru_scarcity": "Колледж сам предупреждает, что мест мало и окно может закрыться раньше (прочитано 26.12.2026); случая, когда места кончились, не нашли",
+"ru_blockers": "Форма и оплата на Eventbrite, сбор 1 736 фунтов платит клиент сразу. Нужны доказательства сдачи частей 1 и 2. Часть испытаний может пройти в другом городе по адресу кандидата. О третьих лицах не сказано. Ближайшее окно 30.03–09.04.2027.",
+"profit": 3,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://rcseng.ac.uk/education-and-exams/exams/search/licence-in-dental-surgery-part-3",
+"fact": "In December 2026 the College listed 30 March to 9 April 2027 as the booking window for the June 2027 sitting.",
+"source": "https://rcseng.ac.uk/education-and-exams/exams/search/licence-in-dental-surgery-part-3"
+}
+]
+},
+{
+"part": "malta-residence-permit",
+"lang": "en",
+"h1": "Malta residence permit appointment in {city}",
+"place": "Identità office in {city}",
+"service": "Malta residence permit",
+"release": "Identità takes appointments online, with separate calendars for the single permit, for non-EU nationals and for EU nationals. Non-EU nationals book after they receive the letter of approval in principle.",
+"portal_url": "https://identita.gov.mt/booking-system/",
+"ru_office": "Агентство Identità (Мальта)",
+"ru_service": "Вид на жительство на Мальте, в том числе единое разрешение на работу и проживание",
+"ru_client": "Иностранцы, живущие и работающие на Мальте",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Гражданам стран вне ЕС запись — после письма о предварительном одобрении. Календари внутри не смотрели: проверить вход, наличие мест и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Msida",
+"slug": "msida",
+"country": "Мальта",
+"url": "https://identita.gov.mt/booking-system/"
+}
+]
+},
+{
+"part": "visa-mexico",
+"lang": "es",
+"h1": "Cita para visa mexicana en {city}",
+"place": "Embajada de México en {city}",
+"service": "visa mexicana",
+"release": "Las citas para la visa se reservan en línea en el portal oficial MiConsulado. La embajada anuncia el día en que abre nuevas citas, que aparecen a horas aleatorias. La cita es gratuita, personal e intransferible, y cada miembro de la familia necesita la suya.",
+"portal_url": "https://citas.sre.gob.mx/",
+"ru_office": "Посольство Мексики в Сальвадоре, консульский отдел",
+"ru_service": "Виза в Мексику",
+"ru_client": "Сальвадорцы и другие иностранцы, которым нужна мексиканская виза",
+"ru_scarcity": "Места дают редкими порциями в случайное время (29.06.2026 и 18.11.2026, местная пресса); что они кончаются, прямо не сказано",
+"ru_blockers": "По пересказу ответов посольства запись бесплатная, личная и непередаваемая, одна на каждого члена семьи; саму страницу открыть не удалось — прочесть до первого заказа. Портал не открывали, вход не проверен.",
+"profit": 2,
+"cities": [
+{
+"name": "San Salvador",
+"slug": "san-salvador",
+"country": "Сальвадор",
+"url": "https://citas.sre.gob.mx/",
+"fact": "La prensa salvadoreña informó de que la embajada abría nuevas citas de visa el 29 de junio de 2026 y el 18 de noviembre de 2026, en ambos casos a horas aleatorias. La cita es gratuita, personal e intransferible, y cada miembro de la familia necesita la suya.",
+"source": "https://www.elsalvador.com/turismo/rutas-y-aventuras/visas-citas-visa-mexico-el-salvador/1304411/2026/"
+}
+]
+},
+{
+"part": "visa-mexico",
+"lang": "es",
+"h1": "Cita para visa mexicana en {city}",
+"place": "Consulado de México en {city}",
+"service": "visa mexicana",
+"release": "Las citas para la visa se reservan en línea en el portal oficial de citas de la Secretaría de Relaciones Exteriores. Cada lunes el consulado abre las citas de la semana siguiente.",
+"portal_url": "https://consulmex.sre.gob.mx/kansascity/index.php/visas",
+"ru_office": "Консульство Мексики",
+"ru_service": "Виза в Мексику",
+"ru_client": "Иностранцы, живущие в округе консульства в Канзас-Сити",
+"ru_scarcity": "Дефицит не проверен: консульство лишь советует зайти в понедельник, если мест не видно",
+"ru_blockers": "Запись на citas.sre.gob.mx, вход не проверен. Правил о третьих лицах не нашли, предупреждения о мошенниках на странице — картинками, не прочитаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Kansas City",
+"slug": "kansas-city",
+"country": "США",
+"url": "https://citas.sre.gob.mx/",
+"source": "https://consulmex.sre.gob.mx/kansascity/index.php/visas"
+}
+]
+},
+{
+"part": "jiche-kaoshi-yuyue",
+"lang": "zh",
+"h1": "{city}監理站機車考照預約",
+"place": "{city}監理站",
+"service": "機車駕照考試",
+"release": "機車考照須在公路局監理服務網上預約。據媒體2026年1月報導，預約期間規劃為考試日前27天起，至考前3天截止。公視2026年1月報導，全國機車考照有預約額滿、但不少考生未到場的情形。",
+"portal_url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations",
+"ru_office": "Станция автотранспортного надзора Тайваня (監理站)",
+"ru_service": "Экзамен на мотоциклетные права",
+"ru_client": "Жители Тайваня, сдающие на мотоцикл или скутер, в основном молодёжь",
+"ru_scarcity": "Юньлинь: в июне 2025 34 места в день, следующий месяц занят целиком, места уходят почти сразу (PTS, TVBS). 2026 — только общее по стране (PTS, 18.01.2026). Шилинь: дефицит не проверен, по одному отзыву мест там обычно больше всего.",
+"ru_blockers": "Сайт записи отсюда не открылся: проверить доступ из-за границы, вход и нужные данные. Правил о третьих лицах не нашли.",
+"profit": 3,
+"cities": [
+{
+"name": "雲林",
+"slug": "county-station",
+"country": "Тайвань",
+"fact": "公視2025年6月報導，雲林監理站每天開放34個機車考照名額，當時接下來一個月已全部約滿。",
+"source": "https://news.pts.org.tw/article/791177"
+},
+{
+"name": "士林",
+"slug": "shilin",
+"country": "Тайвань",
+"source": "https://news.pts.org.tw/article/791177"
+}
+]
+},
+{
+"part": "ndecc-exam",
+"lang": "en",
+"h1": "NDECC dental exam registration in {city}",
+"place": "National Dental Examining Board of Canada, {city}",
+"service": "NDECC dental exam",
+"release": "The NDECC is held at the Board's office in {city}. Registration for each session opens on an announced day at a set time and closes after a short window. Candidates register through their NDEBConnect account.",
+"portal_url": "https://ndeb-bned.ca/examination-dates-and-locations/",
+"ru_office": "Национальный экзаменационный совет стоматологов Канады (NDEB)",
+"ru_service": "Клинический экзамен NDECC для стоматологов",
+"ru_client": "Стоматологи с зарубежным дипломом, подтверждающие квалификацию в Канаде",
+"ru_scarcity": "Дефицит не проверен: сообщение NDEB от 28.05.2026 о заполненных местах — о других экзаменах",
+"ru_blockers": "Нужен личный кабинет NDEBConnect. Возможно, места дают по дате сдачи экзамена ACJ, а не по скорости, — проверить первым делом. Правил о третьих лицах не нашли. Ближайшая регистрация 19.01–01.02.2027.",
+"profit": 2,
+"cities": [
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://ndeb-bned.ca/examination-dates-and-locations/",
+"fact": "In December 2026 the Board listed 19 January 2027 at 10:00 Eastern Time as the opening of registration for the exams of 30 March to 3 June 2027, with 1 February 2027 as the closing date.",
+"source": "https://ndeb-bned.ca/2026/05/28/know-when-to-register-examination-registration-changes-begin-june-1-2026/"
+}
+]
+},
+{
+"part": "nepali-passport",
+"lang": "en",
+"h1": "Nepali passport appointment in {city}",
+"place": "Embassy of Nepal in {city}",
+"service": "Nepali e-passport",
+"release": "Applicants fill in the official online passport form and pick an available date and time there. They then visit the embassy at that time to give biometrics.",
+"portal_url": "https://online.nepalpassport.gov.np/",
+"ru_office": "Посольство Непала",
+"ru_service": "Непальский электронный паспорт (новый и замена)",
+"ru_client": "Граждане Непала, живущие и работающие за границей",
+"ru_scarcity": "Дефицит не проверен; посольство в Брюсселе лишь пишет, что не гарантирует наличие мест",
+"ru_blockers": "Вход и правила о третьих лицах не проверены. По Лиссабону сайт посольства не отвечал — проверить, что город есть в форме; по Эр-Рияду — название места в форме.",
+"profit": 2,
+"cities": [
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://jp.nepalembassy.gov.np/pages/passport-27"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://fr.nepalembassy.gov.np/pages/Passport-Service"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://be.nepalembassy.gov.np/pages/passport-5/"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://eg.nepalembassy.gov.np/pages/passport-services/"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://th.nepalembassy.gov.np/pages/passport-renewal-1"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://om.nepalembassy.gov.np/pages/passport--passport--2/"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://sa.nepalembassy.gov.np/pages/passport-15/"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://online.nepalpassport.gov.np/",
+"fact": "A Nepali news service reported in August 2026 that online passport applications at the embassy in Lisbon had reopened after a closure for a system change."
+}
+]
+},
+{
+"part": "new-zealand-nursing-osce",
+"lang": "en",
+"h1": "New Zealand nursing OSCE dates in {city}",
+"place": "Nurse Maude Simulation and Assessment Centre in {city}",
+"service": "New Zealand nursing OSCE",
+"release": "The centre publishes a calendar of OSCE dates and says that not all of the listed dates will be available to book. Dates are given on a first come, first served basis and there is no waiting list. Booking is done online in the candidate's account.",
+"portal_url": "https://ncnz.useclarus.com",
+"ru_office": "Центр симуляции и оценки Nurse Maude (экзамен Совета медсестёр Новой Зеландии)",
+"ru_service": "Клинический экзамен OSCE для медсестёр с иностранным дипломом",
+"ru_client": "Медсёстры, обученные за рубежом, которым нужна регистрация в Новой Зеландии",
+"ru_scarcity": "Дефицит не проверен. В календаре на 2026–2027 годы сказано, что не все даты будут доступны для записи и листа ожидания нет; о распроданных датах источников нет.",
+"ru_blockers": "Нужен личный кабинет кандидата, свободные даты видны только внутри него. Правило о записи третьими лицами не найдено. До первого заказа посмотреть кабинет с клиентом.",
+"profit": 2,
+"cities": [
+{
+"name": "Christchurch",
+"slug": "christchurch",
+"country": "Новая Зеландия",
+"url": "https://ncnz.useclarus.com",
+"source": "https://irp.cdn-website.com/17f98045/files/uploaded/OPC+Orientation+Dates+2026+and+2027+v.7.pdf"
+}
+]
+},
+{
+"part": "rcsi-nursing-aptitude-test",
+"lang": "en",
+"h1": "RCSI Aptitude Test for overseas nurses in {city}",
+"place": "RCSI Faculty of Nursing and Midwifery in {city}",
+"service": "Overseas nurses Aptitude Test",
+"release": "You apply online with your documents, and the application is accepted only for the test date that is open when you complete it. Dates usually open three and a half to four and a half months ahead. There are no sittings in July or December.",
+"portal_url": "https://www.rcsi.com/dublin/about/faculty-of-nursing-and-midwifery/education/overseas-aptitude-test/apply",
+"ru_office": "Королевский колледж хирургов Ирландии (RCSI), факультет сестринского дела и акушерства",
+"ru_service": "Экзамен Aptitude Test для медсестёр с иностранным дипломом",
+"ru_client": "Медсёстры из-за рубежа с решением NMBI, которым нужна регистрация в Ирландии",
+"ru_scarcity": "Дефицит не доказан. 26.12.2026 ближайшая открытая дата — 8 мая 2027, хотя сессии стоят с 9 января; страница говорит лишь, что тест «может быть заполнен».",
+"ru_blockers": "Это заявка с документами и оплатой на одну открытую дату, а не выбор окна. Нужны кабинет RCSI, кабинет MyNMBI и действующее письмо NMBI. Запрета на посредника нет: в анкете есть поле для имени агента, смена агента — письменным отказом от прежнего.",
+"profit": 2,
+"cities": [
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://www.rcsi.com/dublin/about/faculty-of-nursing-and-midwifery/education/overseas-aptitude-test/apply",
+"fact": "In December 2026 the RCSI page gave 8 May 2027 as the next test open for applications, although sittings were listed from January 2027.",
+"source": "https://www.rcsi.com/dublin/professional-cpd/nursing-and-midwifery/overseas-aptitude-test/apply"
+}
+]
+},
+{
+"part": "ore-part-1-exam",
+"lang": "en",
+"h1": "ORE Part 1 exam booking for overseas dentists in {city}",
+"place": "General Dental Council exam venue in {city}",
+"service": "ORE Part 1 exam",
+"release": "Booking opens eight weeks before each sitting, and the General Dental Council announces the exact time by email and on its booking dates page. Priority candidates book first, then places are first come, first served, and the window reopens when places are withdrawn. Booking is possible only in the candidate's own GDC account, and the GDC says candidates must not share their login details with anyone.",
+"portal_url": "https://www.gdc-uk.org/registration/overseas-registration-exam/applying-for-ore/booking-your-exam",
+"ru_office": "Генеральный стоматологический совет Великобритании (GDC)",
+"ru_service": "Экзамен ORE, часть 1 (компьютерный) для стоматологов",
+"ru_client": "Стоматологи с иностранным дипломом, чьё заявление на ORE принято",
+"ru_scarcity": "Подтверждён: на 26.12.2026 сессия 2–3 февраля 2027 (600 мест) полностью занята, по странице дат GDC.",
+"ru_blockers": "Запись только в личном кабинете GDC принятого кандидата, одно устройство одновременно; кандидату запрещено передавать кому-либо данные входа, третьему лицу разрешено только платить. Записать за клиента без нарушения нельзя — до первого заказа решить, как работать (например, только оповещение).",
+"profit": 3,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.gdc-uk.org/registration/overseas-registration-exam/applying-for-ore/booking-your-exam",
+"fact": "In December 2026 the General Dental Council listed the sitting of 2 and 3 February 2027 as fully booked. Booking is possible only in the candidate's own GDC account, and the GDC says candidates must not share their login details with anyone.",
+"source": "https://www.gdc-uk.org/registration/overseas-registration-exam/ore-booking-dates"
+}
+]
+},
+{
+"part": "ore-part-2-exam",
+"lang": "en",
+"h1": "ORE Part 2 exam booking for overseas dentists in {city}",
+"place": "UCL Eastman Dental Institute in {city}",
+"service": "ORE Part 2 clinical exam",
+"release": "Booking opens eight weeks before each sitting, and the General Dental Council says places are normally taken on the day the window opens. Priority candidates book first, the rest are first come, first served, and the window reopens when places are withdrawn. Booking is possible only in the candidate's own GDC account, and the GDC says candidates must not share their login details with anyone.",
+"portal_url": "https://www.gdc-uk.org/registration/overseas-registration-exam/ore-part-2",
+"ru_office": "Генеральный стоматологический совет Великобритании (GDC), площадка UCL Eastman Dental Institute",
+"ru_service": "Экзамен ORE, часть 2 (практический) для стоматологов",
+"ru_client": "Стоматологи с иностранным дипломом, допущенные ко второй части ORE",
+"ru_scarcity": "Подтверждён: GDC пишет, что места обычно уходят в день открытия записи; на 26.12.2026 сессия 21–24 января 2027 (200 мест) полностью занята.",
+"ru_blockers": "Запись только в личном кабинете GDC принятого кандидата, одно устройство одновременно; кандидату запрещено передавать кому-либо данные входа. Записать за клиента без нарушения нельзя — до первого заказа решить, как работать (например, только оповещение).",
+"profit": 4,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.gdc-uk.org/registration/overseas-registration-exam/ore-part-2",
+"fact": "In December 2026 the General Dental Council listed the sitting of 21 to 24 January 2027 as fully booked, and it says places are normally taken on the day the window opens. Booking is possible only in the candidate's own GDC account, and the GDC says candidates must not share their login details with anyone.",
+"source": "https://www.gdc-uk.org/registration/overseas-registration-exam/applying-for-ore/booking-your-exam"
+}
+]
+},
+{
+"part": "poland-tax-office-appointment",
+"lang": "en",
+"h1": "Tax office appointment in {city}, Poland",
+"place": "Tax office (urząd skarbowy) in {city}",
+"service": "Tax office visit",
+"release": "Visits are booked online on the official website of the Polish tax administration. You choose the office, the type of matter, the date and the time, then fill in a form and give an email address.",
+"portal_url": "https://wizyta.podatki.gov.pl/",
+"ru_office": "Налоговая инспекция Польши (urząd skarbowy)",
+"ru_service": "Визит в налоговую инспекцию",
+"ru_client": "Жители Польши, в том числе иностранцы, с налоговыми делами",
+"ru_scarcity": "Дефицит не проверен: ни один источник не говорит, что места кончаются. По выдаче поиска запись открыта до 21 дня вперёд, около 3,5 млн визитов за январь–октябрь 2026.",
+"ru_blockers": "Вход, судя по стартовой странице, не обязателен. Условия сайта не открылись, правило о третьих лицах неизвестно. Список инспекций по городам на портале не сверен; в больших городах инспекций несколько — уточнять у клиента, какая его.",
+"profit": 1,
+"cities": [
+{
+"name": "Wałbrzych",
+"slug": "walbrzych",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wrocław",
+"slug": "wroclaw",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Bolesławiec",
+"slug": "boleslawiec",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Bystrzyca Kłodzka",
+"slug": "bystrzyca-klodzka",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Dzierżoniów",
+"slug": "dzierzoniow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Głogów",
+"slug": "glogow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Góra",
+"slug": "gora",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Jawor",
+"slug": "jawor",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Jelenia Góra",
+"slug": "jelenia-gora",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kamienna Góra",
+"slug": "kamienna-gora",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kłodzko",
+"slug": "klodzko",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Legnica",
+"slug": "legnica",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lubań",
+"slug": "luban",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lubin",
+"slug": "lubin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lwówek Śląski",
+"slug": "lwowek-slaski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Milicz",
+"slug": "milicz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nowa Ruda",
+"slug": "nowa-ruda",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Oleśnica",
+"slug": "olesnica",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Oława",
+"slug": "olawa",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Polkowice",
+"slug": "polkowice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Strzelin",
+"slug": "strzelin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Środa Śląska",
+"slug": "sroda-slaska",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Świdnica",
+"slug": "swidnica",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Trzebnica",
+"slug": "trzebnica",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wołów",
+"slug": "wolow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ząbkowice Śląskie",
+"slug": "zabkowice-slaskie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Zgorzelec",
+"slug": "zgorzelec",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Złotoryja",
+"slug": "zlotoryja",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Bydgoszcz",
+"slug": "bydgoszcz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Aleksandrów Kujawski",
+"slug": "aleksandrow-kujawski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Toruń",
+"slug": "torun",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Brodnica",
+"slug": "brodnica",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Chełmno",
+"slug": "chelmno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Golub-Dobrzyń",
+"slug": "golub-dobrzyn",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Grudziądz",
+"slug": "grudziadz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Inowrocław",
+"slug": "inowroclaw",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lipno",
+"slug": "lipno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Mogilno",
+"slug": "mogilno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nakło nad Notecią",
+"slug": "naklo-nad-notecia",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Radziejów",
+"slug": "radziejow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Rypin",
+"slug": "rypin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sępólno Krajeńskie",
+"slug": "sepolno-krajenskie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Świecie",
+"slug": "swiecie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Tuchola",
+"slug": "tuchola",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wąbrzeźno",
+"slug": "wabrzezno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Włocławek",
+"slug": "wloclawek",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Żnin",
+"slug": "znin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kraśnik",
+"slug": "krasnik",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Biała Podlaska",
+"slug": "biala-podlaska",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Biłgoraj",
+"slug": "bilgoraj",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Chełm",
+"slug": "chelm",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Hrubieszów",
+"slug": "hrubieszow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Janów Lubelski",
+"slug": "janow-lubelski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Krasnystaw",
+"slug": "krasnystaw",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lubartów",
+"slug": "lubartow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lublin",
+"slug": "lublin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Świdnik",
+"slug": "swidnik",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Łuków",
+"slug": "lukow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Opole Lubelskie",
+"slug": "opole-lubelskie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Puławy",
+"slug": "pulawy",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Radzyń Podlaski",
+"slug": "radzyn-podlaski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Tomaszów Lubelski",
+"slug": "tomaszow-lubelski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Włodawa",
+"slug": "wlodawa",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Zamość",
+"slug": "zamosc",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Łęczna",
+"slug": "leczna",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Parczew",
+"slug": "parczew",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ryki",
+"slug": "ryki",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Drezdenko",
+"slug": "drezdenko",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Zielona Góra",
+"slug": "zielona-gora",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sulęcin",
+"slug": "sulecin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Gorzów Wielkopolski",
+"slug": "gorzow-wielkopolski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Krosno Odrzańskie",
+"slug": "krosno-odrzanskie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Międzyrzecz",
+"slug": "miedzyrzecz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nowa Sól",
+"slug": "nowa-sol",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Słubice",
+"slug": "slubice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Świebodzin",
+"slug": "swiebodzin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wschowa",
+"slug": "wschowa",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Żagań",
+"slug": "zagan",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Żary",
+"slug": "zary",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Łódź",
+"slug": "lodz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Bełchatów",
+"slug": "belchatow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Brzeziny",
+"slug": "brzeziny",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Głowno",
+"slug": "glowno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kutno",
+"slug": "kutno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Łask",
+"slug": "lask",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Łęczyca",
+"slug": "leczyca",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Łowicz",
+"slug": "lowicz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Opoczno",
+"slug": "opoczno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Pabianice",
+"slug": "pabianice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Pajęczno",
+"slug": "pajeczno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Piotrków Trybunalski",
+"slug": "piotrkow-trybunalski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Poddębice",
+"slug": "poddebice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Radomsko",
+"slug": "radomsko",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Rawa Mazowiecka",
+"slug": "rawa-mazowiecka",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sieradz",
+"slug": "sieradz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Skierniewice",
+"slug": "skierniewice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Tomaszów Mazowiecki",
+"slug": "tomaszow-mazowiecki",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wieluń",
+"slug": "wielun",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wieruszów",
+"slug": "wieruszow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Zduńska Wola",
+"slug": "zdunska-wola",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Zgierz",
+"slug": "zgierz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kraków",
+"slug": "krakow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Tarnów",
+"slug": "tarnow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Bochnia",
+"slug": "bochnia",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Brzesko",
+"slug": "brzesko",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Chrzanów",
+"slug": "chrzanow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Dąbrowa Tarnowska",
+"slug": "dabrowa-tarnowska",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Gorlice",
+"slug": "gorlice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Limanowa",
+"slug": "limanowa",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Miechów",
+"slug": "miechow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Myślenice",
+"slug": "myslenice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nowy Sącz",
+"slug": "nowy-sacz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nowy Targ",
+"slug": "nowy-targ",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Olkusz",
+"slug": "olkusz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Oświęcim",
+"slug": "oswiecim",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Proszowice",
+"slug": "proszowice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sucha Beskidzka",
+"slug": "sucha-beskidzka",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wadowice",
+"slug": "wadowice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wieliczka",
+"slug": "wieliczka",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Zakopane",
+"slug": "zakopane",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Radom",
+"slug": "radom",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Białobrzegi",
+"slug": "bialobrzegi",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ciechanów",
+"slug": "ciechanow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Garwolin",
+"slug": "garwolin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Gostynin",
+"slug": "gostynin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Grodzisk Mazowiecki",
+"slug": "grodzisk-mazowiecki",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Grójec",
+"slug": "grojec",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kozienice",
+"slug": "kozienice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Legionowo",
+"slug": "legionowo",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lipsko",
+"slug": "lipsko",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Łosice",
+"slug": "losice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Maków Mazowiecki",
+"slug": "makow-mazowiecki",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Mińsk Mazowiecki",
+"slug": "minsk-mazowiecki",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Mława",
+"slug": "mlawa",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nowy Dwór Mazowiecki",
+"slug": "nowy-dwor-mazowiecki",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ostrołęka",
+"slug": "ostroleka",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ostrów Mazowiecka",
+"slug": "ostrow-mazowiecka",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Otwock",
+"slug": "otwock",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Piaseczno",
+"slug": "piaseczno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Płock",
+"slug": "plock",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Płońsk",
+"slug": "plonsk",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Pruszków",
+"slug": "pruszkow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Przasnysz",
+"slug": "przasnysz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Przysucha",
+"slug": "przysucha",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Pułtusk",
+"slug": "pultusk",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Siedlce",
+"slug": "siedlce",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sierpc",
+"slug": "sierpc",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sochaczew",
+"slug": "sochaczew",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sokołów Podlaski",
+"slug": "sokolow-podlaski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Szydłowiec",
+"slug": "szydlowiec",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Węgrów",
+"slug": "wegrow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wołomin",
+"slug": "wolomin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wyszków",
+"slug": "wyszkow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Zwoleń",
+"slug": "zwolen",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Żuromin",
+"slug": "zuromin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Żyrardów",
+"slug": "zyrardow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Opole",
+"slug": "opole",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Brzeg",
+"slug": "brzeg",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Głubczyce",
+"slug": "glubczyce",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kędzierzyn-Koźle",
+"slug": "kedzierzyn-kozle",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kluczbork",
+"slug": "kluczbork",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Krapkowice",
+"slug": "krapkowice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Namysłów",
+"slug": "namyslow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nysa",
+"slug": "nysa",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Olesno",
+"slug": "olesno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Prudnik",
+"slug": "prudnik",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Strzelce Opolskie",
+"slug": "strzelce-opolskie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Rzeszów",
+"slug": "rzeszow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Brzozów",
+"slug": "brzozow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Dębica",
+"slug": "debica",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Jarosław",
+"slug": "jaroslaw",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Jasło",
+"slug": "jaslo",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kolbuszowa",
+"slug": "kolbuszowa",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Krosno",
+"slug": "krosno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lesko",
+"slug": "lesko",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Leżajsk",
+"slug": "lezajsk",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lubaczów",
+"slug": "lubaczow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Łańcut",
+"slug": "lancut",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Mielec",
+"slug": "mielec",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nisko",
+"slug": "nisko",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Przemyśl",
+"slug": "przemysl",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Przeworsk",
+"slug": "przeworsk",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ropczyce",
+"slug": "ropczyce",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sanok",
+"slug": "sanok",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Stalowa Wola",
+"slug": "stalowa-wola",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Strzyżów",
+"slug": "strzyzow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Tarnobrzeg",
+"slug": "tarnobrzeg",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ustrzyki Dolne",
+"slug": "ustrzyki-dolne",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Łomża",
+"slug": "lomza",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Siemiatycze",
+"slug": "siemiatycze",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Białystok",
+"slug": "bialystok",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Suwałki",
+"slug": "suwalki",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Augustów",
+"slug": "augustow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Bielsk Podlaski",
+"slug": "bielsk-podlaski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Grajewo",
+"slug": "grajewo",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Hajnówka",
+"slug": "hajnowka",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kolno",
+"slug": "kolno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Mońki",
+"slug": "monki",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sokółka",
+"slug": "sokolka",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wysokie Mazowieckie",
+"slug": "wysokie-mazowieckie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Zambrów",
+"slug": "zambrow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Gdańsk",
+"slug": "gdansk",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Gdynia",
+"slug": "gdynia",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wejherowo",
+"slug": "wejherowo",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Słupsk",
+"slug": "slupsk",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Bytów",
+"slug": "bytow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Chojnice",
+"slug": "chojnice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Człuchów",
+"slug": "czluchow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kartuzy",
+"slug": "kartuzy",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kościerzyna",
+"slug": "koscierzyna",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kwidzyn",
+"slug": "kwidzyn",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lębork",
+"slug": "lebork",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Malbork",
+"slug": "malbork",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Puck",
+"slug": "puck",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sopot",
+"slug": "sopot",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Starogard Gdański",
+"slug": "starogard-gdanski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Tczew",
+"slug": "tczew",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Pruszcz Gdański",
+"slug": "pruszcz-gdanski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Będzin",
+"slug": "bedzin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Bielsko-Biała",
+"slug": "bielsko-biala",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Bytom",
+"slug": "bytom",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Chorzów",
+"slug": "chorzow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Cieszyn",
+"slug": "cieszyn",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Czechowice-Dziedzice",
+"slug": "czechowice-dziedzice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Częstochowa",
+"slug": "czestochowa",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Dąbrowa Górnicza",
+"slug": "dabrowa-gornicza",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Gliwice",
+"slug": "gliwice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Jastrzębie-Zdrój",
+"slug": "jastrzebie-zdroj",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Jaworzno",
+"slug": "jaworzno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Katowice",
+"slug": "katowice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kłobuck",
+"slug": "klobuck",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Lubliniec",
+"slug": "lubliniec",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Mikołów",
+"slug": "mikolow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Mysłowice",
+"slug": "myslowice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Myszków",
+"slug": "myszkow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Piekary Śląskie",
+"slug": "piekary-slaskie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Pszczyna",
+"slug": "pszczyna",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Racibórz",
+"slug": "raciborz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ruda Śląska",
+"slug": "ruda-slaska",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Rybnik",
+"slug": "rybnik",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Siemianowice Śląskie",
+"slug": "siemianowice-slaskie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sosnowiec",
+"slug": "sosnowiec",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Tarnowskie Góry",
+"slug": "tarnowskie-gory",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Tychy",
+"slug": "tychy",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wodzisław Śląski",
+"slug": "wodzislaw-slaski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Zabrze",
+"slug": "zabrze",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Zawiercie",
+"slug": "zawiercie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Żory",
+"slug": "zory",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Żywiec",
+"slug": "zywiec",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Busko-Zdrój",
+"slug": "busko-zdroj",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Jędrzejów",
+"slug": "jedrzejow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kielce",
+"slug": "kielce",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Końskie",
+"slug": "konskie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Opatów",
+"slug": "opatow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ostrowiec Świętokrzyski",
+"slug": "ostrowiec-swietokrzyski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Pińczów",
+"slug": "pinczow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Sandomierz",
+"slug": "sandomierz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Skarżysko-Kamienna",
+"slug": "skarzysko-kamienna",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Starachowice",
+"slug": "starachowice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Staszów",
+"slug": "staszow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kazimierza Wielka",
+"slug": "kazimierza-wielka",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Włoszczowa",
+"slug": "wloszczowa",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Bartoszyce",
+"slug": "bartoszyce",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Braniewo",
+"slug": "braniewo",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Działdowo",
+"slug": "dzialdowo",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Elbląg",
+"slug": "elblag",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ełk",
+"slug": "elk",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Giżycko",
+"slug": "gizycko",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Iława",
+"slug": "ilawa",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kętrzyn",
+"slug": "ketrzyn",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Mrągowo",
+"slug": "mragowo",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nidzica",
+"slug": "nidzica",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nowe Miasto Lubawskie",
+"slug": "nowe-miasto-lubawskie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Olecko",
+"slug": "olecko",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Olsztyn",
+"slug": "olsztyn",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ostróda",
+"slug": "ostroda",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Pisz",
+"slug": "pisz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Szczytno",
+"slug": "szczytno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kalisz",
+"slug": "kalisz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Poznań",
+"slug": "poznan",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Chodzież",
+"slug": "chodziez",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Czarnków",
+"slug": "czarnkow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Gniezno",
+"slug": "gniezno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Gostyń",
+"slug": "gostyn",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Grodzisk Wielkopolski",
+"slug": "grodzisk-wielkopolski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Jarocin",
+"slug": "jarocin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kępno",
+"slug": "kepno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Koło",
+"slug": "kolo",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Konin",
+"slug": "konin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kościan",
+"slug": "koscian",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Krotoszyn",
+"slug": "krotoszyn",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Leszno",
+"slug": "leszno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Międzychód",
+"slug": "miedzychod",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Nowy Tomyśl",
+"slug": "nowy-tomysl",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Oborniki",
+"slug": "oborniki",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ostrów Wielkopolski",
+"slug": "ostrow-wielkopolski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Ostrzeszów",
+"slug": "ostrzeszow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Piła",
+"slug": "pila",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Pleszew",
+"slug": "pleszew",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Rawicz",
+"slug": "rawicz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Słupca",
+"slug": "slupca",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Szamotuły",
+"slug": "szamotuly",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Śrem",
+"slug": "srem",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Środa Wielkopolska",
+"slug": "sroda-wielkopolska",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Turek",
+"slug": "turek",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wągrowiec",
+"slug": "wagrowiec",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wolsztyn",
+"slug": "wolsztyn",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Złotów",
+"slug": "zlotow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Września",
+"slug": "wrzesnia",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Koszalin",
+"slug": "koszalin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kamień Pomorski",
+"slug": "kamien-pomorski",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Białogard",
+"slug": "bialogard",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Choszczno",
+"slug": "choszczno",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Drawsko Pomorskie",
+"slug": "drawsko-pomorskie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Goleniów",
+"slug": "goleniow",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Gryfice",
+"slug": "gryfice",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Gryfino",
+"slug": "gryfino",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Kołobrzeg",
+"slug": "kolobrzeg",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Myślibórz",
+"slug": "mysliborz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Pyrzyce",
+"slug": "pyrzyce",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Stargard",
+"slug": "stargard",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Szczecin",
+"slug": "szczecin",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Szczecinek",
+"slug": "szczecinek",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Świnoujście",
+"slug": "swinoujscie",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+},
+{
+"name": "Wałcz",
+"slug": "walcz",
+"country": "Польша",
+"url": "https://wizyta.podatki.gov.pl/"
+}
+]
+},
+{
+"part": "cita-salvoconducto-migracion-colombia",
+"lang": "es",
+"h1": "Cita para salvoconducto en Migración Colombia en {city}",
+"place": "Centro Facilitador de Servicios Migratorios de {city}",
+"service": "Salvoconducto de Migración Colombia",
+"release": "La cita se pide en línea en la página oficial de Migración Colombia, con una cuenta a nombre del solicitante. Según respuestas de la entidad de junio de 2026, las citas se habilitan de domingo a jueves desde las 17:00 y solo para el siguiente día hábil.",
+"portal_url": "https://apps.migracioncolombia.gov.co/citas",
+"ru_office": "Миграционная служба Колумбии (Migración Colombia), центр CFSM",
+"ru_service": "Salvoconducto — временное разрешение на пребывание или выезд",
+"ru_client": "Иностранцы в Колумбии без действующей визы или статуса",
+"ru_scarcity": "Подтверждён отчётом службы за июль 2026: занято всё предложенное — Богота 735 из 735, Медельин 630 из 630, Кали 482 из 482. По стране занято лишь 3 758 из 6 586, то есть дефицит местный.",
+"ru_blockers": "Нужен бесплатный кабинет на данные заявителя; кабинеты, созданные до 24.05.2026, заводятся заново. Прямого запрета на запись другим лицом не найдено; служба пишет, что запись бесплатна и посредники не нужны. Фраза «личная и непередаваемая» на открытых страницах не подтвердилась — проверить внутри кабинета. Места только на следующий рабочий день: клиент должен быть готов прийти назавтра.",
+"profit": 4,
+"cities": [
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://apps.migracioncolombia.gov.co/citas",
+"fact": "En julio de 2026 se reservaron las 735 citas para salvoconducto ofrecidas en Bogotá, según el informe de agendamiento de Migración Colombia.",
+"source": "https://www.migracioncolombia.gov.co/fileadmin/user_upload/Informe_de_agendamiento_julio_2026.pdf"
+},
+{
+"name": "Medellín",
+"slug": "medellin",
+"country": "Колумбия",
+"url": "https://apps.migracioncolombia.gov.co/citas",
+"fact": "En julio de 2026 se reservaron las 630 citas para salvoconducto ofrecidas en Medellín, según el informe de agendamiento de Migración Colombia.",
+"source": "https://www.migracioncolombia.gov.co/fileadmin/user_upload/Informe_de_agendamiento_julio_2026.pdf"
+},
+{
+"name": "Cali",
+"slug": "cali",
+"country": "Колумбия",
+"url": "https://apps.migracioncolombia.gov.co/citas",
+"fact": "En julio de 2026 se reservaron las 482 citas para salvoconducto ofrecidas en Cali, según el informe de agendamiento de Migración Colombia.",
+"source": "https://www.migracioncolombia.gov.co/fileadmin/user_upload/Informe_de_agendamiento_julio_2026.pdf"
+}
+]
+},
+{
+"part": "south-africa-driving-licence-renewal",
+"lang": "en",
+"h1": "Driving licence renewal booking in {city}, Gauteng",
+"place": "Driving licence centre in {city}",
+"service": "Driving licence renewal",
+"release": "Visits are booked online on the NaTIS website, and in August 2026 the Gauteng roads and transport department said that booking is essential. A question put in the South African parliament in July 2026 described a backlog or unavailable time slots for online licence renewal in Gauteng.",
+"portal_url": "https://online.natis.gov.za/#/",
+"ru_office": "Центр водительских удостоверений провинции Гаутенг (Smart Licensing Centre, RTMC)",
+"ru_service": "Продление карточки водительских прав и другие услуги по правам",
+"ru_client": "Водители провинции Гаутенг, ЮАР",
+"ru_scarcity": "Подтверждён слабо: парламентский запрос CW824 от 15.07.2026 говорит о нехватке окон в Гаутенге, но это слова депутата, министр об окнах не ответил, и ни один из этих центров не назван. Сообщения о нуле окон — за 2020–2022 годы.",
+"ru_blockers": "Портал NaTIS при проверке не открылся: вход и выбор центров не видели. Официального запрета на посредников не найдено. До первого заказа проверить, что центр есть в списке портала и какие услуги он даёт.",
+"profit": 3,
+"cities": [
+{
+"name": "Mamelodi",
+"slug": "mamelodi",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/#/"
+},
+{
+"name": "Atteridgeville",
+"slug": "atteridgeville",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/#/"
+},
+{
+"name": "Protea Glen",
+"slug": "protea-glen",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/#/"
+},
+{
+"name": "Soweto",
+"slug": "soweto",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/#/"
+},
+{
+"name": "Centurion",
+"slug": "centurion",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/#/"
+},
+{
+"name": "Midrand",
+"slug": "midrand",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/#/"
+},
+{
+"name": "Sandton",
+"slug": "sandton",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/#/"
+},
+{
+"name": "Halfway House",
+"slug": "halfway-house",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/#/"
+}
+]
+},
+{
+"part": "korea-visa",
+"lang": "en",
+"h1": "South Korea visa appointment in {city}",
+"place": "South Korean embassy or consulate in {city}",
+"service": "South Korean visa application",
+"release": "Visits are by appointment, reserved online in advance on the official site. How far ahead the calendar opens is set by each mission.",
+"portal_url": "https://www.g4k.go.kr/en/main.do",
+"ru_office": "Посольство или консульство Южной Кореи",
+"ru_service": "Подача на визу в Южную Корею",
+"ru_client": "Иностранцы, которым нужна корейская виза: туризм, учёба, работа, семья",
+"ru_scarcity": "Дефицит не проверен: источников 2026 года о нехватке мест нет. Известны дни открытия записи в Дубае, Дананге, Сиэтле, Сан-Франциско; в Куала-Лумпуре места открывают на один месяц.",
+"ru_blockers": "Портал g4k.go.kr, вход и без регистрации, с кодом из письма (по Дубаю). Дубай: онлайн только туристические визы, прочие по почте; запись на имя заявителя, групповая запрещена, при неполных данных отменяется. Куала-Лумпур: запись на имя того, кто придёт. Дананг: намеренные повторные записи и неявка ведут к ограничениям; объявления от 03.2025, проверить, что в силе. Сиэтл, Сан-Франциско, Стокгольм: объявления о визитах вообще, не о визах. Копенгаген: страница не открылась, по выдаче поиска заявители записываются сами — проверить до заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://overseas.mofa.go.kr/ae-dubai-en/wpge/m_10738/contents.do",
+"fact": "A notice of the consulate from April 2024 says tourist visa slots open at 8:30 on the 1st for the second half of the month and on the 16th for the first half of the next month, while other visas are booked by email."
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://overseas.mofa.go.kr/my-en/brd/m_1914/view.do?seq=761536&page=1",
+"fact": "The embassy's notice, updated in December 2026, says that slots are opened for one month only and walk-ins are not accepted."
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://overseas.mofa.go.kr/ch-en/brd/m_20340/view.do?seq=25"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://www.mofa.go.kr/se-en/brd/m_27867/view.do?seq=6&page=1"
+},
+{
+"name": "Seattle",
+"slug": "seattle",
+"country": "США",
+"url": "https://mofa.go.kr/us-seattle-en/brd/m_23042/view.do?seq=43",
+"fact": "In December 2026 the consulate's notice said that visits are booked up to 30 days ahead and new slots open every second week on Friday."
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://www.mofa.go.kr/us-sanfrancisco-en/brd/m_22272/view.do?seq=14",
+"fact": "In December 2026 the consulate's notice said that visits are booked up to 30 days ahead and new slots open at 10:00 on the 1st and 16th of the month."
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://overseas.mofa.go.kr/om-en/brd/m_26773/view.do?seq=1&page=1"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://www.mofa.go.kr/dk-en/wpge/m_7042/contents.do"
+},
+{
+"name": "Da Nang",
+"slug": "da-nang",
+"country": "Вьетнам",
+"url": "https://www.mofa.go.kr/vn-danang-vi/brd/m_22986/view.do?seq=45",
+"fact": "A guide published by the consulate in March 2025 says that each Monday from 9:00 booking opens for the following week."
+}
+]
+},
+{
+"part": "topik-exam",
+"lang": "en",
+"h1": "TOPIK exam registration in {city}",
+"place": "TOPIK test centre in {city}",
+"service": "TOPIK I and II exam",
+"release": "The Korean Cultural Centre UK announces each session and takes applications through an online form for a short period. For the exam of 17 October 2026 the notice came out on 10 July 2026 and applications closed on 26 July 2026.",
+"portal_url": "https://uk.korean-culture.org/en/1999/board/1605/read/146142",
+"ru_office": "Площадка TOPIK (Корейский культурный центр в Великобритании)",
+"ru_service": "Регистрация на экзамен по корейскому TOPIK I и II",
+"ru_client": "Изучающие корейский язык: учёба, работа, виза в Корею",
+"ru_scarcity": "Дефицит не проверен: о заполненных сессиях в этих городах источников нет. Окно подачи короткое, около двух недель.",
+"ru_blockers": "Форма Google с загрузкой документов, на каждую сессию новая; нужен ли вход в Google, не проверено. Правила о третьих лицах нет. Сроки 2027 года не найдены — следить за объявлением.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://uk.korean-culture.org/en/1999/board/1605/read/146142"
+},
+{
+"name": "Sheffield",
+"slug": "sheffield",
+"country": "Великобритания",
+"url": "https://uk.korean-culture.org/en/1999/board/1605/read/146142"
+},
+{
+"name": "Preston",
+"slug": "preston",
+"country": "Великобритания",
+"url": "https://uk.korean-culture.org/en/1999/board/1605/read/146142"
+},
+{
+"name": "York",
+"slug": "york",
+"country": "Великобритания",
+"url": "https://uk.korean-culture.org/en/1999/board/1605/read/146142"
+},
+{
+"name": "Bristol",
+"slug": "bristol",
+"country": "Великобритания",
+"url": "https://uk.korean-culture.org/en/1999/board/1605/read/146142"
+}
+]
+},
+{
+"part": "topik-exam",
+"lang": "en",
+"h1": "TOPIK exam registration in {city}",
+"place": "Embassy of the Republic of Korea in {city}",
+"service": "TOPIK I and II exam",
+"release": "The embassy announces each session and takes applications online, then the applicant pays in cash and collects the registration card at the embassy. For the exam of 11 April 2026 online applications opened on 11 January 2026 at 10:00.",
+"portal_url": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760087",
+"ru_office": "Посольство Республики Корея (организатор TOPIK)",
+"ru_service": "Регистрация на экзамен по корейскому TOPIK I и II",
+"ru_client": "Жители Бангладеш, изучающие корейский для учёбы и работы",
+"ru_scarcity": "Дефицит не проверен: о заполненной сессии источников нет, предел мест в объявлении не назван.",
+"ru_blockers": "Анкета на странице Notion, на каждую сессию новая. После заявки — оплата наличными и получение карточки лично в посольстве, это делает клиент. Правила о третьих лицах нет. Сроки 2027 года не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://overseas.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760087"
+}
+]
+},
+{
+"part": "visto-nacional-espanha",
+"lang": "pt",
+"h1": "Agendamento de visto nacional da Espanha em {city}",
+"place": "Consulado-Geral da Espanha em {city}",
+"service": "Visto nacional da Espanha",
+"release": "O agendamento é feito online com usuário e senha que o consulado envia depois de um pedido por e-mail com os dados e documentos do solicitante. Os horários são abertos de forma progressiva. Cada solicitante precisa ter o seu próprio cadastro.",
+"portal_url": "https://www.exteriores.gob.es/Consulados/saopaulo/es/ServiciosConsulares/Paginas/Procedimiento-para-obtener-una-cita-de-Visados.aspx",
+"ru_office": "Генеральное консульство Испании",
+"ru_service": "Национальная виза Испании: учёба, стажировка, исследователи, семья, квалифицированная работа",
+"ru_client": "Жители Бразилии, едущие в Испанию надолго, прежде всего студенты",
+"ru_scarcity": "Свежих данных нет: консульство пишет, что при высоком спросе места могут кончиться, но страница от 15.10.2024.",
+"ru_blockers": "Логин и пароль выдаёт консульство по письму заявителя (CPF, адрес, фото с документом), действуют 2 месяца, регистрация своя на каждого. Просить запись для незарегистрированного нельзя; повторные письма до ответа и неявка без отмены блокируют. Прямого запрета на посредника нет.",
+"profit": 2,
+"cities": [
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://www.citaconsular.es/es/hosteds/widgetdefault/2329dc22a55ab0d7d27623fe59b36f10e"
+}
+]
+},
+{
+"part": "cita-visado-nacional-espana",
+"lang": "es",
+"h1": "Cita para visado nacional de España en {city}",
+"place": "Consulado General de España o su centro de visados en {city}",
+"service": "Visado nacional de España",
+"release": "La solicitud del visado se presenta con cita previa. La cita se pide en línea, en el sistema que indica el consulado.",
+"portal_url": "https://www.exteriores.gob.es/Consulados/guadalajara/es/Comunicacion/Noticias/Paginas/Articulos/IMPORTANTE-VISADO-DE-ESTUDIOS.aspx",
+"ru_office": "Генеральное консульство Испании (в Буэнос-Айресе приём ведёт визовый центр BLS)",
+"ru_service": "Национальная виза Испании, прежде всего учебная",
+"ru_client": "Жители Аргентины, Уругвая и Мексики, едущие в Испанию учиться, работать или к семье",
+"ru_scarcity": "Дефицит не проверен: о нехватке мест на визы в этих городах источников нет.",
+"ru_blockers": "Буэнос-Айрес: запись через BLS (buenosaires.blsspainvisa.com), форма записи не открылась. Монтевидео: официальной страницы, связывающей найденную форму с визами, не нашли — проверить до заказа. Гвадалахара: форма citaconsular.es не открылась; консульство предупреждает о продаже записей посторонними, но запрета для виз нет. Подача через представителя по доверенности разрешена в Монтевидео и Гвадалахаре.",
+"profit": 2,
+"cities": [
+{
+"name": "Montevideo",
+"slug": "montevideo",
+"country": "Уругвай",
+"url": "https://www.exteriores.gob.es/Consulados/montevideo/es/Paginas/index.aspx"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://buenosaires.blsspainvisa.com"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Мексика",
+"url": "https://www.exteriores.gob.es/Consulados/guadalajara/es/Comunicacion/Noticias/Paginas/Articulos/IMPORTANTE-VISADO-DE-ESTUDIOS.aspx"
+}
+]
+},
+{
+"part": "gosekzamen-polskiy-lazarski",
+"lang": "ru",
+"h1": "Госэкзамен по польскому B1 и B2 в Университете Лазарского — {city}",
+"place": "Экзаменационный центр Университета Лазарского, {city}",
+"service": "Госэкзамен по польскому языку",
+"release": "Регистрация идёт через онлайн-форму, отдельную для каждого уровня. На экзамен 6–7 марта 2027 года её открытие назначено на 7 января 2027 года в 10:00. Первое письмо подтверждает анкету, второе сообщает, досталось ли место, а оплата — только после выделения места. Центр предупреждает, что ни с кем не договаривался о распределении мест и посредников, предлагающих места, не признаёт.",
+"portal_url": "https://www.lazarski.pl/en/offer/language-learning/panstwowe-egzaminy-certyfikatowe-z-jezyka-polskiego-jako-obcego",
+"ru_office": "Университет Лазарского, центр госэкзамена по польскому языку",
+"ru_service": "Государственный экзамен по польскому как иностранному B1 и B2 (C1 — в апреле)",
+"ru_client": "Иностранцы в Польше, которым нужен сертификат для гражданства или карты резидента ЕС",
+"ru_scarcity": "Дефицит не доказан: центр пишет, что можно попасть в резерв или не получить место; о том, как быстро уходят места, данных нет (прочитано 26.12.2026).",
+"ru_blockers": "Нужны паспортные данные; сами формы не видели. Центр пишет, что ни с кем не договаривался о распределении мест, поэтому посредников, предлагающих места, не признаёт; запрета заполнить анкету за заявителя нет. На 24–25 апреля 2027 дат регистрации нет. В Варшаве уже есть страница этого экзамена другого центра (SWPS).",
+"profit": 3,
+"cities": [
+{
+"name": "Варшава",
+"slug": "varshava",
+"country": "Польша",
+"url": "https://certyfikatpolski.lazarski.pl/B1",
+"fact": "По объявлению университета, регистрация на экзамен 6–7 марта 2027 года назначена на 7 января 2027 года, 10:00. Досталось ли место, центр сообщает вторым письмом, и оплата идёт только после этого. Центр предупреждает, что ни с кем не договаривался о распределении мест и посредников, предлагающих места, не признаёт.",
+"source": "https://www.lazarski.pl/en/offer/language-learning/panstwowe-egzaminy-certyfikatowe-z-jezyka-polskiego-jako-obcego"
+}
+]
+},
+{
+"part": "mawid-jawaz-sudani",
+"lang": "ar",
+"h1": "حجز موعد الجواز السوداني في {city}",
+"place": "قسم الجوازات في البعثة السودانية، {city}",
+"service": "جواز السفر السوداني",
+"release": "يُحجز الموعد إلكترونياً عبر المنصة الرسمية لحجز مواعيد الجوازات السودانية. تُدخل البيانات الأساسية وبيانات أفراد الأسرة حتى عشرة أشخاص، ثم يصل تأكيد الموعد عبر واتساب. وتحظر شروط المنصة الاستخدام التجاري وحجز المواعيد للمواطنين مقابل أجر.",
+"portal_url": "https://queue.passports.gov.sd",
+"ru_office": "Паспортный отдел посольства или консульства Судана",
+"ru_service": "Паспорт гражданина Судана",
+"ru_client": "Граждане Судана за рубежом",
+"ru_scarcity": "Дефицит не проверен: по этим городам источников нет, косвенные сведения есть только по Эр-Рияду.",
+"ru_blockers": "ВАЖНО: правила портала прямо запрещают коммерческое использование и платную запись граждан — решить до первого заказа, берёмся ли вообще. Учётная запись не нужна, подтверждение приходит в WhatsApp клиента; для отмены нужны национальный номер или код и код из WhatsApp. Форму и календарь не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "بروكسل",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://queue.passports.gov.sd/app/first/oi6rzmjq1/confirm"
+},
+{
+"name": "لندن",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://queue.passports.gov.sd/app/first/eowaavz8p/confirm"
+},
+{
+"name": "المنامة",
+"slug": "manama",
+"country": "Бахрейн",
+"url": "https://queue.passports.gov.sd/app/first/ymv9t7qtf/confirm"
+},
+{
+"name": "عمّان",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://queue.passports.gov.sd/app/first/vgfe8dyet/confirm"
+},
+{
+"name": "موسكو",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://queue.passports.gov.sd/app/first/kv34uicrm/confirm"
+},
+{
+"name": "الدوحة",
+"slug": "doha",
+"country": "Катар",
+"url": "https://queue.passports.gov.sd/app/first/d6qnihfe3/confirm"
+},
+{
+"name": "أسوان",
+"slug": "aswan",
+"country": "Египет",
+"url": "https://queue.passports.gov.sd/app/first/wmioofgmk/confirm"
+},
+{
+"name": "كيغالي",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://queue.passports.gov.sd/app/first/2tji3b6gb/confirm"
+},
+{
+"name": "بنغازي",
+"slug": "benghazi",
+"country": "Ливия",
+"url": "https://queue.passports.gov.sd/app/first/nqm792fct/confirm"
+},
+{
+"name": "طرابلس",
+"slug": "tripoli",
+"country": "Ливия",
+"url": "https://queue.passports.gov.sd/app/first/geh5dqy25/confirm"
+},
+{
+"name": "مسقط",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://queue.passports.gov.sd/app/first/2ph2ttuq6/confirm"
+},
+{
+"name": "مدينة الكويت",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://queue.passports.gov.sd/app/first/84kosyzmn/confirm"
+},
+{
+"name": "بريتوريا",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://queue.passports.gov.sd/app/first/7ht9yqu8g/confirm"
+},
+{
+"name": "جوبا",
+"slug": "juba",
+"country": "Южный Судан",
+"url": "https://queue.passports.gov.sd/app/first/3cp7hasfy/confirm"
+},
+{
+"name": "كمبالا",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://queue.passports.gov.sd/app/first/k9v75fn3d/confirm"
+},
+{
+"name": "دبي",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://queue.passports.gov.sd/app/first/pp12f3vvr/confirm"
+}
+]
+}
+]

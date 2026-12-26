@@ -1,0 +1,1114 @@
+[
+{
+"part": "mawid-jawaz-sudani",
+"lang": "ar",
+"h1": "حجز موعد الجواز السوداني في {city}",
+"place": "مكتب الجوازات في {city}",
+"service": "جواز السفر السوداني",
+"release": "يُحجز الموعد إلكترونياً عبر المنصة الرسمية لحجز مواعيد الجوازات السودانية، ويصل تأكيد الموعد عبر واتساب. وتحظر شروط المنصة الاستخدام التجاري وحجز المواعيد للمواطنين مقابل أجر.",
+"portal_url": "https://queue.passports.gov.sd",
+"ru_office": "Паспортный отдел в Судане",
+"ru_service": "Паспорт гражданина Судана",
+"ru_client": "Граждане Судана внутри страны",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "ВАЖНО: правила портала прямо запрещают коммерческое использование и платную запись граждан — решить до первого заказа, берёмся ли вообще. Учётная запись не нужна, подтверждение приходит в WhatsApp клиента. Форму не открывали. В Порт-Судане два отдела, главный и для живущих за границей, — уточнять у клиента.",
+"profit": 1,
+"cities": [
+{
+"name": "بورتسودان",
+"slug": "port-sudan",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/othagzbif/confirm"
+},
+{
+"name": "الأبيض",
+"slug": "el-obeid",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/yoehujazd/confirm"
+},
+{
+"name": "مروي",
+"slug": "merowe",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/ny4tzbhfu/confirm"
+},
+{
+"name": "القضارف",
+"slug": "gedaref",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/87yyai6ic/confirm"
+},
+{
+"name": "سنار",
+"slug": "sennar",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/wsw7bka65/confirm"
+},
+{
+"name": "كوستي",
+"slug": "kosti",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/jontowp5t/confirm"
+},
+{
+"name": "شندي",
+"slug": "shendi",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/wnpfy7muy/confirm"
+},
+{
+"name": "دنقلا",
+"slug": "dongola",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/93cjftdhh/confirm"
+},
+{
+"name": "ود مدني",
+"slug": "wad-madani",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/wz5kptfyb/confirm"
+}
+]
+},
+{
+"part": "swedish-passport",
+"lang": "en",
+"h1": "Swedish passport appointment in {city}",
+"place": "Embassy of Sweden in {city}",
+"service": "Swedish passport and ID card",
+"release": "Appointments to apply for a Swedish passport or national ID card are booked online. Swedish embassies use the visit booking system of the Swedish Migration Agency.",
+"portal_url": "https://www.swedenabroad.se/",
+"ru_office": "Посольство Швеции",
+"ru_service": "Шведский паспорт и национальное удостоверение личности",
+"ru_client": "Граждане Швеции за рубежом",
+"ru_scarcity": "Дефицит не проверен. Брюссель советует часто проверять: новые окна раз в месяц, отменённые возвращаются.",
+"ru_blockers": "Вход на первой странице не нужен; Брюссель требует шведский личный или координационный номер. Правила о третьих лицах не найдено. Брюссель принимает заявления с 12.01.2027, до этого только выдача. Для Афин прямой ссылки на запись не нашли, адрес у каждого посольства свой (Брюссель — enhet=U0275, Сараево — U0965).",
+"profit": 2,
+"cities": [
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://www.migrationsverket.se/ansokanbokning/valjtyp?enhet=U0275&sprak=sv",
+"fact": "In December 2026 the embassy's website said that new times are published every month, cancelled times return to the calendar, and passport and ID applications are accepted from 12 January 2027."
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://www.swedenabroad.se/sv/utlandsmyndigheter/grekland-athen/"
+}
+]
+},
+{
+"part": "schweizer-pass",
+"lang": "de",
+"h1": "Termin für den Schweizer Pass in {city}",
+"place": "Ausweisstelle / Passbüro {city}",
+"service": "Schweizer Pass und Identitätskarte",
+"release": "Zuerst wird der Antrag für den Schweizer Pass gestellt, online über schweizerpass.ch. Danach folgt der Termin für die Erfassung der biometrischen Daten bei der Ausweisstelle.",
+"portal_url": "https://www.schweizerpass.ch",
+"ru_office": "Кантональное паспортное бюро Швейцарии",
+"ru_service": "Швейцарский паспорт (и ID-карта) внутри страны: запись на снятие биометрии",
+"ru_client": "Граждане Швейцарии, живущие в немецкоязычных кантонах",
+"ru_scarcity": "Только Базель: на странице кантона от 5 ноября 2026 — ожидание биометрии несколько недель, прежде всего перед школьными каникулами. По остальным городам дефицит не проверен.",
+"ru_blockers": "Сперва заявление, потом выбор времени. Форма заявления не открывалась: нужен ли вход, не известно. Правил о записи третьими лицами не найдено. Страницы Тургау, Санкт-Галлена, Берна и Люцерна не ответили; перед первым заказом проверить, как город выдаёт время.",
+"profit": 2,
+"cities": [
+{
+"name": "Basel",
+"slug": "basel",
+"country": "Швейцария",
+"url": "https://www.bs.ch/themen/persoenliches-und-wohnen/pass-identitaetskarte-einbuergerung-und-beglaubigungen/ich-brauche-einen-neuen-pass-eine-neue-identitaetskarte",
+"fact": "Im November 2026 wies der Kanton Basel-Stadt auf mehrwöchige Wartezeiten für biometrische Termine hin, vor allem vor den Schulferien."
+},
+{
+"name": "Zürich",
+"slug": "zurich",
+"country": "Швейцария",
+"url": "https://www.zh.ch/pass"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Biel",
+"slug": "biel",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Interlaken",
+"slug": "interlaken",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Langenthal",
+"slug": "langenthal",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Langnau",
+"slug": "langnau",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Thun",
+"slug": "thun",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Aarau",
+"slug": "aarau",
+"country": "Швейцария"
+},
+{
+"name": "Appenzell",
+"slug": "appenzell",
+"country": "Швейцария"
+},
+{
+"name": "Herisau",
+"slug": "herisau",
+"country": "Швейцария"
+},
+{
+"name": "Liestal",
+"slug": "liestal",
+"country": "Швейцария"
+},
+{
+"name": "Glarus",
+"slug": "glarus",
+"country": "Швейцария"
+},
+{
+"name": "Chur",
+"slug": "chur",
+"country": "Швейцария"
+},
+{
+"name": "Zernez",
+"slug": "zernez",
+"country": "Швейцария"
+},
+{
+"name": "Luzern",
+"slug": "luzern",
+"country": "Швейцария"
+},
+{
+"name": "Stans",
+"slug": "stans",
+"country": "Швейцария"
+},
+{
+"name": "Sarnen",
+"slug": "sarnen",
+"country": "Швейцария",
+"url": "https://www.ow.ch/fachbereiche/1631"
+},
+{
+"name": "St. Gallen",
+"slug": "st-gallen",
+"country": "Швейцария",
+"url": "https://www.sg.ch/sicherheit/schweizer-pass-id.html"
+},
+{
+"name": "Sargans",
+"slug": "sargans",
+"country": "Швейцария",
+"url": "https://www.sg.ch/sicherheit/schweizer-pass-id.html"
+},
+{
+"name": "Schaffhausen",
+"slug": "schaffhausen",
+"country": "Швейцария",
+"url": "https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Verwaltung/Departement-des-Innern/Migrationsamt-und-Passb-ro/Passb-ro-399540-DE.html"
+},
+{
+"name": "Solothurn",
+"slug": "solothurn",
+"country": "Швейцария"
+},
+{
+"name": "Schwyz",
+"slug": "schwyz",
+"country": "Швейцария",
+"url": "https://www.sz.ch/passb%C3%BCro"
+},
+{
+"name": "Frauenfeld",
+"slug": "frauenfeld",
+"country": "Швейцария",
+"url": "https://passbuero.tg.ch/"
+},
+{
+"name": "Weinfelden",
+"slug": "weinfelden",
+"country": "Швейцария",
+"url": "https://passbuero.tg.ch/"
+},
+{
+"name": "Altdorf",
+"slug": "altdorf",
+"country": "Швейцария",
+"url": "https://www.ur.ch/dienstleistungen/3036"
+},
+{
+"name": "Visp",
+"slug": "visp",
+"country": "Швейцария"
+},
+{
+"name": "Zug",
+"slug": "zug",
+"country": "Швейцария"
+}
+]
+},
+{
+"part": "passeport-suisse",
+"lang": "fr",
+"h1": "Rendez-vous pour le passeport suisse à {city}",
+"place": "Bureau des passeports, {city}",
+"service": "passeport suisse et carte d'identité",
+"release": "La demande de passeport suisse se fait d'abord, en ligne sur schweizerpass.ch. Le rendez-vous pour la saisie des données biométriques au bureau des passeports vient ensuite.",
+"portal_url": "https://www.schweizerpass.ch",
+"ru_office": "Кантональное паспортное бюро Швейцарии",
+"ru_service": "Швейцарский паспорт (и ID-карта) внутри страны: запись на снятие биометрии",
+"ru_client": "Граждане Швейцарии, живущие во франкоязычных кантонах",
+"ru_scarcity": "Дефицит не проверен; ожидание в несколько недель подтверждено только в Базеле (ноябрь 2026).",
+"ru_blockers": "Сперва заявление, потом время; в Женеве ссылка на выбор времени, по пересказу поиска, приходит письмом в течение 2 рабочих дней. На странице Лозанны онлайн-запись прямо не названа. Нужен ли вход, не известно; правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Genève",
+"slug": "geneve",
+"country": "Швейцария",
+"url": "https://www.ge.ch/commander-documents-identite-suisses"
+},
+{
+"name": "Lausanne",
+"slug": "lausanne",
+"country": "Швейцария",
+"url": "https://www.vd.ch/?id=1000209"
+},
+{
+"name": "Courtelary",
+"slug": "courtelary",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Fribourg",
+"slug": "fribourg",
+"country": "Швейцария",
+"url": "https://www.fr.ch/de/alltag/ausweispapiere/pass-und-identitaetskarte"
+},
+{
+"name": "Delémont",
+"slug": "delemont",
+"country": "Швейцария"
+},
+{
+"name": "Neuchâtel",
+"slug": "neuchatel",
+"country": "Швейцария",
+"url": "https://www.ne.ch/autorites/DESC/SCPO/document-identite/Pages/accueil.aspx"
+},
+{
+"name": "Sion",
+"slug": "sion",
+"country": "Швейцария"
+},
+{
+"name": "Monthey",
+"slug": "monthey",
+"country": "Швейцария"
+}
+]
+},
+{
+"part": "passaporto-svizzero",
+"lang": "it",
+"h1": "Appuntamento per il passaporto svizzero a {city}",
+"place": "Centro passaporti di {city}",
+"service": "passaporto svizzero e carta d'identità",
+"release": "Prima si presenta la domanda di passaporto svizzero, online su schweizerpass.ch. Poi si fissa l'appuntamento per la registrazione dei dati biometrici presso il centro passaporti.",
+"portal_url": "https://www.schweizerpass.ch",
+"ru_office": "Паспортный пункт кантона Тичино",
+"ru_service": "Швейцарский паспорт (и ID-карта) внутри страны: запись на снятие биометрии",
+"ru_client": "Граждане Швейцарии, живущие в Тичино",
+"ru_scarcity": "Дефицит не проверен; ожидание в несколько недель подтверждено только в Базеле (ноябрь 2026).",
+"ru_blockers": "Страница Тичино не ответила: перед первым заказом проверить порядок записи в каждом пункте. Сперва заявление, потом время. Нужен ли вход, не известно; правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Bellinzona",
+"slug": "bellinzona",
+"country": "Швейцария"
+},
+{
+"name": "Biasca",
+"slug": "biasca",
+"country": "Швейцария"
+},
+{
+"name": "Locarno",
+"slug": "locarno",
+"country": "Швейцария"
+},
+{
+"name": "Lugano",
+"slug": "lugano",
+"country": "Швейцария"
+},
+{
+"name": "Mendrisio",
+"slug": "mendrisio",
+"country": "Швейцария"
+}
+]
+},
+{
+"part": "jiche-jiazhao-kaoshi-yuyue",
+"lang": "zh",
+"h1": "{city}機車駕照考試預約",
+"place": "公路局監理所站（{city}）",
+"service": "機車駕照考試",
+"release": "機車駕照考試須在監理服務網線上預約，自2026年1月20日起，可預約的期間由23天延長為27天。公視2026年1月報導，全國考照預約額滿，但因有人未到考，考場仍有空位。預約後未到考者會被暫停預約15天，再犯為30天、60天。",
+"portal_url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check",
+"ru_office": "Управление автотранспорта Дорожного бюро Тайваня (監理所站)",
+"ru_service": "Экзамен на мотоциклетные права",
+"ru_client": "Жители Тайваня, сдающие на права мотоцикла, в том числе студенты и иностранцы",
+"ru_scarcity": "По стране: общественное телевидение PTS 18 января 2026 — запись заполнена при пустующих площадках; UDN 17 января 2026 — 289 397 записей и 71 131 неявка за 2025 год. По отдельным городам свежих подтверждений нет; Юньлинь — июнь 2025, вне этого списка.",
+"ru_blockers": "Портал при проверке не ответил: перед первым заказом сверить, что город есть в списке экзаменов (особенно Цзиньмэнь, Мацзу, Пэнху). Нужен ли вход, не известно; запрета на запись другими не найдено. Неявка блокирует запись на 15, 30, 60 дней.",
+"profit": 3,
+"cities": [
+{
+"name": "臺北",
+"slug": "songshan",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "基隆",
+"slug": "keelung",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "金門",
+"slug": "kinmen",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "馬祖",
+"slug": "matsu",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "樹林",
+"slug": "shulin",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "板橋",
+"slug": "banqiao-station",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "蘆洲",
+"slug": "luzhou",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "宜蘭",
+"slug": "wujie",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "花蓮",
+"slug": "jian",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "新竹縣",
+"slug": "xinpu",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "新竹市",
+"slug": "hsinchu-city",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "桃園",
+"slug": "taoyuan",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "中壢",
+"slug": "zhongli",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "苗栗",
+"slug": "miaoli",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "大肚",
+"slug": "dadu",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "臺中",
+"slug": "taichung-city-station",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "豐原",
+"slug": "fengyuan",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "彰化",
+"slug": "huatan",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "南投",
+"slug": "nantou",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "嘉義縣",
+"slug": "puzi",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "嘉義市",
+"slug": "chiayi-city",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "臺南",
+"slug": "east-district",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "新營",
+"slug": "xinying",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "麻豆",
+"slug": "madou",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "高雄",
+"slug": "nanzih",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "苓雅",
+"slug": "lingya-station",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "旗山",
+"slug": "qishan",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "鳳山",
+"slug": "fengshan",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "屏東",
+"slug": "pingtung",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "臺東",
+"slug": "taitung",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+},
+{
+"name": "澎湖",
+"slug": "magong",
+"country": "Тайвань",
+"url": "https://www.mvdis.gov.tw/m3-emv-trn/exm/locations/check"
+}
+]
+},
+{
+"part": "taiwan-huzhao-guonei-yuyue",
+"lang": "zh",
+"h1": "{city}辦護照線上預約",
+"place": "外交部領事事務局（{city}）",
+"service": "國內申辦護照",
+"release": "在領事事務局的網站上填寫護照申請表，並預約辦理地點與時段。已約滿的時段會標示「已額滿」，預約的時間和資料可以在網站上修改。首次申請護照須本人親自辦理，或先由戶政事務所完成人別確認。",
+"portal_url": "https://ppass.boca.gov.tw/",
+"ru_office": "Бюро консульских дел МИД Тайваня",
+"ru_service": "Тайваньский паспорт внутри Тайваня: первый и замена",
+"ru_client": "Граждане Тайваня, живущие на острове",
+"ru_scarcity": "PTS 27 января 2026: в главном офисе (Тайбэй) онлайн-места только с середины апреля, центральное и южное отделения заполнены до Лунного Нового года. Нехватка сезонная; по Цзяи и Хуаляню дефицит не проверен.",
+"ru_blockers": "Можно прийти без записи, часть замен — онлайн с электронным сертификатом; это снижает спрос. Форма записи не открывалась: сверить, что отделение в ней выбирается. Запрета на запись другими не найдено; первый паспорт — лично.",
+"profit": 3,
+"cities": [
+{
+"name": "臺北",
+"slug": "headquarters",
+"country": "Тайвань",
+"url": "https://ppass.boca.gov.tw/",
+"fact": "公視2026年1月報導，領事事務局本部的線上預約最快要到4月中旬才有時段。"
+},
+{
+"name": "臺中",
+"slug": "central-taiwan-office",
+"country": "Тайвань",
+"url": "https://ppass.boca.gov.tw/",
+"fact": "公視2026年1月報導，中部辦事處農曆春節前的線上預約已全部額滿。"
+},
+{
+"name": "嘉義",
+"slug": "yunlin-chiayi-tainan-office",
+"country": "Тайвань",
+"url": "https://ppass.boca.gov.tw/"
+},
+{
+"name": "高雄",
+"slug": "southern-taiwan-office",
+"country": "Тайвань",
+"url": "https://ppass.boca.gov.tw/",
+"fact": "公視2026年1月報導，南部辦事處農曆春節前的線上預約已全部額滿。"
+},
+{
+"name": "花蓮",
+"slug": "eastern-taiwan-office",
+"country": "Тайвань",
+"url": "https://ppass.boca.gov.tw/"
+}
+]
+},
+{
+"part": "inscription-tcf-canada",
+"lang": "fr",
+"h1": "Inscription au TCF Canada à {city}",
+"place": "Institut français du Togo, {city}",
+"service": "TCF Canada",
+"release": "L'inscription au TCF Canada se fait uniquement en ligne, par les liens du calendrier publié sur le site de l'Institut français du Togo. Un lien absent ou inactif signifie que la session est complète ou que les inscriptions ne sont pas encore ouvertes. Les inscriptions groupées sont interdites et l'adresse e-mail et le téléphone doivent être ceux du candidat, sinon l'inscription peut être annulée.",
+"portal_url": "https://institutfrancais-togo.com/tests-et-examens/",
+"ru_office": "Французский институт Того",
+"ru_service": "Экзамен TCF Canada",
+"ru_client": "Жители Того, подающие на иммиграцию в Канаду",
+"ru_scarcity": "Официальная страница: пропавшая ссылка — мест нет или запись не открыта. О приостановке осенних сессий 2026 из-за спроса известно только из пересказа новостей L-FRII; сами статьи не прочитаны.",
+"ru_blockers": "Агентство допускается, но без права на претензии; групповые записи запрещены; почта и телефон — только самого кандидата, иначе запись могут отменить. Оплата наличными в Orabank, документы за 48 часов: согласовать с клиентом заранее. Есть календарь на январь–июль 2027; есть ли места на январь, не проверено.",
+"profit": 3,
+"cities": [
+{
+"name": "Lomé",
+"slug": "lome",
+"country": "Того",
+"url": "https://institutfrancais-togo.com/tests-et-examens/",
+"source": "https://yop.l-frii.com/togo-les-inscriptions-en-ligne-pour-le-tcf-canada-reprennent"
+}
+]
+},
+{
+"part": "thai-marriage-registration",
+"lang": "en",
+"h1": "Thai marriage registration appointment in {city}",
+"place": "Royal Thai Embassy, {city}",
+"service": "Thai marriage registration",
+"release": "Since 5 January 2026 the embassy registers marriages only by advance online appointment, and both spouses must attend with two witnesses. The embassy usually offers one place a day. The embassy requires the Thai spouse to make the appointment.",
+"portal_url": "https://cas.consular.go.th/",
+"ru_office": "Посольство Таиланда",
+"ru_service": "Регистрация брака по тайскому праву",
+"ru_client": "Пары в Южной Корее, где хотя бы один супруг — гражданин Таиланда",
+"ru_scarcity": "Живой календарь 26 декабря 2026: все даты с 28 декабря по 25 января заняты, с 26 января большинство свободно — ожидание около месяца. Что этот календарь именно сеульской регистрации брака, отдельно не подтверждено.",
+"ru_blockers": "По странице посольства запись делает тайский супруг: прямого запрета помощникам нет, но риск есть. Уточнить, когда подаются документы — до выбора даты или письмом после записи (источники расходятся). Форма записи не открывалась.",
+"profit": 3,
+"cities": [
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://cas.consular.go.th/",
+"fact": "In late December 2026 the embassy's booking calendar was full until 25 January 2027. The embassy requires the Thai spouse to make the appointment, and both spouses must attend with two witnesses.",
+"source": "https://cas.consular.go.th/api/fetchDateForBooks?ServiceID=f5a61b0b-c6aa-4312-8e98-2028788692cb"
+}
+]
+},
+{
+"part": "british-marriage-affirmation",
+"lang": "en",
+"h1": "British marriage affirmation appointment in {city}",
+"place": "British embassy or consulate in {city}",
+"service": "affirmation of freedom to marry",
+"release": "British nationals first apply online on GOV.UK and then book an appointment to swear or affirm in person that they are free to marry. The appointment must be at least 7 days after the application.",
+"portal_url": "https://www.gov.uk/marriages-civil-partnerships-abroad",
+"ru_office": "Посольство или консульство Великобритании",
+"ru_service": "Заявление об отсутствии препятствий к браку (affirmation)",
+"ru_client": "Британцы, вступающие в брак в Китае или Японии",
+"ru_scarcity": "Дефицит не проверен: подтверждён только для Бангкока, для этих городов сведений о заполненном календаре нет.",
+"ru_blockers": "Сперва онлайн-заявление, потом запись. Токио — только вторник и среда, явка в течение 4 месяцев; Китай — в течение 3 месяцев. Форма не открывалась: вход и правила о третьих лицах не известны.",
+"profit": 2,
+"cities": [
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://www.gov.uk/guidance/confirm-youre-free-to-get-married-in-china"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://www.gov.uk/guidance/confirm-youre-free-to-get-married-in-china"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://www.gov.uk/guidance/confirm-youre-free-to-get-married-in-china"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.prove-eligibility-foreign-government.service.gov.uk/japan/is-your-partner-of-the-opposite-sex"
+}
+]
+},
+{
+"part": "cita-vacuna-fiebre-amarilla",
+"lang": "es",
+"h1": "Cita para la vacuna de fiebre amarilla en {city}",
+"place": "Vacunatorio del Ministerio de Salud Pública en {city}",
+"service": "vacuna contra la fiebre amarilla",
+"release": "La fecha se reserva en línea en el portal gub.uy, y la reserva queda confirmada solo después de pagar el certificado. El día y la hora se pueden cambiar hasta un día antes. El Ministerio de Salud Pública aconseja empezar el trámite al menos dos meses antes de la temporada alta de viajes, o un mes antes en el resto del año.",
+"portal_url": "https://www.gub.uy/tramites/vacunacion-contra-fiebre-amarilla-viajes-exterior",
+"ru_office": "Прививочный пункт Министерства здравоохранения Уругвая",
+"ru_service": "Прививка от жёлтой лихорадки с международным сертификатом",
+"ru_client": "Жители Уругвая и иностранцы, едущие в страны с жёлтой лихорадкой",
+"ru_scarcity": "Дефицит не проверен: жалоб и сообщений о заполненной записи не найдено.",
+"ru_blockers": "Нужен вход gub.uy либо цифровое удостоверение (Abitab, TuID): проверить, хватает ли иностранцу обычной записи gub.uy. Бронь подтверждается только оплатой. Очно в Abitab платить может третье лицо; для онлайна не сказано. Вне Монтевидео прививают один-два дня в неделю.",
+"profit": 2,
+"cities": [
+{
+"name": "Montevideo",
+"slug": "montevideo",
+"country": "Уругвай",
+"url": "https://bpmgob.msp.gub.uy/autenticacion/login?redirect=https://bpmgob.msp.gub.uy/tramites/iniciar/196"
+},
+{
+"name": "Rosario",
+"slug": "rosario",
+"country": "Уругвай",
+"url": "https://bpmgob.msp.gub.uy/autenticacion/login?redirect=https://bpmgob.msp.gub.uy/tramites/iniciar/196"
+},
+{
+"name": "Durazno",
+"slug": "durazno",
+"country": "Уругвай",
+"url": "https://bpmgob.msp.gub.uy/autenticacion/login?redirect=https://bpmgob.msp.gub.uy/tramites/iniciar/196"
+},
+{
+"name": "Maldonado",
+"slug": "maldonado",
+"country": "Уругвай",
+"url": "https://bpmgob.msp.gub.uy/autenticacion/login?redirect=https://bpmgob.msp.gub.uy/tramites/iniciar/196"
+},
+{
+"name": "Paysandú",
+"slug": "paysandu",
+"country": "Уругвай",
+"url": "https://bpmgob.msp.gub.uy/autenticacion/login?redirect=https://bpmgob.msp.gub.uy/tramites/iniciar/196"
+},
+{
+"name": "Rivera",
+"slug": "rivera",
+"country": "Уругвай",
+"url": "https://bpmgob.msp.gub.uy/autenticacion/login?redirect=https://bpmgob.msp.gub.uy/tramites/iniciar/196"
+},
+{
+"name": "Salto",
+"slug": "salto",
+"country": "Уругвай",
+"url": "https://bpmgob.msp.gub.uy/autenticacion/login?redirect=https://bpmgob.msp.gub.uy/tramites/iniciar/196"
+},
+{
+"name": "San José de Mayo",
+"slug": "san-jose-de-mayo",
+"country": "Уругвай",
+"url": "https://bpmgob.msp.gub.uy/autenticacion/login?redirect=https://bpmgob.msp.gub.uy/tramites/iniciar/196"
+}
+]
+},
+{
+"part": "agenda-cedula-identidad-uruguaya",
+"lang": "es",
+"h1": "Agenda para la cédula de identidad uruguaya en {city}",
+"place": "Oficina de Identificación Civil (DNIC) en {city}",
+"service": "cédula de identidad uruguaya",
+"release": "Para sacar o renovar la cédula se paga el trámite y se elige la oficina, el día y la hora en línea en gub.uy o en la aplicación Tuapp. También se puede agendar por teléfono o en las redes de pago. El titular debe presentarse en persona.",
+"portal_url": "https://www.gub.uy/tramites/documento-nacional-identidad-renovacion-personas-ciudadanas-naturales-uruguayas",
+"ru_office": "Управление гражданской идентификации Уругвая (DNIC)",
+"ru_service": "Уругвайское удостоверение личности (cédula): первое и замена",
+"ru_client": "Граждане Уругвая и иностранцы с видом на жительство",
+"ru_scarcity": "Дефицит не проверен: свидетельств за 2026 год нет; недатированная заметка Fragomen (только в пересказе поиска) — о сокращении срочных записей.",
+"ru_blockers": "Онлайн — вход gub.uy или электронное удостоверение; есть Tuapp, телефон и пункты оплаты. Сбор платится при записи. Запрета на запись другими не найдено, явка личная. В Монтевидео несколько офисов: спросить клиента, какой нужен.",
+"profit": 2,
+"cities": [
+{
+"name": "Montevideo",
+"slug": "montevideo",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Artigas",
+"slug": "artigas",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Bella Unión",
+"slug": "bella-union",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Canelones",
+"slug": "canelones",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Cardona",
+"slug": "cardona",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Carmelo",
+"slug": "carmelo",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Chuy",
+"slug": "chuy",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Ciudad del Plata",
+"slug": "ciudad-del-plata",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Colonia del Sacramento",
+"slug": "colonia-del-sacramento",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Dolores",
+"slug": "dolores",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Durazno",
+"slug": "durazno",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Florida",
+"slug": "florida",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Fray Bentos",
+"slug": "fray-bentos",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Las Piedras",
+"slug": "las-piedras",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Maldonado",
+"slug": "maldonado",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Melo",
+"slug": "melo",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Mercedes",
+"slug": "mercedes",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Minas",
+"slug": "minas",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Nueva Helvecia",
+"slug": "nueva-helvecia",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Pando",
+"slug": "pando",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Paso de los Toros",
+"slug": "paso-de-los-toros",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Paysandú",
+"slug": "paysandu",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Río Branco",
+"slug": "rio-branco",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Rivera",
+"slug": "rivera",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Rocha",
+"slug": "rocha",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Salto",
+"slug": "salto",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "San Carlos",
+"slug": "san-carlos",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "San José de Mayo",
+"slug": "san-jose-de-mayo",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Sarandí del Yí",
+"slug": "sarandi-del-yi",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Tacuarembó",
+"slug": "tacuarembo",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Treinta y Tres",
+"slug": "treinta-y-tres",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Trinidad",
+"slug": "trinidad",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+},
+{
+"name": "Young",
+"slug": "young",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/cedula-identidad-renovacion-personas-ciudadanas-naturales-uruguayas"
+}
+]
+},
+{
+"part": "japanese-driving-licence-written-test",
+"lang": "en",
+"h1": "Japanese driving licence written test in {city}, Tokyo",
+"place": "{city} Driver's License Examination Centre, Tokyo",
+"service": "driving licence written test",
+"release": "A booking is required for the written test, and the Tokyo Metropolitan Police booking site is open 24 hours a day. In December 2026 the police reported that all slots set in the system since 11 December were filled and that bookings were very hard to get. Each person may hold one booking; multiple bookings, or bookings made before graduating from driving school, can be cancelled.",
+"portal_url": "https://license-renew.tokyo-madoguchi-yoyaku.com/police-pref-tokyo/index_000.html",
+"ru_office": "Экзаменационный центр водительских прав полиции Токио",
+"ru_service": "Письменный экзамен на японские права (学科試験)",
+"ru_client": "Выпускники автошкол Токио, в том числе иностранцы",
+"ru_scarcity": "Подтверждён: страница полиции Токио от 21 декабря 2026 — все места, выставленные с 11 декабря, заняты, записаться очень трудно. Сообщение обо всей системе, не об отдельном центре.",
+"ru_blockers": "Нужен номер свидетельства об окончании автошколы; одна запись на человека, лишние и сделанные до выпуска отменяют. О записи другими не сказано. На сайте записи стоит проверка на робота, календарь и список центров не видели. Для закончивших меньше месяца назад второй сайт откроют в начале января 2027. Мопеды — отдельно, по телефону. Страница на английском, японского языка у сайта нет.",
+"profit": 3,
+"cities": [
+{
+"name": "Fuchu",
+"slug": "fuchu",
+"country": "Япония",
+"url": "https://license-renew.tokyo-madoguchi-yoyaku.com/police-pref-tokyo/index_000.html",
+"source": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/web.html"
+},
+{
+"name": "Samezu",
+"slug": "samezu",
+"country": "Япония",
+"url": "https://license-renew.tokyo-madoguchi-yoyaku.com/police-pref-tokyo/index_000.html",
+"source": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/web.html"
+},
+{
+"name": "Koto",
+"slug": "koto",
+"country": "Япония",
+"url": "https://license-renew.tokyo-madoguchi-yoyaku.com/police-pref-tokyo/index_000.html",
+"source": "https://www.keishicho.metro.tokyo.lg.jp/menkyo/menkyo/web.html"
+}
+]
+},
+{
+"part": "yellow-fever-vaccination",
+"lang": "en",
+"h1": "Yellow fever vaccination appointment in {city}",
+"place": "Saiseikai {city} Hospital, pre-travel clinic",
+"service": "yellow fever vaccination",
+"release": "The pre-travel clinic sees patients by appointment only, on Mondays, Tuesdays, Thursdays and Saturdays. Appointments are booked online and booking closes 2 business days before the visit. The hospital says the number of places is limited.",
+"portal_url": "https://saiseikai-kagoshima.jp/bumon/t-vaccine/",
+"ru_office": "Больница Сайсэйкай, клиника для путешественников",
+"ru_service": "Прививка от жёлтой лихорадки",
+"ru_client": "Жители юга Японии, едущие в Африку и Южную Америку",
+"ru_scarcity": "Дефицит не проверен: надпись о малом числе мест без даты и обо всей клинике.",
+"ru_blockers": "Сайт записи из нашей сети ответил отказом 403 — проверить доступ до первого заказа. Возраст от 16 лет. Есть запись по почте и телефону. Вход и правила о третьих лицах не известны.",
+"profit": 2,
+"cities": [
+{
+"name": "Kagoshima",
+"slug": "kagoshima",
+"country": "Япония",
+"url": "https://ssc11.doctorqube.com/saiseikai-kagoshima/",
+"source": "https://saiseikai-kagoshima.jp/bumon/t-vaccine/"
+}
+]
+},
+{
+"part": "yellow-fever-vaccination",
+"lang": "en",
+"h1": "Yellow fever vaccination appointment in {city}",
+"place": "Kawasaki Medical School Hospital, {city}",
+"service": "yellow fever vaccination",
+"release": "Vaccinations are given by appointment on the afternoon of the first and third Thursday of each month. Requests are made online, in Japanese or English, from 3 months to 2 weeks before the date, and the hospital then contacts the applicant to confirm. The hospital warns that the preferred date may not be available.",
+"portal_url": "https://h.kawasaki-m.ac.jp/data/yellowfever/s_original_dtl/",
+"ru_office": "Больница медицинской школы Кавасаки",
+"ru_service": "Прививка от жёлтой лихорадки",
+"ru_client": "Жители запада Японии, едущие в Африку и Южную Америку",
+"ru_scarcity": "Дефицит не проверен: в марте 2026 больница лишь предупредила, что желаемая дата может быть занята. Карантинная станция Хиросимы, по списку FORTH, прекратила эти прививки в конце августа 2026 — спрос мог вырасти.",
+"ru_blockers": "Это заявка, а не выбор времени: больница сама связывается с заявителем для подтверждения. Вход и правила о третьих лицах не известны.",
+"profit": 2,
+"cities": [
+{
+"name": "Kurashiki",
+"slug": "kurashiki",
+"country": "Япония",
+"url": "https://h.kawasaki-m.ac.jp/data/yellowfever/s_original_dtl/",
+"source": "https://h.kawasaki-m.ac.jp/data/yellowfever/s_original_dtl/"
+}
+]
+},
+{
+"part": "yellow-fever-vaccination",
+"lang": "en",
+"h1": "Yellow fever vaccination appointment in {city}",
+"place": "Meitetsu Hospital, {city}",
+"service": "yellow fever vaccination",
+"release": "Yellow fever sessions are held on Wednesdays from 13:30 to 15:30, by appointment only, for about 20 people a day. The hospital opens online booking 4 weeks before the date and closes it 2 days before. Each person needs their own booking ID, which can be registered before booking opens.",
+"portal_url": "https://www.meitetsu-hospital.jp/department/yobousesshu02/",
+"ru_office": "Больница Мэйтэцу, центр прививок",
+"ru_service": "Прививка от жёлтой лихорадки",
+"ru_client": "Жители Нагои и окрестностей, едущие в Африку и Южную Америку",
+"ru_scarcity": "Дефицит не проверен: известен только предел около 20 человек в день и надпись без даты для семей, которым не хватило записи на всех.",
+"ru_blockers": "На каждого человека — свой номер записи, завести заранее. Больница пишет об открытии за 4 недели, список FORTH — за 3: сверить. Есть обычные дни прививок с записью по телефону за 3 месяца. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Nagoya",
+"slug": "nagoya",
+"country": "Япония",
+"url": "https://www.meitetsu-hospital.jp/department/yobousesshu02/",
+"source": "https://www.meitetsu-hospital.jp/department/yobousesshu02/"
+}
+]
+}
+]
