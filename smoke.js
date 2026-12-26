@@ -66,7 +66,8 @@ function track(goal) {
     ru: function (svc, place) {
       return "Здравствуйте,\nхочу узнать подробнее об услуге поимки слота: \"" + svc + "\" в " + place
         .replace(/^Генеральное консульство/, "генеральном консульстве")
-        .replace(/^Консульство/, "консульстве").replace(/^Посольство/, "посольстве");
+        .replace(/^Консульство/, "консульстве").replace(/^Посольство/, "посольстве")
+        .replace(/^Визовый центр/, "визовом центре");
     },
     en: function (svc, place) {
       return "Hello,\nI'd like to know more about the slot-catching service: \"" + svc + "\" at the " + place;

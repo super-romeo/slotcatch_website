@@ -2,13 +2,23 @@
 layout: base
 ---
 {%- comment %} Главная: сперва страницы своего языка, ниже остальные языки, свёрнутые по одному {% endcomment -%}
-{%- assign all = site.html_pages | where: "layout", "direction" | sort: "url" -%}
+{%- comment %} portal есть только у страниц вне Prenot@mi {% endcomment -%}
+{%- assign every = site.html_pages | where: "layout", "direction" | sort: "url" -%}
+{%- assign all = every | where_exp: "p", "p.portal == nil" -%}
+{%- assign other = every | where_exp: "p", "p.portal" -%}
 <div class="intro">
   <h1>{{ page.h1 }}</h1>
   <p>{{ page.intro }}</p>
 </div>
 {%- assign code = page.lang %}
 {% include directions.html %}
+<h2>{{ page.h_other }}</h2>
+<ul class="directions">
+{%- comment %} английская версия есть у каждого направления, остальные — в переключателе {% endcomment %}
+{%- for p in other %}{% assign two = p.lang | slice: 0, 2 %}{% if two == "en" %}
+<li><a href="{{ p.url | replace: "index.html", "" }}" lang="{{ p.lang }}">{{ p.h1 }}</a></li>
+{%- endif %}{% endfor %}
+</ul>
 <h2>{{ page.h_languages }}</h2>
 {%- for l in site.data.languages %}{% unless l[0] == page.lang %}
 {%- assign code = l[0] %}

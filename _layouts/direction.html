@@ -6,7 +6,10 @@ layout: base
 {%- assign short = page.lang | slice: 0, 2 -%}
 {%- assign t = site.data.texts[short] -%}
 {%- assign v = site.data.texts[page.variant] -%}
-{%- capture portal %}<a href="https://prenotami.esteri.it/" rel="nofollow noopener">prenotami.esteri.it</a>{% endcapture -%}
+{%- assign note = v.note | default: t.note -%}
+{%- assign portal_host = page.portal | default: "prenotami.esteri.it" -%}
+{%- assign portal_url = portal_host | prepend: "https://" | append: "/" -%}
+{%- capture portal %}<a href="{{ page.portal_url | default: portal_url }}" rel="nofollow noopener">{{ portal_host }}</a>{% endcapture -%}
 <header>{{ page.place }} · {{ page.service }}</header>
 
 <h1>{{ page.h1 }}</h1>
@@ -15,10 +18,10 @@ layout: base
 
 <div class="honest private"><p><b>{{ t.private_title }}</b> {{ v.private_text | default: t.private_text | replace: "[portal]", portal }}</p></div>
 
-{% include buttons.html position="top" texts=t %}
+{% include buttons.html position="top" texts=t note=note %}
 <div class="honest"><p><b>{{ v.honest_title | default: t.honest_title }}</b> {{ v.honest_text | default: t.honest_text }}</p></div>
 <h2>{{ t.h_how }}</h2>
-<ol><li>{{ t.step1 }}</li><li>{{ v.step2 | default: t.step2 }}</li><li>{{ page.step3 | default: v.step3 | default: t.step3 }}</li></ol>
+<ol><li>{{ v.step1 | default: t.step1 }}</li><li>{{ v.step2 | default: t.step2 }}</li><li>{{ page.step3 | default: v.step3 | default: t.step3 }}</li></ol>
 
 <h2>{{ v.h_when | default: t.h_when }}</h2>
 <p>{% if page.unpublished %}{{ v.unpublished[page.unpublished] | default: t.unpublished[page.unpublished] }}{% endif %}{{ page.release }}</p>
@@ -28,4 +31,4 @@ layout: base
 <div class="card">{{ v.price | default: t.price }}</div>
 
 <h2>{{ t.h_write }}</h2>
-{% include buttons.html position="bottom" texts=t %}
+{% include buttons.html position="bottom" texts=t note=note %}
