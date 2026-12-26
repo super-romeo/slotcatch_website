@@ -47,6 +47,8 @@ def name(lang, c):
 def city_slug(lang, c):
     if lang == "ru":
         return RU_SLUG.get(c, slug(CITY[c]["ru"]))
+    if (lang, c) == ("de", "cologne"):
+        return "koeln"  # папка города уже есть
     return c if lang == "en" else slug(name(lang, c))
 
 
