@@ -302,6 +302,9 @@ vitoria-es|Бразилия|Vitória|Витория|Витории|||
 ancona|Италия|Ancona|Анкона|Анконе|||
 lublin|Польша|Lublin|Люблин|Люблине|||
 granada|Испания|Granada|Гранада|Гранаде|||
+ibiza|Испания|Ibiza|Ибица|Ибице|||
+a-coruna|Испания|A Coruña|Ла-Корунья|Ла-Корунье|||
+lorca|Испания|Lorca|Лорка|Лорке|||
 vienna|Австрия|Vienna|Вена|Вене|Wien|Viena|
 vientiane|Лаос|Vientiane|Вьентьян|Вьентьяне|||
 vigo|Испания|Vigo|Виго|Виго|||
