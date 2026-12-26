@@ -1,0 +1,2802 @@
+[
+{
+"part": "motorcycle-test-northern-ireland",
+"lang": "en",
+"h1": "Practical motorcycle test in {city}, Northern Ireland",
+"place": "DVA driving test centre in {city}",
+"service": "Practical motorcycle test",
+"release": "All DVA test centres release driving test appointments on the first working day of each month. Tests are booked through the official nidirect website, which says that, depending on demand, it may take a while before you can book. It advises trying other centres and checking back for cancellations.",
+"portal_url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online",
+"ru_office": "Экзаменационный центр DVA (Северная Ирландия)",
+"ru_service": "Практический экзамен на мотоцикл",
+"ru_client": "Ученики-мотоциклисты Северной Ирландии",
+"ru_scarcity": "По мотоциклам не доказан. nidirect пишет в общем, что записаться бывает не сразу; газета 1 июня 2026 — о рекордном числе заявок на экзамены без цифры по мотоциклам.",
+"ru_blockers": "Сайт записи показывает капчу, форму не видели. Нужны номер прав, дата рождения, почта и банковская карта — платит сам клиент. С 1 октября 2026 нужны временные права Северной Ирландии, британские не подходят. Правил о записи за другого не найдено. Есть и запись по телефону. Манёвры на площадке — только в части центров.",
+"profit": 2,
+"cities": [
+{
+"name": "Ballymena",
+"slug": "ballymena",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Larne",
+"slug": "larne",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Lisburn",
+"slug": "lisburn",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Armagh",
+"slug": "armagh",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Craigavon",
+"slug": "craigavon",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Downpatrick",
+"slug": "downpatrick",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Belfast",
+"slug": "belfast",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Newry",
+"slug": "newry",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Newtownards",
+"slug": "newtownards",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Enniskillen",
+"slug": "enniskillen",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Coleraine",
+"slug": "coleraine",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Londonderry",
+"slug": "londonderry",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Cookstown",
+"slug": "cookstown",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Omagh",
+"slug": "omagh",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+}
+]
+},
+{
+"part": "lorry-bus-driving-test-northern-ireland",
+"lang": "en",
+"h1": "Lorry and bus driving test booking in {city}",
+"place": "DVA test centre in {city}",
+"service": "practical lorry or bus test",
+"release": "The Driver and Vehicle Agency takes bookings for practical driving tests online on nidirect. Its booking guide says all test centres release appointments on the first working day of each month. The theory test must be passed first.",
+"portal_url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online",
+"ru_office": "Центр испытаний DVA (Северная Ирландия)",
+"ru_service": "Практический экзамен на грузовик (C, C1) или автобус (D, D1)",
+"ru_client": "Кандидаты в водители грузовиков и автобусов, сдавшие теорию",
+"ru_scarcity": "Дефицит не проверен: о нехватке мест на грузовики и автобусы источников нет. Официальный справочник пишет лишь, что запись может занять время в зависимости от спроса.",
+"ru_blockers": "Нужны номер прав, дата рождения, карта для оплаты и почта. На форме записи капча, пунктов для грузовиков и автобусов внутри не видели. Часть мест могут бронировать крупные операторы по договору с DVA. Правил о записи третьими лицами не нашли. Омы в списке нет: там только автобусы.",
+"profit": 2,
+"cities": [
+{
+"name": "Belfast",
+"slug": "belfast",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Craigavon",
+"slug": "craigavon",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Coleraine",
+"slug": "coleraine",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+},
+{
+"name": "Londonderry",
+"slug": "londonderry",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-practical-driving-test-online"
+}
+]
+},
+{
+"part": "us-passport",
+"lang": "en",
+"h1": "US passport appointment in {city}",
+"place": "US consular office in {city}",
+"service": "US passport for citizens abroad",
+"release": "US citizens book passport appointments online, starting from the passport page of the US mission in the country. Many adult renewals can be sent by mail in several countries, so check first whether a visit is needed.",
+"portal_url": "https://www.usembassy.gov/",
+"ru_office": "Посольство или консульство США, отдел услуг гражданам (ACS)",
+"ru_service": "Паспорт США за границей",
+"ru_client": "Граждане США за границей: первый паспорт, дети, утеря паспорта",
+"ru_scarcity": "Дефицит не проверен: жалоб или объявлений о полных календарях за 2026 год по этим городам не нашли. Ограниченная запись к нотариусу известна только по Токио и Осаке, их здесь нет.",
+"ru_blockers": "Систему записи (evisaforms.state.gov/acs) не открывали. Запись не подтверждена на страницах Берлина, Рима, Канады, Сиднея и Вьетнама; страницы Бельгии, Испании, ОАЭ, Мюнхена, Франкфурта, Флоренции, Милана, Неаполя, Мельбурна и Перта не открывали. Правил о третьих лицах не нашли. До первого заказа проверить, есть ли запись именно в этом городе и нельзя ли продлить паспорт почтой.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://de.usembassy.gov/passport-navigator-berlin/"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://de.usembassy.gov/passport-navigator-munich/"
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://de.usembassy.gov/acs-navigator-frankfurt/"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://it.usembassy.gov/u-s-passport-services-rome/"
+},
+{
+"name": "Florence",
+"slug": "florence",
+"country": "Италия",
+"url": "https://it.usembassy.gov/u-s-passports-services-florence/"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://it.usembassy.gov/u-s-passport-services-north-italy/"
+},
+{
+"name": "Naples",
+"slug": "naples",
+"country": "Италия",
+"url": "https://it.usembassy.gov/u-s-passport-services-for-southern-italy/"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://es.usembassy.gov/passport-navigator/"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://es.usembassy.gov/passport-navigator/"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://be.usembassy.gov/passport-navigator/"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://no.usembassy.gov/passports/"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://cz.usembassy.gov/passports/"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://pl.usembassy.gov/passports/"
+},
+{
+"name": "Kraków",
+"slug": "krakow",
+"country": "Польша",
+"url": "https://pl.usembassy.gov/passports/"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://ca.usembassy.gov/navigator/"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://ca.usembassy.gov/navigator/"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://ca.usembassy.gov/navigator/"
+},
+{
+"name": "Calgary",
+"slug": "calgary",
+"country": "Канада",
+"url": "https://ca.usembassy.gov/navigator/"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://ca.usembassy.gov/navigator/"
+},
+{
+"name": "Halifax",
+"slug": "halifax",
+"country": "Канада",
+"url": "https://ca.usembassy.gov/navigator/"
+},
+{
+"name": "Quebec City",
+"slug": "quebec-city",
+"country": "Канада",
+"url": "https://ca.usembassy.gov/navigator/"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://au.usembassy.gov/contact/acs-sydney/"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://au.usembassy.gov/contact/contact-acs-melbourne/"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://au.usembassy.gov/contact/contact-acs-perth/"
+},
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"url": "https://nz.usembassy.gov/passports/"
+},
+{
+"name": "Sapporo",
+"slug": "sapporo",
+"country": "Япония",
+"url": "https://jp.usembassy.gov/services/appointment-system-acs/#sapporo"
+},
+{
+"name": "Fukuoka",
+"slug": "fukuoka",
+"country": "Япония",
+"url": "https://jp.usembassy.gov/services/appointment-system-acs/#fukuoka"
+},
+{
+"name": "Naha",
+"slug": "naha",
+"country": "Япония",
+"url": "https://jp.usembassy.gov/services/appointment-system-acs/#naha"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://id.usembassy.gov/passports/"
+},
+{
+"name": "Surabaya",
+"slug": "surabaya",
+"country": "Индонезия",
+"url": "https://id.usembassy.gov/passports/"
+},
+{
+"name": "Bali",
+"slug": "bali",
+"country": "Индонезия",
+"url": "https://id.usembassy.gov/passports/"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://vn.usembassy.gov/passport-appointment-wizard/"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://vn.usembassy.gov/passport-appointment-wizard/"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://pk.usembassy.gov/acs-appointments/"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://sa.usembassy.gov/passports/"
+},
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://sa.usembassy.gov/passports/"
+},
+{
+"name": "Dhahran",
+"slug": "dhahran",
+"country": "Саудовская Аравия",
+"url": "https://sa.usembassy.gov/passports/"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://ae.usembassy.gov/abu-dhabi-american-citizen-services-navigator/"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://ae.usembassy.gov/dubai-american-citizen-services-navigator/"
+}
+]
+},
+{
+"part": "alabama-driver-license",
+"lang": "en",
+"h1": "Driver license appointment in {city}",
+"place": "ALEA driver license office in {city}",
+"service": "driver license or state ID",
+"release": "The Alabama Law Enforcement Agency takes driver license appointments online in its official scheduler, where a booking can also be cancelled or moved. Not every service can be booked by appointment.",
+"portal_url": "https://alabamadl.alea.gov/_/",
+"ru_office": "Отдел водительских прав ALEA (штат Алабама)",
+"ru_service": "Водительские права, удостоверение личности штата (STAR ID), ученическое разрешение",
+"ru_client": "Жители Алабамы, которым нужны права или удостоверение",
+"ru_scarcity": "Дефицит не проверен: источников 2026 года о нехватке мест нет.",
+"ru_blockers": "Список отделений внутри записи не видели: проверить, что нужный город там есть. Не на все услуги есть запись; экзамен по вождению принимают не везде. Правил о третьих лицах и о входе не нашли. Отделение в Гантерсвилле закрывается 10.03.2027 и открывается в Албертвилле 15.03.2027 — страницу тогда заменить.",
+"profit": 2,
+"cities": [
+{
+"name": "Prattville",
+"slug": "prattville",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Bay Minette",
+"slug": "bay-minette",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Fairhope",
+"slug": "fairhope",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Foley",
+"slug": "foley",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Eufaula",
+"slug": "eufaula",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Centreville",
+"slug": "centreville",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Oneonta",
+"slug": "oneonta",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Union Springs",
+"slug": "union-springs",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Greenville, Alabama",
+"slug": "greenville-alabama",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Jacksonville, Alabama",
+"slug": "jacksonville-alabama",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "LaFayette",
+"slug": "lafayette",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Centre",
+"slug": "centre",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Clanton",
+"slug": "clanton",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Butler",
+"slug": "butler",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Grove Hill",
+"slug": "grove-hill",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Ashland",
+"slug": "ashland",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Heflin",
+"slug": "heflin",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "New Brockton",
+"slug": "new-brockton",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Sheffield",
+"slug": "sheffield",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Evergreen",
+"slug": "evergreen",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Rockford",
+"slug": "rockford",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Andalusia",
+"slug": "andalusia",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Luverne",
+"slug": "luverne",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Cullman",
+"slug": "cullman",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Ozark",
+"slug": "ozark",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Selma",
+"slug": "selma",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Fort Payne",
+"slug": "fort-payne",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Wetumpka",
+"slug": "wetumpka",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Brewton",
+"slug": "brewton",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Gadsden",
+"slug": "gadsden",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Fayette",
+"slug": "fayette",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Russellville",
+"slug": "russellville",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Geneva, Alabama",
+"slug": "geneva-alabama",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Eutaw",
+"slug": "eutaw",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Greensboro, Alabama",
+"slug": "greensboro-alabama",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Abbeville",
+"slug": "abbeville",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Dothan",
+"slug": "dothan",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Scottsboro",
+"slug": "scottsboro",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Birmingham, Alabama",
+"slug": "birmingham-alabama",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Bessemer",
+"slug": "bessemer",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Vernon",
+"slug": "vernon",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Moulton",
+"slug": "moulton",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Opelika",
+"slug": "opelika",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Athens, Alabama",
+"slug": "athens-alabama",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Hayneville",
+"slug": "hayneville",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Tuskegee",
+"slug": "tuskegee",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Madison, Alabama",
+"slug": "madison-alabama",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Huntsville",
+"slug": "huntsville",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Linden",
+"slug": "linden",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Hamilton, Alabama",
+"slug": "hamilton-alabama",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Guntersville",
+"slug": "guntersville",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Mobile",
+"slug": "mobile",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Monroeville",
+"slug": "monroeville",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Montgomery",
+"slug": "montgomery",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Decatur",
+"slug": "decatur",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Marion",
+"slug": "marion",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Carrollton",
+"slug": "carrollton",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Troy",
+"slug": "troy",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Wedowee",
+"slug": "wedowee",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Phenix City",
+"slug": "phenix-city",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Pelham",
+"slug": "pelham",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Columbiana",
+"slug": "columbiana",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Pell City",
+"slug": "pell-city",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Ashville",
+"slug": "ashville",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Livingston",
+"slug": "livingston",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Talladega",
+"slug": "talladega",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Alexander City",
+"slug": "alexander-city",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Tuscaloosa",
+"slug": "tuscaloosa",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Sumiton",
+"slug": "sumiton",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Jasper",
+"slug": "jasper",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Chatom",
+"slug": "chatom",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Camden, Alabama",
+"slug": "camden-alabama",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+},
+{
+"name": "Double Springs",
+"slug": "double-springs",
+"country": "США",
+"url": "https://alabamadl.alea.gov/_/"
+}
+]
+},
+{
+"part": "prison-visit-california",
+"lang": "en",
+"h1": "Visiting appointment at {city}",
+"place": "{city}, California Department of Corrections and Rehabilitation",
+"service": "in-person prison visit",
+"release": "Most California state prisons take visiting requests in the state's online scheduling system from eight to five days before the visiting day; the California Health Care Facility in Stockton has its own weekend window, and some prisons take requests by email. Only visitors the prison has already approved may make an appointment.",
+"portal_url": "https://www.cdcr.ca.gov/visitors/in-person-visiting-frequently-asked-questions/",
+"ru_office": "Тюрьма штата Калифорния (CDCR)",
+"ru_service": "Очное свидание с заключённым",
+"ru_client": "Родные и друзья заключённых, уже одобренные тюрьмой",
+"ru_scarcity": "Дефицит не проверен: источников о нехватке мест на обычные свидания нет. Ожидание 5–6 месяцев (протокол января 2026) — только про семейные свидания с ночёвкой в Уоско, это другая услуга.",
+"ru_blockers": "Записываться вправе только уже одобренный тюрьмой посетитель — посторонним запись закрыта. Нужен вход в систему VSA (cdcr.gtlvisitme.com), она у нас не открылась. Окно открывается в 6:00 (север), 6:30 (центр) или 7:00 (юг); в Стоктоне — с субботы 8:00 до понедельника 8:00. Способ записи у каждой тюрьмы свой (система или почта) — проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Avenal State Prison",
+"slug": "avenal-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/asp/"
+},
+{
+"name": "California Correctional Institution",
+"slug": "california-correctional-institution",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/cci/"
+},
+{
+"name": "California Health Care Facility",
+"slug": "california-health-care-facility",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/chcf/",
+"fact": "In December 2026 the California corrections department listed the request window for this prison as Saturday 8:00 am to Monday 8:00 am. Only visitors the prison has already approved may make an appointment."
+},
+{
+"name": "California Institution for Men",
+"slug": "california-institution-for-men",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/cim/"
+},
+{
+"name": "California Institution for Women",
+"slug": "california-institution-for-women",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/ciw/"
+},
+{
+"name": "California Men's Colony",
+"slug": "california-mens-colony",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/cmc/"
+},
+{
+"name": "California Medical Facility",
+"slug": "california-medical-facility",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/cmf/"
+},
+{
+"name": "Solano State Prison",
+"slug": "solano-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/sol/"
+},
+{
+"name": "Corcoran State Prison",
+"slug": "corcoran-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/cor/"
+},
+{
+"name": "Substance Abuse Treatment Facility",
+"slug": "substance-abuse-treatment-facility",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/satf/"
+},
+{
+"name": "Lancaster State Prison",
+"slug": "lancaster-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/lac/"
+},
+{
+"name": "California State Prison, Sacramento",
+"slug": "california-state-prison-sacramento",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/sac/"
+},
+{
+"name": "Folsom State Prison",
+"slug": "folsom-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/fsp/"
+},
+{
+"name": "Calipatria State Prison",
+"slug": "calipatria-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/cal/"
+},
+{
+"name": "Centinela State Prison",
+"slug": "centinela-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/cen/"
+},
+{
+"name": "Central California Women's Facility",
+"slug": "central-california-womens-facility",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/ccwf/"
+},
+{
+"name": "Valley State Prison",
+"slug": "valley-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/vsp/"
+},
+{
+"name": "Correctional Training Facility",
+"slug": "correctional-training-facility",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/ctf/"
+},
+{
+"name": "Salinas Valley State Prison",
+"slug": "salinas-valley-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/svsp/"
+},
+{
+"name": "High Desert State Prison",
+"slug": "high-desert-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/hdsp/"
+},
+{
+"name": "Ironwood State Prison",
+"slug": "ironwood-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/isp/"
+},
+{
+"name": "Kern Valley State Prison",
+"slug": "kern-valley-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/kvsp/"
+},
+{
+"name": "North Kern State Prison",
+"slug": "north-kern-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/nksp/"
+},
+{
+"name": "Mule Creek State Prison",
+"slug": "mule-creek-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/mcsp/"
+},
+{
+"name": "Pelican Bay State Prison",
+"slug": "pelican-bay-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/pbsp/"
+},
+{
+"name": "Pleasant Valley State Prison",
+"slug": "pleasant-valley-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/pvsp/"
+},
+{
+"name": "RJ Donovan Correctional Facility",
+"slug": "rj-donovan-correctional-facility",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/rjd/"
+},
+{
+"name": "San Quentin Rehabilitation Center",
+"slug": "san-quentin-rehabilitation-center",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/sq/"
+},
+{
+"name": "Sierra Conservation Center",
+"slug": "sierra-conservation-center",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/scc/"
+},
+{
+"name": "Wasco State Prison",
+"slug": "wasco-state-prison",
+"country": "США",
+"url": "https://www.cdcr.ca.gov/facility-locator/wsp/"
+}
+]
+},
+{
+"part": "colorado-dmv-appointment",
+"lang": "en",
+"h1": "Colorado DMV appointment in {city}",
+"place": "Colorado DMV driver license office in {city}",
+"service": "driver license, permit or ID",
+"release": "The Colorado DMV takes appointments for its driver license offices in an official online scheduler, which highlights the first available date. The booking is confirmed with a code sent by email or text. The DMV says walk-in availability is limited. In August 2026 the DMV warned about unauthorized third parties that book and resell appointments, and advised people never to pay a third party for one.",
+"portal_url": "https://dmv.colorado.gov/appointmentscheduling",
+"ru_office": "Отдел водительских прав DMV Колорадо",
+"ru_service": "Водительские права, ученическое разрешение или удостоверение личности (без экзамена по вождению)",
+"ru_client": "Жители Колорадо: первые права, смена имени и всё, что не делается через сайт",
+"ru_scarcity": "Подтверждён частично: в сообщении DMV от 31 марта (по дню недели — 2026 год) руководитель службы говорит, что мест по-прежнему мало; речь шла о дополнительных субботах для получающих права впервые. По отдельным городам не проверено.",
+"ru_blockers": "Серьёзный риск: 10.08.2026 DMV предупредил о «неуполномоченных посредниках», которые бронируют и перепродают запись, и советует никогда не платить за неё третьим лицам. Прямого запрета или отмены таких записей не названо. Кабинет не нужен, но код подтверждения приходит на почту или телефон; для отмены нужны номер записи и телефон. Экзамен по вождению здесь не сдают.",
+"profit": 3,
+"cities": [
+{
+"name": "Alamosa",
+"slug": "alamosa",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Aurora",
+"slug": "aurora",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Boulder",
+"slug": "boulder",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Canon City",
+"slug": "canon-city",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Centennial",
+"slug": "centennial",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Colorado Springs",
+"slug": "colorado-springs",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Cortez",
+"slug": "cortez",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Craig",
+"slug": "craig",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Delta",
+"slug": "delta",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Denver",
+"slug": "denver",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Durango",
+"slug": "durango",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Fort Collins",
+"slug": "fort-collins",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Fort Morgan",
+"slug": "fort-morgan",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Frisco",
+"slug": "frisco",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Glenwood Springs",
+"slug": "glenwood-springs",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Golden",
+"slug": "golden",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Grand Junction",
+"slug": "grand-junction",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Greeley",
+"slug": "greeley",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Gunnison",
+"slug": "gunnison",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "La Junta",
+"slug": "la-junta",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Lakewood",
+"slug": "lakewood",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Lamar",
+"slug": "lamar",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Longmont",
+"slug": "longmont",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Loveland",
+"slug": "loveland",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Meeker",
+"slug": "meeker",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Montrose",
+"slug": "montrose",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Parker",
+"slug": "parker",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Pueblo",
+"slug": "pueblo",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Salida",
+"slug": "salida",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Steamboat Springs",
+"slug": "steamboat-springs",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Sterling",
+"slug": "sterling",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Trinidad, Colorado",
+"slug": "trinidad-colorado",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+},
+{
+"name": "Westminster",
+"slug": "westminster",
+"country": "США",
+"url": "https://coloradoappt.cxmflow.com/Appointment/Index/20f440ff-2a2b-4df9-8fd9-86c057f3590a"
+}
+]
+},
+{
+"part": "prison-visit-illinois",
+"lang": "en",
+"h1": "Visiting appointment at {city}",
+"place": "{city}, Illinois Department of Corrections",
+"service": "in-person prison visit",
+"release": "The Illinois Department of Corrections takes sign-ups for in-person visits in an online calendar linked from its visitation rules page. Visitors must be on the approved list of the person they are visiting.",
+"portal_url": "https://idoc.illinois.gov/facilities/visitationrules.html",
+"ru_office": "Тюрьма штата Иллинойс (IDOC)",
+"ru_service": "Очное свидание с заключённым",
+"ru_client": "Родные и друзья заключённых из списка одобренных посетителей",
+"ru_scarcity": "По штату дефицита нет: 26.12.2026 счётчики показывали в основном свободные места. Исключение — Menard: заняты все сеансы 26–28 декабря 2026, 2–3 и 9 января 2027; будни в основном свободны.",
+"ru_blockers": "Посетитель должен быть в списке одобренных у заключённого. Запись — через SignUpGenius, календарь виден без входа; сам шаг записи не проверяли. Запрета записи третьими лицами не видели. Спрос только на выходные и праздники.",
+"profit": 2,
+"cities": [
+{
+"name": "Menard Correctional Center",
+"slug": "menard-correctional-center",
+"country": "США",
+"url": "https://www.signupgenius.com/go/menard",
+"fact": "In late December 2026 the department's own calendar showed every session full for 26 to 28 December and for 2, 3 and 9 January 2027, while weekdays were mostly open. Visitors must be on the approved list of the person they are visiting."
+}
+]
+},
+{
+"part": "kentucky-driving-test",
+"lang": "en",
+"h1": "Driving test appointment in {city}",
+"place": "Kentucky State Police testing site in {city}",
+"service": "road test or permit test",
+"release": "Kentucky State Police opens new test appointments online at 8:00 am local time on each day the site tests, three weeks in advance. The scheduler tells people who see no availability to come back at 8 am. A Kentucky public radio station reported in April 2026 that slots can fill up quickly, especially in larger cities.",
+"portal_url": "https://telegov.egov.com/KSP",
+"ru_office": "Пункт приёма экзаменов полиции штата Кентукки (KSP)",
+"ru_service": "Экзамен по вождению или теория на ученическое разрешение",
+"ru_client": "Начинающие водители Кентукки",
+"ru_scarcity": "Подтверждён в общем: радио WUKY 14.04.2026 — места могут быстро заканчиваться, особенно в крупных городах (там же: получить права легче, чем годом раньше). По отдельным городам не проверено.",
+"ru_blockers": "На первом шаге входа не требуют. В форме указывают имя того, кто сдаёт, а не родителя; запрета записи третьими лицами не нашли. Список городов — по официальному документу от 29.05.2026, шаг выбора места не открывали. Мотоцикл принимают не везде, грузовики — только по телефону. Житель штата может сдавать в любом пункте.",
+"profit": 3,
+"cities": [
+{
+"name": "Bellevue",
+"slug": "bellevue",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Bowling Green",
+"slug": "bowling-green",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Burlington, Kentucky",
+"slug": "burlington-kentucky",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Catlettsburg",
+"slug": "catlettsburg",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Columbia, Kentucky",
+"slug": "columbia-kentucky",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Danville, Kentucky",
+"slug": "danville-kentucky",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Elizabethtown",
+"slug": "elizabethtown",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Frankfort",
+"slug": "frankfort",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Henderson, Kentucky",
+"slug": "henderson-kentucky",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Hopkinsville",
+"slug": "hopkinsville",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Independence, Kentucky",
+"slug": "independence-kentucky",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Jackson, Kentucky",
+"slug": "jackson-kentucky",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Louisville",
+"slug": "louisville",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Lexington",
+"slug": "lexington",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "London, Kentucky",
+"slug": "london-kentucky",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Madisonville",
+"slug": "madisonville",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Manchester, Kentucky",
+"slug": "manchester-kentucky",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Mayfield",
+"slug": "mayfield",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Maysville",
+"slug": "maysville",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Morehead",
+"slug": "morehead",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Owensboro",
+"slug": "owensboro",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Paducah",
+"slug": "paducah",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Pikeville",
+"slug": "pikeville",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Pineville",
+"slug": "pineville",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Prestonsburg",
+"slug": "prestonsburg",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Richmond, Kentucky",
+"slug": "richmond-kentucky",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+},
+{
+"name": "Somerset, Kentucky",
+"slug": "somerset-kentucky",
+"country": "США",
+"url": "https://telegov.egov.com/KSP"
+}
+]
+},
+{
+"part": "prison-visit-massachusetts",
+"lang": "en",
+"h1": "Visiting appointment at {city}",
+"place": "{city}, Massachusetts Department of Correction",
+"service": "in-person prison visit",
+"release": "The Massachusetts Department of Correction takes online bookings for in-person visits at least 24 hours and no more than 30 days ahead. Booking by phone is also possible. Only visitors already approved for the person in custody can schedule a visit.",
+"portal_url": "https://www.mass.gov/info-details/online-in-person-visitation-scheduling",
+"ru_office": "Тюрьма штата Массачусетс (DOC)",
+"ru_service": "Очное свидание с заключённым",
+"ru_client": "Родные и друзья заключённых, заранее одобренные посетители",
+"ru_scarcity": "Дефицит не проверен, есть признаки обратного: на слушаниях 2026 года говорили, что комнаты свиданий часто не заполнены; жалобы — на запись по телефону.",
+"ru_blockers": "Вход через учётную запись MyMassGov; записаться может только посетитель, заранее одобренный для этого заключённого. Прямого запрета записи третьими лицами не видели. Квоты у каждой тюрьмы свои. Саму систему записи не открывали.",
+"profit": 1,
+"cities": [
+{
+"name": "MCI-Norfolk",
+"slug": "mci-norfolk",
+"country": "США",
+"url": "https://www.mass.gov/info-details/online-in-person-visitation-scheduling"
+},
+{
+"name": "MCI-Shirley",
+"slug": "mci-shirley",
+"country": "США",
+"url": "https://www.mass.gov/info-details/online-in-person-visitation-scheduling"
+},
+{
+"name": "Massachusetts Treatment Center",
+"slug": "massachusetts-treatment-center",
+"country": "США",
+"url": "https://www.mass.gov/info-details/online-in-person-visitation-scheduling"
+},
+{
+"name": "North Central Correctional Institution",
+"slug": "north-central-correctional-institution",
+"country": "США",
+"url": "https://www.mass.gov/info-details/online-in-person-visitation-scheduling"
+},
+{
+"name": "Old Colony Correctional Center",
+"slug": "old-colony-correctional-center",
+"country": "США",
+"url": "https://www.mass.gov/info-details/online-in-person-visitation-scheduling"
+}
+]
+},
+{
+"part": "prison-visit-pennsylvania",
+"lang": "en",
+"h1": "Visiting appointment at {city}",
+"place": "{city}, Pennsylvania Department of Corrections",
+"service": "in-person prison visit",
+"release": "Pennsylvania state prisons take visit bookings in the state's online Inmate Visitation System, from 60 days to 2 days ahead. The times offered depend on the inmate's housing unit. Every adult visitor needs their own account and must be on the inmate's approved visitor list.",
+"portal_url": "https://inmatevisitation.cor.pa.gov",
+"ru_office": "Тюрьма штата Пенсильвания (SCI)",
+"ru_service": "Очное свидание с заключённым",
+"ru_client": "Родные и друзья заключённых из списка одобренных посетителей",
+"ru_scarcity": "Дефицит не проверен: справочник ведомства (редакция 25.09.2025) лишь называет «все места заняты другими» одной из причин пустой даты. Сообщений 2026 года о полных календарях нет.",
+"ru_blockers": "Нужен свой кабинет Keystone у каждого взрослого и место в списке посетителей заключённого. Прямого запрета записи третьими лицами не нашли. До четырёх очных свиданий в месяц в общем режиме. Срок «не позже чем за» в справочнике назван и 2, и 3 дня.",
+"profit": 2,
+"cities": [
+{
+"name": "SCI Albion",
+"slug": "sci-albion",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-albion"
+},
+{
+"name": "SCI Benner Township",
+"slug": "sci-benner-township",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-benner-twp"
+},
+{
+"name": "SCI Cambridge Springs",
+"slug": "sci-cambridge-springs",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-cambridge-springs"
+},
+{
+"name": "SCI Camp Hill",
+"slug": "sci-camp-hill",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-camp-hill"
+},
+{
+"name": "SCI Chester",
+"slug": "sci-chester",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-chester"
+},
+{
+"name": "SCI Coal Township",
+"slug": "sci-coal-township",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-coal-township"
+},
+{
+"name": "SCI Dallas",
+"slug": "sci-dallas",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-dallas"
+},
+{
+"name": "SCI Fayette",
+"slug": "sci-fayette",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-fayette"
+},
+{
+"name": "SCI Forest",
+"slug": "sci-forest",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-forest"
+},
+{
+"name": "SCI Frackville",
+"slug": "sci-frackville",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-frackville"
+},
+{
+"name": "SCI Greene",
+"slug": "sci-greene",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-greene"
+},
+{
+"name": "SCI Houtzdale",
+"slug": "sci-houtzdale",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-houtzdale"
+},
+{
+"name": "SCI Huntingdon",
+"slug": "sci-huntingdon",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-huntingdon"
+},
+{
+"name": "SCI Laurel Highlands",
+"slug": "sci-laurel-highlands",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-laurel-highlands"
+},
+{
+"name": "SCI Mahanoy",
+"slug": "sci-mahanoy",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-mahanoy"
+},
+{
+"name": "SCI Mercer",
+"slug": "sci-mercer",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-mercer"
+},
+{
+"name": "SCI Muncy",
+"slug": "sci-muncy",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-muncy"
+},
+{
+"name": "SCI Phoenix",
+"slug": "sci-phoenix",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-phoenix"
+},
+{
+"name": "SCI Pine Grove",
+"slug": "sci-pine-grove",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-pine-grove"
+},
+{
+"name": "SCI Smithfield",
+"slug": "sci-smithfield",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-smithfield"
+},
+{
+"name": "SCI Somerset",
+"slug": "sci-somerset",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-somerset"
+},
+{
+"name": "SCI Waymart",
+"slug": "sci-waymart",
+"country": "США",
+"url": "https://www.pa.gov/agencies/cor/state-prisons/sci-waymart"
+}
+]
+},
+{
+"part": "prison-visit-texas",
+"lang": "en",
+"h1": "TDCJ prison visit appointment in {city}",
+"place": "TDCJ prison unit in {city}",
+"service": "in-person prison visit",
+"release": "The Texas Department of Criminal Justice takes visit bookings in its online visitation portal, where the scheduling button appears as each unit starts using it. Visitors create an account and wait for approval before they can pick a visit. An inmate can have one visit per weekend.",
+"portal_url": "https://www.tdcj.texas.gov/visitation/portal/index.html",
+"ru_office": "Тюрьма штата Техас (TDCJ)",
+"ru_service": "Очное свидание с заключённым",
+"ru_client": "Родные и друзья заключённых, одобренные посетители",
+"ru_scarcity": "Дефицит не проверен: источников 2026 года о полных календарях нет, известен только предел — одно свидание на заключённого за выходные.",
+"ru_blockers": "Нужен свой кабинет, одобренный TDCJ; портал — только для жителей США, Канады и Мексики. Не доказано, что запись через портал работает в каждой тюрьме: кнопка появляется по мере подключения; особенно проверить больницу в Галвестоне и пересыльные тюрьмы. Правил о третьих лицах не нашли.",
+"profit": 2,
+"cities": [
+{
+"name": "Iowa Park",
+"slug": "iowa-park",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/ja.html"
+},
+{
+"name": "Bartlett",
+"slug": "bartlett",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/bl.html"
+},
+{
+"name": "Pampa",
+"slug": "pampa",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/nj.html"
+},
+{
+"name": "Cleveland, Texas",
+"slug": "cleveland-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/cv.html"
+},
+{
+"name": "Tennessee Colony",
+"slug": "tennessee-colony",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/b.html"
+},
+{
+"name": "Teague",
+"slug": "teague",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/by.html"
+},
+{
+"name": "Henderson, Texas",
+"slug": "henderson-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/bh.html"
+},
+{
+"name": "Bridgeport, Texas",
+"slug": "bridgeport-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/br.html"
+},
+{
+"name": "Dilley",
+"slug": "dilley",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/db.html"
+},
+{
+"name": "Huntsville, Texas",
+"slug": "huntsville-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/hv.html"
+},
+{
+"name": "Brazoria",
+"slug": "brazoria",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/cn.html"
+},
+{
+"name": "Amarillo",
+"slug": "amarillo",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/bc.html"
+},
+{
+"name": "Bonham",
+"slug": "bonham",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/cl.html"
+},
+{
+"name": "Lockhart",
+"slug": "lockhart",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/lc.html"
+},
+{
+"name": "Kenedy",
+"slug": "kenedy",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/cy.html"
+},
+{
+"name": "Cotulla",
+"slug": "cotulla",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/n4.html"
+},
+{
+"name": "Gatesville",
+"slug": "gatesville",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/gv.html"
+},
+{
+"name": "Post, Texas",
+"slug": "post-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/gd.html"
+},
+{
+"name": "Dalhart",
+"slug": "dalhart",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/dh.html"
+},
+{
+"name": "Snyder",
+"slug": "snyder",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/dl.html"
+},
+{
+"name": "Diboll",
+"slug": "diboll",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/do.html"
+},
+{
+"name": "San Antonio",
+"slug": "san-antonio",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/bx.html"
+},
+{
+"name": "Venus, Texas",
+"slug": "venus-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/vs.html"
+},
+{
+"name": "Midway, Texas",
+"slug": "midway-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/fe.html"
+},
+{
+"name": "Plainview",
+"slug": "plainview",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/fb.html"
+},
+{
+"name": "Fort Stockton",
+"slug": "fort-stockton",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/n5.html"
+},
+{
+"name": "Beeville",
+"slug": "beeville",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/ml.html"
+},
+{
+"name": "Beaumont",
+"slug": "beaumont",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/st.html"
+},
+{
+"name": "San Diego, Texas",
+"slug": "san-diego-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/so.html"
+},
+{
+"name": "Jasper, Texas",
+"slug": "jasper-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/gg.html"
+},
+{
+"name": "Palestine, Texas",
+"slug": "palestine-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/nd.html"
+},
+{
+"name": "Burnet",
+"slug": "burnet",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/bb.html"
+},
+{
+"name": "Bryan",
+"slug": "bryan",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/jh.html"
+},
+{
+"name": "Brownwood",
+"slug": "brownwood",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/th.html"
+},
+{
+"name": "Dayton, Texas",
+"slug": "dayton-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/hi.html"
+},
+{
+"name": "Marlin",
+"slug": "marlin",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/hb.html"
+},
+{
+"name": "Rusk",
+"slug": "rusk",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/hd.html"
+},
+{
+"name": "Galveston",
+"slug": "galveston",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/hg.html"
+},
+{
+"name": "Dallas",
+"slug": "dallas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/hj.html"
+},
+{
+"name": "Richmond, Texas",
+"slug": "richmond-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/j3.html"
+},
+{
+"name": "Winnsboro",
+"slug": "winnsboro",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/jt.html"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/hm.html"
+},
+{
+"name": "Kyle",
+"slug": "kyle",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/ky.html"
+},
+{
+"name": "Woodville",
+"slug": "woodville",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/gl.html"
+},
+{
+"name": "Jacksboro",
+"slug": "jacksboro",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/ln.html"
+},
+{
+"name": "Edinburg",
+"slug": "edinburg",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/rl.html"
+},
+{
+"name": "Navasota",
+"slug": "navasota",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/p2.html"
+},
+{
+"name": "Humble",
+"slug": "humble",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/aj.html"
+},
+{
+"name": "Tulia",
+"slug": "tulia",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/n3.html"
+},
+{
+"name": "Rosharon",
+"slug": "rosharon",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/r1.html"
+},
+{
+"name": "Abilene",
+"slug": "abilene",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/rb.html"
+},
+{
+"name": "Lubbock",
+"slug": "lubbock",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/jm.html"
+},
+{
+"name": "Overton",
+"slug": "overton",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/bm.html"
+},
+{
+"name": "Hondo",
+"slug": "hondo",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/te.html"
+},
+{
+"name": "Livingston, Texas",
+"slug": "livingston-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/tl.html"
+},
+{
+"name": "Childress",
+"slug": "childress",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/rh.html"
+},
+{
+"name": "San Saba",
+"slug": "san-saba",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/n2.html"
+},
+{
+"name": "El Paso",
+"slug": "el-paso",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/rz.html"
+},
+{
+"name": "Breckenridge, Texas",
+"slug": "breckenridge-texas",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/sy.html"
+},
+{
+"name": "Lamesa",
+"slug": "lamesa",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/sm.html"
+},
+{
+"name": "Cuero",
+"slug": "cuero",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/sb.html"
+},
+{
+"name": "New Boston",
+"slug": "new-boston",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/to.html"
+},
+{
+"name": "Austin",
+"slug": "austin",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/ti.html"
+},
+{
+"name": "Lovelady",
+"slug": "lovelady",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/ea.html"
+},
+{
+"name": "Colorado City",
+"slug": "colorado-city",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/wl.html"
+},
+{
+"name": "Raymondville",
+"slug": "raymondville",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/wi.html"
+},
+{
+"name": "Dickinson",
+"slug": "dickinson",
+"country": "США",
+"url": "https://www.tdcj.texas.gov/unit_directory/gc.html"
+}
+]
+},
+{
+"part": "prison-visit-virginia",
+"lang": "en",
+"h1": "Visiting appointment at {city}",
+"place": "{city}, Virginia Department of Corrections",
+"service": "in-person prison visit",
+"release": "The Virginia Department of Corrections takes visit bookings online up to 14 days in advance, with at most one visit per visitor each weekend. Visitors register in the scheduler and wait for the department's approval first. Only an approved visitor may choose a date and time.",
+"portal_url": "https://vadoc.virginia.gov/family-and-friends/visiting-an-inmate/",
+"ru_office": "Тюрьма штата Виргиния (VADOC)",
+"ru_service": "Очное свидание с заключённым",
+"ru_client": "Родные и друзья заключённых, одобренные ведомством",
+"ru_scarcity": "Дефицит не проверен: источников 2026 года о нехватке мест нет; в апреле 2026 ведомство добавило 162 стола для свиданий.",
+"ru_blockers": "Дату выбирает только одобренный посетитель; регистрация и одобрение — до трёх рабочих дней. Прямого запрета записи третьими лицами не видели, порядок 851.1 не прочитан. Система vadoc.gtlvisitme.com у нас не открылась (возможно, закрыта для адресов вне США). Не проверено, что запись есть в рабочих центрах и лечебном центре Marion.",
+"profit": 2,
+"cities": [
+{
+"name": "Caroline Correctional Unit",
+"slug": "caroline-correctional-unit",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Deerfield Correctional Complex",
+"slug": "deerfield-correctional-complex",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Greensville Correctional Center",
+"slug": "greensville-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Haynesville Correctional Center",
+"slug": "haynesville-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Indian Creek and St. Brides prisons",
+"slug": "indian-creek-and-st-brides-prisons",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Lawrenceville Correctional Center",
+"slug": "lawrenceville-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Sussex I State Prison",
+"slug": "sussex-i-state-prison",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Baskerville Correctional Center",
+"slug": "baskerville-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Beaumont Correctional Center",
+"slug": "beaumont-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Buckingham and Dillwyn prisons",
+"slug": "buckingham-and-dillwyn-prisons",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Central Virginia Correctional Unit 13",
+"slug": "central-virginia-correctional-unit-13",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Coffeewood Correctional Center",
+"slug": "coffeewood-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Fluvanna Correctional Center for Women",
+"slug": "fluvanna-correctional-center-for-women",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Halifax Correctional Unit",
+"slug": "halifax-correctional-unit",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Lunenburg Correctional Center",
+"slug": "lunenburg-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Nottoway Correctional Center",
+"slug": "nottoway-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Rustburg Correctional Unit",
+"slug": "rustburg-correctional-unit",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "State Farm Correctional Center",
+"slug": "state-farm-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Virginia Correctional Center for Women",
+"slug": "virginia-correctional-center-for-women",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Bland Correctional Center",
+"slug": "bland-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Cold Springs Correctional Unit 10",
+"slug": "cold-springs-correctional-unit-10",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Green Rock Correctional Center",
+"slug": "green-rock-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Keen Mountain Correctional Center",
+"slug": "keen-mountain-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Marion Correctional Treatment Center",
+"slug": "marion-correctional-treatment-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Patrick Henry Correctional Unit",
+"slug": "patrick-henry-correctional-unit",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Pocahontas State Correctional Center",
+"slug": "pocahontas-state-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Red Onion State Prison",
+"slug": "red-onion-state-prison",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "River North Correctional Center",
+"slug": "river-north-correctional-center",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Wallens Ridge State Prison",
+"slug": "wallens-ridge-state-prison",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+},
+{
+"name": "Wise Correctional Unit",
+"slug": "wise-correctional-unit",
+"country": "США",
+"url": "https://vadoc.gtlvisitme.com/app"
+}
+]
+},
+{
+"part": "pasaporte-uruguayo-en-uruguay",
+"lang": "es",
+"h1": "Agenda para el pasaporte uruguayo en {city}",
+"place": "Oficina de Identificación Civil (DNIC) en {city}",
+"service": "renovación del pasaporte uruguayo",
+"release": "La agenda se pide en línea en el portal oficial gub.uy, donde se eligen la oficina, el día y la hora y se paga el trámite. También se puede pedir en persona en las oficinas o por las redes de cobranza Abitab, Correo Uruguayo y Redpagos. A la cita debe ir el propio titular.",
+"portal_url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas",
+"ru_office": "Национальное управление гражданской идентификации (DNIC), Уругвай",
+"ru_service": "Продление уругвайского паспорта внутри страны",
+"ru_client": "Граждане Уругвая, живущие в стране",
+"ru_scarcity": "Дефицит не проверен: источников 2026 года о нехватке мест нет. В выдаче поиска упомянуты продлённые часы работы из-за спроса (Subrayado, март 2026), статью не открывали.",
+"ru_blockers": "Нужен вход: учётная запись gub.uy либо электронное удостоверение (Abitab, TuID); хватает ли простой записи — не проверено. На приём приходит только владелец; правил о том, кто записывает, не нашли. Записаться можно и без сайта — в кассах Abitab, Correo Uruguayo, Redpagos. Оплата пошлины — при записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Montevideo",
+"slug": "montevideo",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Artigas",
+"slug": "artigas",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Bella Unión",
+"slug": "bella-union",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Canelones",
+"slug": "canelones",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Cardona",
+"slug": "cardona",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Carmelo",
+"slug": "carmelo",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Chuy",
+"slug": "chuy",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Colonia del Sacramento",
+"slug": "colonia-del-sacramento",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Dolores",
+"slug": "dolores",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Durazno",
+"slug": "durazno",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Florida",
+"slug": "florida",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Fray Bentos",
+"slug": "fray-bentos",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Maldonado",
+"slug": "maldonado",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Melo",
+"slug": "melo",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Mercedes",
+"slug": "mercedes",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Minas",
+"slug": "minas",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Nueva Helvecia",
+"slug": "nueva-helvecia",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Pando",
+"slug": "pando",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Paso de los Toros",
+"slug": "paso-de-los-toros",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Paysandú",
+"slug": "paysandu",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Río Branco",
+"slug": "rio-branco",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Rivera",
+"slug": "rivera",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Rocha",
+"slug": "rocha",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Salto",
+"slug": "salto",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "San Carlos",
+"slug": "san-carlos",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "San José de Mayo",
+"slug": "san-jose-de-mayo",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Sarandí del Yí",
+"slug": "sarandi-del-yi",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Tacuarembó",
+"slug": "tacuarembo",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Treinta y Tres",
+"slug": "treinta-y-tres",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Trinidad",
+"slug": "trinidad",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+},
+{
+"name": "Young",
+"slug": "young",
+"country": "Уругвай",
+"url": "https://www.gub.uy/tramites/solicitud-pasaporte-renovacion-personas-nacionales-uruguayas"
+}
+]
+},
+{
+"part": "passport-service-canada",
+"lang": "en",
+"h1": "Passport appointment in {city} at Service Canada",
+"place": "Service Canada passport services, {city}",
+"service": "Canadian passport application appointment",
+"release": "Service Canada passport appointments are booked with its free online tool, which warns that some locations are seeing high demand and that availability may vary. If the location you want has no appointment, you can still go there without one, and the tool cannot be used if you need the passport within 2 business days. Service Canada says an appointment cannot be transferred to another person, so it has to be booked in the applicant's own name.",
+"portal_url": "https://eservices.canada.ca/en/reservation/",
+"ru_office": "Service Canada, паспортные отделения",
+"ru_service": "Запись на подачу заявления на канадский паспорт",
+"ru_client": "Гражданин Канады, которому нужен новый паспорт, детский паспорт или срочная подача, и он не хочет стоять в живой очереди",
+"ru_scarcity": "Инструмент записи сам предупреждает о высоком спросе в некоторых отделениях. Дефицит смягчён: можно прийти без записи, часть взрослых продлевает паспорт онлайн. Нехватку мест по отдельным городам не замеряли. В июле 2022 года Service Canada писала, что записи добавляются по мере появления и проверять надо часто.",
+"ru_blockers": "Прямого запрета записи другим лицом и угрозы отмены на открытых страницах не найдено; сказано только, что запись нельзя передать другому человеку, поэтому записывать сразу на имя заявителя. Ведомство пишет, что не связано с платными помощниками и что никто не может ускорить рассмотрение: такого не обещать. Срочную и экспресс-подачу заявитель делает лично; обычную может отнести родственник с доверенностью. Для паспорта в ближайшие 2 рабочих дня запись не действует. Список городов взят из справки ведомства за май 2023 года; выбор города в самой форме не проверен, страницы отделений не открылись.",
+"profit": 2,
+"cities": [
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада"
+},
+{
+"name": "Calgary",
+"slug": "calgary",
+"country": "Канада"
+},
+{
+"name": "Edmonton",
+"slug": "edmonton",
+"country": "Канада"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада"
+},
+{
+"name": "Winnipeg",
+"slug": "winnipeg",
+"country": "Канада"
+},
+{
+"name": "Hamilton",
+"slug": "hamilton",
+"country": "Канада"
+},
+{
+"name": "Kitchener",
+"slug": "kitchener",
+"country": "Канада"
+},
+{
+"name": "London, Ontario",
+"slug": "london-ontario",
+"country": "Канада"
+},
+{
+"name": "Halifax",
+"slug": "halifax",
+"country": "Канада"
+},
+{
+"name": "Victoria",
+"slug": "victoria",
+"country": "Канада"
+},
+{
+"name": "Windsor",
+"slug": "windsor",
+"country": "Канада"
+},
+{
+"name": "Saskatoon",
+"slug": "saskatoon",
+"country": "Канада"
+},
+{
+"name": "Regina",
+"slug": "regina",
+"country": "Канада"
+},
+{
+"name": "St. John's",
+"slug": "st-johns",
+"country": "Канада"
+}
+]
+},
+{
+"part": "passeport-service-canada",
+"lang": "fr",
+"h1": "Rendez-vous passeport à {city} avec Service Canada",
+"place": "Service Canada, services de passeport, {city}",
+"service": "Rendez-vous demande de passeport canadien",
+"release": "Les rendez-vous pour le passeport se prennent avec l'outil en ligne gratuit de Service Canada, qui prévient que la demande est élevée à certains emplacements et que les disponibilités peuvent varier. S'il n'y a pas de rendez-vous à l'emplacement choisi, vous pouvez quand même vous présenter sans rendez-vous. Service Canada précise qu'un rendez-vous ne peut pas être transféré à une autre personne : il doit donc être pris au nom du demandeur.",
+"portal_url": "https://eservices.canada.ca/fr/reservation/",
+"ru_office": "Service Canada, паспортные отделения Квебека",
+"ru_service": "Запись на подачу заявления на канадский паспорт",
+"ru_client": "Франкоязычный гражданин Канады в Квебеке, которому нужен паспорт и который не хочет стоять в живой очереди",
+"ru_scarcity": "Инструмент записи предупреждает о высоком спросе в некоторых отделениях; нехватку мест по отдельным городам не замеряли. Можно прийти и без записи, это снижает готовность платить.",
+"ru_blockers": "Прямого запрета записи другим лицом и угрозы отмены на открытых страницах не найдено; запись нельзя передать другому человеку, записывать сразу на имя заявителя. Ускорение рассмотрения не обещать: ведомство прямо пишет, что это невозможно. Срочная и экспресс-подача только лично. Список городов из справки за май 2023 года; выбор города в самой форме не проверен.",
+"profit": 2,
+"cities": [
+{
+"name": "Montréal",
+"slug": "montreal",
+"country": "Канада"
+},
+{
+"name": "Québec",
+"slug": "quebec",
+"country": "Канада"
+},
+{
+"name": "Laval",
+"slug": "laval",
+"country": "Канада"
+},
+{
+"name": "Gatineau",
+"slug": "gatineau",
+"country": "Канада"
+}
+]
+},
+{
+"part": "premier-titre-sejour-pre-accueil",
+"lang": "fr",
+"h1": "Rendez-vous préfecture de {city} : premier titre de séjour",
+"place": "Préfecture d'Indre-et-Loire, {city}",
+"service": "Pré-accueil première demande de séjour",
+"release": "Depuis le 1er octobre 2026, la demande de titre de séjour se dépose uniquement en ligne ; après le dépôt d'une première demande hors ANEF, la préfecture demande de réserver en ligne un rendez-vous de pré-accueil. La réservation doit être confirmée dans les 15 minutes depuis l'e-mail reçu, sinon le rendez-vous est perdu. Le rendez-vous pour les empreintes et le récépissé est fixé par le service Immigration lui-même et ne se réserve pas.",
+"portal_url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/19663/",
+"ru_office": "Префектура Эндр и Луара, город Тур",
+"ru_service": "Предварительный приём после подачи первого заявления на вид на жительство (вне ANEF)",
+"ru_client": "Иностранец в департаменте Эндр и Луара, подавший первое заявление или смену статуса через форму префектуры, а не через ANEF",
+"ru_scarcity": "Без записи в иммиграционный приём не пускают. В отзывах на государственном портале люди пишут, что мест нет неделями; своего замера нет.",
+"ru_blockers": "Само заявление подаётся онлайн без записи, а приём для отпечатков и récépissé назначает служба: продаётся только запись на предварительный приём. Подтверждение приходит письмом и действует 15 минут, нужен доступ к почте, указанной при записи. На страницах префектуры запрета записи другим лицом нет, но сайт записи rdv-prefecture не открылся (ошибка 403): его правила о посредниках и продаже записей не прочитаны. До рекламы проверить их и французский закон о перепродаже записей.",
+"profit": 2,
+"cities": [
+{
+"name": "Tours",
+"slug": "tours",
+"country": "Франция",
+"url": "https://www.indre-et-loire.gouv.fr/demarches/titres-de-sejour-et-de-voyage",
+"fact": "Depuis le 1er octobre 2026, les dossiers envoyés par courrier ou remis à l'accueil ne sont plus traités. Depuis le 1er octobre 2026, la demande de titre de séjour se dépose uniquement en ligne ; après le dépôt d'une première demande hors ANEF, la préfecture demande de réserver en ligne un rendez-vous de pré-accueil. La réservation doit être confirmée dans les 15 minutes depuis l'e-mail reçu, sinon le rendez-vous est perdu. Le rendez-vous pour les empreintes et le récépissé est fixé par le service Immigration lui-même et ne se réserve pas."
+}
+]
+},
+{
+"part": "dermatologist-first-appointment",
+"lang": "de",
+"h1": "Hautarzt-Termin in {city} für gesetzlich Versicherte",
+"place": "Hautarztpraxen in {city}, Doctolib und 116117-Terminservice",
+"service": "Ersttermin beim Hautarzt",
+"release": "Termine werden online über Doctolib gebucht, sobald eine Praxis sie dort als frei anzeigt, oder über den Terminservice 116117. Für einen Hautarzttermin über 116117 brauchen Sie eine Überweisung mit Vermittlungscode, und einen bestimmten Arzt können Sie dort nicht wählen. Doctolib erlaubt laut seinen Nutzungsbedingungen (Fassung September 2023) nur die private und keine geschäftliche Nutzung und kann Konten bei Verstößen sperren; auch die Praxis kann einen gebuchten Termin wieder streichen.",
+"portal_url": "https://www.116117-termine.de/",
+"ru_office": "Кожные врачи: практики на Doctolib и служба записи 116117",
+"ru_service": "Первый приём у дерматолога по обязательной страховке",
+"ru_client": "Пациент с обязательной страховкой (GKV), которому нужен первый приём дерматолога",
+"ru_scarcity": "Количественно не проверено: число мест и сроки ожидания по городам на открытых страницах не найдены. Служба 116117 существует для записи срочных пациентов в срок до 4 недель.",
+"ru_blockers": "Условия Doctolib (сентябрь 2023; действующую редакцию открыть не удалось, ошибка 403): п. 8.1(x) — только личное использование, не для дела и заработка; п. 14.4(v) — запрет коммерческого использования, п. 14.5 — нарушение может преследоваться в гражданском или уголовном порядке; п. 4.4 — запись за другого только для близких и по доверенности; п. 5 — данные входа не передавать; п. 15 — блокировка. Закона, прямо запрещающего продажу записи к врачу, поиск не нашёл, но это не доказывает, что его нет: до запуска нужен немецкий юрист. Данные о здоровье — особая категория по GDPR. На 116117 нужен код направления, врача выбрать нельзя. Условия самой 116117 о записи за другого не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия"
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия"
+},
+{
+"name": "Köln",
+"slug": "koeln",
+"country": "Германия"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия"
+}
+]
+},
+{
+"part": "psychiatrist-first-appointment",
+"lang": "de",
+"h1": "Psychiater-Termin in {city} für gesetzlich Versicherte",
+"place": "Psychiatrische Praxen in {city}, Doctolib und 116117-Terminservice",
+"service": "Ersttermin beim Psychiater",
+"release": "Termine werden online über Doctolib gebucht, sobald eine Praxis sie dort als frei anzeigt, oder über den Terminservice 116117. Für einen Psychiatertermin über 116117 brauchen Sie eine Überweisung mit Vermittlungscode, und einen bestimmten Arzt können Sie dort nicht wählen. Doctolib erlaubt laut seinen Nutzungsbedingungen (Fassung September 2023) nur die private und keine geschäftliche Nutzung und kann Konten bei Verstößen sperren; auch die Praxis kann einen gebuchten Termin wieder streichen.",
+"portal_url": "https://www.116117-termine.de/",
+"ru_office": "Психиатры: практики на Doctolib и служба записи 116117",
+"ru_service": "Первый приём у психиатра по обязательной страховке",
+"ru_client": "Пациент с обязательной страховкой (GKV), которому нужен первый приём психиатра; люди уязвимые",
+"ru_scarcity": "Количественно не проверено: число мест и сроки ожидания по городам на открытых страницах не найдены.",
+"ru_blockers": "Те же запреты Doctolib, что у дерматолога (условия сентября 2023, действующая редакция не открылась): только личное использование, коммерческое запрещено и может преследоваться в гражданском или уголовном порядке, данные входа не передавать, блокировка. Закона, прямо запрещающего продажу записи к врачу, поиск не нашёл, но его отсутствие не доказано: нужен немецкий юрист. Сведения о психическом здоровье — самые чувствительные данные по GDPR. На 116117 нужен код направления; по выдаче поиска, в части регионов психиатрия записывается только по телефону, по этим пяти городам не проверено.",
+"profit": 1,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия"
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия"
+},
+{
+"name": "Köln",
+"slug": "koeln",
+"country": "Германия"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия"
+}
+]
+},
+{
+"part": "endocrinologist-first-appointment",
+"lang": "de",
+"h1": "Endokrinologen-Termin in {city} für gesetzlich Versicherte",
+"place": "Endokrinologische Praxen in {city}, Doctolib und 116117-Terminservice",
+"service": "Ersttermin beim Endokrinologen",
+"release": "Termine werden online über Doctolib gebucht, sobald eine Praxis sie dort als frei anzeigt, oder über den Terminservice 116117. Für einen Termin beim Endokrinologen über 116117 brauchen Sie eine Überweisung mit Vermittlungscode, und einen bestimmten Arzt können Sie dort nicht wählen. Doctolib erlaubt laut seinen Nutzungsbedingungen (Fassung September 2023) nur die private und keine geschäftliche Nutzung und kann Konten bei Verstößen sperren; auch die Praxis kann einen gebuchten Termin wieder streichen.",
+"portal_url": "https://www.116117-termine.de/",
+"ru_office": "Эндокринологи: практики на Doctolib и служба записи 116117",
+"ru_service": "Первый приём у эндокринолога по обязательной страховке",
+"ru_client": "Пациент с обязательной страховкой (GKV), которому нужен первый приём эндокринолога",
+"ru_scarcity": "Количественно не проверено: число мест и сроки ожидания по городам на открытых страницах не найдены.",
+"ru_blockers": "Те же запреты Doctolib, что у дерматолога (условия сентября 2023, действующая редакция не открылась): только личное использование, коммерческое запрещено и может преследоваться в гражданском или уголовном порядке, данные входа не передавать, блокировка. Закона, прямо запрещающего продажу записи к врачу, поиск не нашёл, но его отсутствие не доказано: нужен немецкий юрист. Данные о здоровье — особая категория по GDPR. На 116117 нужен код направления, врача выбрать нельзя; есть ли эндокринология онлайн в каждом из пяти регионов, не проверено.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия"
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия"
+},
+{
+"name": "Köln",
+"slug": "koeln",
+"country": "Германия"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия"
+}
+]
+},
+{
+"part": "gynaecologist-first-appointment",
+"lang": "de",
+"h1": "Frauenarzt-Termin in {city} für gesetzlich Versicherte",
+"place": "Frauenarztpraxen in {city}, Doctolib und 116117-Terminservice",
+"service": "Ersttermin beim Frauenarzt",
+"release": "Termine werden online über Doctolib gebucht, sobald eine Praxis sie dort als frei anzeigt, oder über den Terminservice 116117. Für Frauenärzte brauchen Sie bei 116117 keinen Vermittlungscode, eine bestimmte Praxis können Sie dort aber nicht wählen. Doctolib erlaubt laut seinen Nutzungsbedingungen (Fassung September 2023) nur die private und keine geschäftliche Nutzung und kann Konten bei Verstößen sperren; auch die Praxis kann einen gebuchten Termin wieder streichen.",
+"portal_url": "https://www.116117-termine.de/",
+"ru_office": "Гинекологи: практики на Doctolib и служба записи 116117",
+"ru_service": "Первый приём у гинеколога по обязательной страховке",
+"ru_client": "Пациентка с обязательной страховкой (GKV), которой нужен первый приём гинеколога",
+"ru_scarcity": "Количественно не проверено: число мест и сроки ожидания по городам на открытых страницах не найдены. Код на 116117 не нужен, поэтому пациентке проще записаться самой.",
+"ru_blockers": "Те же запреты Doctolib, что у дерматолога (условия сентября 2023, действующая редакция не открылась): только личное использование, коммерческое запрещено и может преследоваться в гражданском или уголовном порядке, данные входа не передавать, блокировка. Закона, прямо запрещающего продажу записи к врачу, поиск не нашёл, но его отсутствие не доказано: нужен немецкий юрист. Данные о здоровье — особая категория по GDPR. По выдаче поиска, в части регионов гинекология на 116117 только по телефону; по этим пяти городам не проверено.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия"
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия"
+},
+{
+"name": "Köln",
+"slug": "koeln",
+"country": "Германия"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия"
+}
+]
+}
+]

@@ -187,7 +187,6 @@ def main():
         italy = d["state"] == "Italy"
         d["why"] = (LAW.get(d["country"]) or ("консульство Италии грозит посредникам" if italy and d["city"] == "PRISTINA" else "")
                     or ("своя страница Prenot@mi" if italy and d["city"] in IT_DONE else "") or ("меньше 500 заявлений" if d["applied"] < MIN else "")
-                    or ("запись посредника не принимают" if d["state"] == "Spain" and d["country"] == "UNITED ARAB EMIRATES" else "")
                     or ("нет счёта выданных и отказов" if d["rate"] is None else ""))
         d["langs"] = [] if d["why"] else ["en"] + ([LANG[d["country"]]] if d["country"] in LANG else [])
         if d["country"] == "CANADA" and d["city"] == "MONTREAL" and not d["why"]:
@@ -241,6 +240,8 @@ def main():
             head = dict(layout="direction", lang=lg, title=title, description=t["desc"].format(**v), place=place, service=service, h1=h1, goal="visa_page",
                         group=own[1] if own else d["path"]["en"].replace("/", "_"), variant=f"other-{lg}", portal=portal,
                         step1=STEP1[lg], release=first + CUT[lg].rstrip() + (rank + " " + rest if lg != "zh" else rank.strip() + rest))
+            if d["state"] == "Spain" and d["country"] == "UNITED ARAB EMIRATES":  # запрет страницу не отменяет, но сказан прямо
+                head["release"] += {"en": " The visa centre checks that applicants booked for themselves and may refuse a booking made by someone else.", "ar": " يتحقق مركز التأشيرات من أن مقدم الطلب حجز الموعد بنفسه، وقد يرفض حجزًا أجراه شخص آخر."}[lg]
             if lg in PRIV:
                 head["private_text"] = PRIV[lg]
             made[f] = "---\n" + "".join(f"{k}: {q(x)}\n" for k, x in head.items()) + "mass: true\n---\n" + body
