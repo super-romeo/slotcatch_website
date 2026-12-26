@@ -13,22 +13,22 @@ layout: base
 <header>{{ page.place }} · {{ page.service }}</header>
 
 <h1>{{ page.h1 }}</h1>
-<p class="sub">{{ v.sub | default: t.sub }}</p>
+<p class="sub">{{ page.sub | default: v.sub | default: t.sub }}</p>
 {% include passport.html texts=t %}
 
-<div class="honest private"><p><b>{{ t.private_title }}</b> {{ v.private_text | default: t.private_text | replace: "[portal]", portal }}</p></div>
+<div class="honest private"><p><b>{{ t.private_title }}</b> {{ page.private_text | default: v.private_text | default: t.private_text | replace: "[portal]", portal }}</p></div>
 
 {% include buttons.html position="top" texts=t note=note %}
-<div class="honest"><p><b>{{ v.honest_title | default: t.honest_title }}</b> {{ v.honest_text | default: t.honest_text }}</p></div>
+<div class="honest"><p><b>{{ v.honest_title | default: t.honest_title }}</b> {{ page.honest_text | default: v.honest_text | default: t.honest_text }}</p></div>
 <h2>{{ t.h_how }}</h2>
-<ol><li>{{ v.step1 | default: t.step1 }}</li><li>{{ v.step2 | default: t.step2 }}</li><li>{{ page.step3 | default: v.step3 | default: t.step3 }}</li></ol>
+<ol><li>{{ page.step1 | default: v.step1 | default: t.step1 }}</li><li>{{ page.step2 | default: v.step2 | default: t.step2 }}</li><li>{{ page.step3 | default: v.step3 | default: t.step3 }}</li></ol>
 
-<h2>{{ v.h_when | default: t.h_when }}</h2>
+<h2>{{ page.h_when | default: v.h_when | default: t.h_when }}</h2>
 <p>{% if page.unpublished %}{{ v.unpublished[page.unpublished] | default: t.unpublished[page.unpublished] }}{% endif %}{{ page.release }}</p>
 {% if page.law %}<p>{{ t.law }}</p>
 {% endif %}
 <h2>{{ t.h_price }}</h2>
-<div class="card">{{ v.price | default: t.price }}</div>
+<div class="card">{{ page.price | default: v.price | default: t.price }}</div>
 
 <h2>{{ t.h_write }}</h2>
 {% include buttons.html position="bottom" texts=t note=note %}
