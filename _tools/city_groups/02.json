@@ -1,0 +1,3355 @@
+[
+{
+"part": "visa-france",
+"lang": "fr",
+"h1": "Rendez-vous visa France à {city}",
+"place": "Centre de visas TLScontact à {city}",
+"service": "Rendez-vous visa France",
+"release": "Les rendez-vous se prennent en ligne sur le site de TLScontact. En septembre 2026, le journal La Presse décrivait un calendrier qui apparaît à des heures imprévisibles et des attentes pouvant atteindre trois mois ou plus en Tunisie.",
+"portal_url": "https://france-visas.gouv.fr/",
+"ru_office": "Визовый центр Франции TLScontact (Тунис)",
+"ru_service": "Запись на подачу документов на визу во Францию",
+"ru_client": "Жители Туниса: учёба, работа, поездки к семье, туризм",
+"ru_scarcity": "Дефицит доказан прессой: в июне 2026 на официальных площадках регулярно не было ни одного места (статья называет центры в Тунисе и Сфаксе), в сентябре 2026 La Presse писала об ожидании до трёх месяцев и дольше.",
+"ru_blockers": "Нужна учётная запись TLScontact. Сайт TLScontact автоматом не открылся (403), правила о посредниках не проверены. Пресса пишет о перепродаже записей. В городе Тунис тот же оператор принимает и визы Германии и Бельгии, в Сфаксе — только Франция.",
+"profit": 4,
+"cities": [
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://france-visas.gouv.fr/fr/tunisie",
+"fact": "En juin 2026, la presse tunisienne rapportait que les plateformes officielles n'affichaient régulièrement aucun rendez-vous disponible, y compris pour le centre de Tunis.",
+"source": "https://fr.allafrica.com/stories/202606110478.html"
+},
+{
+"name": "Sfax",
+"slug": "sfax",
+"country": "Тунис",
+"url": "https://visas-fr.tlscontact.com/visa/tn/tnSFA2fr/home",
+"fact": "En juin 2026, la presse tunisienne rapportait que les plateformes officielles n'affichaient régulièrement aucun rendez-vous disponible, y compris pour le centre de Sfax.",
+"source": "https://fr.allafrica.com/stories/202606110478.html"
+}
+]
+},
+{
+"part": "visa-france",
+"lang": "fr",
+"h1": "Rendez-vous visa France à {city}",
+"place": "Centre de visas TLScontact à {city}",
+"service": "Rendez-vous visa France",
+"release": "Les rendez-vous se prennent en ligne sur le site de TLScontact, après avoir rempli le formulaire France-Visas. Le centre compétent dépend de la région de résidence au Cameroun.",
+"portal_url": "https://france-visas.gouv.fr/",
+"ru_office": "Визовый центр Франции TLScontact (Камерун)",
+"ru_service": "Запись на подачу документов на визу во Францию",
+"ru_client": "Жители Камеруна: поездки к семье, бизнес, туризм; студентам место даёт Campus France",
+"ru_scarcity": "Дефицит не доказан: города есть у платного сервиса отслеживания. По статье сентября 2026 календарь обычно открыт на четыре–пять недель вперёд.",
+"ru_blockers": "Нужны учётные записи France-Visas и TLScontact. Центр выбирается по региону проживания, свободно менять город нельзя. Статья предупреждает не платить посредникам за гарантию визы; запрета помогать с записью не видели. Сведения о ежедневном добавлении мест не подтверждены. Перед первым заказом проверить календарь.",
+"profit": 2,
+"cities": [
+{
+"name": "Yaoundé",
+"slug": "yaounde",
+"country": "Камерун",
+"source": "https://visasbot.com/schengen-visa-appointment/cameroon"
+},
+{
+"name": "Douala",
+"slug": "douala",
+"country": "Камерун",
+"source": "https://visasbot.com/schengen-visa-appointment/cameroon"
+}
+]
+},
+{
+"part": "rendez-vous-visa-schengen",
+"lang": "fr",
+"h1": "Rendez-vous visa Schengen à {city}",
+"place": "Centre de visas VFS Global pour la Belgique à {city}",
+"service": "Rendez-vous visa Schengen",
+"release": "À Abidjan, les demandes de visa Schengen pour la Belgique et les Pays-Bas sont déposées au centre de visas belge de VFS Global. Vérifiez les modalités de rendez-vous sur le site officiel du centre.",
+"portal_url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-cote-divoire",
+"ru_office": "Визовый центр Бельгии VFS Global (принимает и заявления в Нидерланды)",
+"ru_service": "Запись на подачу документов на шенгенскую визу (Бельгия, Нидерланды)",
+"ru_client": "Жители Кот-д'Ивуара: поездки к семье, бизнес, туризм",
+"ru_scarcity": "Дефицит не проверен: город есть у платного сервиса отслеживания, других данных нет.",
+"ru_blockers": "Порядок записи на странице правительства Нидерландов не описан, бельгийская страница VFS не открылась (403): до первого заказа убедиться, что запись идёт онлайн, и посмотреть календарь. Вход и правила о посредниках не проверены.",
+"profit": 2,
+"cities": [
+{
+"name": "Abidjan",
+"slug": "abidjan",
+"country": "Кот-д'Ивуар",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-cote-divoire",
+"source": "https://visasbot.com/schengen-visa-appointment/cote-divoire"
+}
+]
+},
+{
+"part": "visa-belgique",
+"lang": "fr",
+"h1": "Rendez-vous visa Belgique à {city}",
+"place": "Centre de visas Capago pour la Belgique à {city}",
+"service": "Rendez-vous visa Belgique",
+"release": "Les rendez-vous se prennent en ligne sur le site de Capago, après avoir rempli le formulaire Visa on Web. Les créneaux du mois suivant sont ouverts à la fin de chaque mois ; seuls le mois en cours et le mois suivant peuvent être réservés.",
+"portal_url": "https://be-bf.capago.eu/",
+"ru_office": "Визовый центр Бельгии Capago (Буркина-Фасо)",
+"ru_service": "Запись на подачу документов на визу в Бельгию",
+"ru_client": "Жители Буркина-Фасо: учёба, поездки к семье, бизнес",
+"ru_scarcity": "Прямых сообщений о нехватке нет. Центр открывает места порциями раз в месяц, чтобы избежать наплыва заявлений (объявление без даты, прочитано 26 декабря 2026).",
+"ru_blockers": "Сначала анкета Visa on Web, запись на Capago с предоплатой — решить, кто платит сбор. Правил о посредниках не видели. Время выкладки известно лишь как «конец месяца»; перед первым заказом посмотреть, как быстро уходят места.",
+"profit": 2,
+"cities": [
+{
+"name": "Ouagadougou",
+"slug": "ouagadougou",
+"country": "Буркина-Фасо",
+"url": "https://be-bf.capago.eu/",
+"fact": "En décembre 2026, le site de Capago indiquait que les créneaux du mois suivant étaient ouverts à la fin de chaque mois.",
+"source": "https://be-bf.capago.eu/"
+}
+]
+},
+{
+"part": "visa-belgique",
+"lang": "fr",
+"h1": "Rendez-vous visa Belgique à {city}",
+"place": "Centre de visas TLScontact pour la Belgique à {city}",
+"service": "Rendez-vous visa Belgique",
+"release": "Les rendez-vous se prennent en ligne sur le site de TLScontact. Aucune heure fixe de mise en ligne des créneaux n'est publiée.",
+"portal_url": "https://visas-be.tlscontact.com/en-us/country/sn/vac/snDKR2be",
+"ru_office": "Визовый центр Бельгии TLScontact (Сенегал; также Люксембург)",
+"ru_service": "Запись на подачу документов на визу в Бельгию",
+"ru_client": "Жители Сенегала: учёба, поездки к семье, бизнес",
+"ru_scarcity": "Дефицит не проверен: у платного сервиса на Бельгию приходится 11 % запросов Сенегала, о нехватке мест он не говорит.",
+"ru_blockers": "Нужна учётная запись TLScontact. На странице есть предупреждение о мошенничестве с записью, его текст не открывали — прочитать до первого заказа. Запрета не видели. В Дакаре у нас уже есть другие визовые направления — это отдельная услуга.",
+"profit": 2,
+"cities": [
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://visas-be.tlscontact.com/en-us/country/sn/vac/snDKR2be",
+"source": "https://visasbot.com/schengen-visa-appointment/senegal"
+}
+]
+},
+{
+"part": "visto-portugal",
+"lang": "pt",
+"h1": "Agendamento de visto para Portugal em {city}",
+"place": "Centro de Pedido de Visto de Portugal (VFS Global) em {city}",
+"service": "Agendamento de visto para Portugal",
+"release": "Os agendamentos são feitos online na plataforma da VFS Global. Os adultos têm de fazer uma verificação facial com o passaporte na mão, por isso o requerente participa na marcação.",
+"portal_url": "https://www.vfsglobal.com/en/individuals/index.html",
+"ru_office": "Визовый центр Португалии VFS Global (Ангола)",
+"ru_service": "Запись на визу в Португалию: национальную и шенгенскую",
+"ru_client": "Жители Анголы: работа, учёба, лечение, поездки к семье",
+"ru_scarcity": "Дефицит подтверждён прессой: Expansão 25 мая 2026 писала, что получить место трудно, особенно в высокий сезон. Время выкладки неизвестно.",
+"ru_blockers": "Главное препятствие: с марта 2025 все взрослые проходят проверку лица с паспортом в руках, без участия клиента записать нельзя. VFS заявляет, что по записи не работает с третьими лицами, и просит не платить тем, кто предлагает места. Рабочие визы с 1 июня 2026 — только после предварительного разрешения консульства, посредникам его не дают. Нужна учётная запись VFS. До первого заказа проверить, на каком шаге идёт проверка лица и успеет ли клиент пройти её при появлении места.",
+"profit": 3,
+"cities": [
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://www.vfsglobal.com/en/PDF/media-releases/2026/MR_20261009_Portugal-Luanda-launch_i.pdf",
+"fact": "Em maio de 2026, o jornal Expansão noticiou que era difícil conseguir uma vaga, sobretudo nas épocas altas.",
+"source": "https://expansao.co.ao/angola/detalhe/visto-de-trabalho-para-portugal-so-com-autorizacao-previa-72043.html"
+}
+]
+},
+{
+"part": "cita-visa-schengen",
+"lang": "es",
+"h1": "Cita para visa Schengen en {city}",
+"place": "Centro de solicitud de visas VFS Global en {city}",
+"service": "Cita para visa Schengen",
+"release": "En este centro, las citas para presentar la solicitud de visa Schengen se reservan en línea en el sitio oficial de VFS Global. No todos los países Schengen reciben solicitudes aquí: la visa de España, por ejemplo, se tramita en BLS International.",
+"portal_url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-dominican-republic",
+"ru_office": "Визовый центр VFS Global (подтверждены Нидерланды)",
+"ru_service": "Запись на подачу документов на шенгенскую визу",
+"ru_client": "Жители Доминиканской Республики: поездки к семье, туризм, бизнес",
+"ru_scarcity": "Дефицит не проверен: город есть у платного сервиса отслеживания, других данных нет.",
+"ru_blockers": "Нужна учётная запись VFS (не открывалась). Страница правительства Нидерландов советует не записываться через посредника; об отмене таких записей не сказано. Перед первым заказом проверить календарь и какие страны принимает центр.",
+"profit": 2,
+"cities": [
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-dominican-republic",
+"source": "https://visasbot.com/schengen-visa-appointment/dominican-republic"
+}
+]
+},
+{
+"part": "visa-espana",
+"lang": "es",
+"h1": "Cita para la visa de España en {city}",
+"place": "Centro de visados de España BLS International en {city}",
+"service": "Cita para visa de España",
+"release": "Las citas para presentar la solicitud de visa de España se reservan en línea en el sitio de BLS International, el centro de visados que trabaja para el consulado.",
+"portal_url": "https://www.blsspainvisa.com/",
+"ru_office": "Визовый центр Испании BLS International",
+"ru_service": "Запись на визу в Испанию: шенгенскую, учебную и другие национальные",
+"ru_client": "Жители Эквадора, Перу, Колумбии и Доминиканской Республики: учёба, поездки к семье, туризм",
+"ru_scarcity": "Кито: места на три недели вперёд выкладывают по средам с 19:00, разбирают быстро (страница BLS и пресса 2026 года). Гуаякиль: по странице BLS — по четвергам с 20:00, но проверяющий нашёл этот час лишь в объявлении консульства за май 2024. Лима: консульство 29 мая 2026 признало, что мест иногда мало. Богота: коммерческий блог (ноябрь 2025) пишет, что места уходят за минуты. Санто-Доминго: нехватка не показана, в июле 2026 добавили 30 учебных мест в день.",
+"ru_blockers": "Нужна запись на сайте BLS, у каждой страны свой сайт (Эквадор — ecuador.blsspainvisa.com, Колумбия — colombia.blsspainvisa.com); проверяющему они ответили отказом (403), вход не проверен. BLS называет покупку записи мошеннической практикой, а записи с неверными данными отменяет — указывать только настоящие данные клиента. Консульство в Лиме предупреждает о посредниках и с 1 июня 2026 требует распечатанное письмо о записи. По словам блога, в Боготе BLS блокирует ботов. Национальные визы в Гуаякиле — по почте, а не в календаре: такие заказы не брать. Перед первым заказом проверить час выкладки в Гуаякиле и наличие нехватки в Санто-Доминго.",
+"profit": 4,
+"cities": [
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор",
+"url": "https://ecuador.blsspainvisa.com/quito/",
+"fact": "Según la prensa ecuatoriana, en 2026 las citas de Quito para las tres semanas siguientes se publicaban cada miércoles a las 19:00; en diciembre de 2026 BLS indicaba que se ocupaban con rapidez.",
+"source": "https://ecuador.blsspainvisa.com/quito/"
+},
+{
+"name": "Guayaquil",
+"slug": "guayaquil",
+"country": "Эквадор",
+"url": "https://ecuador.blsspainvisa.com/guayaquil/",
+"fact": "En diciembre de 2026, la página de BLS para Guayaquil indicaba que las citas se ocupaban rápidamente por la alta demanda. En Guayaquil, las citas para visados nacionales se piden por correo electrónico y no en el calendario en línea.",
+"source": "https://ecuador.blsspainvisa.com/guayaquil/"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://exteriores.gob.es/Consulados/lima/es/Comunicacion/Noticias/Paginas/Articulos/Informaci%C3%B3n-importante-sobre-la-temporada-de-visados-de-estudios-2026.aspx",
+"fact": "En mayo de 2026, el Consulado General de España en Lima informó de que la alta demanda limitaba en ocasiones la disponibilidad de citas.",
+"source": "https://exteriores.gob.es/Consulados/lima/es/Comunicacion/Noticias/Paginas/Articulos/Informaci%C3%B3n-importante-sobre-la-temporada-de-visados-de-estudios-2026.aspx"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://colombia.blsspainvisa.com",
+"source": "https://immigrationstartguide.com/blog/cita-previa-consulado-espanol-bogota"
+},
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://exteriores.gob.es/Consulados/santodomingo/es/Comunicacion/Noticias/Paginas/Articulos/20260702_NOT01.aspx",
+"source": "https://exteriores.gob.es/Consulados/santodomingo/es/Comunicacion/Noticias/Paginas/Articulos/20260702_NOT01.aspx"
+}
+]
+},
+{
+"part": "shengen-qianzheng-yuyue",
+"lang": "zh",
+"h1": "{city}申根签证预约（TLScontact签证中心）",
+"place": "{city}TLScontact签证申请中心",
+"service": "申根签证预约",
+"release": "荷兰、法国等国的申根签证，须通过TLScontact官方网站在线预约递交材料的时间。荷兰签证最早可在出行前6个月提出申请。",
+"portal_url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china",
+"ru_office": "Визовый центр TLScontact (Китай; подтверждены Нидерланды, там же Франция)",
+"ru_service": "Запись на подачу документов на шенгенскую визу",
+"ru_client": "Жители Китая: туризм, бизнес, учёба, поездки к семье",
+"ru_scarcity": "По Нидерландам дефицит не доказан. Статьи на Sohu: в Шанхае запись на визу во Францию в июне 2026 была не раньше середины сентября; в мае 2026 Пекин, Шанхай и Гуанчжоу названы самыми трудными для шенгенских виз. По остальным двенадцати городам данных нет.",
+"ru_blockers": "Нужна учётная запись TLScontact. Страница правительства Нидерландов советует не записываться через посредника; правила об отмене не видели. Принимают только жителей Китая. По Франции сбор, по сведениям из поиска, с 16 июня 2026 платят онлайн до подтверждения записи. Перед первым заказом проверить календарь нужной страны в этом городе.",
+"profit": 2,
+"cities": [
+{
+"name": "上海",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china",
+"fact": "据搜狐网2026年6月刊登的一篇文章，当时上海领区法国签证最早只能约到9月中旬。",
+"source": "https://www.sohu.com/a/1037207760_122844790"
+},
+{
+"name": "北京",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china",
+"fact": "据搜狐网2026年5月刊登的一篇文章，北京是当时申根签证最难预约的领区之一。",
+"source": "https://www.sohu.com/a/1022802609_120384059"
+},
+{
+"name": "广州",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china",
+"fact": "据搜狐网2026年5月刊登的一篇文章，广州是当时申根签证最难预约的领区之一。",
+"source": "https://www.sohu.com/a/1022802609_120384059"
+},
+{
+"name": "长沙",
+"slug": "changsha",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "成都",
+"slug": "chengdu",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "重庆",
+"slug": "chongqing",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "福州",
+"slug": "fuzhou",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "杭州",
+"slug": "hangzhou",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "济南",
+"slug": "jinan",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "昆明",
+"slug": "kunming",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "南京",
+"slug": "nanjing",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "沈阳",
+"slug": "shenyang",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "深圳",
+"slug": "shenzhen",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "武汉",
+"slug": "wuhan",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+},
+{
+"name": "西安",
+"slug": "xian",
+"country": "Китай",
+"url": "https://visas-nl.tlscontact.com/en-us",
+"source": "https://www.netherlandsworldwide.nl/visa-the-netherlands/schengen-visa/apply-china"
+}
+]
+},
+{
+"part": "zapis-politsiya-inostrancev-vnzh",
+"lang": "ru",
+"h1": "Запись в полицию по делам иностранцев — {city}",
+"place": "Отделение полиции по делам иностранцев (OCP PZ), {city}",
+"service": "запись по виду на жительство",
+"release": "Новые места появляются в общей системе МВД Словакии с 15:00, с интервалом в 20 минут, если следующий день рабочий. Без авторизации видны даты на 40 календарных дней вперёд, с авторизацией — на 60, а отменённые места возвращаются в систему. В июне 2026 года омбудсмен Словакии сообщил о повторяющихся жалобах по всей стране на то, что свободных мест нет.",
+"portal_url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"ru_office": "Отделение полиции по делам иностранцев Словакии (OCP PZ)",
+"ru_service": "Запись на приём по виду на жительство",
+"ru_client": "Иностранцы, которые живут в Словакии или переезжают туда: подача на вид на жительство, продление. Ищут на украинском, русском, английском и словацком",
+"ru_scarcity": "Дефицит подтверждён по стране в целом: омбудсмен 15.06.2026 писал о повторных жалобах на отсутствие мест. По отдельным городам данных нет.",
+"ru_blockers": "Вход не нужен: имя, дата рождения, мобильный, почта; авторизованные входят по документу ВНЖ и коду BOK. По общим правилам записаться может сам иностранец или уполномоченное лицо, на имя иностранца, — вероятно, нужна доверенность. Одна запись на человека за 15 дней по всем отделениям, отменённые тоже считаются; неявка без отмены за 12 часов — блокировка до 60 дней. Человека узнают по имени, телефону или почте, поэтому один контакт на нескольких клиентов нельзя. В июне 2025 пресса писала о расследовании полиции по перепродаже записей. Вне Братиславы подача документов, биометрия и выдача идут и в часы без записи — спрос там может быть ниже. До первого заказа: форма доверенности и какая услуга клиенту требует записи.",
+"profit": 3,
+"cities": [
+{
+"name": "Братислава",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://vop.gov.sk/wp-content/uploads/2026/06/Tlacova-sprava-VOP-15.-06.-2026.pdf"
+},
+{
+"name": "Дунайска-Стреда",
+"slug": "dunayska-streda",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Трнава",
+"slug": "trnava",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Тренчин",
+"slug": "trenchin",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Нитра",
+"slug": "nitra",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Нове-Замки",
+"slug": "nove-zamki",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Банска-Бистрица",
+"slug": "banska-bistrica",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Римавска-Собота",
+"slug": "rimavska-sobota",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Жилина",
+"slug": "zhilina",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Кошице",
+"slug": "koshice",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Михаловце",
+"slug": "mihalovce",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Прешов",
+"slug": "preshov",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+},
+{
+"name": "Ружомберок",
+"slug": "ruzhomberok",
+"country": "Словакия",
+"url": "https://www.minv.sk/?objednavaci-system-na-ocp",
+"source": "https://www.minv.sk/?kontakty-hranicnej-a-cudzineckej-policie"
+}
+]
+},
+{
+"part": "zapis-ekzamen-prava-teoriya",
+"lang": "ru",
+"h1": "Запись на экзамен на водительские права — {city}",
+"place": "Агентство обслуживания МВД Грузии, {city}",
+"service": "теоретический экзамен на права",
+"release": "На теоретический экзамен записываются онлайн на сайте Агентства обслуживания МВД Грузии. В июле 2026 года издание «Т—Ж» писало, что в стране на экзамен есть очереди.",
+"portal_url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"ru_office": "Агентство обслуживания МВД Грузии",
+"ru_service": "Запись на теоретический экзамен на водительские права",
+"ru_client": "Русскоязычные и другие иностранцы, живущие в Грузии, а также местные жители, которые получают права",
+"ru_scarcity": "По городу дефицит подтверждён только в Рустави: 09.07.2026 ближайшие даты были 18–19 августа; по словам читателя «Т—Ж», места там уходят за 5–10 минут. По стране «Т—Ж» писал об очередях 29.07.2026. В остальных городах дефицит не проверен.",
+"ru_blockers": "Учётная запись не описана: нужны личный номер или номер паспорта, грузинский телефон для кода подтверждения и пошлина 56 лари при записи — решить, кто её платит. Условия экзамена о записи через других молчат. Иностранец должен доказать 185 дней проживания за последние 12 месяцев; документы подаются в сервисном центре до допуска к экзамену. Экзамен на площадке — живая очередь без записи; городской можно бронировать после 15 дней ожидания (90 лари). До первого заказа: открыть форму и сверить список городов — официальная страница при проверке не прочиталась.",
+"profit": 3,
+"cities": [
+{
+"name": "Рустави",
+"slug": "rustavi",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"fact": "По данным издания «Т—Ж», 9 июля 2026 года ближайшие даты теоретического экзамена в Рустави были только на 18–19 августа.",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Батуми",
+"slug": "batumi",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Телави",
+"slug": "telavi",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Кутаиси",
+"slug": "kutaisi",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Гори",
+"slug": "gori",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Ахалцихе",
+"slug": "ahalcihe",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Сачхере",
+"slug": "sachhere",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Озургети",
+"slug": "ozurgeti",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Зугдиди",
+"slug": "zugdidi",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Поти",
+"slug": "poti",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Амбролаури",
+"slug": "ambrolauri",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+},
+{
+"name": "Ахалкалаки",
+"slug": "ahalkalaki",
+"country": "Грузия",
+"url": "https://my.sa.gov.ge/drivinglicenses/theoreticalexam",
+"source": "https://t-j.ru/georgia-driving-license/"
+}
+]
+},
+{
+"part": "romanian-passport-in-romania",
+"lang": "en",
+"h1": "Romanian passport appointment in {city}",
+"place": "Public Community Passport Service (SPCP) {city}",
+"service": "Romanian passport application",
+"release": "Passport appointments are booked online on the portal of the Romanian Ministry of Internal Affairs, and freed places reappear daily. The office also serves some people without an appointment, within its daily capacity.",
+"portal_url": "https://hub.mai.gov.ro/epasapoarte/programari/harta",
+"ru_office": "Уездная паспортная служба Румынии (SPCP)",
+"ru_service": "Запись на подачу на румынский паспорт",
+"ru_client": "Граждане Румынии, в том числе живущие за границей, которым нужен новый паспорт. Ищут по-румынски; такого языка у страниц нет, поэтому английский",
+"ru_scarcity": "Дефицит в Яссах подтверждён местной газетой в июне 2026: запись была занята до 4 сентября 2026, места освобождаются каждый день. Свежее данных нет.",
+"ru_blockers": "Вход обычно не нужен, данные вводятся прямо в форму. Форма, по прессе, просит CNP дополнительных лиц. Условия сайта о записи через других не прочитаны. Служба в Яссах принимает и без записи в пределах дневной нормы — платить за запись захотят не все. До первого заказа: условия сайта и есть ли сейчас свободные места.",
+"profit": 2,
+"cities": [
+{
+"name": "Iași",
+"slug": "iasi",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/harta",
+"fact": "In June 2026 a local newspaper reported that passport appointments in Iași county were taken up to 4 September 2026.",
+"source": "https://www.bzi.ro/cerere-ridicata-la-serviciul-de-pasapoarte-iasi-zilnic-apar-locuri-noi-desi-programarile-sunt-facute-pana-in-luna-septembrie-5556177"
+}
+]
+},
+{
+"part": "gosekzamen-polskiy-b1",
+"lang": "ru",
+"h1": "Запись на экзамен по польскому B1 — {city}",
+"place": "Центр государственного экзамена по польскому языку, {city}",
+"service": "государственный экзамен по польскому",
+"release": "Каждый экзаменационный центр открывает собственную онлайн-запись, число мест на сессию ограничено. По календарю государственной комиссии сессии 2027 года назначены на 6–7 марта, 24–25 апреля, 12–13 июня, 2–3 октября и 27–28 ноября.",
+"portal_url": "https://certyfikatpolski.pl",
+"ru_office": "Центр государственного экзамена по польскому языку как иностранному",
+"ru_service": "Запись на государственный экзамен по польскому B1/B2",
+"ru_client": "Украинцы, белорусы, россияне и другие иностранцы в Польше, которым сертификат нужен для карты резидента ЕС или гражданства",
+"ru_scarcity": "Сервис отслеживания пишет, что центры закрывают запись по исчерпании мест, иногда за несколько минут; он перечисляет все эти города (26.12.2026). На странице центра подтверждено только в Ольштыне: 60 мест на декабрь 2026 заняты. Лимиты: Щецин 100, Седльце 45, Кельце 30. По остальным городам дефицит отдельно не проверен.",
+"ru_blockers": "Общего портала нет: у каждого центра своя форма и час открытия, запись на 6–7 марта 2027 открывается в основном 5–8 января 2027, отдельные центры — до 21 января. Входа обычно нет, затем перевод центру; в Слупске нужен вход Google; Open Mind (Щецин) продаёт место в магазине, форму шлют за 24 часа. На прочитанных страницах запрета записи через других нет, но Fundacja Wolność i Demokracja (центр в Варшаве) пишет, что с посредниками не сотрудничает; возможно, центры не берут нескольких кандидатов с одной почты — каждому свой адрес. До первого заказа: регламент центра и кто вносит плату. Страница Жешувского университета прочитана частично; свои страницы центров Познани, Катовице, Ополе и Бельско-Бялы не открывались. Семь других городов этой услуги уже есть в нашем списке.",
+"profit": 4,
+"cities": [
+{
+"name": "Вроцлав",
+"slug": "vroclav",
+"country": "Польша",
+"url": "https://sjpkc.uwr.edu.pl/certyfikat/cert-aktualnosci/",
+"fact": "Вроцлавский университет назначил открытие записи на мартовскую сессию 2027 года на 7 января 2027 года, 14:00, и принимает заявки до исчерпания мест.",
+"source": "https://sjpkc.uwr.edu.pl/certyfikat/cert-aktualnosci/"
+},
+{
+"name": "Познань",
+"slug": "poznan",
+"country": "Польша",
+"url": "https://simplypolish.pl/certyfikat/",
+"fact": "По данным сервиса, который отслеживает запись, на декабрь 2026 года центры Познани объявили открытие записи на мартовскую сессию 2027 года на 7 января, 08:00, и 8 января, 10:00.",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Катовице",
+"slug": "katovice",
+"country": "Польша",
+"url": "https://www.sjikp.us.edu.pl/pl/formularz-rejestracyjnypodstawowe-informacje/",
+"fact": "По данным сервиса, который отслеживает запись, на декабрь 2026 года Силезский университет объявил открытие записи на мартовскую сессию 2027 года на 6 января, около 10:00.",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Щецин",
+"slug": "shchecin",
+"country": "Польша",
+"url": "https://polski.usz.edu.pl/",
+"fact": "По данным сервиса, который отслеживает запись, на декабрь 2026 года центры Щецина объявили открытие записи на мартовскую сессию 2027 года на 5, 7 и 21 января.",
+"source": "https://polski.usz.edu.pl/"
+},
+{
+"name": "Белосток",
+"slug": "belostok",
+"country": "Польша",
+"url": "https://zgoda-studio.pl/pl/egzaminy/",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Жешув",
+"slug": "zheshuv",
+"country": "Польша",
+"url": "https://www.ur.edu.pl/pl/wydzialy/wydzial-filologiczny/jednostki/instytut-polonistyki-i-dziennikarstwa/rejestracja-na-egzamin",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Ополе",
+"slug": "opole",
+"country": "Польша",
+"url": "https://ij.uni.opole.pl/informacje-ogolne/",
+"fact": "По данным сервиса, который отслеживает запись, на декабрь 2026 года Опольский университет объявил открытие записи на мартовскую сессию 2027 года на 7 января, 12:00.",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Торунь",
+"slug": "torun",
+"country": "Польша",
+"url": "https://centrumpolonia.org/?page_id=8",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Ольштын",
+"slug": "olshtyn",
+"country": "Польша",
+"url": "https://www.uwm.edu.pl/okjp/eng-pol/pol1-aktu.htm",
+"fact": "Варминьско-Мазурский университет сообщил, что все 60 мест на декабрьскую сессию 2026 года заняты.",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Кельце",
+"slug": "kelce",
+"country": "Польша",
+"url": "https://centrum.ujk.edu.pl/egzaminy-certyfikatowe/",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Ченстохова",
+"slug": "chenstohova",
+"country": "Польша",
+"url": "https://form.jotform.com/252086121247350",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Бельско-Бяла",
+"slug": "belsko-byala",
+"country": "Польша",
+"url": "https://wseh.pl/pl/page/oferta-edukacyjna/szkola-kultury-i-jezyka-polskiego.html",
+"fact": "По данным сервиса, который отслеживает запись, на декабрь 2026 года центр в Бельско-Бяле объявил открытие записи на мартовскую сессию 2027 года на 7 января, 10:00.",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Пшемысль",
+"slug": "pshemysl",
+"country": "Польша",
+"url": "https://ckjp.pansp.pl/egzamin-certyfikatowy/",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Седльце",
+"slug": "sedlce",
+"country": "Польша",
+"url": "https://ojp.uws.edu.pl/oferta/egzaminy-certyfikowane",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Слупск",
+"slug": "slupsk",
+"country": "Польша",
+"url": "https://sjo.upsl.edu.pl/studium-praktycznej-nauki-jezykow-obcych/panstwowy-egzamin-certyfikatowy-z-jezyka-polskiego-jako-obcego/rejestracja-na-egzamin",
+"source": "https://zapisyb1b2.pl/"
+},
+{
+"name": "Гёрлиц",
+"slug": "gerlic",
+"country": "Германия",
+"url": "https://kokopol.eu/event/egzamin-certyfikat-polski-b1-dla-doroslych-b2-dla-mlodziezy/?lang=pl",
+"source": "https://zapisyb1b2.pl/"
+}
+]
+},
+{
+"part": "practical-driving-test",
+"lang": "en",
+"h1": "Practical driving test appointment in {city}",
+"place": "Road Transport Department, {city}",
+"service": "practical driving test",
+"release": "Practical driving tests are booked through the online services of the Road Transport Department. In June 2026 the department urged learners across Cyprus to book as soon as they get their learner permit, because demand stays high.",
+"portal_url": "https://www.gov.cy/en/service/booking-in-advance-an-examination-to-obtain-a-driving-license/",
+"ru_office": "Департамент дорожного транспорта Кипра (TOM)",
+"ru_service": "Запись на практический экзамен по вождению",
+"ru_client": "Ученики автошкол на Кипре и живущие там иностранцы, которым нужны кипрские права",
+"ru_scarcity": "Дефицит подтверждён по всем пяти районам прессой за 17.10.2025: Никосия до девяти месяцев, Лимасол около восьми, Пафос, Ларнака и Фамагуста — четыре-пять. В июне 2026 департамент говорил о высоком спросе по стране; сроков по районам за 2026 год нет.",
+"ru_blockers": "Нужна регистрация в системе дорожного транспорта; требует ли она CY Login или национального электронного удостоверения, не установлено: страница gov.cy при проверке не открылась (403). Правила ужесточили около 2024 года против массовой брони автошколами; запрета записи через другого для одного ученика не найдено, но и разрешения тоже. Иностранец должен доказать больше 185 дней проживания. До первого заказа: способ входа, список районов в форме, правила о помощниках.",
+"profit": 3,
+"cities": [
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://www.gov.cy/en/service/booking-in-advance-an-examination-to-obtain-a-driving-license/",
+"fact": "In October 2025 the newspaper Politis reported waits of up to nine months for a practical driving test in Nicosia.",
+"source": "https://en.politis.com.cy/social-lens/963144/driving-test-backlog-drags-on-severe-delays-persist"
+},
+{
+"name": "Limassol",
+"slug": "limassol",
+"country": "Кипр",
+"url": "https://www.gov.cy/en/service/booking-in-advance-an-examination-to-obtain-a-driving-license/",
+"fact": "In July 2025 the Cyprus Mail reported that Limassol was booking practical tests for August 2026, and in October 2025 Politis put the wait at about eight months.",
+"source": "https://cyprus-mail.com/2025/07/19/drivers-licence-exam-delays-stretch-to-over-a-year-in-some-districts"
+},
+{
+"name": "Paphos",
+"slug": "paphos",
+"country": "Кипр",
+"url": "https://www.gov.cy/en/service/booking-in-advance-an-examination-to-obtain-a-driving-license/",
+"fact": "In July 2025 the Cyprus Mail reported that booking in Paphos was closed, and in October 2025 Politis put the wait at roughly four to five months.",
+"source": "https://cyprus-mail.com/2025/07/19/drivers-licence-exam-delays-stretch-to-over-a-year-in-some-districts"
+},
+{
+"name": "Larnaca",
+"slug": "larnaca",
+"country": "Кипр",
+"url": "https://www.gov.cy/en/service/booking-in-advance-an-examination-to-obtain-a-driving-license/",
+"fact": "In October 2025 the newspaper Politis reported a wait of roughly four to five months for a practical driving test in Larnaca.",
+"source": "https://en.politis.com.cy/social-lens/963144/driving-test-backlog-drags-on-severe-delays-persist"
+},
+{
+"name": "Famagusta",
+"slug": "famagusta",
+"country": "Кипр",
+"url": "https://www.gov.cy/en/service/booking-in-advance-an-examination-to-obtain-a-driving-license/",
+"fact": "In October 2025 the newspaper Politis reported a wait of roughly four to five months for a practical driving test in the Famagusta district.",
+"source": "https://en.politis.com.cy/social-lens/963144/driving-test-backlog-drags-on-severe-delays-persist"
+}
+]
+},
+{
+"part": "afspraak-paspoort-buitenland",
+"lang": "nl",
+"h1": "Afspraak voor een paspoort in {city} als u in het buitenland woont",
+"place": "gemeentebalie {city}",
+"service": "paspoort of ID-kaart aanvragen",
+"release": "Nederlanders die in het buitenland wonen, maken online een afspraak via de website van de gemeente. De landelijke site NederlandWereldwijd vermeldde in december 2026 voor deze balie een wachttijd van minstens vier weken tot de eerste afspraak. Volgens dezelfde site komen er soms plaatsen vrij door annuleringen.",
+"portal_url": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente",
+"ru_office": "Муниципалитет Нидерландов, принимающий граждан, живущих за границей",
+"ru_service": "Паспорт или ID-карта для граждан Нидерландов, живущих за границей (запись напрямую, без предварительной загрузки документов)",
+"ru_client": "Граждане Нидерландов, живущие за границей, которым нужен новый паспорт или ID-карта",
+"ru_scarcity": "Ожидание подтверждено общенациональной таблицей NederlandWereldwijd от 24.12.2026: Берген-оп-Зом и Бергейк 12–14 недель, Дидам 12, Энсхеде 6–8, Алтен 4–6. В Берген-оп-Зоме календарь на три месяца вперёд заполнен, новая неделя открывается по пятницам в 09:00; в Бергейке места видны на 14 недель вперёд. По остальным часы выкладки не найдены.",
+"ru_blockers": "На страницах Бергейка, Берген-оп-Зома, Дидама и Алтена вход через DigiD для записи не упомянут, но сами формы записи не открывали. О записи через других страницы молчат; на приём заявитель приходит лично. Страница Энсхеде не открылась (403): вход и правила не проверены. До первого заказа пройти форму записи и посмотреть, какие данные она просит и можно ли перенести запись.",
+"profit": 3,
+"cities": [
+{
+"name": "Bergen op Zoom",
+"slug": "bergen-op-zoom",
+"country": "Нидерланды",
+"url": "https://bergenopzoom.mijnafspraakmaken.nl/?product=144",
+"fact": "In december 2026 meldde NederlandWereldwijd een wachttijd van 12 tot 14 weken, en volgens de gemeente ging toen elke vrijdag om 09.00 uur een nieuwe week in de agenda open.",
+"source": "https://www.bergenopzoom.nl/paspoort-id-kaart-voor-nederlanders-die-in-het-buitenland-wonen"
+},
+{
+"name": "Bergeijk",
+"slug": "bergeijk",
+"country": "Нидерланды",
+"url": "https://bergeijk.mijnafspraakmaken.nl/?product=123",
+"fact": "In december 2026 meldde NederlandWereldwijd een wachttijd van 12 tot 14 weken voor een eerste afspraak in Bergeijk.",
+"source": "https://www.bergeijk.nl/paspoort-voor-nederlanders-in-het-buitenland"
+},
+{
+"name": "Didam",
+"slug": "didam",
+"country": "Нидерланды",
+"url": "https://formulieren.montferland.info/form/reisdocument-aanvragen/eerste-stap-0",
+"fact": "In december 2026 meldde NederlandWereldwijd een wachttijd van 12 weken voor een eerste afspraak bij de gemeente Montferland, die deze aanvragen in Didam behandelt.",
+"source": "https://www.montferland.info/reisdocument-voor-nederlanders-wonend-het-buitenland"
+},
+{
+"name": "Enschede",
+"slug": "enschede",
+"country": "Нидерланды",
+"url": "https://www.enschede.nl/paspoort-en-id-kaart-nederlander-in-het-buitenland",
+"fact": "In december 2026 meldde NederlandWereldwijd een wachttijd van 6 tot 8 weken voor een eerste afspraak in Enschede.",
+"source": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente"
+},
+{
+"name": "Aalten",
+"slug": "aalten",
+"country": "Нидерланды",
+"url": "https://aalten.mijnafspraakmaken.nl/?product=87",
+"fact": "In december 2026 meldde NederlandWereldwijd een wachttijd van 4 tot 6 weken voor een eerste afspraak in Aalten.",
+"source": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente"
+}
+]
+},
+{
+"part": "paspoort-buitenland-documenten-vooraf",
+"lang": "nl",
+"h1": "Paspoort voor Nederlanders in het buitenland: balie {city}",
+"place": "gemeentebalie {city}",
+"service": "paspoort of ID-kaart vanuit het buitenland",
+"release": "Nederlanders die in het buitenland wonen, leveren eerst online hun gegevens en documenten aan. Pas als het dossier compleet is, volgt een uitnodiging om een afspraak te maken.",
+"portal_url": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente",
+"ru_office": "Муниципалитет Нидерландов, принимающий граждан, живущих за границей",
+"ru_service": "Паспорт или ID-карта для граждан Нидерландов, живущих за границей (сначала документы, потом запись по приглашению)",
+"ru_client": "Граждане Нидерландов, живущие за границей, которым нужен новый паспорт или ID-карта",
+"ru_scarcity": "Общенациональная таблица NederlandWereldwijd от 24.12.2026: Венло и Схипхол 8–10 недель, Маастрихт 6–8, Бреда и Слёйс 4–6, Херлен 4–5, Неймеген 3–4. Для Бреды и Неймегена это срок проверки документов, а не нехватка мест. В Маастрихте дефицитна сама подача: не больше 200 заявок в неделю, новый приём со вторника 10:00.",
+"ru_blockers": "Поймать место до одобрения документов нельзя: ссылка или приглашение приходит после проверки (в Венло — до 20 рабочих дней после полного комплекта). В Венло анкету можно подать без DigiD; в Неймегене DigiD упомянут только для согласия родителей; по остальным вход не проверен. Запрета на запись через других на открытых страницах нет, на приём заявитель приходит лично. Страница Схипхола (Харлеммермер) не открылась (403). У Бреды шаг с приглашением известен только из общенациональной таблицы. До первого заказа проверить, чья почта получает ссылку и сколько она действует.",
+"profit": 2,
+"cities": [
+{
+"name": "Venlo",
+"slug": "venlo",
+"country": "Нидерланды",
+"url": "https://www.venlo.nl/paspoort-en-identiteitskaart-voor-nederlanders-die-het-buitenland-wonen",
+"fact": "In december 2026 meldde NederlandWereldwijd een wachttijd van 8 tot 10 weken voor een eerste afspraak in Venlo.",
+"source": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente"
+},
+{
+"name": "Schiphol",
+"slug": "schiphol",
+"country": "Нидерланды",
+"url": "https://haarlemmermeergemeente.nl/paspoort-of-identiteitskaart-voor-nederlanders-in-het-buitenland",
+"fact": "In december 2026 meldde NederlandWereldwijd een wachttijd van 8 tot 10 weken voor een eerste afspraak aan de balie op Schiphol.",
+"source": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente"
+},
+{
+"name": "Maastricht",
+"slug": "maastricht",
+"country": "Нидерланды",
+"url": "https://www.gemeentemaastricht.nl/documenten-aanvragen/paspoort-identiteitskaart-nederlanders-die-het-buitenland-wonen",
+"fact": "In december 2026 nam de gemeente Maastricht volgens haar eigen website hoogstens 200 aanvragen per week aan; was dat aantal bereikt, dan kon het weer vanaf dinsdag 10.00 uur.",
+"source": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente"
+},
+{
+"name": "Breda",
+"slug": "breda",
+"country": "Нидерланды",
+"url": "https://www.breda.nl/paspoort-en-identiteitskaart-voor-nederlanders-die-het-buitenland-wonen",
+"source": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente"
+},
+{
+"name": "Sluis",
+"slug": "sluis",
+"country": "Нидерланды",
+"url": "https://www.gemeentesluis.nl/Inwoners/Paspoort_rijbewijs_uittreksels/Paspoort_en_ID_kaart_voor_Nederlanders_in_het_buitenland",
+"fact": "In december 2026 meldde NederlandWereldwijd een wachttijd van 4 tot 6 weken voor een eerste afspraak in Sluis.",
+"source": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente"
+},
+{
+"name": "Heerlen",
+"slug": "heerlen",
+"country": "Нидерланды",
+"url": "https://www.heerlen.nl/paspoort-of-identiteitskaart-voor-nederlanders-die-in-het-buitenland-wonen",
+"fact": "In december 2026 meldde NederlandWereldwijd een wachttijd van 4 tot 5 weken voor een eerste afspraak in Heerlen.",
+"source": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente"
+},
+{
+"name": "Nijmegen",
+"slug": "nijmegen",
+"country": "Нидерланды",
+"url": "https://www.nijmegen.nl/diensten/paspoort-en-identiteitskaart/paspoort-en-id-kaart-voor-nederlanders-die-in-het-buitenland-wonen/",
+"source": "https://www.nederlandwereldwijd.nl/paspoort-id-kaart/afspraak-grensgemeente"
+}
+]
+},
+{
+"part": "cita-previa-extranjeria",
+"lang": "es",
+"h1": "Cita previa de extranjería en {city}",
+"place": "Policía Nacional u Oficina de Extranjería de {city}",
+"service": "trámites de extranjería (TIE, NIE)",
+"release": "Las citas se piden por internet en el portal oficial de cita previa de extranjería, eligiendo primero la provincia y después la oficina. Cada oficina publica sus propias citas y no consta una hora fija de apertura. Los trámites disponibles (huellas o recogida de la TIE, NIE, certificado de ciudadano de la UE) dependen de la oficina.",
+"portal_url": "https://icp.administracionelectronica.gob.es",
+"ru_office": "Национальная полиция (комиссариат) или Oficina de Extranjería",
+"ru_service": "Запись по делам иностранцев: отпечатки для TIE, получение карты TIE, NIE, сертификат гражданина ЕС (набор услуг у каждого отделения свой)",
+"ru_client": "Иностранцы, живущие в Испании или переезжающие туда: получают или продлевают карту TIE, оформляют NIE; граждане ЕС — за сертификатом регистрации",
+"ru_scarcity": "По всей семье дефицит не доказан. Кордова: профсоюз CSIF 06.08.2026 писал, что записаться на TIE практически невозможно. По данным платного сервиса слежения на 26.12.2026, ноль мест за 7 дней в провинциях Алава, Авила, Бадахос, Кантабрия, Кастельон, Кордова, Хаэн, Ла-Риоха, Самора; мало (2–5 за 7 дней) — Понтеведра, Наварра, Касерес, Альмерия, Вальядолид; Леон — 10 за 30 дней. В других провинциях мест находят много (Аликанте 552, Малага 474, Валенсия 303 за 7 дней): дефицит там не доказан, как быстро места уходят — неизвестно. По малым городам известно лишь, что отделение есть в списке сервиса; дефицит не проверен.",
+"ru_blockers": "Официальный портал не открывали: вход, капча и правила о третьих лицах не проверены. Газета Ara (30.01.2026) пишет об ограничениях на человека, IP-адрес, телефон и почту. На отпечатки и за картой заявитель приходит лично. Риск: по результату поиска (страница МВД не открылась), полиция раскрыла группу, продававшую записи, добытые ботами; до первого заказа проверить законность записи за клиента. С октября 2026 часть записей на отпечатки назначается автоматически (по вторичным источникам, замечено в Мадриде). Перед заказом сверить услуги отделения: Паленсия — без отпечатков и NIE, Лусена — только получение TIE, Убеда — NIE, без отпечатков и выдачи TIE. Сервис не зафиксировал ни одной записи в Лусене, Линаресе, Убеде, Кастро-Урдиалесе, Асторге, Понферраде, Сан-Андрес-дель-Рабанедо, Альмендралехо, Дон-Бенито, Мериде, Сафре.",
+"profit": 3,
+"cities": [
+{
+"name": "Vitoria-Gasteiz",
+"slug": "vitoria-gasteiz",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas no había detectado ninguna cita de extranjería en Álava en los siete días anteriores; la última era del 7 de diciembre.",
+"source": "https://citaping.es/availability/araba/"
+},
+{
+"name": "Ávila",
+"slug": "avila",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas no había detectado ninguna cita de extranjería en la provincia de Ávila en los siete días anteriores; la última era del 18 de diciembre.",
+"source": "https://citaping.es/availability/avila/"
+},
+{
+"name": "Badajoz",
+"slug": "badajoz",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "En diciembre de 2026, un servicio que rastrea citas detectó solo 3 citas de extranjería en 30 días en la provincia de Badajoz.",
+"source": "https://citaping.es/availability/badajoz/"
+},
+{
+"name": "Santander",
+"slug": "santander",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas no había detectado ninguna cita de extranjería en Cantabria en los siete días anteriores; la última era del 4 de diciembre.",
+"source": "https://citaping.es/availability/cantabria/"
+},
+{
+"name": "Castellón de la Plana",
+"slug": "castellon-de-la-plana",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "En diciembre de 2026, un servicio que rastrea citas detectó solo 5 citas de extranjería en 30 días en la provincia de Castellón.",
+"source": "https://citaping.es/availability/castellon/"
+},
+{
+"name": "Córdoba",
+"slug": "cordoba",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "En agosto de 2026, el sindicato CSIF denunció que en Córdoba era prácticamente imposible conseguir cita para la TIE.",
+"source": "https://www.csif.es/es/articulo/cordoba/general/95311"
+},
+{
+"name": "Jaén",
+"slug": "jaen",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas no había detectado ninguna cita de extranjería en la provincia de Jaén en los siete días anteriores; la última era del 14 de diciembre.",
+"source": "https://citaping.es/availability/jaen/"
+},
+{
+"name": "Logroño",
+"slug": "logrono",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas no había detectado ninguna cita de extranjería en La Rioja en los siete días anteriores; la última era del 14 de diciembre.",
+"source": "https://citaping.es/availability/la-rioja/"
+},
+{
+"name": "Zamora",
+"slug": "zamora",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas no había detectado ninguna cita de extranjería en la provincia de Zamora en los siete días anteriores; la última era del 10 de diciembre.",
+"source": "https://citaping.es/availability/zamora/"
+},
+{
+"name": "Pontevedra",
+"slug": "pontevedra",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas detectó solo 2 citas de extranjería en siete días en la provincia de Pontevedra.",
+"source": "https://citaping.es/availability/pontevedra/"
+},
+{
+"name": "Pamplona",
+"slug": "pamplona",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas detectó solo 4 citas de extranjería en siete días en Navarra.",
+"source": "https://citaping.es/availability/navarra/"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas detectó solo 4 citas de extranjería en siete días en la provincia de Cáceres.",
+"source": "https://citaping.es/availability/caceres/"
+},
+{
+"name": "Almería",
+"slug": "almeria",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas detectó solo 5 citas de extranjería en siete días en la provincia de Almería.",
+"source": "https://citaping.es/availability/almeria/"
+},
+{
+"name": "Valladolid",
+"slug": "valladolid",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "A finales de diciembre de 2026, un servicio que rastrea citas detectó solo 5 citas de extranjería en siete días en la provincia de Valladolid.",
+"source": "https://citaping.es/availability/valladolid/"
+},
+{
+"name": "León",
+"slug": "leon",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"fact": "En diciembre de 2026, un servicio que rastrea citas detectó solo 10 citas de extranjería en 30 días en la provincia de León.",
+"source": "https://citaping.es/availability/leon/"
+},
+{
+"name": "Tarragona",
+"slug": "tarragona",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/tarragona/"
+},
+{
+"name": "Cádiz",
+"slug": "cadiz",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/cadiz/"
+},
+{
+"name": "Huelva",
+"slug": "huelva",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/huelva/"
+},
+{
+"name": "Ourense",
+"slug": "ourense",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/ourense/"
+},
+{
+"name": "A Coruña",
+"slug": "a-coruna",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/a-coruna/"
+},
+{
+"name": "Ferrol",
+"slug": "ferrol",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/galicia/a-coruna/cnp-ferrol-avenida-de-san-amaro-s-n-ferrol/"
+},
+{
+"name": "Santiago de Compostela",
+"slug": "santiago-de-compostela",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/galicia/a-coruna/cnp-santiago-compostela-extranjeros-c-feliciano-barrera-fernandez-9-santiago-de-compostela/"
+},
+{
+"name": "Ribeira",
+"slug": "ribeira",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/galicia/a-coruna/cnp-santa-uxia-de-ribeira-av-das-airos-21-ribeira/"
+},
+{
+"name": "Sevilla",
+"slug": "sevilla",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/sevilla/"
+},
+{
+"name": "Cuenca",
+"slug": "cuenca",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/cuenca/"
+},
+{
+"name": "Huesca",
+"slug": "huesca",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/huesca/"
+},
+{
+"name": "Toledo",
+"slug": "toledo",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/toledo/"
+},
+{
+"name": "Burgos",
+"slug": "burgos",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/burgos/"
+},
+{
+"name": "Santa Cruz de Tenerife",
+"slug": "santa-cruz-de-tenerife",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/santa-cruz-de-tenerife/"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/guadalajara/"
+},
+{
+"name": "Albacete",
+"slug": "albacete",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/albacete/"
+},
+{
+"name": "Almansa",
+"slug": "almansa",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/castilla-la-mancha/albacete/cnp-almansa-pasaje-del-coronel-arteaga-1-almansa/"
+},
+{
+"name": "Hellín",
+"slug": "hellin",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/castilla-la-mancha/albacete/cnp-hellin-fortunato-arias-2-hellin/"
+},
+{
+"name": "Oviedo",
+"slug": "oviedo",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/asturias/"
+},
+{
+"name": "Teruel",
+"slug": "teruel",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/teruel/"
+},
+{
+"name": "Salamanca",
+"slug": "salamanca",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/salamanca/"
+},
+{
+"name": "Bilbao",
+"slug": "bilbao",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/bizkaia/"
+},
+{
+"name": "Granada",
+"slug": "granada",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/granada/"
+},
+{
+"name": "Lleida",
+"slug": "lleida",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/lleida/"
+},
+{
+"name": "Segovia",
+"slug": "segovia",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/segovia/"
+},
+{
+"name": "Ciudad Real",
+"slug": "ciudad-real",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/ciudad-real/"
+},
+{
+"name": "Murcia",
+"slug": "murcia",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/murcia/"
+},
+{
+"name": "San Sebastián",
+"slug": "san-sebastian",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/gipuzkoa/"
+},
+{
+"name": "Palma",
+"slug": "palma",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/illes-balears/"
+},
+{
+"name": "Lugo",
+"slug": "lugo",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/lugo/"
+},
+{
+"name": "Girona",
+"slug": "girona",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/girona/"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/zaragoza/"
+},
+{
+"name": "Las Palmas de Gran Canaria",
+"slug": "las-palmas-de-gran-canaria",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/las-palmas/"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/valencia/"
+},
+{
+"name": "Málaga",
+"slug": "malaga",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/malaga/"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/availability/alicante/"
+},
+{
+"name": "Benidorm",
+"slug": "benidorm",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/comunidad-valenciana/alicante/cnp-benidorm-tie-callosa-d-ensarria-2-benidorm/"
+},
+{
+"name": "Torrevieja",
+"slug": "torrevieja",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/comunidad-valenciana/alicante/cnp-torrevieja-arquitecto-larramendi-3-torrevieja/"
+},
+{
+"name": "Elche",
+"slug": "elche",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/comunidad-valenciana/alicante/cnp-elche-el-abeto-1-elche/"
+},
+{
+"name": "Orihuela",
+"slug": "orihuela",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/comunidad-valenciana/alicante/cnp-orihuela-sol-34-orihuela/"
+},
+{
+"name": "Dénia",
+"slug": "denia",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/comunidad-valenciana/alicante/cnp-denia-avda-marquesado-53-denia/"
+},
+{
+"name": "Elda",
+"slug": "elda",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/comunidad-valenciana/alicante/cnp-elda-lamberto-amat-26-elda/"
+},
+{
+"name": "Alcoy",
+"slug": "alcoy",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/comunidad-valenciana/alicante/cnp-alcoy-placeta-les-xiques-s-n-alcoy/"
+},
+{
+"name": "Altea",
+"slug": "altea",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/comunidad-valenciana/alicante/oex-altea-san-isidro-labrador-1-altea/"
+},
+{
+"name": "Palencia",
+"slug": "palencia",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/procedures/police/provinces/palencia/"
+},
+{
+"name": "Ceuta",
+"slug": "ceuta",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/ceuta/"
+},
+{
+"name": "Melilla",
+"slug": "melilla",
+"country": "Испания",
+"url": "https://icp.administracionelectronica.gob.es",
+"source": "https://citaping.es/appointments/melilla/"
+},
+{
+"name": "Algeciras",
+"slug": "algeciras",
+"country": "Испания",
+"source": "https://citaping.es/appointments/andalucia/cadiz/cnp-algeciras-av-fuerzas-armadas-6-algeciras/"
+},
+{
+"name": "Chiclana de la Frontera",
+"slug": "chiclana-de-la-frontera",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Jerez de la Frontera",
+"slug": "jerez-de-la-frontera",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "La Línea de la Concepción",
+"slug": "la-linea-de-la-concepcion",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Puerto Real",
+"slug": "puerto-real",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "El Puerto de Santa María",
+"slug": "el-puerto-de-santa-maria",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Rota",
+"slug": "rota",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "San Fernando",
+"slug": "san-fernando",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Lucena",
+"slug": "lucena",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Baza",
+"slug": "baza",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Motril",
+"slug": "motril",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Ayamonte",
+"slug": "ayamonte",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Linares",
+"slug": "linares",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Úbeda",
+"slug": "ubeda",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Antequera",
+"slug": "antequera",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Benalmádena",
+"slug": "benalmadena",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Estepona",
+"slug": "estepona",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Fuengirola",
+"slug": "fuengirola",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Marbella",
+"slug": "marbella",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Ronda",
+"slug": "ronda",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Torremolinos",
+"slug": "torremolinos",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Vélez-Málaga",
+"slug": "velez-malaga",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Avilés",
+"slug": "aviles",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Gijón",
+"slug": "gijon",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Luarca",
+"slug": "luarca",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Almendralejo",
+"slug": "almendralejo",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Don Benito",
+"slug": "don-benito",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Mérida",
+"slug": "merida",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Zafra",
+"slug": "zafra",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Plasencia",
+"slug": "plasencia",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Valencia de Alcántara",
+"slug": "valencia-de-alcantara",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Badalona",
+"slug": "badalona",
+"country": "Испания",
+"source": "https://citaping.es/appointments/cataluna/barcelona/cnp-comisaria-badalona-avda-dels-vents-9-badalona/"
+},
+{
+"name": "Castelldefels",
+"slug": "castelldefels",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Cerdanyola del Vallès",
+"slug": "cerdanyola-del-valles",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Cornellà de Llobregat",
+"slug": "cornella-de-llobregat",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "El Prat de Llobregat",
+"slug": "el-prat-de-llobregat",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Granollers",
+"slug": "granollers",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Igualada",
+"slug": "igualada",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Manresa",
+"slug": "manresa",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Mataró",
+"slug": "mataro",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Montcada i Reixac",
+"slug": "montcada-i-reixac",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Ripollet",
+"slug": "ripollet",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Rubí",
+"slug": "rubi",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Sabadell",
+"slug": "sabadell",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Santa Coloma de Gramenet",
+"slug": "santa-coloma-de-gramenet",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Sant Adrià de Besòs",
+"slug": "sant-adria-de-besos",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Sant Boi de Llobregat",
+"slug": "sant-boi-de-llobregat",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Sant Cugat del Vallès",
+"slug": "sant-cugat-del-valles",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Sant Feliu de Llobregat",
+"slug": "sant-feliu-de-llobregat",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Terrassa",
+"slug": "terrassa",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Vic",
+"slug": "vic",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Viladecans",
+"slug": "viladecans",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Vilafranca del Penedès",
+"slug": "vilafranca-del-penedes",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Vilanova i la Geltrú",
+"slug": "vilanova-i-la-geltru",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Aranda de Duero",
+"slug": "aranda-de-duero",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Miranda de Ebro",
+"slug": "miranda-de-ebro",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Castro Urdiales",
+"slug": "castro-urdiales",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Alcázar de San Juan",
+"slug": "alcazar-de-san-juan",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Puertollano",
+"slug": "puertollano",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Tomelloso",
+"slug": "tomelloso",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Valdepeñas",
+"slug": "valdepenas",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Tarancón",
+"slug": "tarancon",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Irun",
+"slug": "irun",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Camprodon",
+"slug": "camprodon",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Figueres",
+"slug": "figueres",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Lloret de Mar",
+"slug": "lloret-de-mar",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Portbou",
+"slug": "portbou",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Puigcerdà",
+"slug": "puigcerda",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Sant Feliu de Guíxols",
+"slug": "sant-feliu-de-guixols",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Fraga",
+"slug": "fraga",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Jaca",
+"slug": "jaca",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Monzón",
+"slug": "monzon",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Ciutadella de Menorca",
+"slug": "ciutadella-de-menorca",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Mahón",
+"slug": "mahon",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Ibiza",
+"slug": "ibiza",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Calahorra",
+"slug": "calahorra",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Maspalomas",
+"slug": "maspalomas",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Puerto del Rosario",
+"slug": "puerto-del-rosario",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Santa Lucía de Tirajana",
+"slug": "santa-lucia-de-tirajana",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Telde",
+"slug": "telde",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Tuineje",
+"slug": "tuineje",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Arrecife",
+"slug": "arrecife",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Astorga",
+"slug": "astorga",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Ponferrada",
+"slug": "ponferrada",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "San Andrés del Rabanedo",
+"slug": "san-andres-del-rabanedo",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Les",
+"slug": "les",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "La Seu d'Urgell",
+"slug": "la-seu-durgell",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Monforte de Lemos",
+"slug": "monforte-de-lemos",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Viveiro",
+"slug": "viveiro",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Colmenar Viejo",
+"slug": "colmenar-viejo",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Alcalá de Henares",
+"slug": "alcala-de-henares",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Alcobendas",
+"slug": "alcobendas",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Alcorcón",
+"slug": "alcorcon",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Aranjuez",
+"slug": "aranjuez",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Arganda del Rey",
+"slug": "arganda-del-rey",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Collado Villalba",
+"slug": "collado-villalba",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Coslada",
+"slug": "coslada",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Fuenlabrada",
+"slug": "fuenlabrada",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Getafe",
+"slug": "getafe",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Las Rozas de Madrid",
+"slug": "las-rozas-de-madrid",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Leganés",
+"slug": "leganes",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Majadahonda",
+"slug": "majadahonda",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Móstoles",
+"slug": "mostoles",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Parla",
+"slug": "parla",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Pozuelo de Alarcón",
+"slug": "pozuelo-de-alarcon",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Rivas-Vaciamadrid",
+"slug": "rivas-vaciamadrid",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Torrejón de Ardoz",
+"slug": "torrejon-de-ardoz",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Valdemoro",
+"slug": "valdemoro",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "San Sebastián de los Reyes",
+"slug": "san-sebastian-de-los-reyes",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Cartagena",
+"slug": "cartagena",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Lorca",
+"slug": "lorca",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Molina de Segura",
+"slug": "molina-de-segura",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Yecla",
+"slug": "yecla",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Tudela",
+"slug": "tudela",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "O Barco de Valdeorras",
+"slug": "o-barco-de-valdeorras",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Verín",
+"slug": "verin",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Marín",
+"slug": "marin",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Salvaterra de Miño",
+"slug": "salvaterra-de-mino",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Vilagarcía de Arousa",
+"slug": "vilagarcia-de-arousa",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Vigo",
+"slug": "vigo",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Tui",
+"slug": "tui",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Valverde",
+"slug": "valverde",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Santa Cruz de La Palma",
+"slug": "santa-cruz-de-la-palma",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "San Sebastián de La Gomera",
+"slug": "san-sebastian-de-la-gomera",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Adeje",
+"slug": "adeje",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Puerto de la Cruz",
+"slug": "puerto-de-la-cruz",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "San Cristóbal de La Laguna",
+"slug": "san-cristobal-de-la-laguna",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Reus",
+"slug": "reus",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Tortosa",
+"slug": "tortosa",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "El Vendrell",
+"slug": "el-vendrell",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Alcañiz",
+"slug": "alcaniz",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Talavera de la Reina",
+"slug": "talavera-de-la-reina",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Alzira",
+"slug": "alzira",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Burjassot",
+"slug": "burjassot",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Ontinyent",
+"slug": "ontinyent",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Paterna",
+"slug": "paterna",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Sagunto",
+"slug": "sagunto",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Xirivella",
+"slug": "xirivella",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Gandia",
+"slug": "gandia",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Medina del Campo",
+"slug": "medina-del-campo",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+},
+{
+"name": "Calatayud",
+"slug": "calatayud",
+"country": "Испания",
+"source": "https://citaping.es/sitemap-offices.xml"
+}
+]
+},
+{
+"part": "rendez-vous-titre-de-sejour",
+"lang": "fr",
+"h1": "Rendez-vous titre de séjour à {city}",
+"place": "Service des étrangers de la préfecture ou sous-préfecture, {city}",
+"service": "Rendez-vous titre de séjour",
+"release": "Les rendez-vous se prennent en ligne sur le site officiel de la préfecture. Chaque préfecture ou sous-préfecture a sa propre page de réservation.",
+"portal_url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/",
+"ru_office": "Префектура или супрефектура, отдел по делам иностранцев",
+"ru_service": "Запись на подачу или продление вида на жительство (titre de séjour)",
+"ru_client": "Иностранцы, живущие во Франции: первая подача, продление, продление récépissé",
+"ru_scarcity": "По большинству городов дефицит не проверен: они только есть в списках платных служб слежения. Датированные данные: Анси — 26.12.2026 ни одного места по всем 12 показанным процедурам, последние места были 3–96 дней назад; Палезо — в декабре 2026 места по 2 из 15 процедур; Ванн — последнее место 22.10.2026; Сен-Дени (Сен-Сен-Дени) — по словам службы слежения (страница без даты, прочитана 26.12.2026), места появляются волнами и уходят за минуты; Булонь-Бийанкур — жалоба пользователя в июле 2025, но о получении готовой карты.",
+"ru_blockers": "Официальный сайт записи отвечал проверяющему 403: нужен ли вход, капча и что в правилах о записи третьими лицами — не проверено. По кратким выдержкам поиска, министерство борется с перепродажей мест, капча добавлена в 2019 — риск, а не подтверждённый запрет. До первого заказа: найти официальную страницу записи именно этого города и процедуры; убедиться, что нужная карта не оформляется онлайн через ANEF без записи; проверить, что клиент живёт в этом департаменте. Слабые города: Ренн и Сен-Бриё — список процедур не виден; Бас-Тер — служба слежения не проверяла с июля 2023; Шоле — процедура названа только «démarche étranger»; у супрефектур группы b9 состав процедур по каждому городу не расписан. Заголовок с «à» неловок для городов на «Le» (Le Havre, Le Mans, Le Puy-en-Velay, Le Raincy): по-французски нужно «au Havre», «au Mans» и т. д.",
+"profit": 3,
+"cities": [
+{
+"name": "Annecy",
+"slug": "annecy",
+"country": "Франция",
+"fact": "Fin décembre 2026, un service qui suit les rendez-vous ne voyait aucune place libre pour les 12 démarches affichées de la préfecture de la Haute-Savoie.",
+"source": "https://alerte-prefecture.fr/prefecture/prefecture-haute-savoie"
+},
+{
+"name": "Bourg-en-Bresse",
+"slug": "bourg-en-bresse",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Laon",
+"slug": "laon",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Moulins",
+"slug": "moulins",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Nice",
+"slug": "nice",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Charleville-Mézières",
+"slug": "charleville-mezieres",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Foix",
+"slug": "foix",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Troyes",
+"slug": "troyes",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Carcassonne",
+"slug": "carcassonne",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Rodez",
+"slug": "rodez",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Strasbourg",
+"slug": "strasbourg",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Aurillac",
+"slug": "aurillac",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Angoulême",
+"slug": "angouleme",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "La Rochelle",
+"slug": "la-rochelle",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Bourges",
+"slug": "bourges",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Tulle",
+"slug": "tulle",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Ajaccio",
+"slug": "ajaccio",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Dijon",
+"slug": "dijon",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Saint-Brieuc",
+"slug": "saint-brieuc",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Niort",
+"slug": "niort",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Périgueux",
+"slug": "perigueux",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Besançon",
+"slug": "besancon",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Valence",
+"slug": "valence",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Évry-Courcouronnes",
+"slug": "evry-courcouronnes",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Évreux",
+"slug": "evreux",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Chartres",
+"slug": "chartres",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Quimper",
+"slug": "quimper",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Nîmes",
+"slug": "nimes",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Auch",
+"slug": "auch",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Bordeaux",
+"slug": "bordeaux",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Cayenne",
+"slug": "cayenne",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Colmar",
+"slug": "colmar",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Toulouse",
+"slug": "toulouse",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Le Puy-en-Velay",
+"slug": "le-puy-en-velay",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Chaumont",
+"slug": "chaumont",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Vesoul",
+"slug": "vesoul",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Limoges",
+"slug": "limoges",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Gap",
+"slug": "gap",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Tarbes",
+"slug": "tarbes",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Nanterre",
+"slug": "nanterre",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Montpellier",
+"slug": "montpellier",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Rennes",
+"slug": "rennes",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Châteauroux",
+"slug": "chateauroux",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Grenoble",
+"slug": "grenoble",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Lons-le-Saunier",
+"slug": "lons-le-saunier",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Saint-Denis de La Réunion",
+"slug": "saint-denis-de-la-reunion",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Blois",
+"slug": "blois",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Saint-Étienne",
+"slug": "saint-etienne",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Nantes",
+"slug": "nantes",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Orléans",
+"slug": "orleans",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Cahors",
+"slug": "cahors",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Agen",
+"slug": "agen",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Angers",
+"slug": "angers",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Saint-Lô",
+"slug": "saint-lo",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Châlons-en-Champagne",
+"slug": "chalons-en-champagne",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Fort-de-France",
+"slug": "fort-de-france",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Laval",
+"slug": "laval",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Mamoudzou",
+"slug": "mamoudzou",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Nancy",
+"slug": "nancy",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Bar-le-Duc",
+"slug": "bar-le-duc",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Nevers",
+"slug": "nevers",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Lille",
+"slug": "lille",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Beauvais",
+"slug": "beauvais",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Alençon",
+"slug": "alencon",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Arras",
+"slug": "arras",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Clermont-Ferrand",
+"slug": "clermont-ferrand",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Pau",
+"slug": "pau",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Perpignan",
+"slug": "perpignan",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Marigot",
+"slug": "marigot",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Mâcon",
+"slug": "macon",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Le Mans",
+"slug": "le-mans",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Chambéry",
+"slug": "chambery",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Melun",
+"slug": "melun",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Rouen",
+"slug": "rouen",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Amiens",
+"slug": "amiens",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Albi",
+"slug": "albi",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Belfort",
+"slug": "belfort",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Cergy",
+"slug": "cergy",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Créteil",
+"slug": "creteil",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Avignon",
+"slug": "avignon",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "La Roche-sur-Yon",
+"slug": "la-roche-sur-yon",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Poitiers",
+"slug": "poitiers",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Épinal",
+"slug": "epinal",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Auxerre",
+"slug": "auxerre",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Versailles",
+"slug": "versailles",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Palaiseau",
+"slug": "palaiseau",
+"country": "Франция",
+"fact": "Fin décembre 2026, un service qui suit les rendez-vous ne voyait des places que pour 2 des 15 démarches affichées de la sous-préfecture de Palaiseau.",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Vienne",
+"slug": "vienne",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Le Havre",
+"slug": "le-havre",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Antony",
+"slug": "antony",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Draguignan",
+"slug": "draguignan",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Argenteuil",
+"slug": "argenteuil",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Meaux",
+"slug": "meaux",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Béziers",
+"slug": "beziers",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Étampes",
+"slug": "etampes",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "La Tour-du-Pin",
+"slug": "la-tour-du-pin",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Aix-en-Provence",
+"slug": "aix-en-provence",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Mayenne",
+"slug": "mayenne",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Reims",
+"slug": "reims",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Sens",
+"slug": "sens",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Brest",
+"slug": "brest",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Dreux",
+"slug": "dreux",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Le Raincy",
+"slug": "le-raincy",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Saint-Germain-en-Laye",
+"slug": "saint-germain-en-laye",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Torcy",
+"slug": "torcy",
+"country": "Франция",
+"source": "https://alerte-prefecture.fr/prefecture"
+},
+{
+"name": "Saint-Denis",
+"slug": "saint-denis",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4564/cgu/",
+"fact": "En décembre 2026, un service qui suit les rendez-vous indiquait que les places de renouvellement à la sous-préfecture de Saint-Denis apparaissaient par vagues et partaient en quelques minutes.",
+"source": "https://www.prefecture-rendez-vous.fr/saint-denis/renouvellement-de-titre-de-sejour-vie-privee-et-familiale/2185/"
+},
+{
+"name": "Boulogne-Billancourt",
+"slug": "boulogne-billancourt",
+"country": "Франция",
+"fact": "En juillet 2025, un usager signalait sur Services Publics+ ne trouver aucune place pour retirer son titre de séjour, et la préfecture lui a répondu que des créneaux pouvaient apparaître à des heures irrégulières.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/6283759_prise-de-rdv-avec-la-sous-prefecture-de-boulogne-billancourt"
+},
+{
+"name": "Montargis",
+"slug": "montargis",
+"country": "Франция",
+"source": "https://alerte-prefecture.com/sitemap.xml"
+},
+{
+"name": "Saint-Laurent-du-Maroni",
+"slug": "saint-laurent-du-maroni",
+"country": "Франция",
+"source": "https://www.prefecture-rendez-vous.fr/sitemap.xml"
+},
+{
+"name": "Pointe-à-Pitre",
+"slug": "pointe-a-pitre",
+"country": "Франция",
+"source": "https://alerte-prefecture.com/sitemap.xml"
+},
+{
+"name": "Basse-Terre",
+"slug": "basse-terre",
+"country": "Франция",
+"source": "https://www.prefecture-rendez-vous.fr/sitemap.xml"
+},
+{
+"name": "Privas",
+"slug": "privas",
+"country": "Франция",
+"source": "https://alerte-prefecture.com/prefecture/prefecture-de-lardeche/renouvellement-de-titre-de-sejour"
+},
+{
+"name": "Vannes",
+"slug": "vannes",
+"country": "Франция",
+"fact": "Fin décembre 2026, un service qui suit les rendez-vous n'avait plus vu de place pour le renouvellement de titre de séjour depuis le 22 octobre 2026.",
+"source": "https://www.prefecture-rendez-vous.fr/sitemap.xml"
+},
+{
+"name": "Cholet",
+"slug": "cholet",
+"country": "Франция",
+"source": "https://alerte-prefecture.com/sitemap.xml"
+}
+]
+},
+{
+"part": "rendez-vous-retrait-titre-de-sejour",
+"lang": "fr",
+"h1": "Rendez-vous retrait de titre de séjour à {city}",
+"place": "Guichet de retrait des titres de séjour, {city}",
+"service": "Retrait de titre de séjour",
+"release": "Les rendez-vous de retrait se prennent en ligne sur le site officiel de la préfecture. Le titre de séjour doit être prêt avant de pouvoir être retiré.",
+"portal_url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/",
+"ru_office": "Супрефектура (в Крее — отделение префектуры Уазы), выдача видов на жительство",
+"ru_service": "Запись на получение готовой карты вида на жительство",
+"ru_client": "Иностранцы, у которых карта уже готова и которым нужно её забрать",
+"ru_scarcity": "Дефицит не доказан. По данным службы слежения на 26.12.2026: Сарсель — 14 появлений мест, но только в 2 дня из последних 30; Крей — 1 появление за 30 дней. По остальным городам дефицит не проверен.",
+"ru_blockers": "Официальный сайт записи отвечал проверяющему 403: вход и правила о третьих лицах не проверены. Карта должна быть готова; в Сарселе и Ножан-сюр-Марн прямо требуется уже полученное SMS — спросить о нём клиента до заказа. Фонтенбло, Л'Аи-ле-Роз и Сен-Назер подтверждены только строкой в карте сайта службы слежения. До первого заказа найти официальную страницу записи города.",
+"profit": 2,
+"cities": [
+{
+"name": "Sarcelles",
+"slug": "sarcelles",
+"country": "Франция",
+"fact": "Fin décembre 2026, un service qui suit les rendez-vous n'avait vu apparaître des places de retrait à Sarcelles que deux jours au cours des trente jours précédents.",
+"source": "https://www.prefecture-rendez-vous.fr/sitemap.xml"
+},
+{
+"name": "Fontainebleau",
+"slug": "fontainebleau",
+"country": "Франция",
+"source": "https://www.prefecture-rendez-vous.fr/sitemap.xml"
+},
+{
+"name": "L'Haÿ-les-Roses",
+"slug": "lhay-les-roses",
+"country": "Франция",
+"source": "https://www.prefecture-rendez-vous.fr/sitemap.xml"
+},
+{
+"name": "Nogent-sur-Marne",
+"slug": "nogent-sur-marne",
+"country": "Франция",
+"source": "https://alerte-prefecture.com/sitemap.xml"
+},
+{
+"name": "Saint-Nazaire",
+"slug": "saint-nazaire",
+"country": "Франция",
+"source": "https://www.prefecture-rendez-vous.fr/sitemap.xml"
+},
+{
+"name": "Gex",
+"slug": "gex",
+"country": "Франция",
+"source": "https://alerte-prefecture.com/sitemap.xml"
+},
+{
+"name": "Creil",
+"slug": "creil",
+"country": "Франция",
+"fact": "Fin décembre 2026, un service qui suit les rendez-vous n'avait vu apparaître des places de retrait à Creil qu'une seule fois au cours des trente jours précédents.",
+"source": "https://www.prefecture-rendez-vous.fr/sitemap.xml"
+}
+]
+},
+{
+"part": "rendez-vous-commission-medicale-permis",
+"lang": "fr",
+"h1": "Rendez-vous commission médicale permis à {city}",
+"place": "Commission médicale du permis de conduire, {city}",
+"service": "Commission médicale du permis",
+"release": "Les rendez-vous se prennent en ligne sur le site officiel de la préfecture. Entre mai et décembre 2026, des usagers ont signalé sur Services Publics+, le site d'avis de l'État, ne pas trouver de créneau.",
+"portal_url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/",
+"ru_office": "Префектура, медицинская комиссия по водительским правам",
+"ru_service": "Запись на медицинскую комиссию для водительских прав",
+"ru_client": "Водители, которым для получения, продления или возврата прав нужна медицинская комиссия префектуры",
+"ru_scarcity": "Подтверждён жалобами пользователей на государственном сайте Services Publics+: Бордо — 20.05.2026, Тулон — 10.06.2026, Ренн — 04.07.2026 (префектура признала временную нехватку мест), Ла-Рошель и Сен-Жан-д'Анжели — 17.11.2026, Монтобан — 04.12.2026 (мест нет с 21.10.2026). Выкладка: Ла-Рошель — вторник 9:15, 75 мест в неделю (время со слов жалобщика); Ренн — пятница с 14:00 (подтвердила префектура); Бордо — понедельник 8:15–8:30, около 70 мест (по кратким выдержкам поиска, страницей не подтверждено).",
+"ru_blockers": "Страницы записи не открылись (403 или ошибка соединения): вход и правила о третьих лицах не проверены. Официальный адрес записи уточнить по каждому городу: Бордо — процедура 5302 на rdv-prefecture; Монтобан — страница на tarn-et-garonne.gouv.fr либо процедура 6161, адрес мог смениться; Тулон — var.gouv.fr; для Ла-Рошели, Сен-Жан-д'Анжели и Ренна календарь не найден. Онлайн-запись в Сен-Жан-д'Анжели и Тулоне подтверждена лишь косвенно. В Бордо есть срочные места через форму обращения — сказать о них клиенту. До заказа узнать у клиента срок действия прав и департамент.",
+"profit": 3,
+"cities": [
+{
+"name": "Montauban",
+"slug": "montauban",
+"country": "Франция",
+"url": "https://www.tarn-et-garonne.gouv.fr/booking/create/13976",
+"fact": "En décembre 2026, un usager signalait sur Services Publics+ qu'aucun créneau de la commission médicale n'était disponible depuis le 21 octobre 2026.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7614932_pas-de-creneau-pour-la-commission-medicale"
+},
+{
+"name": "Toulon",
+"slug": "toulon",
+"country": "Франция",
+"url": "https://www.var.gouv.fr/Prendre-un-rendez-vous-en-ligne",
+"fact": "En juin 2026, un usager qui consultait le site chaque jour signalait sur Services Publics+ ne trouver aucun rendez-vous, et la préfecture du Var lui a conseillé en juillet 2026 de continuer à surveiller les créneaux ajoutés ou annulés.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7405403_rdv-commission"
+},
+{
+"name": "Bordeaux",
+"slug": "bordeaux",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/5302/",
+"fact": "En mai 2026, un usager signalait sur Services Publics+ ne pas réussir à obtenir un rendez-vous à la commission médicale de la Gironde.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7374316_commission-medicale"
+},
+{
+"name": "La Rochelle",
+"slug": "la-rochelle",
+"country": "Франция",
+"fact": "En novembre 2026, un usager signalait sur Services Publics+ ne trouver aucun créneau, alors que 75 nouvelles places étaient mises en ligne chaque semaine, le mardi à 9 h 15 selon lui.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7597172_impossibilite-de-prendre-un-rendez-vous-en-commission-medicale-des-permis-de"
+},
+{
+"name": "Saint-Jean-d'Angély",
+"slug": "saint-jean-dangely",
+"country": "Франция",
+"fact": "En novembre 2026, un usager signalait sur Services Publics+ ne trouver aucun créneau à la commission médicale de Saint-Jean-d'Angély.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7597172_impossibilite-de-prendre-un-rendez-vous-en-commission-medicale-des-permis-de"
+},
+{
+"name": "Rennes",
+"slug": "rennes",
+"country": "Франция",
+"fact": "En juillet 2026, un usager signalait sur Services Publics+ ne trouver aucun créneau, et la préfecture d'Ille-et-Vilaine a répondu que les places étaient mises en ligne le vendredi à partir de 14 h.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7435436_rdv-commission-medicale-ille-et-vilaine-permis-de-conduire-impossible"
+}
+]
+},
+{
+"part": "us-visa-interview",
+"lang": "en",
+"h1": "US visa interview appointment in {city}",
+"place": "U.S. Embassy or Consulate in {city}",
+"service": "US visa interview",
+"release": "You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk.",
+"portal_url": "https://ais.usvisa-info.com/en-us/countries_list/niv",
+"ru_office": "Посольство или консульство США (запись через ais.usvisa-info.com)",
+"ru_service": "Собеседование на неиммиграционную визу США: туризм, учёба, работа",
+"ru_client": "Жители Канады без канадского паспорта, жители Италии, Эфиопии и Гайаны, которым нужна виза США",
+"ru_scarcity": "Данные Госдепартамента на 17.09.2026 в пересказе стороннего сайта, месяцев до ближайшей даты B1/B2: Торонто 20, Ванкувер 18, Галифакс, Оттава и Квебек по 15, Калгари 14, Джорджтаун 5,5, Милан 4, Рим и Флоренция 3, Неаполь 2,5. Аддис-Абеба на 18.12.2026 — 3. Расписания выкладки мест сайт не называет.",
+"ru_blockers": "Нужен вход в учётную запись заявителя и оплаченный сбор (действует 365 дней, не возвращается и не передаётся). Правила сайта прямо запрещают ботов и скрипты, объявления — не передавать логин никому; за нарушение запись могут приостановить. Частое обновление страниц тоже ведёт к отключению записи (вопросы и ответы Мексики и Бразилии). Представителю разрешено действовать, если заявитель его уполномочил. В Канаде до 31.12.2026 идёт официальная платная ускоренная запись на B1/B2 (750 долларов) — прямой соперник. Проверить первым: можно ли вести ловлю без автоматики и не теряя записи клиента.",
+"profit": 3,
+"cities": [
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://ais.usvisa-info.com/en-ca/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed a 20-month wait for the next available visitor visa interview in Toronto. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://ais.usvisa-info.com/en-ca/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed an 18-month wait for the next available visitor visa interview in Vancouver. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://ais.usvisa-info.com/en-ca/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed a 15-month wait for the next available visitor visa interview in Ottawa. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Halifax",
+"slug": "halifax",
+"country": "Канада",
+"url": "https://ais.usvisa-info.com/en-ca/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed a 15-month wait for the next available visitor visa interview in Halifax. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Quebec City",
+"slug": "quebec-city",
+"country": "Канада",
+"url": "https://ais.usvisa-info.com/en-ca/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed a 15-month wait for the next available visitor visa interview in Quebec City. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Calgary",
+"slug": "calgary",
+"country": "Канада",
+"url": "https://ais.usvisa-info.com/en-ca/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed a 14-month wait for the next available visitor visa interview in Calgary. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Georgetown",
+"slug": "georgetown",
+"country": "Гайана",
+"url": "https://ais.usvisa-info.com/en-gy/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed a 5.5-month wait for the next available visitor visa interview in Georgetown. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://ais.usvisa-info.com/it-it/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed a 4-month wait for the next available visitor visa interview in Milan. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://ais.usvisa-info.com/it-it/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed a 3-month wait for the next available visitor visa interview in Rome. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Florence",
+"slug": "florence",
+"country": "Италия",
+"url": "https://ais.usvisa-info.com/it-it/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed a 3-month wait for the next available visitor visa interview in Florence. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Naples",
+"slug": "naples",
+"country": "Италия",
+"url": "https://ais.usvisa-info.com/it-it/niv/information/consulate",
+"fact": "On 17 September 2026 the State Department listed a 2.5-month wait for the next available visitor visa interview in Naples. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://ais.usvisa-info.com/en-et/niv/information/consulate",
+"fact": "On 18 December 2026 the State Department listed a 3-month wait for the next available visitor visa interview in Addis Ababa. You book the interview in an account on the official scheduling site, and open dates are shown only while you are scheduling or rescheduling. You are expected to apply in the country where you live or hold citizenship. The site bans bots and scripts, tells applicants not to share their sign-in details with anyone, and may suspend an account that breaks its terms, so a booking made for you by someone else carries that risk."
+}
+]
+},
+{
+"part": "us-visa-interview",
+"lang": "es",
+"h1": "Cita para la visa de Estados Unidos en {city}",
+"place": "Embajada o consulado de Estados Unidos en {city}",
+"service": "Entrevista de visa americana",
+"release": "La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo.",
+"portal_url": "https://ais.usvisa-info.com/en-us/countries_list/niv",
+"ru_office": "Посольство или консульство США в Латинской Америке (запись через ais.usvisa-info.com)",
+"ru_service": "Собеседование на неиммиграционную визу США: туризм, учёба, работа",
+"ru_client": "Граждане и жители Мексики, Колумбии, Перу, Коста-Рики, Доминиканской Республики, Эквадора",
+"ru_scarcity": "Месяцев до ближайшей даты B1/B2. На 18.12.2026: Богота 5,5, Мехико 3,5, Эрмосильо 3, Санто-Доминго 2. На 17.09.2026: Лима и Сан-Хосе 9, Гвадалахара 6, Матаморос 5,5, Монтеррей и Мерида 3, Нуэво-Ларедо и Гуаякиль 2,5. Учебные и рабочие визы в Мехико, Боготе и Санто-Доминго — меньше полумесяца, дефицита нет.",
+"ru_blockers": "Вход в учётную запись заявителя и оплаченный сбор. Боты и скрипты запрещены правилами сайта, логин просят не передавать никому, запись могут приостановить; за долгое обновление страницы запись отключают (вопросы и ответы Мексики). Официальная платная ускоренная запись на B1/B2 (750 долларов) до 31.12.2026 действует в Мексике, Боготе и Сан-Хосе — прямой соперник; проверить, продлят ли её. Доминиканская пресса писала о предупреждении посольства про ботов, саму статью не открывали.",
+"profit": 3,
+"cities": [
+{
+"name": "Ciudad de México",
+"slug": "ciudad-de-mexico",
+"country": "Мексика",
+"url": "https://ais.usvisa-info.com/es-mx/niv/information/consulate",
+"fact": "El 18 de diciembre de 2026 el Departamento de Estado indicaba 3,5 meses de espera para la próxima cita de visa de turismo en Ciudad de México. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Мексика",
+"url": "https://ais.usvisa-info.com/es-mx/niv/information/consulate",
+"fact": "El 17 de septiembre de 2026 el Departamento de Estado indicaba 6 meses de espera para la próxima cita de visa de turismo en Guadalajara. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "Matamoros",
+"slug": "matamoros",
+"country": "Мексика",
+"url": "https://ais.usvisa-info.com/es-mx/niv/information/consulate",
+"fact": "El 17 de septiembre de 2026 el Departamento de Estado indicaba 5,5 meses de espera para la próxima cita de visa de turismo en Matamoros. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "Monterrey",
+"slug": "monterrey",
+"country": "Мексика",
+"url": "https://ais.usvisa-info.com/es-mx/niv/information/consulate",
+"fact": "El 17 de septiembre de 2026 el Departamento de Estado indicaba 3 meses de espera para la próxima cita de visa de turismo en Monterrey. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "Mérida",
+"slug": "merida",
+"country": "Мексика",
+"url": "https://ais.usvisa-info.com/es-mx/niv/information/consulate",
+"fact": "El 17 de septiembre de 2026 el Departamento de Estado indicaba 3 meses de espera para la próxima cita de visa de turismo en Mérida. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "Hermosillo",
+"slug": "hermosillo",
+"country": "Мексика",
+"url": "https://ais.usvisa-info.com/es-mx/niv/information/consulate",
+"fact": "El 18 de diciembre de 2026 el Departamento de Estado indicaba 3 meses de espera para la próxima cita de visa de turismo en Hermosillo. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "Nuevo Laredo",
+"slug": "nuevo-laredo",
+"country": "Мексика",
+"url": "https://ais.usvisa-info.com/es-mx/niv/information/consulate",
+"fact": "El 17 de septiembre de 2026 el Departamento de Estado indicaba 2,5 meses de espera para la próxima cita de visa de turismo en Nuevo Laredo. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://ais.usvisa-info.com/es-co/niv/information/consulate",
+"fact": "El 18 de diciembre de 2026 el Departamento de Estado indicaba 5,5 meses de espera para la próxima cita de visa de turismo en Bogotá. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://ais.usvisa-info.com/es-pe/niv/information/consulate",
+"fact": "El 17 de septiembre de 2026 el Departamento de Estado indicaba 9 meses de espera para la próxima cita de visa de turismo en Lima. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "San José",
+"slug": "san-jose",
+"country": "Коста-Рика",
+"url": "https://ais.usvisa-info.com/es-cr/niv/information/consulate",
+"fact": "El 17 de septiembre de 2026 el Departamento de Estado indicaba 9 meses de espera para la próxima cita de visa de turismo en San José. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://ais.usvisa-info.com/es-do/niv/information/consulate",
+"fact": "El 18 de diciembre de 2026 el Departamento de Estado indicaba 2 meses de espera para la próxima cita de visa de turismo en Santo Domingo. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+},
+{
+"name": "Guayaquil",
+"slug": "guayaquil",
+"country": "Эквадор",
+"url": "https://ais.usvisa-info.com/es-ec/niv/information/consulate",
+"fact": "El 17 de septiembre de 2026 el Departamento de Estado indicaba 2,5 meses de espera para la próxima cita de visa de turismo en Guayaquil. La entrevista se reserva con una cuenta en el sitio oficial de citas, y las fechas libres solo se ven al programar o reprogramar. Hay que pedir la cita en el país donde se reside o del que se tiene la nacionalidad. El sitio prohíbe los bots, pide no compartir la clave con nadie y puede suspender la cuenta que incumpla sus reglas, así que una reserva hecha por otra persona tiene ese riesgo."
+}
+]
+},
+{
+"part": "us-visa-interview",
+"lang": "pt",
+"h1": "Agendamento do visto americano em {city}",
+"place": "Consulado dos Estados Unidos em {city}",
+"service": "Entrevista do visto americano",
+"release": "A entrevista é marcada com uma conta no site oficial de agendamento, e as datas livres só aparecem ao agendar ou reagendar. O próprio site avisa que nenhuma empresa ou pessoa pode garantir uma data antecipada nem o visto. O site proíbe bots, pede que a senha não seja compartilhada com ninguém e pode suspender a conta que descumprir as regras, por isso um agendamento feito por outra pessoa tem esse risco.",
+"portal_url": "https://ais.usvisa-info.com/pt-br/niv",
+"ru_office": "Консульство США в Бразилии (запись через ais.usvisa-info.com)",
+"ru_service": "Собеседование на неиммиграционную визу США: туризм, учёба, работа",
+"ru_client": "Граждане и жители Бразилии",
+"ru_scarcity": "Слабый дефицит: Порту-Алегри 2,5 месяца на 17.09.2026, Сан-Паулу 2 месяца на 24.11.2026 (в сентябре был 1). Остальные города — месяц и меньше.",
+"ru_blockers": "Самое жёсткое предупреждение из прочитанных: сайт называет обманом обещание более ранней даты от любой компании. Боты, скрипты и работа с нескольких компьютеров сразу запрещены, за долгое обновление страницы запись отключают. Логин просят не передавать. Проверить первым: не читается ли наш текст как обещание более ранней даты.",
+"profit": 1,
+"cities": [
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://ais.usvisa-info.com/pt-br/niv/information/consulate",
+"fact": "Em 24 de novembro de 2026, o Departamento de Estado indicava 2 meses de espera para a próxima entrevista de visto de turismo em São Paulo. A entrevista é marcada com uma conta no site oficial de agendamento, e as datas livres só aparecem ao agendar ou reagendar. O próprio site avisa que nenhuma empresa ou pessoa pode garantir uma data antecipada nem o visto. O site proíbe bots, pede que a senha não seja compartilhada com ninguém e pode suspender a conta que descumprir as regras, por isso um agendamento feito por outra pessoa tem esse risco."
+},
+{
+"name": "Porto Alegre",
+"slug": "porto-alegre",
+"country": "Бразилия",
+"url": "https://ais.usvisa-info.com/pt-br/niv/information/consulate",
+"fact": "Em 17 de setembro de 2026, o Departamento de Estado indicava 2,5 meses de espera para a próxima entrevista de visto de turismo em Porto Alegre. A entrevista é marcada com uma conta no site oficial de agendamento, e as datas livres só aparecem ao agendar ou reagendar. O próprio site avisa que nenhuma empresa ou pessoa pode garantir uma data antecipada nem o visto. O site proíbe bots, pede que a senha não seja compartilhada com ninguém e pode suspender a conta que descumprir as regras, por isso um agendamento feito por outra pessoa tem esse risco."
+}
+]
+},
+{
+"part": "us-visa-interview",
+"lang": "en",
+"h1": "US visa interview appointment in {city}",
+"place": "U.S. Embassy or Consulate in {city}",
+"service": "US visa interview",
+"release": "You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. In March 2025 the US Embassy in India cancelled about 2,000 appointments made by bots, suspended the accounts behind them and declared zero tolerance for agents who break its scheduling rules, so an appointment booked for you by someone else may be cancelled.",
+"portal_url": "https://www.usvisascheduling.com/",
+"ru_office": "Посольство или консульство США в Индии",
+"ru_service": "Собеседование на неиммиграционную визу США: туризм, учёба, работа",
+"ru_client": "Граждане и жители Индии: туристы, студенты, работники H-1B и их семьи",
+"ru_scarcity": "На 18.12.2026, месяцев до ближайшей даты: B1/B2 — Дели 11, Хайдарабад 9,5, Мумбаи 7,5, Ченнаи 5; учёба — Мумбаи 3, Ченнаи 2, Хайдарабад 1,5, Дели 1; работа — Хайдарабад 7, Мумбаи 3, Дели и Ченнаи 2. Калькутта: B1/B2 6,5 на 17.09.2026.",
+"ru_blockers": "Самый большой спрос и самый большой риск: в марте 2025 посольство отменило около 2 000 записей, сделанных ботами, и закрыло доступ к записи связанным учётным записям; «нулевая терпимость» к посредникам. Клиент может потерять и запись, и доступ. Сайт записи отдаёт отказ 403, его правила не прочитаны, а адрес сайта для Индии по официальной странице не подтверждён. Проверить первым: правила сайта о посредниках, число разрешённых переносов, блокировку за частые входы.",
+"profit": 2,
+"cities": [
+{
+"name": "New Delhi",
+"slug": "new-delhi",
+"country": "Индия",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 18 December 2026 the State Department listed an 11-month wait for the next available visitor visa interview in New Delhi. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. In March 2025 the US Embassy in India cancelled about 2,000 appointments made by bots, suspended the accounts behind them and declared zero tolerance for agents who break its scheduling rules, so an appointment booked for you by someone else may be cancelled."
+},
+{
+"name": "Hyderabad",
+"slug": "hyderabad",
+"country": "Индия",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 18 December 2026 the State Department listed a 9.5-month wait for the next available visitor visa interview in Hyderabad. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. In March 2025 the US Embassy in India cancelled about 2,000 appointments made by bots, suspended the accounts behind them and declared zero tolerance for agents who break its scheduling rules, so an appointment booked for you by someone else may be cancelled."
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 18 December 2026 the State Department listed a 7.5-month wait for the next available visitor visa interview in Mumbai. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. In March 2025 the US Embassy in India cancelled about 2,000 appointments made by bots, suspended the accounts behind them and declared zero tolerance for agents who break its scheduling rules, so an appointment booked for you by someone else may be cancelled."
+},
+{
+"name": "Chennai",
+"slug": "chennai",
+"country": "Индия",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 18 December 2026 the State Department listed a 5-month wait for the next available visitor visa interview in Chennai. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. In March 2025 the US Embassy in India cancelled about 2,000 appointments made by bots, suspended the accounts behind them and declared zero tolerance for agents who break its scheduling rules, so an appointment booked for you by someone else may be cancelled."
+},
+{
+"name": "Kolkata",
+"slug": "kolkata",
+"country": "Индия",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 17 September 2026 the State Department listed a 6.5-month wait for the next available visitor visa interview in Kolkata. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. In March 2025 the US Embassy in India cancelled about 2,000 appointments made by bots, suspended the accounts behind them and declared zero tolerance for agents who break its scheduling rules, so an appointment booked for you by someone else may be cancelled."
+}
+]
+}
+]

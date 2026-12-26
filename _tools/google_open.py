@@ -39,7 +39,7 @@ for g in dict.fromkeys(hubs + scarce + sorted(applied, key=lambda g: -applied[g]
     if g in pages and g not in chosen and count + len(pages[g]) <= LIMIT:
         chosen.append(g)
         count += len(pages[g])
-LIST.write_text("# пишет _tools/google_open.py; руками не править\n" + "".join(f"- {g}\n" for g in chosen), encoding="utf-8", newline="\n")
+LIST.write_text("# пишет _tools/google_open.py; руками не править; all — открыто всё\n" + ("- all\n" if ALL else "".join(f"- {g}\n" for g in chosen)), encoding="utf-8", newline="\n")
 print("открыто страниц", count, "| оглавлений", len(hubs), "| с нехваткой", sum(g in chosen for g in scarce), "| консульств", sum(g in chosen for g in applied), "| массовых всего", sum(map(len, pages.values())))
 print("без страницы:", [g for g in scarce if g not in pages])
 print("консульства:", [(g, applied[g]) for g in chosen if g in applied])

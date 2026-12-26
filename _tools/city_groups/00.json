@@ -1,0 +1,3991 @@
+[
+{
+"part": "cita-seguridad-social",
+"lang": "es",
+"h1": "Cita previa INSS Seguridad Social en {city}",
+"place": "oficina del INSS (CAISS) de {city}",
+"service": "pensiones y prestaciones del INSS",
+"release": "La cita para pensiones y otras prestaciones se pide en la sede electrónica de la Seguridad Social. El calendario alcanza como máximo unos 28 días y a menudo es más corto; cada día se añaden a mano citas nuevas, sin hora anunciada. El Tribunal de Cuentas detectó en sus pruebas de 2024 dificultades para conseguir cita en esta provincia.",
+"portal_url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"ru_office": "INSS, центры обслуживания CAISS (Социальное обеспечение Испании)",
+"ru_service": "Очный приём по пенсиям и пособиям INSS",
+"ru_client": "Пенсионеры и будущие пенсионеры, получатели пособий, их родственники",
+"ru_scarcity": "Проверка Счётной палаты Испании, октябрь 2024: мест не было в 18 из 22 отделений Севильи, 8 из 8 Лас-Пальмаса, 16 из 17 Валенсии, 8 из 9 Жироны, 20 из 28 Барселоны, 7 из 10 Мурсии; в Мадриде в 20 из 23 — только на тот же или следующий день. Данные по провинциям, не по городам, разовая проба по заявлению на пенсию. Сан-Себастьян, Пальма, Альмерия, Бадахос, Кастельон, Памплона — только в списке 21 провинции с серьёзными трудностями. Свежее 2024 года ничего не найдено.",
+"ru_blockers": "По одной проверке на сайте есть вход без сертификата, второй проверкой это не подтверждено. Профессиональные представители (gestoría, юристы, graduados sociales) обязаны входить с цифровым сертификатом; правила для частного лица, записывающего другого, не найдено. До первого заказа открыть форму: какие данные нужны, есть ли капча, есть ли места сейчас. Бланес и Олот — дефицит выведен из данных по провинции.",
+"profit": 3,
+"cities": [
+{
+"name": "Sevilla",
+"slug": "sevilla",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Las Palmas de Gran Canaria",
+"slug": "las-palmas-de-gran-canaria",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Girona",
+"slug": "girona",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Huelva",
+"slug": "huelva",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "San Sebastián",
+"slug": "san-sebastian",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Palma",
+"slug": "palma",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Almería",
+"slug": "almeria",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Badajoz",
+"slug": "badajoz",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Castellón de la Plana",
+"slug": "castellon-de-la-plana",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Pamplona",
+"slug": "pamplona",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Arrecife",
+"slug": "arrecife",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Puerto del Rosario",
+"slug": "puerto-del-rosario",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Telde",
+"slug": "telde",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Santa Lucía de Tirajana",
+"slug": "santa-lucia-de-tirajana",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Arucas",
+"slug": "arucas",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Gáldar",
+"slug": "galdar",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Dos Hermanas",
+"slug": "dos-hermanas",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Écija",
+"slug": "ecija",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Lebrija",
+"slug": "lebrija",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Lora del Río",
+"slug": "lora-del-rio",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Los Palacios y Villafranca",
+"slug": "los-palacios-y-villafranca",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Marchena",
+"slug": "marchena",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Morón de la Frontera",
+"slug": "moron-de-la-frontera",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Alcalá de Guadaíra",
+"slug": "alcala-de-guadaira",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Osuna",
+"slug": "osuna",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Carmona",
+"slug": "carmona",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "San Juan de Aznalfarache",
+"slug": "san-juan-de-aznalfarache",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Cazalla de la Sierra",
+"slug": "cazalla-de-la-sierra",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Sanlúcar la Mayor",
+"slug": "sanlucar-la-mayor",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Utrera",
+"slug": "utrera",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Catarroja",
+"slug": "catarroja",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Gandia",
+"slug": "gandia",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Llíria",
+"slug": "lliria",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Ontinyent",
+"slug": "ontinyent",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Paterna",
+"slug": "paterna",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Alzira",
+"slug": "alzira",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Sagunto",
+"slug": "sagunto",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Sueca",
+"slug": "sueca",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Torrent",
+"slug": "torrent",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Xàtiva",
+"slug": "xativa",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Requena",
+"slug": "requena",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Aldaia",
+"slug": "aldaia",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Cartagena",
+"slug": "cartagena",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Lorca",
+"slug": "lorca",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Molina de Segura",
+"slug": "molina-de-segura",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Caravaca de la Cruz",
+"slug": "caravaca-de-la-cruz",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Mula",
+"slug": "mula",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Cieza",
+"slug": "cieza",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Totana",
+"slug": "totana",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Jumilla",
+"slug": "jumilla",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Yecla",
+"slug": "yecla",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Azuqueca de Henares",
+"slug": "azuqueca-de-henares",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Sigüenza",
+"slug": "siguenza",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Molina de Aragón",
+"slug": "molina-de-aragon",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Pastrana",
+"slug": "pastrana",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Alcalá de Henares",
+"slug": "alcala-de-henares",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Fuenlabrada",
+"slug": "fuenlabrada",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Alcobendas",
+"slug": "alcobendas",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Getafe",
+"slug": "getafe",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Alcorcón",
+"slug": "alcorcon",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Leganés",
+"slug": "leganes",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Aranjuez",
+"slug": "aranjuez",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Móstoles",
+"slug": "mostoles",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Arganda del Rey",
+"slug": "arganda-del-rey",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Pozuelo de Alarcón",
+"slug": "pozuelo-de-alarcon",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Colmenar Viejo",
+"slug": "colmenar-viejo",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "San Martín de Valdeiglesias",
+"slug": "san-martin-de-valdeiglesias",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Collado Villalba",
+"slug": "collado-villalba",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Torrejón de Ardoz",
+"slug": "torrejon-de-ardoz",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Coslada",
+"slug": "coslada",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones/202910",
+"source": "https://www.boe.es/boe/dias/2026/10/05/pdfs/BOE-A-2026-20661.pdf"
+},
+{
+"name": "Blanes",
+"slug": "blanes",
+"country": "Испания",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+},
+{
+"name": "Olot",
+"slug": "olot",
+"country": "Испания",
+"source": "https://www.congreso.es/docu/inf_fiscTC/LegXV/251-178.pdf"
+}
+]
+},
+{
+"part": "cita-sepe",
+"lang": "es",
+"h1": "Cita previa SEPE para el paro en {city}",
+"place": "oficina de prestaciones del SEPE en {city}",
+"service": "prestación o subsidio por desempleo",
+"release": "Para ser atendido en una oficina de prestaciones del SEPE hace falta cita previa, que se pide en su sede electrónica. Solo se atiende a la persona cuyo nombre y DNI o NIE coinciden con los de la cita.",
+"portal_url": "https://sede.sepe.gob.es/portalSede/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa.html",
+"ru_office": "SEPE, отделения по пособиям (служба занятости Испании)",
+"ru_service": "Приём по пособию по безработице",
+"ru_client": "Потерявшие работу жители, оформляющие пособие или субсидию",
+"ru_scarcity": "Diario de León, 12.06.2025: в Мадриде и Гвадалахаре записаться невозможно, на Балеарах, в Аликанте, Жироне и Льейде — практически невозможно. El Debate по проверке OCU, 16.03.2026: в Бильбао и Овьедо ждать 28–32 дня (это долгое ожидание, а не отсутствие мест). Мерида, Навальмораль, Кабеса-дель-Буэй — примеры из авторской колонки El Salto от 03.06.2026: предлагают отделения за 86–134 км.",
+"ru_blockers": "Запись только на имя и DNI/NIE самого клиента, иностранцу вне ЕС нужен ещё TIE; клиент должен быть зарегистрирован как ищущий работу. Форма записи не открывалась: вход и капча не проверены. Пресса (que.es, 06.07.2025) пишет, что добывать записи SEPE ради прибыли по ложным или чужим данным может быть преступлением и что SEPE обращался в прокуратуру, — разобрать до первого заказа. Отделения в Мериде, Навальморале и Кабеса-дель-Буэй не сверены с официальным справочником, последнее самое слабое. Со слов организатора протеста в Мериде (октябрь 2025), запись закрывается 21-го числа каждого месяца — не проверено.",
+"profit": 3,
+"cities": [
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://sepe.es/HomeSepe",
+"fact": "En junio de 2025 la prensa informó de que era imposible conseguir cita del SEPE en Madrid.",
+"source": "https://www.diariodeleon.es/economia/250612/2050863/sepe-colapsa-40-oficinas-dan-cita-previa.html"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Испания",
+"url": "https://sepe.es/HomeSepe",
+"fact": "En junio de 2025 la prensa informó de que era imposible conseguir cita del SEPE en Guadalajara.",
+"source": "https://www.diariodeleon.es/economia/250612/2050863/sepe-colapsa-40-oficinas-dan-cita-previa.html"
+},
+{
+"name": "Palma",
+"slug": "palma",
+"country": "Испания",
+"url": "https://sepe.es/HomeSepe",
+"fact": "En junio de 2025 la prensa informó de que en Baleares era casi imposible conseguir cita del SEPE.",
+"source": "https://www.diariodeleon.es/economia/250612/2050863/sepe-colapsa-40-oficinas-dan-cita-previa.html"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"country": "Испания",
+"url": "https://sepe.es/HomeSepe",
+"fact": "En junio de 2025 la prensa informó de que en Alicante era casi imposible conseguir cita del SEPE.",
+"source": "https://www.diariodeleon.es/economia/250612/2050863/sepe-colapsa-40-oficinas-dan-cita-previa.html"
+},
+{
+"name": "Girona",
+"slug": "girona",
+"country": "Испания",
+"url": "https://sepe.es/HomeSepe",
+"fact": "En junio de 2025 la prensa informó de que en Girona era casi imposible conseguir cita del SEPE.",
+"source": "https://www.diariodeleon.es/economia/250612/2050863/sepe-colapsa-40-oficinas-dan-cita-previa.html"
+},
+{
+"name": "Lleida",
+"slug": "lleida",
+"country": "Испания",
+"url": "https://sepe.es/HomeSepe",
+"fact": "En junio de 2025 la prensa informó de que en Lleida era casi imposible conseguir cita del SEPE.",
+"source": "https://www.diariodeleon.es/economia/250612/2050863/sepe-colapsa-40-oficinas-dan-cita-previa.html"
+},
+{
+"name": "Bilbao",
+"slug": "bilbao",
+"country": "Испания",
+"url": "https://sede.sepe.gob.es/portalSede/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa.html",
+"fact": "En marzo de 2026 la prensa informó, a partir de una prueba de la organización de consumidores OCU, de que en Bilbao la cita del SEPE se daba para unas cuatro semanas después.",
+"source": "https://www.eldebate.com/espana/castilla-la-mancha/20260316/colapso-seguridad-social-sepe-ocu-denuncia-esperas-hasta-32-dias-albacete_396516.html"
+},
+{
+"name": "Oviedo",
+"slug": "oviedo",
+"country": "Испания",
+"url": "https://sede.sepe.gob.es/portalSede/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa.html",
+"fact": "En marzo de 2026 la prensa informó, a partir de una prueba de la organización de consumidores OCU, de que en Oviedo la cita del SEPE se daba para unas cuatro semanas después.",
+"source": "https://www.eldebate.com/espana/castilla-la-mancha/20260316/colapso-seguridad-social-sepe-ocu-denuncia-esperas-hasta-32-dias-albacete_396516.html"
+},
+{
+"name": "Mérida",
+"slug": "merida",
+"country": "Испания",
+"url": "https://sede.sepe.gob.es/portalSede/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa.html",
+"fact": "En junio de 2026 un artículo de opinión en la prensa contaba que a vecinos de Mérida se les ofrecía cita del SEPE en Barcarrota, a 86 kilómetros.",
+"source": "https://www.elsaltodiario.com/extremadura-/extrano-caso-del-funcionario-se-rebelo-burocracia"
+},
+{
+"name": "Navalmoral de la Mata",
+"slug": "navalmoral-de-la-mata",
+"country": "Испания",
+"url": "https://sede.sepe.gob.es/portalSede/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa.html",
+"fact": "En junio de 2026 un artículo de opinión en la prensa contaba que a un vecino de Navalmoral la cita del SEPE más cercana se le ofrecía en Hervás, a 103 kilómetros.",
+"source": "https://www.elsaltodiario.com/extremadura-/extrano-caso-del-funcionario-se-rebelo-burocracia"
+},
+{
+"name": "Cabeza del Buey",
+"slug": "cabeza-del-buey",
+"country": "Испания",
+"url": "https://sede.sepe.gob.es/portalSede/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa.html",
+"fact": "En junio de 2026 un artículo de opinión en la prensa contaba que a un vecino de Cabeza del Buey la cita del SEPE más cercana se le ofrecía en Mérida, a 134 kilómetros.",
+"source": "https://www.elsaltodiario.com/extremadura-/extrano-caso-del-funcionario-se-rebelo-burocracia"
+}
+]
+},
+{
+"part": "cita-empadronamiento",
+"lang": "es",
+"h1": "Cita previa para empadronarse en {city}",
+"place": "Ayuntamiento de {city}, oficina de Padrón y Registro",
+"service": "empadronamiento municipal",
+"release": "El Ayuntamiento publica citas nuevas cada día a las 10:00. Las de padrón se abren con 30 días de antelación, y en los centros cívicos con 14. Las personas mayores de 65 años pueden acudir sin cita.",
+"portal_url": "https://getafe.es/delegaciones/area-social/servicio-de-atencion-al-vecino-sav/",
+"ru_office": "Муниципалитет, отдел Padrón y Registro",
+"ru_service": "Прописка в муниципальном реестре (empadronamiento)",
+"ru_client": "Новые жители города, в том числе иностранцы, которым прописка нужна для других документов",
+"ru_scarcity": "Местная газета, 16.07.2026: нехватка записей, около 67 мест в день. Выкладка каждый день в 10:00 — страница муниципалитета.",
+"ru_blockers": "Запись идёт на citaprevia.getafe.es; сайт не открылся (таймаут), вход и капча не проверены, возможно, нужен испанский IP. За клиента на прописку может прийти представитель с письменной доверенностью; правила о записи через других не проверены. Старше 65 лет принимают без записи — таким услуга не нужна.",
+"profit": 3,
+"cities": [
+{
+"name": "Getafe",
+"slug": "getafe",
+"country": "Испания",
+"url": "https://sede.getafe.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=CATALOGO&DETALLE=6269001024256171807583",
+"fact": "En julio de 2026 un periódico local informó de la falta de citas de padrón en Getafe, con unas 67 al día.",
+"source": "https://www.getafecentral.com/2026/07/16/el-laberinto-del-padron-en-getafe-propuestas-para-dejar-de-desesperar-a-los-vecinos/"
+}
+]
+},
+{
+"part": "cita-previa-dni-pasaporte",
+"lang": "es",
+"h1": "Cita previa DNI y pasaporte en {city}",
+"place": "oficina del DNI de la Policía Nacional en {city}",
+"service": "DNI y pasaporte",
+"release": "La cita para el DNI y el pasaporte se pide en la web oficial de cita previa de la Policía Nacional. Se entra con el DNI electrónico o con los datos impresos en el DNI.",
+"portal_url": "https://www.citapreviadnie.es/citaPreviaDni/",
+"ru_office": "Национальная полиция Испании, отдел DNI",
+"ru_service": "Оформление DNI и паспорта",
+"ru_client": "Граждане Испании, в том числе получившие гражданство, и родители детей-граждан",
+"ru_scarcity": "Май 2026: по сообщению полицейского профсоюза SUP, ждать до двух месяцев. Статья не открылась, сведения из краткого изложения в поиске; это долгое ожидание, а не отсутствие мест.",
+"ru_blockers": "Вход по электронному DNI или по данным, напечатанным на DNI; натурализованным и родителям-иностранцам — по NIE. Для записи нужны данные документа клиента. Правила о третьих лицах не найдены. До первого заказа проверить форму и текущий срок ожидания.",
+"profit": 2,
+"cities": [
+{
+"name": "Pamplona",
+"slug": "pamplona",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/citaPreviaDni/",
+"fact": "En mayo de 2026 un sindicato policial alertó de esperas de hasta dos meses para la cita del DNI en Pamplona.",
+"source": "https://www.noticiasdenavarra.com/sucesos/2026/05/13/sup-alerta-oficina-dni-pamplona-11062752.html"
+}
+]
+},
+{
+"part": "cita-trafico-dgt",
+"lang": "es",
+"h1": "Cita previa en Tráfico (DGT) en {city}",
+"place": "oficina de Tráfico (DGT) de {city}",
+"service": "trámites de conductores y vehículos",
+"release": "La cita para trámites de conductores y vehículos se pide en la sede electrónica de la DGT, eligiendo la provincia y la oficina.",
+"portal_url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa/index.html",
+"ru_office": "DGT, управления и местные отделения дорожного движения",
+"ru_service": "Приём по водительским правам и документам на машину",
+"ru_client": "Водители и владельцы машин, иностранцы, меняющие права",
+"ru_scarcity": "Подтверждён в трёх городах: Гвадалахара — OCU, 05.02.2026, мест нет ни на сайте, ни по телефону; Мадрид и Вальядолид — motor16, 23.03.2026. В остальных городах дефицит не проверен: есть только в списке платного сервиса, который называет срок от суток до 4 недель.",
+"ru_blockers": "Официальная форма не открылась: вход и правила о третьих лицах не подтверждены. По данным платного сервиса, одна запись на человека и процедуру; представитель — с письменной доверенностью, компании не могут записываться на собственные процедуры. Обмен прав стран вне ЕС по соглашениям с мая 2025 подаётся только онлайн, без записи; приём — для ЕС/ЕЭЗ, Андорры, Кореи, Японии, Монако, Швейцарии. Старше 65 лет и маломобильных, по непроверенным сведениям, принимают без записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa/index.html",
+"fact": "En febrero de 2026 la organización de consumidores OCU comprobó que no había citas de Tráfico en Guadalajara, ni por internet ni por teléfono.",
+"source": "https://www.ocu.org/organizacion/prensa/notas-de-prensa/2026/dgtclm050226"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"fact": "En marzo de 2026 la prensa del motor informó de que en Madrid el sistema de la DGT a menudo no ofrecía citas.",
+"source": "https://www.motor16.com/las-ultimas-noticias/cita-previa-oficina-dgt/"
+},
+{
+"name": "Valladolid",
+"slug": "valladolid",
+"country": "Испания",
+"fact": "En marzo de 2026 la prensa del motor informó de que el sistema de la DGT no mostraba citas en Valladolid.",
+"source": "https://www.motor16.com/las-ultimas-noticias/cita-previa-oficina-dgt/"
+},
+{
+"name": "Alcorcón",
+"slug": "alcorcon",
+"country": "Испания",
+"source": "https://yatengocita.com/es/servicios/espana-dgt/madrid/"
+},
+{
+"name": "Alcalá de Henares",
+"slug": "alcala-de-henares",
+"country": "Испания",
+"source": "https://yatengocita.com/es/servicios/espana-dgt/madrid/"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sabadell",
+"slug": "sabadell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Girona",
+"slug": "girona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lleida",
+"slug": "lleida",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tarragona",
+"slug": "tarragona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alzira",
+"slug": "alzira",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Elche",
+"slug": "elche",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Castellón de la Plana",
+"slug": "castellon-de-la-plana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Murcia",
+"slug": "murcia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cartagena",
+"slug": "cartagena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Palma",
+"slug": "palma",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ibiza",
+"slug": "ibiza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Málaga",
+"slug": "malaga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sevilla",
+"slug": "sevilla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Granada",
+"slug": "granada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almería",
+"slug": "almeria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cádiz",
+"slug": "cadiz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Línea de la Concepción",
+"slug": "la-linea-de-la-concepcion",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Córdoba",
+"slug": "cordoba",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Huelva",
+"slug": "huelva",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Jaén",
+"slug": "jaen",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Bilbao",
+"slug": "bilbao",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Sebastián",
+"slug": "san-sebastian",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vitoria-Gasteiz",
+"slug": "vitoria-gasteiz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pamplona",
+"slug": "pamplona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santander",
+"slug": "santander",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Oviedo",
+"slug": "oviedo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gijón",
+"slug": "gijon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "A Coruña",
+"slug": "a-coruna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santiago de Compostela",
+"slug": "santiago-de-compostela",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vigo",
+"slug": "vigo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pontevedra",
+"slug": "pontevedra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lugo",
+"slug": "lugo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ourense",
+"slug": "ourense",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Logroño",
+"slug": "logrono",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Las Palmas de Gran Canaria",
+"slug": "las-palmas-de-gran-canaria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santa Cruz de Tenerife",
+"slug": "santa-cruz-de-tenerife",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Badajoz",
+"slug": "badajoz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Talavera de la Reina",
+"slug": "talavera-de-la-reina",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Burgos",
+"slug": "burgos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "León",
+"slug": "leon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Salamanca",
+"slug": "salamanca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ceuta",
+"slug": "ceuta",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Melilla",
+"slug": "melilla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+}
+]
+},
+{
+"part": "cita-registro-civil-nacionalidad",
+"lang": "es",
+"h1": "Cita previa de nacionalidad en el Registro Civil de {city}",
+"place": "Registro Civil de {city}",
+"service": "cita de nacionalidad española",
+"release": "La cita se pide por internet, en el sistema del Ministerio de Justicia o en el portal de la comunidad autónoma. Según el registro, hay cita para la jura de nacionalidad, para el expediente de nacionalidad o para ambos.",
+"portal_url": "https://www.mjusticia.gob.es/es/ciudadania/cita-previa",
+"ru_office": "Registro Civil (ЗАГС Испании)",
+"ru_service": "Присяга на гражданство Испании (jura) и подача дела о гражданстве",
+"ru_client": "Иностранцы, получившие решение о гражданстве или подающие на него",
+"ru_scarcity": "Дефицит не проверен: города есть только в списке платного сервиса. Он же пишет, что места появляются без объявления при отменах, а часть отделений открывает запись лишь в отдельные дни на несколько недель вперёд (Алькоркон — на 15 дней).",
+"ru_blockers": "Присяги в записи нет, только дело о гражданстве: Убеда, Андухар, Мартос; Гечо, Баракальдо, Дуранго, Герника, Бальмаседа; Ирун, Эйбар, Толоса, Аспейтия; Вальядолид — не обещать там jura. Каталония, Валенсия, Галисия и Страна Басков — свои региональные порталы, остальное — форма Минюста; точный адрес формы найти под каждый город. По данным платного сервиса, отделения ограничивают число активных записей на человека, отменяют дубли, часть принимает только жителей своего округа. Официальные формы и правила о третьих лицах не читались. Присягу можно принести и у нотариуса. Инка частично пересекается с уже известным направлением.",
+"profit": 2,
+"cities": [
+{
+"name": "A Coruña",
+"slug": "a-coruna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Betanzos",
+"slug": "betanzos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ferrol",
+"slug": "ferrol",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santiago de Compostela",
+"slug": "santiago-de-compostela",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Carballo",
+"slug": "carballo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almansa",
+"slug": "almansa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Hellín",
+"slug": "hellin",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Roda",
+"slug": "la-roda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Benidorm",
+"slug": "benidorm",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villajoyosa",
+"slug": "villajoyosa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villena",
+"slug": "villena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Dénia",
+"slug": "denia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torrevieja",
+"slug": "torrevieja",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Elche",
+"slug": "elche",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Elda",
+"slug": "elda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Novelda",
+"slug": "novelda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Orihuela",
+"slug": "orihuela",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almería",
+"slug": "almeria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Ejido",
+"slug": "el-ejido",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Roquetas de Mar",
+"slug": "roquetas-de-mar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Berja",
+"slug": "berja",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Huércal-Overa",
+"slug": "huercal-overa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vera",
+"slug": "vera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Oviedo",
+"slug": "oviedo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gijón",
+"slug": "gijon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Langreo",
+"slug": "langreo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mieres",
+"slug": "mieres",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Siero",
+"slug": "siero",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ávila",
+"slug": "avila",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Badajoz",
+"slug": "badajoz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mérida",
+"slug": "merida",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Don Benito",
+"slug": "don-benito",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almendralejo",
+"slug": "almendralejo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villanueva de la Serena",
+"slug": "villanueva-de-la-serena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Terrassa",
+"slug": "terrassa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Badalona",
+"slug": "badalona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sabadell",
+"slug": "sabadell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gavà",
+"slug": "gava",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vic",
+"slug": "vic",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vilanova i la Geltrú",
+"slug": "vilanova-i-la-geltru",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santa Coloma de Gramenet",
+"slug": "santa-coloma-de-gramenet",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mollet del Vallès",
+"slug": "mollet-del-valles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arenys de Mar",
+"slug": "arenys-de-mar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Boi de Llobregat",
+"slug": "sant-boi-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Feliu de Llobregat",
+"slug": "sant-feliu-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Martorell",
+"slug": "martorell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Rubí",
+"slug": "rubi",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mataró",
+"slug": "mataro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Granollers",
+"slug": "granollers",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "L'Hospitalet de Llobregat",
+"slug": "lhospitalet-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cornellà de Llobregat",
+"slug": "cornella-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Esplugues de Llobregat",
+"slug": "esplugues-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Prat de Llobregat",
+"slug": "el-prat-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vilafranca del Penedès",
+"slug": "vilafranca-del-penedes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Getxo",
+"slug": "getxo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Barakaldo",
+"slug": "barakaldo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Durango",
+"slug": "durango",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gernika-Lumo",
+"slug": "gernika-lumo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Balmaseda",
+"slug": "balmaseda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Burgos",
+"slug": "burgos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Miranda de Ebro",
+"slug": "miranda-de-ebro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Plasencia",
+"slug": "plasencia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Navalmoral de la Mata",
+"slug": "navalmoral-de-la-mata",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Algeciras",
+"slug": "algeciras",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sanlúcar de Barrameda",
+"slug": "sanlucar-de-barrameda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Roque",
+"slug": "san-roque",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Puerto de Santa María",
+"slug": "el-puerto-de-santa-maria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Línea de la Concepción",
+"slug": "la-linea-de-la-concepcion",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Fernando",
+"slug": "san-fernando",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puerto Real",
+"slug": "puerto-real",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Rota",
+"slug": "rota",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arcos de la Frontera",
+"slug": "arcos-de-la-frontera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Castellón de la Plana",
+"slug": "castellon-de-la-plana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vila-real",
+"slug": "vila-real",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Nules",
+"slug": "nules",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ceuta",
+"slug": "ceuta",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ciudad Real",
+"slug": "ciudad-real",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puertollano",
+"slug": "puertollano",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcázar de San Juan",
+"slug": "alcazar-de-san-juan",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Manzanares",
+"slug": "manzanares",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Daimiel",
+"slug": "daimiel",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Córdoba",
+"slug": "cordoba",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lucena",
+"slug": "lucena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puente Genil",
+"slug": "puente-genil",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cuenca",
+"slug": "cuenca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tarancón",
+"slug": "tarancon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Irun",
+"slug": "irun",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Eibar",
+"slug": "eibar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tolosa",
+"slug": "tolosa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Azpeitia",
+"slug": "azpeitia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Girona",
+"slug": "girona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Figueres",
+"slug": "figueres",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Blanes",
+"slug": "blanes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Bisbal d'Empordà",
+"slug": "la-bisbal-demporda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Granada",
+"slug": "granada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Motril",
+"slug": "motril",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almuñécar",
+"slug": "almunecar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Guadix",
+"slug": "guadix",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Baza",
+"slug": "baza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Loja",
+"slug": "loja",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santa Fe",
+"slug": "santa-fe",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Huelva",
+"slug": "huelva",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Moguer",
+"slug": "moguer",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Palma del Condado",
+"slug": "la-palma-del-condado",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Palma",
+"slug": "palma",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ibiza",
+"slug": "ibiza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Inca",
+"slug": "inca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Manacor",
+"slug": "manacor",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mahón",
+"slug": "mahon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ciutadella de Menorca",
+"slug": "ciutadella-de-menorca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Úbeda",
+"slug": "ubeda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Andújar",
+"slug": "andujar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Martos",
+"slug": "martos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Logroño",
+"slug": "logrono",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Haro",
+"slug": "haro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Las Palmas de Gran Canaria",
+"slug": "las-palmas-de-gran-canaria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Bartolomé de Tirajana",
+"slug": "san-bartolome-de-tirajana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Telde",
+"slug": "telde",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arrecife",
+"slug": "arrecife",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puerto del Rosario",
+"slug": "puerto-del-rosario",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arucas",
+"slug": "arucas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "León",
+"slug": "leon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ponferrada",
+"slug": "ponferrada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Astorga",
+"slug": "astorga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lleida",
+"slug": "lleida",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lugo",
+"slug": "lugo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Viveiro",
+"slug": "viveiro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcalá de Henares",
+"slug": "alcala-de-henares",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcobendas",
+"slug": "alcobendas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcorcón",
+"slug": "alcorcon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arganda del Rey",
+"slug": "arganda-del-rey",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Collado Villalba",
+"slug": "collado-villalba",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Colmenar Viejo",
+"slug": "colmenar-viejo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Getafe",
+"slug": "getafe",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Leganés",
+"slug": "leganes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Móstoles",
+"slug": "mostoles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Navalcarnero",
+"slug": "navalcarnero",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Parla",
+"slug": "parla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pozuelo de Alarcón",
+"slug": "pozuelo-de-alarcon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Lorenzo de El Escorial",
+"slug": "san-lorenzo-de-el-escorial",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torrejón de Ardoz",
+"slug": "torrejon-de-ardoz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valdemoro",
+"slug": "valdemoro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Málaga",
+"slug": "malaga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Marbella",
+"slug": "marbella",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Fuengirola",
+"slug": "fuengirola",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torremolinos",
+"slug": "torremolinos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Estepona",
+"slug": "estepona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vélez-Málaga",
+"slug": "velez-malaga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ronda",
+"slug": "ronda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Coín",
+"slug": "coin",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torrox",
+"slug": "torrox",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Melilla",
+"slug": "melilla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Murcia",
+"slug": "murcia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cartagena",
+"slug": "cartagena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lorca",
+"slug": "lorca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Molina de Segura",
+"slug": "molina-de-segura",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Javier",
+"slug": "san-javier",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Totana",
+"slug": "totana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cieza",
+"slug": "cieza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Yecla",
+"slug": "yecla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Jumilla",
+"slug": "jumilla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Caravaca de la Cruz",
+"slug": "caravaca-de-la-cruz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mula",
+"slug": "mula",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pamplona",
+"slug": "pamplona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tudela",
+"slug": "tudela",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Estella",
+"slug": "estella",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tafalla",
+"slug": "tafalla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ourense",
+"slug": "ourense",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Palencia",
+"slug": "palencia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vigo",
+"slug": "vigo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pontevedra",
+"slug": "pontevedra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ponteareas",
+"slug": "ponteareas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lalín",
+"slug": "lalin",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cambados",
+"slug": "cambados",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Granadilla de Abona",
+"slug": "granadilla-de-abona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Orotava",
+"slug": "la-orotava",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puerto de la Cruz",
+"slug": "puerto-de-la-cruz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Icod de los Vinos",
+"slug": "icod-de-los-vinos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santa Cruz de La Palma",
+"slug": "santa-cruz-de-la-palma",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Salamanca",
+"slug": "salamanca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Segovia",
+"slug": "segovia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcalá de Guadaíra",
+"slug": "alcala-de-guadaira",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Utrera",
+"slug": "utrera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Écija",
+"slug": "ecija",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Carmona",
+"slug": "carmona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Coria del Río",
+"slug": "coria-del-rio",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lebrija",
+"slug": "lebrija",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Morón de la Frontera",
+"slug": "moron-de-la-frontera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Osuna",
+"slug": "osuna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Marchena",
+"slug": "marchena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Soria",
+"slug": "soria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tarragona",
+"slug": "tarragona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Reus",
+"slug": "reus",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Amposta",
+"slug": "amposta",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Vendrell",
+"slug": "el-vendrell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gandia",
+"slug": "gandia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torrent",
+"slug": "torrent",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sagunto",
+"slug": "sagunto",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alzira",
+"slug": "alzira",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mislata",
+"slug": "mislata",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Quart de Poblet",
+"slug": "quart-de-poblet",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Llíria",
+"slug": "lliria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sueca",
+"slug": "sueca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Carlet",
+"slug": "carlet",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Requena",
+"slug": "requena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valladolid",
+"slug": "valladolid",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Zamora",
+"slug": "zamora",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+}
+]
+},
+{
+"part": "carta-identita-elettronica",
+"lang": "it",
+"h1": "Appuntamento carta d'identità al Comune di {city}",
+"place": "Ufficio anagrafe del Comune di {city}",
+"service": "Carta d'identità elettronica (CIE)",
+"release": "L'appuntamento per la carta d'identità elettronica si prenota online, sull'agenda del Ministero dell'Interno o sul sito del Comune. È il Comune ad aprire le date per i propri sportelli.",
+"portal_url": "https://www.prenotazionicie.interno.gov.it/",
+"ru_office": "Анаграфе (отдел регистрации населения) коммуны",
+"ru_service": "Электронное удостоверение личности (CIE)",
+"ru_client": "Жители коммуны, которым нужно получить или заменить удостоверение личности: итальянцы и иностранцы с пропиской",
+"ru_scarcity": "Газета Open, 21.04.2026: Лариано — первая дата 12.02.2027, Поли — 29.03.2027, в Кастеназо и Вальсамоджа мест нет; Монца, Сан-Джулиано-Миланезе, Бусто-Арсицио, Вимеркате и Ровелласка лишь названы среди коммун без мест на май–июнь (слабее). Реджо-Эмилия — онлайн-места кончились, запись открыта снова с конца апреля 2026. Трапани — апрельские дни разобраны (коммуна, 16.04.2026). Прато — занято до октября (La Nazione, 21.07.2026). Авеллино — март 2026 занят целиком, 26.12.2026 на декабрь мест не было. Априлия — ожидание около 70 дней со слов местной политической партии, не подтверждено. Срок обмена бумажных карт (03.08.2026) для использования внутри Италии перенесён, весенний наплыв мог спасть; свежий дефицит, кроме Авеллино, не проверен.",
+"ru_blockers": "До первого заказа проверить: нужен ли вход по SPID/CIE на портале министерства (не подтверждено; если это единственный вход, записать за клиента трудно). Адрес записи у городов разный: Реджо-Эмилия, Трапани, Прато, Априлия и Авеллино — вероятно, свои сайты коммун, а не портал министерства. Авеллино: календарь https://bookingcomuneavellino.cloud.incifra.it/booking/calendar.php?idcategory=2 открылся без входа, нужны почта и цифровой код, только для жителей города; последний шаг не проверен. Априлия: форма https://www.comune.aprilia.lt.it/prenotazione-appuntamento просит имя, налоговый код и почту; запись на чужое имя недействительна. Прато: способ онлайн-записи не проверен, страница не открылась. Трапани: не видно, есть ли CIE в онлайн-записи. На каждую карту — отдельная запись. Запрета на запись через других на открытых страницах не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Lariano",
+"slug": "lariano",
+"country": "Италия",
+"url": "https://www.prenotazionicie.interno.gov.it/",
+"fact": "Nell'aprile 2026 il giornale Open riferiva che la prima data libera a Lariano era a febbraio 2027.",
+"source": "https://www.open.online/2026/04/21/carta-identita-elettronica-rinnovo-appuntamenti-impossibili/"
+},
+{
+"name": "Poli",
+"slug": "poli",
+"country": "Италия",
+"url": "https://www.prenotazionicie.interno.gov.it/",
+"fact": "Nell'aprile 2026 il giornale Open riferiva che la prima data libera a Poli era a fine marzo 2027.",
+"source": "https://www.open.online/2026/04/21/carta-identita-elettronica-rinnovo-appuntamenti-impossibili/"
+},
+{
+"name": "Castenaso",
+"slug": "castenaso",
+"country": "Италия",
+"url": "https://www.prenotazionicie.interno.gov.it/",
+"fact": "Nell'aprile 2026 il giornale Open riferiva che a Castenaso non c'erano appuntamenti disponibili.",
+"source": "https://www.open.online/2026/04/21/carta-identita-elettronica-rinnovo-appuntamenti-impossibili/"
+},
+{
+"name": "Valsamoggia",
+"slug": "valsamoggia",
+"country": "Италия",
+"url": "https://www.prenotazionicie.interno.gov.it/",
+"fact": "Nell'aprile 2026 il giornale Open riferiva che a Valsamoggia non c'erano appuntamenti disponibili.",
+"source": "https://www.open.online/2026/04/21/carta-identita-elettronica-rinnovo-appuntamenti-impossibili/"
+},
+{
+"name": "Reggio Emilia",
+"slug": "reggio-emilia",
+"country": "Италия",
+"url": "https://www.prenotazionicie.interno.gov.it/",
+"fact": "Nella primavera 2026 il giornale locale 24Emilia riferiva che i posti online a Reggio Emilia erano finiti e che le prenotazioni riaprivano dall'ultima settimana di aprile.",
+"source": "https://www.24emilia.com/anagrafe-reggio-emilia-arrivano-rinforzi-per-gestire-richieste-carta-identita-elettronica/"
+},
+{
+"name": "Monza",
+"slug": "monza",
+"country": "Италия",
+"url": "https://www.prenotazionicie.interno.gov.it/",
+"fact": "Nell'aprile 2026 il giornale Open citava Monza tra i Comuni in cui non si trovavano posti per maggio e giugno.",
+"source": "https://www.open.online/2026/04/21/carta-identita-elettronica-rinnovo-appuntamenti-impossibili/"
+},
+{
+"name": "San Giuliano Milanese",
+"slug": "san-giuliano-milanese",
+"country": "Италия",
+"url": "https://www.prenotazionicie.interno.gov.it/",
+"fact": "Nell'aprile 2026 il giornale Open citava San Giuliano Milanese tra i Comuni in cui non si trovavano posti per maggio e giugno.",
+"source": "https://www.open.online/2026/04/21/carta-identita-elettronica-rinnovo-appuntamenti-impossibili/"
+},
+{
+"name": "Busto Arsizio",
+"slug": "busto-arsizio",
+"country": "Италия",
+"url": "https://www.prenotazionicie.interno.gov.it/",
+"fact": "Nell'aprile 2026 il giornale Open citava Busto Arsizio tra i Comuni in cui non si trovavano posti per maggio e giugno.",
+"source": "https://www.open.online/2026/04/21/carta-identita-elettronica-rinnovo-appuntamenti-impossibili/"
+},
+{
+"name": "Vimercate",
+"slug": "vimercate",
+"country": "Италия",
+"url": "https://www.prenotazionicie.interno.gov.it/",
+"fact": "Nell'aprile 2026 il giornale Open citava Vimercate tra i Comuni in cui non si trovavano posti per maggio e giugno.",
+"source": "https://www.open.online/2026/04/21/carta-identita-elettronica-rinnovo-appuntamenti-impossibili/"
+},
+{
+"name": "Rovellasca",
+"slug": "rovellasca",
+"country": "Италия",
+"url": "https://www.prenotazionicie.interno.gov.it/",
+"fact": "Nell'aprile 2026 il giornale Open citava Rovellasca tra i Comuni in cui non si trovavano posti per maggio e giugno.",
+"source": "https://www.open.online/2026/04/21/carta-identita-elettronica-rinnovo-appuntamenti-impossibili/"
+},
+{
+"name": "Trapani",
+"slug": "trapani",
+"country": "Италия",
+"url": "https://comune.trapani.it/servizi/prenotazioni",
+"fact": "Nell'aprile 2026 il Comune di Trapani ha comunicato che le prenotazioni per le aperture di quel mese erano esaurite.",
+"source": "https://comune.trapani.it/novita/ulteriori/"
+},
+{
+"name": "Prato",
+"slug": "prato",
+"country": "Италия",
+"url": "https://www.comune.prato.it/it/servizi/anagrafe-stato-civile/richiesta-documenti-certificati/carta-identita/archivio6_0_19.html",
+"fact": "Nel luglio 2026 il quotidiano La Nazione riferiva che l'agenda di Prato era piena fino a ottobre.",
+"source": "https://www.lanazione.it/prato/cronaca/carta-didentita-posti-a-ottobre-5ac281c0"
+},
+{
+"name": "Aprilia",
+"slug": "aprilia",
+"country": "Италия",
+"url": "https://www.comune.aprilia.lt.it/prenotazione-appuntamento",
+"source": "https://www.lavocediaprilia.it/anagrafe-a-orario-ridotto-e-attese-fino-a-70-giorni-per-la-carta-didentita-la-denuncia-del-m5s-aprilia/"
+},
+{
+"name": "Avellino",
+"slug": "avellino",
+"country": "Италия",
+"url": "https://www.comune.avellino.it/sito/servizio/9321042-prenotazione-carta-didentita-elettronica-cie",
+"fact": "Nel marzo 2026 il sito di notizie TecnoAndroid riferiva che il calendario di Avellino era pieno per tutto il mese.",
+"source": "https://www.tecnoandroid.it/news/carta-didentita-elettronica-tempi-assurdi-come-prenotare-senza-impazzire-1824649/"
+}
+]
+},
+{
+"part": "esame-b1-cittadinanza",
+"lang": "it",
+"h1": "Esame CILS B1 cittadinanza a {city}",
+"place": "Centro linguistico universitario, {city}",
+"service": "Esame CILS B1 cittadinanza",
+"release": "L'iscrizione si fa online, sul sito del centro linguistico, separatamente per ogni sessione d'esame. Ogni sessione ha un termine di iscrizione e può chiudersi prima, quando i posti finiscono. A dicembre 2026 il sito del centro segnalava posti esauriti per l'esame del 2026.",
+"portal_url": "https://cla.unipv.it/?page_id=54510",
+"ru_office": "Языковой центр университета (CLA): Павия — Università di Pavia, Рим — Sapienza",
+"ru_service": "Экзамен по итальянскому CILS B1 для гражданства",
+"ru_client": "Иностранцы, которые подают на гражданство Италии и должны подтвердить итальянский на B1",
+"ru_scarcity": "Доказан страницами самих центров (декабрь 2026): Павия — сессия 03.12.2026 закрыта, места кончились; Рим, Sapienza — запись на 2026 год закрыта, места кончились. За какое время разбирают места, неизвестно.",
+"ru_blockers": "Вход кандидата не упомянут, запись формой на сайте; Павия просит скан удостоверения личности. Правил о записи через других не найдено; доверенность в Павии касается только получения сертификата. Адрес у каждого города свой: Рим — https://cla.web.uniroma1.it/it/cils, в portal_url стоит Павия. Сессия 08.04.2027: Павия принимает 8–12.02.2027 (с 9:00 8 февраля), Рим — до 08.03.2027. До первого заказа проверить оплату экзамена и её срок, а также открыта ли запись в Риме.",
+"profit": 3,
+"cities": [
+{
+"name": "Pavia",
+"slug": "pavia",
+"country": "Италия",
+"url": "https://cla.unipv.it/?page_id=54510",
+"fact": "Secondo il centro linguistico, i posti per la sessione del 3 dicembre 2026 sono finiti; per la sessione dell'8 aprile 2027 le iscrizioni sono fissate dall'8 febbraio 2027 alle 9:00 al 12 febbraio.",
+"source": "https://cla.unipv.it/?page_id=54510"
+},
+{
+"name": "Roma",
+"slug": "roma",
+"country": "Италия",
+"url": "https://cla.web.uniroma1.it/it/cils",
+"fact": "A dicembre 2026 il centro linguistico della Sapienza indicava le iscrizioni del 2026 chiuse per esaurimento dei posti; per la sessione dell'8 aprile 2027 il termine indicato è l'8 marzo 2027.",
+"source": "https://cla.web.uniroma1.it/it/cils"
+}
+]
+},
+{
+"part": "trautermin-standesamt",
+"lang": "de",
+"h1": "Trautermin im Standesamt {city} online reservieren",
+"place": "Standesamt {city}",
+"service": "Reservierung eines Trautermins",
+"release": "Trautermine werden online im Kalender des Standesamts reserviert. Neue Termine schaltet das Amt zu einer festen Uhrzeit und mehrere Monate im Voraus frei.",
+"portal_url": "https://www.stadt-koeln.de/service/onlinedienste/trautermin-online",
+"ru_office": "Standesamt (ЗАГС)",
+"ru_service": "Бронь даты бракосочетания",
+"ru_client": "Пары, которым нужна определённая дата или место свадьбы",
+"ru_scarcity": "Дефицит не проверен: ведомства о нехватке не пишут. Время выкладки известно: Кёльн — ровно за 6 месяцев в 00:00, Дюссельдорф — в 9:00.",
+"ru_blockers": "Вход на прочитанных страницах не упомянут, запрета на запись через других не найдено. Кёльн: одна бронь на пару, иначе могут удалить все; брак надо лично зарегистрировать к оформлению за 40 дней. Адрес записи у каждого города свой: Дюссельдорф — https://traukalender.duesseldorf.de/. Перед первым заказом проверить поля формы и как быстро уходят популярные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Köln",
+"slug": "koln",
+"country": "Германия",
+"url": "https://termine.stadt-koeln.de/m/standesamt/extern/calendar/?uid=2eff05cf-a96f-484d-9f8c-c847b5a23bac",
+"fact": "Stand Dezember 2026 öffnet das Standesamt Köln Trautermine genau sechs Monate im Voraus um 0 Uhr.",
+"source": "https://www.stadt-koeln.de/service/onlinedienste/trautermin-online"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://traukalender.duesseldorf.de/",
+"fact": "Stand Dezember 2026 schaltet das Standesamt Düsseldorf neue Trautermine um 9 Uhr frei; ab dem 11. Januar 2027 gilt laut Stadt ein Vorlauf von bis zu zwölf Monaten.",
+"source": "https://www.duesseldorf.de/standesamt/heirat"
+}
+]
+},
+{
+"part": "einbuergerungstest",
+"lang": "de",
+"h1": "Einbürgerungstest in {city} Termin buchen",
+"place": "Prüfstelle für den Einbürgerungstest in {city}",
+"service": "Test Leben in Deutschland",
+"release": "Die Prüfstelle veröffentlicht die Prüfungstermine auf ihrer Website. Anmeldung und Bezahlung der Prüfungsgebühr laufen online.",
+"portal_url": "https://www.inlingua-berlin.de/pruefungen/test-leben-in-deutschland/",
+"ru_office": "Частные экзаменационные центры: inlingua (Берлин), Alpha-Zentrum (Гёттинген)",
+"ru_service": "Тест на гражданство (Leben in Deutschland / Einbürgerungstest)",
+"ru_client": "Иностранцы, которым тест нужен для гражданства или ПМЖ",
+"ru_scarcity": "Подтверждён страницами центров, прочитаны 26.12.2026: в inlingua Berlin свободных мест нет, запись на конец марта 2027 откроется 17.02.2027 около 12:00; Alpha-Zentrum пишет, что экзамены часто заполнены до конца срока записи.",
+"ru_blockers": "Вход не упомянут, правил о записи через других на страницах нет. Гёттинген: нужны почта, телефон и сканы удостоверения с двух сторон, оплата онлайн 94 евро (25 с Berechtigungsschein); адрес записи — https://www.alpha-zentrum.de/pr%C3%BCfungen/test-leben-in-deutschland/anmeldung/. Берлин: 75 евро, только PayPal; листа ожидания нет. Решить, кто платит сбор экзамена при записи. Берлинские центры VHS у нас уже известны — проверить, чтобы адрес страницы Берлина не совпал.",
+"profit": 3,
+"cities": [
+{
+"name": "Göttingen",
+"slug": "gottingen",
+"country": "Германия",
+"url": "https://www.alpha-zentrum.de/pr%C3%BCfungen/test-leben-in-deutschland/anmeldung/",
+"fact": "Im Dezember 2026 wies das Alpha-Zentrum Göttingen darauf hin, dass Prüfungen häufig schon vor dem Ende der Anmeldefrist voll belegt sind.",
+"source": "https://www.alpha-zentrum.de/pr%C3%BCfungen/test-leben-in-deutschland/anmeldung/"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.inlingua-berlin.de/pruefungen/test-leben-in-deutschland/",
+"fact": "Im Dezember 2026 meldete die Prüfstelle inlingua Berlin keine freien Plätze und kündigte die Buchung für die Termine Ende März 2027 für den 17. Februar 2027 gegen 12 Uhr an.",
+"source": "https://www.inlingua-berlin.de/pruefungen/test-leben-in-deutschland/"
+}
+]
+},
+{
+"part": "fuehrerscheinstelle",
+"lang": "de",
+"h1": "Termin bei der Führerscheinstelle {city}",
+"place": "Führerscheinstelle {city}",
+"service": "Umschreibung und andere Führerscheinanliegen",
+"release": "Termine bei der Führerscheinstelle werden online über die offizielle Website der Behörde gebucht.",
+"portal_url": "https://www.nuernberg.de/internet/ordnungsamt/fuehrerschein_termin.html",
+"ru_office": "Führerscheinstelle (отдел водительских прав)",
+"ru_service": "Запись по водительским правам: обмен иностранных, замена, выдача",
+"ru_client": "Иностранцы, меняющие права на немецкие, и местные водители",
+"ru_scarcity": "Район Мюнхен: ведомство само пишет, что мест мало из-за нехватки сотрудников (страница без даты, прочитана 26.12.2026). Бёблинген: критика записи в газете 16.05.2026. Нюрнберг — косвенно: есть заявка на случай, когда мест нет. Дрезден — только выдержка из поиска без даты, не подтверждено.",
+"ru_blockers": "Нюрнберг: запись за другого человека прямо разрешена, нужна почта; параллельно есть бесплатная заявка Terminwunsch. Район Мюнхен: правил о других нет, форма спрашивает место жительства (район или город). Бёблинген: лично только обмен иностранных прав, замена после утери или кражи, выдача после лишения и международные права; форма записи не открывалась. Дрезден: страница отвечала 503, только для живущих в Дрездене, вход и правила не проверены. Адрес записи у каждого города свой.",
+"profit": 3,
+"cities": [
+{
+"name": "Nürnberg",
+"slug": "nurnberg",
+"country": "Германия",
+"url": "https://nuernberg.termine-reservieren.de/",
+"fact": "Stand Dezember 2026 schaltet die Führerscheinstelle Nürnberg montags bis freitags um 6:30 Uhr neue Termine frei.",
+"source": "https://www.nuernberg.de/internet/ordnungsamt/fuehrerschein_termin.html"
+},
+{
+"name": "Landkreis München",
+"slug": "landkreis-munchen",
+"country": "Германия",
+"url": "https://reservation.frontdesksuite.com/lk-muenchen/fahrerlaubnisse",
+"fact": "Im Dezember 2026 gab das Landratsamt München an, dass Termine zur Antragstellung wegen Personalmangels nur in geringer Zahl verfügbar sind.",
+"source": "https://www.landkreis-muenchen.de/themen/mobilitaet/fuehrerschein/terminvereinbarung-der-fuehrerscheinstelle/"
+},
+{
+"name": "Böblingen",
+"slug": "boblingen",
+"country": "Германия",
+"url": "https://www.lrabb.de/start/Service+_+Verwaltung/Fuehrerscheine.html",
+"fact": "Im Mai 2026 kritisierte die Stuttgarter Zeitung die Online-Terminvergabe der Führerscheinstelle als nervenaufreibend.",
+"source": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/fuehrerschein-und-zulassungsstelle-terminvergabe-beim-landratsamt-da-ist-frust-programmiert-79235846.html"
+},
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://www.dresden.de/de/rathaus/dienstleistungen/auslaendischen-fuehrerschein-umschreiben.php",
+"source": "https://www.dresden.de/de/rathaus/dienstleistungen/auslaendischen-fuehrerschein-umschreiben.php"
+}
+]
+},
+{
+"part": "praktische-fuehrerpruefung",
+"lang": "de",
+"h1": "Termin für die praktische Führerprüfung in {city}",
+"place": "Strassenverkehrsamt Kanton {city}",
+"service": "Praktische Führerprüfung",
+"release": "Prüfungstermine werden online im Portal des Strassenverkehrsamts gebucht. Voraussetzung ist die bestandene Theorieprüfung, für die Anmeldung braucht es die FABER-PIN. Wer weniger als zehn Arbeitstage vorher verschiebt oder absagt, zahlt die Prüfungsgebühr.",
+"portal_url": "https://www.zh.ch/de/mobilitaet/fuehrerausweis-fahren-lernen/fahren-lernen/pruefungstermin-buchen.html",
+"ru_office": "Strassenverkehrsamt (дорожное ведомство кантона)",
+"ru_service": "Практический экзамен на водительские права",
+"ru_client": "Ученики автошкол и иностранцы, которым нужен экзамен по вождению",
+"ru_scarcity": "Подтверждён ведомством: места часто заняты на несколько недель вперёд (страница без даты, прочитана 26.12.2026).",
+"ru_blockers": "Вход по FABER-PIN клиента (напечатан на ученическом удостоверении или в письме о допуске), теория должна быть сдана. На страницах для учеников правил о помощниках нет; правила отдельного календаря инструкторов (22.12.2025) запрещают передавать занятые места третьим лицам — записывать только под данными самого ученика. Перенос меньше чем за 10 рабочих дней стоит сбора за экзамен. Уточнить площадку и согласовать дату с инструктором.",
+"profit": 3,
+"cities": [
+{
+"name": "Zürich",
+"slug": "zurich",
+"country": "Швейцария",
+"url": "https://portal.stva.zh.ch/ecari-dispoweb/ui/app/init/#/conduite/prive/login",
+"fact": "Im Dezember 2026 wies das Strassenverkehrsamt darauf hin, dass die Prüfungstermine häufig schon einige Wochen im Voraus vergeben sind.",
+"source": "https://www.zh.ch/de/mobilitaet/fuehrerausweis-fahren-lernen/fahren-lernen/praktische-fuehrerpruefung.html"
+}
+]
+},
+{
+"part": "buergeramt",
+"lang": "de",
+"h1": "Termin im Bürgeramt {city} online buchen",
+"place": "Bürgeramt {city}",
+"service": "Ausweis, Reisepass und Anmeldung",
+"release": "Termine im Bürgeramt werden online über die offizielle Terminseite der Stadt gebucht.",
+"portal_url": "https://www.augsburg.de/buergerservice-rathaus/buergerservice/buergerbueros",
+"ru_office": "Bürgeramt / Bürgerbüro (городское бюро для жителей)",
+"ru_service": "Удостоверение личности, паспорт, регистрация по адресу",
+"ru_client": "Жители города и недавно переехавшие, которым нужны прописка или документы",
+"ru_scarcity": "Дефицит не проверен: города лишь есть в списке бесплатных трекеров, о нехватке мест на прочитанных страницах не сказано.",
+"ru_blockers": "До публикации найти официальные адреса записи: у Касселя, Брауншвейга, Эссена, Трира, Падерборна, Кайзерслаутерна, Мёрса и Зальцгиттера в исходных данных стоит страница трекера, а не города. Адрес у каждого города свой, указанный портал — Аугсбург. Вход и правила о записи через других почти нигде не проверены; у Нойса на странице города запрета и входа не упомянуто. Дрезден и Людвигсхафен отвечали 503; в Дрездене есть приём без записи по вторникам и четвергам. Ольденбург: услуга на портале города не увидена. Ахен: данные только о регистрации по адресу, страница записи не открывалась.",
+"profit": 2,
+"cities": [
+{
+"name": "Augsburg",
+"slug": "augsburg",
+"country": "Германия",
+"url": "https://www.augsburg.de/buergerservice-rathaus/buergerservice/buergerbueros",
+"fact": "Stand Dezember 2026 geben die Bürgerbüros der Stadt Augsburg täglich ab 7:30 Uhr zusätzliche Termine frei.",
+"source": "https://buergerwecker.de/"
+},
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://termine-buergerbuero.dresden.de/",
+"source": "https://buergerwecker.de/"
+},
+{
+"name": "Ingolstadt",
+"slug": "ingolstadt",
+"country": "Германия",
+"url": "https://www.ingolstadt.de/terminvereinbarung",
+"source": "https://buergerwecker.de/"
+},
+{
+"name": "Ludwigshafen",
+"slug": "ludwigshafen",
+"country": "Германия",
+"url": "https://www.ludwigshafen.de/buergernah/buergerservice/online-terminvereinbarung",
+"source": "https://buergerwecker.de/"
+},
+{
+"name": "Oldenburg",
+"slug": "oldenburg",
+"country": "Германия",
+"url": "https://www.oldenburg.de/terminvereinbarung",
+"source": "https://buergerwecker.de/"
+},
+{
+"name": "Kassel",
+"slug": "kassel",
+"country": "Германия",
+"url": "https://www.kassel.de/",
+"source": "https://buergerwecker.de/kassel"
+},
+{
+"name": "Braunschweig",
+"slug": "braunschweig",
+"country": "Германия",
+"url": "https://www.braunschweig.de/",
+"source": "https://buergerwecker.de/braunschweig"
+},
+{
+"name": "Essen",
+"slug": "essen",
+"country": "Германия",
+"url": "https://www.essen.de/",
+"source": "https://buergerwecker.de/essen"
+},
+{
+"name": "Trier",
+"slug": "trier",
+"country": "Германия",
+"url": "https://www.trier.de/",
+"source": "https://buergerwecker.de/trier"
+},
+{
+"name": "Paderborn",
+"slug": "paderborn",
+"country": "Германия",
+"url": "https://www.paderborn.de/",
+"source": "https://buergerwecker.de/paderborn"
+},
+{
+"name": "Kaiserslautern",
+"slug": "kaiserslautern",
+"country": "Германия",
+"url": "https://www.kaiserslautern.de/",
+"source": "https://buergerwecker.de/kaiserslautern"
+},
+{
+"name": "Moers",
+"slug": "moers",
+"country": "Германия",
+"url": "https://www.moers.de/",
+"source": "https://buergerwecker.de/moers"
+},
+{
+"name": "Salzgitter",
+"slug": "salzgitter",
+"country": "Германия",
+"url": "https://www.salzgitter.de/",
+"source": "https://buergerwecker.de/salzgitter"
+},
+{
+"name": "Aachen",
+"slug": "aachen",
+"country": "Германия",
+"url": "https://qtermin.de/bahnhofplatzkatschhof",
+"source": "https://github.com/noworneverev/aachen-termin-bot"
+},
+{
+"name": "Neuss",
+"slug": "neuss",
+"country": "Германия",
+"url": "https://termine.serviceportal-neuss.de/",
+"fact": "Stand Dezember 2026 gibt das Bürgeramt Neuss täglich etwa 15 Minuten vor Öffnung ein Kontingent an Terminen für denselben Tag frei.",
+"source": "https://buergerwecker.de/neuss"
+}
+]
+},
+{
+"part": "kfz-zulassung",
+"lang": "de",
+"h1": "Termin bei der Kfz-Zulassungsstelle {city}",
+"place": "Kfz-Zulassungsstelle {city}",
+"service": "Kfz-Zulassung",
+"release": "Termine bei der Kfz-Zulassungsstelle werden online im Kalender der Behörde gebucht.",
+"portal_url": "https://www.lrabb.de/landratsamt/Dezernate+_+Aemter/Verkehr+und+Ordnung/zulassung",
+"ru_office": "Kfz-Zulassungsstelle (отдел регистрации автомобилей)",
+"ru_service": "Регистрация автомобиля",
+"ru_client": "Частные владельцы, купившие или перевозящие машину",
+"ru_scarcity": "Частично: Бёблинген — критика записи в газете 16.05.2026; Людвигсбург — газета 21.10.2025 о двух неделях ожидания, ведомство не названо, за 2026 год не подтверждено; Висбаден сам советует пробовать в следующие дни с 7:00, если всё занято. Район Мюнхен — дефицит не проверен.",
+"ru_blockers": "Висбаден: календарь только для частных лиц по своим делам, записи автосалонов, служб регистрации и коммерческих исполнителей не обрабатываются — риск высокий, решить до первого заказа; сама форма не открылась. Район Мюнхен: место только для заявителя и не передаётся, прийти может представитель с доверенностью; дилерам и службам — не больше двух записей в день. Бёблинген: частным — не больше чем на 14 дней вперёд, подтверждение на почту. Людвигсбург: в календаре есть отдельный раздел для дилеров и служб регистрации, запрета не найдено. Вход нигде не упомянут, но формы до конца не проходили. Адрес записи у каждого города свой.",
+"profit": 3,
+"cities": [
+{
+"name": "Böblingen",
+"slug": "boblingen",
+"country": "Германия",
+"url": "https://www.lrabb.de/landratsamt/Dezernate+_+Aemter/Verkehr+und+Ordnung/zulassung",
+"fact": "Im Mai 2026 kritisierte die Stuttgarter Zeitung die Online-Terminvergabe der Zulassungsstelle als nervenaufreibend.",
+"source": "https://www.stuttgarter-zeitung.de/lokales/boeblingen/fuehrerschein-und-zulassungsstelle-terminvergabe-beim-landratsamt-da-ist-frust-programmiert-79235846.html"
+},
+{
+"name": "Landkreis München",
+"slug": "landkreis-munchen",
+"country": "Германия",
+"url": "https://www.landkreis-muenchen.de/buergerservice/termin-online-buchen",
+"source": "https://www.landkreis-muenchen.de/artikel/amtsblatt-33-2026/"
+},
+{
+"name": "Wiesbaden",
+"slug": "wiesbaden",
+"country": "Германия",
+"url": "https://dtms.wiesbaden.de/DTMSTerminWeb/",
+"fact": "Stand Dezember 2026 rät die Zulassungsbehörde Wiesbaden, es an den Folgetagen ab 7 Uhr erneut zu versuchen, wenn alle Termine vergeben sind.",
+"source": "https://www.wiesbaden.de/vv/oe/07/34/Zulassungsbehoerde"
+},
+{
+"name": "Ludwigsburg",
+"slug": "ludwigsburg",
+"country": "Германия",
+"fact": "Im Oktober 2025 berichtete die Stuttgarter Zeitung über rund zwei Wochen Wartezeit auf Termine bei Zulassungsstellen in der Region.",
+"source": "https://www.stuttgarter-zeitung.de/lokales/ludwigsburg/kritik-an-terminvergabe-zwei-wochen-wartezeit-terminstau-in-der-zulassungsstelle-79038835.html"
+}
+]
+},
+{
+"part": "termin-auslaenderbehoerde-schnellschalter",
+"lang": "de",
+"h1": "Schnellschalter-Termin Ausländerbehörde {city}",
+"place": "Ausländerbehörde {city}",
+"service": "Schnellschalter und Dokumentenabholung",
+"release": "Neue Termine werden montags, dienstags, donnerstags und freitags um 8 Uhr online freigeschaltet. Buchbar sind unter anderem die Übertragung eines Aufenthaltstitels in einen neuen Pass und die Abholung von Dokumenten. Erstanträge und Verlängerungen von Aufenthaltstiteln gehören nicht dazu.",
+"portal_url": "https://onlinetermine.hannit.de/regionhannover/select2?md=11",
+"ru_office": "Ausländerbehörde региона Ганновер (не города Ганновер)",
+"ru_service": "Быстрое окно ведомства по делам иностранцев: перенос ВНЖ в новый паспорт, короткое продление Fiktionsbescheinigung, получение документов",
+"ru_client": "Иностранцы, живущие в регионе Ганновер вне самого города",
+"ru_scarcity": "Дефицит не проверен. Время выкладки известно: понедельник, вторник, четверг, пятница в 8:00.",
+"ru_blockers": "Вход не упомянут; нужны личные данные, подтверждение по ссылке из письма, возможен код безопасности. Правил о записи через других не видно. Первичные заявления и продление ВНЖ сюда не входят, сдача документов записи не требует. До первого заказа проверить, что клиент относится к региону, а не к городу Ганновер.",
+"profit": 2,
+"cities": [
+{
+"name": "Region Hannover",
+"slug": "region-hannover",
+"country": "Германия",
+"url": "https://onlinetermine.hannit.de/regionhannover/select2?md=11",
+"fact": "Stand Dezember 2026 schaltet die Ausländerbehörde der Region Hannover montags, dienstags, donnerstags und freitags um 8 Uhr neue Termine frei.",
+"source": "https://www.hannover.de/Leben-in-der-Region-Hannover/Bürger-Service/Ausländerangelegenheiten/Ausländerbehörden/Ausländerbehörde-der-Region-Hannover/Termine-Kontaktformular"
+}
+]
+},
+{
+"part": "aufenthaltstitel-abholen",
+"lang": "de",
+"h1": "Termin zur Abholung des Aufenthaltstitels in {city}",
+"place": "Ausländerbehörde {city}",
+"service": "Abholung des Aufenthaltstitels",
+"release": "Termine zur Abholung werden online über die offizielle Terminseite der Stadt gebucht. Für die Buchung braucht man den persönlichen Termincode aus dem Schreiben der Behörde.",
+"portal_url": "https://www.leipzig.de/",
+"ru_office": "Ausländerbehörde (ведомство по делам иностранцев)",
+"ru_service": "Получение готовой карты ВНЖ",
+"ru_client": "Иностранцы, которых ведомство уже письмом пригласило забрать документ",
+"ru_scarcity": "Дефицит не проверен: город лишь есть в списке бесплатного трекера.",
+"ru_blockers": "Без личного кода из письма ведомства записаться нельзя. Официальная страница записи не найдена и не открывалась: в portal_url пока главная страница города, до публикации заменить точным адресом. Правила о записи через других не проверены.",
+"profit": 1,
+"cities": [
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"source": "https://buergerwecker.de/leipzig-abh"
+}
+]
+},
+{
+"part": "termin-standesamt",
+"lang": "de",
+"h1": "Termin beim Standesamt {city} online buchen",
+"place": "Standesamt {city}",
+"service": "Persönliche Beratung im Standesamt",
+"release": "Termine für die persönliche Beratung im Standesamt werden online über die offizielle Website der Stadt gebucht.",
+"portal_url": "https://www.stadt-muenster.de/standesamt",
+"ru_office": "Standesamt (ЗАГС)",
+"ru_service": "Личная консультация в ЗАГСе",
+"ru_client": "Пары перед регистрацией брака и жители, которым нужны дела ЗАГСа",
+"ru_scarcity": "Дефицит не проверен: ведомство лишь есть в списке бесплатного трекера.",
+"ru_blockers": "Вход для записи на консультацию не упомянут; BundID/eID нужен только для электронной предварительной регистрации брака. О записи через других страница молчит. Пары, живущие не в городе, идут в свой ЗАГС; популярные даты свадеб могут разыгрывать жребием — это отдельная услуга. Проверить саму форму записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Münster",
+"slug": "munster",
+"country": "Германия",
+"url": "https://www.stadt-muenster.de/standesamt",
+"source": "https://buergerwecker.de/muenster-standesamt"
+}
+]
+},
+{
+"part": "carteira-de-identidade",
+"lang": "pt",
+"h1": "Agendamento da carteira de identidade (CIN) em {city}",
+"place": "Polícia Civil do Pará em {city}",
+"service": "Carteira de Identidade Nacional (CIN)",
+"release": "O atendimento para a Carteira de Identidade Nacional é agendado pela internet, no site da Polícia Civil do Pará. Cada posto tem o seu próprio calendário, por isso a primeira data livre muda de um posto para outro.",
+"portal_url": "https://agendamento.pc.pa.gov.br/",
+"ru_office": "Гражданская полиция штата Пара (Polícia Civil do Pará)",
+"ru_service": "Национальное удостоверение личности Бразилии (CIN)",
+"ru_client": "Жители агломерации Белена, которым нужно новое удостоверение личности",
+"ru_scarcity": "Дефицит подтверждён газетой Diário do Pará на 17.11.2026: в Маритубе первая дата 18.12.2026, в трёх пунктах Ананиндеуа — 07.01, 25.02 и 20.09.2027. Час открытия мест не найден.",
+"ru_blockers": "Сайт записи при проверке не открылся: вход и форма не проверены. Правил о записи через других на прочитанных страницах не найдено. До первого заказа открыть сайт, проверить вход, нужные данные (CPF) и условия.",
+"profit": 3,
+"cities": [
+{
+"name": "Ananindeua",
+"slug": "ananindeua",
+"country": "Бразилия",
+"url": "https://agendamento.pc.pa.gov.br/",
+"fact": "Em novembro de 2026, o jornal Diário do Pará informou que os postos de Ananindeua não tinham mais datas para 2026: as primeiras vagas iam de janeiro a setembro de 2027, conforme o posto.",
+"source": "https://diariodopara.com.br/belem/nova-identidade-veja-onde-ainda-ha-vagas-para-agendar-em-2026-em-belem-e-regiao-confira-os-postos-disponiveis/"
+},
+{
+"name": "Marituba",
+"slug": "marituba",
+"country": "Бразилия",
+"url": "https://agendamento.pc.pa.gov.br/",
+"fact": "Em novembro de 2026, o jornal Diário do Pará informou que a primeira data livre no posto de Marituba era 18 de dezembro, cerca de um mês depois.",
+"source": "https://diariodopara.com.br/belem/nova-identidade-veja-onde-ainda-ha-vagas-para-agendar-em-2026-em-belem-e-regiao-confira-os-postos-disponiveis/"
+}
+]
+},
+{
+"part": "carteira-de-identidade",
+"lang": "pt",
+"h1": "Agendamento da nova identidade (CIN) em {city}",
+"place": "Polícia Científica do RN em {city}",
+"service": "Carteira de Identidade Nacional (CIN)",
+"release": "O atendimento é agendado pela internet, no site da Polícia Científica do Rio Grande do Norte. Segundo o jornal Agora RN, em setembro de 2026 as vagas eram abertas nos dias úteis, às 8h, para o dia útil seguinte. O mesmo jornal informou que elas costumavam se esgotar rapidamente no estado por causa da procura.",
+"portal_url": "https://identidade.pci.rn.gov.br/",
+"ru_office": "Научная полиция штата Риу-Гранди-ду-Норти (Polícia Científica do RN)",
+"ru_service": "Национальное удостоверение личности Бразилии (CIN)",
+"ru_client": "Жители штата, которым нужно новое удостоверение личности",
+"ru_scarcity": "По газете Agora RN от 01.09.2026 места быстро кончаются по всему штату; открываются по рабочим дням в 8:00 на следующий рабочий день. По отдельным городам дефицит не проверен, Мосоро в статье назван только со сроком выдачи 12–15 дней.",
+"ru_blockers": "Полиция штата предупреждает о людях, берущих деньги за доступ к записи, и о риске мошенничества при передаче данных третьим лицам; прямого запрета в статье нет. Прежний адрес agendamento.pci.rn.gov.br не открылся, новый identidade.pci.rn.gov.br взят из статьи от 30.09.2026 и не проверен. До первого заказа проверить адрес, вход, условия и час открытия; часть пунктов может принимать без записи.",
+"profit": 3,
+"cities": [
+{
+"name": "Natal",
+"slug": "natal",
+"country": "Бразилия",
+"url": "https://agendamento.pci.rn.gov.br/public/agendamento",
+"source": "https://agorarn.com.br/rn/carteira-identidade-nacional-rn-agendamento-documentos/"
+},
+{
+"name": "Mossoró",
+"slug": "mossoro",
+"country": "Бразилия",
+"url": "https://agendamento.pci.rn.gov.br/public/agendamento",
+"source": "https://agorarn.com.br/rn/carteira-identidade-nacional-rn-agendamento-documentos/"
+}
+]
+},
+{
+"part": "carteira-de-identidade",
+"lang": "pt",
+"h1": "Agendamento da identidade (CIN) em {city}",
+"place": "Polícia Científica do ES em {city}",
+"service": "Carteira de Identidade Nacional (CIN)",
+"release": "O atendimento é agendado pela internet, no sistema Agenda ES. As vagas da Polícia Científica são abertas às sextas-feiras, às 8h, para a semana seguinte. Em junho de 2026, o jornal A Gazeta noticiou a dificuldade de conseguir vaga no estado.",
+"portal_url": "https://agenda.es.gov.br/",
+"ru_office": "Научная полиция штата Эспириту-Санту (Polícia Científica do ES), система Agenda ES",
+"ru_service": "Национальное удостоверение личности Бразилии (CIN)",
+"ru_client": "Жители штата, которым нужно новое удостоверение личности",
+"ru_scarcity": "По газете A Gazeta от 19.06.2026 места трудно получить по всему штату; открываются по пятницам в 8:00 на следующую неделю. По отдельным городам дефицит не проверен.",
+"ru_blockers": "Условия Agenda ES прямо запрещают посредничество: бронь мест для перепродажи, плату за запись, привлечение платных клиентов через систему, ботов и скрипты. Санкции: отмена записи, временная или постоянная блокировка, передача дела властям. Вход через Acesso Cidadão с CPF, возможно через gov.br; один CPF записывает не больше двух человек (2024). Список мест по городам за входом не просмотрен. До первого заказа Владельцу решить, брать ли его при таком запрете; проверить вход и действующие пункты, у Маратаизиса часы работы не указаны. Faça Fácil в Кариасике в 2024 году открывал места ежедневно.",
+"profit": 3,
+"cities": [
+{
+"name": "Cariacica",
+"slug": "cariacica",
+"country": "Бразилия",
+"fact": "Em junho de 2026, o jornal A Gazeta informou que Cariacica ganharia um novo posto para emissão da CIN, em meio à dificuldade de conseguir vagas no estado.",
+"source": "https://www.agazeta.com.br/es/cotidiano/cariacica-ganha-novo-posto-para-tirar-a-nova-carteira-de-identidade-0626"
+},
+{
+"name": "Vila Velha",
+"slug": "vila-velha",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+},
+{
+"name": "Serra",
+"slug": "serra",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+},
+{
+"name": "Viana",
+"slug": "viana",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+},
+{
+"name": "Guarapari",
+"slug": "guarapari",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+},
+{
+"name": "Linhares",
+"slug": "linhares",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+},
+{
+"name": "Colatina",
+"slug": "colatina",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+},
+{
+"name": "Cachoeiro de Itapemirim",
+"slug": "cachoeiro-de-itapemirim",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+},
+{
+"name": "São Mateus",
+"slug": "sao-mateus",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+},
+{
+"name": "Aracruz",
+"slug": "aracruz",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+},
+{
+"name": "Marataízes",
+"slug": "marataizes",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+},
+{
+"name": "Barra de São Francisco",
+"slug": "barra-de-sao-francisco",
+"country": "Бразилия",
+"source": "https://www.es.gov.br/Noticia/policia-cientifica-altera-dia-que-disponibilizara-vagas-para-agendamento-on-line-para-emissao-de-carteira-de-identidade"
+}
+]
+},
+{
+"part": "prova-pratica-moto",
+"lang": "pt",
+"h1": "Agendamento da prova prática de moto em {city}",
+"place": "Detran Alagoas em {city}",
+"service": "Prova prática de motocicleta",
+"release": "O candidato agenda a prova prática de motocicleta pela internet, no site do Detran Alagoas.",
+"portal_url": "https://www.detran.al.gov.br/habilitacao/agendamento-de-exames/",
+"ru_office": "Дорожное ведомство штата Алагоас (Detran/AL)",
+"ru_service": "Практический экзамен на права, мотоцикл",
+"ru_client": "Кандидаты на мотоциклетные права",
+"ru_scarcity": "Нынешний дефицит не проверен. В апреле 2026 ведомство разово открыло 375 дополнительных мест в Масейо и Арапираке из-за большого числа кандидатов (TNH1, 09.04.2026); что места кончались, не сказано.",
+"ru_blockers": "Вход не проверен, правил о записи через других на прочитанной странице не найдено. До первого заказа проверить, есть ли нехватка сейчас, как открываются места, нужны ли вход и данные автошколы.",
+"profit": 2,
+"cities": [
+{
+"name": "Maceió",
+"slug": "maceio",
+"country": "Бразилия",
+"url": "https://www.detran.al.gov.br/habilitacao/agendamento-de-exames/",
+"fact": "Em abril de 2026, o portal de notícias TNH1 informou que o Detran abriu vagas extras para a prova de motocicleta em Maceió por causa do grande número de candidatos.",
+"source": "https://www.tnh1.com.br/noticia/nid/detran-alagoas-abre-375-vagas-extras-para-prova-de-motocicleta-em-maceio-e-arapiraca/"
+},
+{
+"name": "Arapiraca",
+"slug": "arapiraca",
+"country": "Бразилия",
+"url": "https://www.detran.al.gov.br/habilitacao/agendamento-de-exames/",
+"fact": "Em abril de 2026, o portal de notícias TNH1 informou que o Detran abriu vagas extras para a prova de motocicleta em Arapiraca por causa do grande número de candidatos.",
+"source": "https://www.tnh1.com.br/noticia/nid/detran-alagoas-abre-375-vagas-extras-para-prova-de-motocicleta-em-maceio-e-arapiraca/"
+}
+]
+},
+{
+"part": "ciple-exam",
+"lang": "en",
+"h1": "CIPLE A2 Portuguese exam in {city}: registration",
+"place": "CAPLE exam centre in {city}",
+"service": "CIPLE A2 Portuguese exam",
+"release": "Registration is online, on the CAPLE form, and each exam session has its own registration window. Each exam centre sets its own number of places. Guides for foreign residents published in November and December 2026 say that popular dates in Portugal can fill up months ahead.",
+"portal_url": "https://caple.letras.ulisboa.pt/inscricao",
+"ru_office": "Экзаменационный центр CAPLE (Лиссабонский университет)",
+"ru_service": "Экзамен по португальскому языку CIPLE A2",
+"ru_client": "Иностранцы, которым нужно подтвердить португальский на уровне A2, например для гражданства",
+"ru_scarcity": "По путеводителям от 12.11 и 11.12.2026 популярные даты разбирают за месяцы, заполненный центр пропадает из списка. Это сказано о Португалии в целом; по отдельным городам дефицит не проверен.",
+"ru_blockers": "Форма требует личные данные и оплату экзамена при регистрации: заранее решить, кто и как платит сбор. Нужна ли учётная запись, не проверено; правил о записи через других не найдено. До первого заказа сверить список центров CAPLE и окна регистрации. По Лиссабону страница ciple-exam уже есть.",
+"profit": 3,
+"cities": [
+{
+"name": "Porto",
+"slug": "porto",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/inscricao",
+"source": "https://www.portugalist.com/book-portuguese-exam/"
+},
+{
+"name": "Faro",
+"slug": "faro",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/inscricao",
+"source": "https://esght.ualg.pt/en/caple-exams"
+},
+{
+"name": "Coimbra",
+"slug": "coimbra",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/inscricao",
+"source": "https://www.portugalist.com/book-portuguese-exam/"
+},
+{
+"name": "Aveiro",
+"slug": "aveiro",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/inscricao",
+"source": "https://www.portugalist.com/book-portuguese-exam/"
+},
+{
+"name": "Évora",
+"slug": "evora",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/inscricao",
+"source": "https://www.portugalist.com/book-portuguese-exam/"
+},
+{
+"name": "Chaves",
+"slug": "chaves",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/inscricao",
+"source": "https://www.portugalist.com/book-portuguese-exam/"
+},
+{
+"name": "Ponta Delgada",
+"slug": "ponta-delgada",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/inscricao",
+"source": "https://www.portugalist.com/book-portuguese-exam/"
+}
+]
+},
+{
+"part": "hora-licencia-de-conducir",
+"lang": "es",
+"h1": "Hora para licencia de conducir en {city}",
+"place": "Dirección de Tránsito de la Municipalidad de {city}",
+"service": "hora para licencia de conducir",
+"release": "Cada municipalidad entrega las horas para la licencia de conducir en su propia agenda en línea. Los días de apertura de cupos y los trámites disponibles cambian de una comuna a otra, por lo que conviene revisar el sitio de la municipalidad.",
+"portal_url": "https://www.chileatiende.gob.cl/fichas/20592-licencias-de-conducir",
+"ru_office": "Муниципальный отдел дорожного движения (Dirección de Tránsito), Чили",
+"ru_service": "Запись на водительские права: продление, в части коммун и первые права",
+"ru_client": "Жители Чили, которым нужно продлить или впервые получить водительские права",
+"ru_scarcity": "Доказан не везде. Консепсьон: 55 мест на дополнительную субботу разошлись за пять часов (Diario Concepción, 16.11.2026). Лас-Кондес — за секунды, Витакура — в основном в тот же день, Ла-Флорида — за час-два (Emol, 12.02.2025; за 2026 год не подтверждено, сама Витакура говорит, что спрос покрывает). Серрильос: 26.12.2026 на продление мест нет, на первые права есть. Падре-Уртадо: 26.12.2026 мест нет. Эстасьон-Сентраль: жалоба пользователя 31.12.2025. Пуэнте-Альто: жалоба января 2026, сама страница не прочитана. Ла-Рейна: муниципалитет пишет о большом спросе, без даты. Винья-дель-Мар, Провиденсия, Пеньялолен, Антофагаста, Чильян, Нуньоа: дефицит не проверен.",
+"ru_blockers": "Вход у каждой коммуны свой. Пеньялолен: ClaveÚnica, продление только жителям. Пуэнте-Альто: RUT и пароль сайта, в списке услуг продление, первых прав класса B нет. Серрильос: только RUT, без входа. У остальных форма до конца не проверена. Нуньоа: по пересказу справочника, посредников для продажи или ускорения записи нет, запись бесплатна. Консепсьон: первые права, возможно, только лично. Антофагаста: с правами другой коммуны сначала писать на почту. Чильян: продление не раньше чем за месяц до конца срока, при записи сбор 30 000 песо. Падре-Уртадо и Эстасьон-Сентраль: нужно подтверждение адреса. Провиденсия: онлайн-запись на официальном сайте не подтверждена (сайт не ответил), в феврале 2025 года Emol писал о живой очереди. По закону 21.806 права, истёкшие в 2025 году, действуют до 31.12.2026, истекающие в 2026 году продлены на шесть месяцев. Перед первым заказом проверить вход, требование о месте жительства и правила о третьих лицах. Ссылка семейства ведёт на общую государственную страницу; адрес записи у каждой коммуны свой.",
+"profit": 3,
+"cities": [
+{
+"name": "Cerrillos",
+"slug": "cerrillos",
+"country": "Чили",
+"url": "https://agenda.municerrillos.cl/",
+"fact": "En diciembre de 2026 la agenda de la Municipalidad de Cerrillos no mostraba horas para control o renovación y anunciaba una nueva apertura para el 29 de diciembre a las 20:00.",
+"source": "https://agenda.municerrillos.cl/"
+},
+{
+"name": "La Reina",
+"slug": "la-reina",
+"country": "Чили",
+"url": "https://sertex1.stonline.cl/la_reina/licenciaconducir/cuposatencion/default.aspx",
+"fact": "Según la página de la Municipalidad de La Reina consultada en diciembre de 2026, las horas del mes siguiente se abren el día 15 a las 18:00, o el día hábil anterior si cae en fin de semana o festivo.",
+"source": "https://lareina.cl/departamento-de-licencias-de-conducir/"
+},
+{
+"name": "Viña del Mar",
+"slug": "vina-del-mar",
+"country": "Чили",
+"url": "https://www.munivina.cl/departamento-de-transito/",
+"fact": "Según la página de la Municipalidad de Viña del Mar consultada en diciembre de 2026, los cupos se abren por internet de lunes a viernes cerca de las 12:00.",
+"source": "https://licenciaschile.cl/reservar-hora/"
+},
+{
+"name": "Providencia",
+"slug": "providencia",
+"country": "Чили",
+"url": "https://agendatuhora.providencia.cl/",
+"source": "https://licenciaschile.cl/reservar-hora/"
+},
+{
+"name": "Las Condes",
+"slug": "las-condes",
+"country": "Чили",
+"url": "https://reservadehoras.lascondes.cl/#/fila/55/reserva",
+"fact": "En febrero de 2025 el diario Emol informó que los cupos de Las Condes se acababan en segundos; en diciembre de 2026 la municipalidad indicaba que las horas para público general se abren los sábados a las 10:00 para la semana siguiente.",
+"source": "https://www.emol.com/noticias/Nacional/2025/02/12/1157063/licencia-pandemia-renovacion.html"
+},
+{
+"name": "Vitacura",
+"slug": "vitacura",
+"country": "Чили",
+"url": "https://reservalicencias.vitacura.cl/",
+"fact": "En febrero de 2025 el diario Emol informó que la mayoría de los cerca de 350 cupos semanales de Vitacura se tomaban el mismo día; en diciembre de 2026 la municipalidad indicaba que las horas se abren los lunes a las 10:00 para la semana siguiente.",
+"source": "https://www.emol.com/noticias/Nacional/2025/02/12/1157063/licencia-pandemia-renovacion.html"
+},
+{
+"name": "La Florida",
+"slug": "la-florida",
+"country": "Чили",
+"url": "https://appx.laflorida.cl/",
+"fact": "En febrero de 2025 el diario Emol informó que las horas de La Florida se abrían los días 15 y 30 de cada mes y se agotaban en una o dos horas.",
+"source": "https://www.emol.com/noticias/Nacional/2025/02/12/1157063/licencia-pandemia-renovacion.html"
+},
+{
+"name": "Peñalolén",
+"slug": "penalolen",
+"country": "Чили",
+"url": "https://licencias.penalolen.cl/",
+"source": "https://practicatest.cl/como-obtener-la-licencia-de-conducir/en-penalolen"
+},
+{
+"name": "Antofagasta",
+"slug": "antofagasta",
+"country": "Чили",
+"url": "https://municipalidaddeantofagasta.cl/index.php/home/tramites/licencias-de-conducir/reserva-de-hora",
+"fact": "Según la página de la Municipalidad de Antofagasta consultada en diciembre de 2026, las horas se abren los viernes a las 17:00 para la semana siguiente.",
+"source": "https://practicatest.cl/blog/tramites-y-renovaciones/reservar-hora-licencia-arica-tarapaca-antofagasta"
+},
+{
+"name": "Chillán",
+"slug": "chillan",
+"country": "Чили",
+"url": "https://www.municipalidadchillan.cl/sitio/menu/tramites/licencia.php",
+"fact": "Según la página de la Municipalidad de Chillán consultada en diciembre de 2026, la reserva en línea se abre el día 25 de cada mes o el día hábil siguiente.",
+"source": "https://www.municipalidadchillan.cl/sitio/menu/tramites/licencia.php"
+},
+{
+"name": "Concepción",
+"slug": "concepcion",
+"country": "Чили",
+"url": "https://concepcion.cl/licencia-de-conducir/",
+"fact": "En noviembre de 2026 el Diario Concepción informó que 55 cupos en línea para una jornada extraordinaria de renovación en sábado se agotaron en unas cinco horas.",
+"source": "https://www.diarioconcepcion.cl/ciudad/2026/11/16/concepcion-cupos-licencias-conducir-alta-demanda.html"
+},
+{
+"name": "Ñuñoa",
+"slug": "nunoa",
+"country": "Чили",
+"url": "https://www.nunoa.cl/servicios-y-tramites/reserva-licencias-de-conducir/",
+"source": "https://practicatest.cl/blog/tramites-y-renovaciones/como-reservar-hora-licencia-santiago"
+},
+{
+"name": "Puente Alto",
+"slug": "puente-alto",
+"country": "Чили",
+"url": "https://mpuentealto.reservandotuhora.cl/#/login",
+"source": "https://www.reclamos.cl/municipalidad-de-puente-alto/reclamo/2026/jan/municipalidad-de-puente-alto-renovaci-n-licencia-de-conducir"
+},
+{
+"name": "Padre Hurtado",
+"slug": "padre-hurtado",
+"country": "Чили",
+"url": "https://turnopadrehurtado.ubq.cl/",
+"fact": "En diciembre de 2026 la página de reservas de la Municipalidad de Padre Hurtado no mostraba ningún servicio con cupos futuros.",
+"source": "https://www.emol.com/noticias/Nacional/2026/01/17/1188829/licencia-conducir-chile-otros-paises.html"
+},
+{
+"name": "Estación Central",
+"slug": "estacion-central",
+"country": "Чили",
+"url": "https://ww3.e-com.cl/pagos/licenciasweb_v4/index.asp?id=37",
+"fact": "En diciembre de 2025 un usuario reclamó en un sitio público de reclamos que los cupos de Estación Central, que según le informaron se abren a diario a las 9:00, ya aparecían tomados al conectarse.",
+"source": "https://www.reclamos.cl/municipalidad-de-estaci-n-cental/reclamo/2025/dec/municipalidad-de-estaci-n-cental-horas-licencia-de-conduci"
+}
+]
+},
+{
+"part": "turno-licencia-de-conducir",
+"lang": "es",
+"h1": "Turno para la licencia de conducir en {city}",
+"place": "Centros Municipales de Distrito de {city}",
+"service": "renovación de licencia de conducir",
+"release": "Los turnos para renovar la licencia de conducir se piden en línea en el sitio oficial de la Municipalidad, con una cuenta de Perfil Digital.",
+"portal_url": "https://www.rosario.gob.ar/inicio/renovar-licencia-de-conducir",
+"ru_office": "Муниципальные районные центры (Centros Municipales de Distrito), Аргентина",
+"ru_service": "Запись на продление водительских прав",
+"ru_client": "Жители Росарио, которым нужно продлить водительские права",
+"ru_scarcity": "Дефицит доказан на ноябрь 2026: накопилось около 1500 записей (LT3, 24.11.2026). Муниципалитет добавил субботы и особые дни 4, 5, 7 и 8 декабря, поэтому очередь могла сократиться. Время выкладки мест неизвестно.",
+"ru_blockers": "Нужна учётная запись Perfil Digital на rosario.gob.ar (по данным проверки — CUIT и пароль, сам вход не проверен). Правил о третьих лицах не найдено. До записи должны быть оплачены сборы, неоплаченных штрафов быть не должно. Продление — для прав провинции Санта-Фе, действующих или истёкших меньше года назад. Перед первым заказом проверить вход и сохранился ли дефицит.",
+"profit": 3,
+"cities": [
+{
+"name": "Rosario",
+"slug": "rosario",
+"country": "Аргентина",
+"url": "https://rosario.gob.ar/inicio/sites/default/files/2024-12/Manual%20de%20Usuario%20-%20Perfil%20Digital%20v5_0.pdf",
+"fact": "En noviembre de 2026 la radio LT3 informó de un atraso de unos 1.500 turnos para renovar la licencia y de la ampliación de la atención a los sábados y a días especiales de diciembre.",
+"source": "https://lt3.com.ar/2026/11/24/amplian-los-turnos-para-renovar-la-licencia-de-conducir-estamos-atendiendo-de-lunes-a-viernes-y-tambien-los-sabados/"
+}
+]
+},
+{
+"part": "cita-pasaporte-mexicano",
+"lang": "es",
+"h1": "Cita para pasaporte mexicano en {city}",
+"place": "Oficinas de pasaportes de la SRE en {city}",
+"service": "cita para pasaporte mexicano",
+"release": "Las citas para el pasaporte se reservan por oficina en el portal oficial de la Secretaría de Relaciones Exteriores o por su canal de WhatsApp.",
+"portal_url": "https://citas.sre.gob.mx",
+"ru_office": "Паспортные отделения МИД Мексики (SRE)",
+"ru_service": "Запись на оформление мексиканского паспорта",
+"ru_client": "Граждане Мексики, которым нужен новый паспорт или его продление",
+"ru_scarcity": "Есть одно сообщение: adn40 06.03.2026 пишет, что места в отделениях Гвадалахары быстро заполняются. Более свежих данных и времени выкладки нет.",
+"ru_blockers": "Вход на портал не проверен. Через WhatsApp с одного номера — до пяти записей в месяц (El Universal). Прямого запрета записи через других для паспортов не найдено; для натурализации SRE пишет, что запись бесплатная, личная и не передаётся. Перед первым заказом проверить вход, условия портала и наличие мест.",
+"profit": 3,
+"cities": [
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Мексика",
+"url": "https://citas.sre.gob.mx",
+"fact": "En marzo de 2026 el medio adn40 informó que los espacios para tramitar el pasaporte en las oficinas de Guadalajara se llenaban con rapidez.",
+"source": "https://www.adn40.mx/mexico/2026-03-06/pasaporte-2026-delegaciones-y-recintos-mas-citas-para-el-tramite-en-guadalajara/"
+}
+]
+},
+{
+"part": "cita-sat",
+"lang": "es",
+"h1": "Cita en el SAT en {city} para e.firma y RFC",
+"place": "Oficina del SAT en {city}",
+"service": "cita para e.firma y RFC",
+"release": "Las citas se reservan en línea en el portal oficial del SAT, donde se elige el estado y el módulo. El SAT publica cada lunes un semáforo con la disponibilidad de citas por oficina. Si no hay espacio, el portal ofrece una Fila Virtual.",
+"portal_url": "https://citas.sat.gob.mx/",
+"ru_office": "Налоговая служба Мексики (SAT)",
+"ru_service": "Запись на личный приём: электронная подпись e.firma, RFC и другие процедуры",
+"ru_client": "Налогоплательщики Мексики: частные лица, предприниматели и компании, которым нужна e.firma или RFC",
+"ru_scarcity": "Данные весны 2026, на декабрь не проверено, меняется каждую неделю. Плая-дель-Кармен и Тепатитлан — среди самых низких по доступности 14 и 29 апреля; Лос-Кабос — только 14 апреля. Мерида, Текас, Сан-Кристобаль, Комитан, Сан-Андрес-Тустла — слабее: 3 марта названы среди отделений с малым числом мест, но в самой статье доступность «средняя». Всё по El Cronista.",
+"ru_blockers": "Высокий риск: по El Imparcial (29.09.2026), SAT заявляет, что никто не должен брать деньги за получение записи; elcontribuyente.mx называет такую плату мошенничеством. По Milenio (август 2020), SAT отменял записи с признаками продажи или оформления посторонними. Запрета бесплатно записать другого человека не найдено, условия портала не прочитаны. Нужны RFC или CURP и почта; форма записи не открывалась. Fila Virtual требует подтверждения по почте за 24 часа. Перед первым заказом прочитать условия портала, решить вопрос с платой и проверить наличие мест.",
+"profit": 2,
+"cities": [
+{
+"name": "Playa del Carmen",
+"slug": "playa-del-carmen",
+"country": "Мексика",
+"url": "https://citas.sat.gob.mx/",
+"fact": "En abril de 2026 el diario El Cronista situó la oficina de Playa del Carmen entre las de menor disponibilidad de citas del SAT, tanto a mediados como a fines de mes.",
+"source": "https://www.cronista.com/mexico/actualidad-mx/sin-tramites-en-el-sat-las-oficinas-no-podran-brindar-mas-turnos-en-todas-estas-sucursales-hasta-mayo/"
+},
+{
+"name": "Tepatitlán",
+"slug": "tepatitlan",
+"country": "Мексика",
+"url": "https://citas.sat.gob.mx/",
+"fact": "En abril de 2026 el diario El Cronista situó la oficina de Tepatitlán entre las de menor disponibilidad de citas del SAT, tanto a mediados como a fines de mes.",
+"source": "https://www.cronista.com/mexico/finanzas-economia/sin-tramites-en-el-sat-cierran-las-sucursales-durante-24-horas-y-todas-estas-oficinas-no-brindaran-mas-turnos-hasta-mayo/"
+},
+{
+"name": "Los Cabos",
+"slug": "los-cabos",
+"country": "Мексика",
+"url": "https://citas.sat.gob.mx/",
+"fact": "A mediados de abril de 2026 el diario El Cronista nombró la oficina de Los Cabos entre las tres con baja disponibilidad de citas del SAT.",
+"source": "https://www.cronista.com/mexico/actualidad-mx/sin-tramites-en-el-sat-las-oficinas-no-podran-brindar-mas-turnos-en-todas-estas-sucursales-hasta-mayo/"
+},
+{
+"name": "Mérida",
+"slug": "merida",
+"country": "Мексика",
+"url": "https://citas.sat.gob.mx/",
+"fact": "En marzo de 2026 el diario El Cronista incluyó una oficina de Mérida entre las del SAT a las que les quedaban pocas citas.",
+"source": "https://www.cronista.com/mexico/actualidad-mx/se-acaban-los-tramites-del-sat-se-confirmo-cuales-son-las-sucursales-que-se-estan-quedando-sin-turnos-y-no-permiten-operaciones"
+},
+{
+"name": "Tekax",
+"slug": "tekax",
+"country": "Мексика",
+"url": "https://citas.sat.gob.mx/",
+"fact": "En marzo de 2026 el diario El Cronista incluyó la oficina de Tekax entre las del SAT a las que les quedaban pocas citas.",
+"source": "https://www.cronista.com/mexico/actualidad-mx/se-acaban-los-tramites-del-sat-se-confirmo-cuales-son-las-sucursales-que-se-estan-quedando-sin-turnos-y-no-permiten-operaciones"
+},
+{
+"name": "San Cristóbal de las Casas",
+"slug": "san-cristobal-de-las-casas",
+"country": "Мексика",
+"url": "https://citas.sat.gob.mx/",
+"fact": "En marzo de 2026 el diario El Cronista incluyó la oficina de San Cristóbal de las Casas entre las del SAT a las que les quedaban pocas citas.",
+"source": "https://www.cronista.com/mexico/actualidad-mx/se-acaban-los-tramites-del-sat-se-confirmo-cuales-son-las-sucursales-que-se-estan-quedando-sin-turnos-y-no-permiten-operaciones"
+},
+{
+"name": "Comitán de Domínguez",
+"slug": "comitan-de-dominguez",
+"country": "Мексика",
+"url": "https://citas.sat.gob.mx/",
+"fact": "En marzo de 2026 el diario El Cronista incluyó la oficina de Comitán de Domínguez entre las del SAT a las que les quedaban pocas citas.",
+"source": "https://www.cronista.com/mexico/actualidad-mx/se-acaban-los-tramites-del-sat-se-confirmo-cuales-son-las-sucursales-que-se-estan-quedando-sin-turnos-y-no-permiten-operaciones"
+},
+{
+"name": "San Andrés Tuxtla",
+"slug": "san-andres-tuxtla",
+"country": "Мексика",
+"url": "https://citas.sat.gob.mx/",
+"fact": "En marzo de 2026 el diario El Cronista incluyó la oficina de San Andrés Tuxtla entre las del SAT a las que les quedaban pocas citas.",
+"source": "https://www.cronista.com/mexico/actualidad-mx/se-acaban-los-tramites-del-sat-se-confirmo-cuales-son-las-sucursales-que-se-estan-quedando-sin-turnos-y-no-permiten-operaciones"
+}
+]
+},
+{
+"part": "icbc-road-test",
+"lang": "en",
+"h1": "ICBC road test appointment in {city}",
+"place": "ICBC driver licensing office in {city}",
+"service": "Class 5 and 7 road test",
+"release": "ICBC road tests are booked on ICBC's online system. Earlier dates appear when other people cancel their tests.",
+"portal_url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"ru_office": "ICBC, отделение выдачи водительских прав (Британская Колумбия)",
+"ru_service": "Практический экзамен по вождению, классы 5 и 7",
+"ru_client": "Начинающие водители Британской Колумбии и приезжие, меняющие права",
+"ru_scarcity": "Дефицит не проверен: города лишь перечислены у платного сервиса, сроков ожидания по отделениям нет. С 19.10.2026 второй экзамен больше не нужен — спрос мог упасть.",
+"ru_blockers": "Вход: фамилия, номер прав и ключевое слово ICBC. Условия ICBC для частных лиц прямо запрещают коммерческое использование страниц записи и запись за плату; можно записывать только себя (отдельно оговорено представительство по закону). ICBC следит за злоупотреблениями. До первого заказа решить, берёмся ли, и предупредить о риске для записи клиента.",
+"profit": 2,
+"cities": [
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+},
+{
+"name": "Burnaby",
+"slug": "burnaby",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+},
+{
+"name": "Richmond",
+"slug": "richmond",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+},
+{
+"name": "Surrey",
+"slug": "surrey",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+},
+{
+"name": "New Westminster",
+"slug": "new-westminster",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+},
+{
+"name": "Langley",
+"slug": "langley",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+},
+{
+"name": "Port Coquitlam",
+"slug": "port-coquitlam",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+},
+{
+"name": "North Vancouver",
+"slug": "north-vancouver",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+},
+{
+"name": "Abbotsford",
+"slug": "abbotsford",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+},
+{
+"name": "Victoria",
+"slug": "victoria-bc",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+},
+{
+"name": "Kelowna",
+"slug": "kelowna",
+"country": "Канада",
+"url": "https://icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"source": "https://bc-road-test-booking.ca/"
+}
+]
+},
+{
+"part": "drivetest-g2-g-road-test",
+"lang": "en",
+"h1": "G2 and G road test appointment in {city}",
+"place": "DriveTest centre in {city}",
+"service": "G2 and G road test",
+"release": "Road tests are booked online on the official DriveTest site. Earlier dates come from other people's cancellations.",
+"portal_url": "https://drivetest.ca/tests/road-tests/",
+"ru_office": "DriveTest (Онтарио)",
+"ru_service": "Практический экзамен по вождению G2 и G",
+"ru_client": "Начинающие водители Онтарио и приезжие, которым нужны местные права",
+"ru_scarcity": "Дефицит не проверен: независимый платный сервис перечисляет все 92 центра, сроков ожидания по городам нет.",
+"ru_blockers": "Запись по данным прав клиента; точный вход не проверен (drivetest.ca отвечал 403). Запрета на запись через других не найдено, но министерство предостерегало от посторонних сервисов и не ручалось за такие записи. Больше трёх отмен за полгода закрывают отмену онлайн. До первого заказа прочитать условия DriveTest и проверить сроки в нужном центре.",
+"profit": 2,
+"cities": [
+{
+"name": "Oshawa",
+"slug": "oshawa",
+"country": "Канада",
+"url": "https://www.drivetest.ca/",
+"source": "https://ontariodrivetest.ca/book/oshawa"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://www.drivetest.ca/",
+"source": "https://ontariodrivetest.ca/book/ottawa-walkley"
+},
+{
+"name": "Hamilton, Ontario",
+"slug": "hamilton-ontario",
+"country": "Канада",
+"url": "https://www.drivetest.ca/",
+"source": "https://ontariodrivetest.ca/book/hamilton-kenora-ave"
+},
+{
+"name": "London, Ontario",
+"slug": "london-ontario",
+"country": "Канада",
+"url": "https://www.drivetest.ca/",
+"source": "https://ontariodrivetest.ca/book/london"
+},
+{
+"name": "Barrie",
+"slug": "barrie",
+"country": "Канада",
+"url": "https://www.drivetest.ca/",
+"source": "https://ontariodrivetest.ca/book/barrie"
+},
+{
+"name": "Kitchener",
+"slug": "kitchener",
+"country": "Канада",
+"url": "https://www.drivetest.ca/",
+"source": "https://ontariodrivetest.ca/book/kitchener"
+},
+{
+"name": "Burlington",
+"slug": "burlington",
+"country": "Канада",
+"url": "https://www.drivetest.ca/",
+"source": "https://ontariodrivetest.ca/"
+},
+{
+"name": "Newmarket",
+"slug": "newmarket",
+"country": "Канада",
+"url": "https://www.drivetest.ca/",
+"source": "https://ontariodrivetest.ca/"
+},
+{
+"name": "Oakville",
+"slug": "oakville",
+"country": "Канада",
+"url": "https://www.drivetest.ca/",
+"source": "https://ontariodrivetest.ca/"
+},
+{
+"name": "Windsor",
+"slug": "windsor",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Kingston",
+"slug": "kingston",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Guelph",
+"slug": "guelph",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "St. Catharines",
+"slug": "st-catharines",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Peterborough",
+"slug": "peterborough",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Brantford",
+"slug": "brantford",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Sudbury",
+"slug": "sudbury",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Thunder Bay",
+"slug": "thunder-bay",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Belleville",
+"slug": "belleville",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Sarnia",
+"slug": "sarnia",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Chatham",
+"slug": "chatham",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Cornwall",
+"slug": "cornwall",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Orangeville",
+"slug": "orangeville",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Orillia",
+"slug": "orillia",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Woodstock",
+"slug": "woodstock",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Lindsay",
+"slug": "lindsay",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Stratford",
+"slug": "stratford",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Brockville",
+"slug": "brockville",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Owen Sound",
+"slug": "owen-sound",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "North Bay",
+"slug": "north-bay",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Sault Ste. Marie",
+"slug": "sault-ste-marie",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+},
+{
+"name": "Timmins",
+"slug": "timmins",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/",
+"source": "https://ontariodrivetest.ca/locations"
+}
+]
+},
+{
+"part": "texas-driver-license",
+"lang": "en",
+"h1": "Texas DPS driver license appointment in {city}",
+"place": "Texas DPS driver license office in {city}",
+"service": "Driver license, ID and renewal",
+"release": "Appointments are booked in the statewide Texas DPS online scheduler, up to six months ahead. Cancelled slots return to the scheduler.",
+"portal_url": "https://public.txdpsscheduler.com/",
+"ru_office": "Texas DPS, отделение водительских прав",
+"ru_service": "Права, удостоверение личности, продление",
+"ru_client": "Жители Техаса: первые права или удостоверение, продление, переезд из другого штата",
+"ru_scarcity": "Ожидание есть: 26.12.2026 около 25–41 дня по данным сервиса, который следит за записью; таблица DPS 25.12.2026 — 20–31 день. Майские цифры 2026 года (месяцы) — от продавца записи, позже он сам называл недели. Большинство цифр проверить не удалось: страницы не открылись.",
+"ru_blockers": "Точные поля входа не проверены; вероятно, имя, дата рождения и последние 4 цифры SSN. Запрета на запись через других не видели, но условия не открывались. С 10.01.2027 часть продлений и замен доступна онлайн — спрос на продление может упасть. До первого заказа проверить условия, срок в отделении и наличие отделения в списке.",
+"profit": 3,
+"cities": [
+{
+"name": "McKinney",
+"slug": "mckinney",
+"country": "США",
+"url": "https://txdpsscheduler.com",
+"fact": "In July 2026 the wait for a renewal or replacement appointment was 78 days, according to a service that tracks appointments.",
+"source": "https://www.einpresswire.com/article/929204634/texas-dps-appointment-waits-run-3-times-as-long-in-metros-get-dmv-appointments-finds"
+},
+{
+"name": "Fort Worth",
+"slug": "fort-worth",
+"country": "США",
+"url": "https://txdpsscheduler.com",
+"fact": "In August 2026 the median wait across three Fort Worth offices was 39 days, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times/reports/2026-08"
+},
+{
+"name": "Plano",
+"slug": "plano",
+"country": "США",
+"url": "https://txdpsscheduler.com",
+"fact": "In May 2026 the wait at the Plano office was 12 to 16 weeks, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/blog/dmv-appointment-dallas-texas"
+},
+{
+"name": "Garland",
+"slug": "garland",
+"country": "США",
+"url": "https://txdpsscheduler.com",
+"fact": "In May 2026 the wait at the North Garland office was three to five months, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/blog/dmv-appointment-dallas-texas"
+},
+{
+"name": "Carrollton",
+"slug": "carrollton",
+"country": "США",
+"url": "https://txdpsscheduler.com",
+"fact": "In May 2026 the wait at the Carrollton office was two to four months, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/blog/dmv-appointment-dallas-texas"
+},
+{
+"name": "Austin",
+"slug": "austin",
+"country": "США",
+"url": "https://txdpsscheduler.com",
+"fact": "In May 2026 the wait at the Austin North Lamar office was 12 to 16 weeks, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/blog/dmv-appointment-austin-texas"
+},
+{
+"name": "Pflugerville",
+"slug": "pflugerville",
+"country": "США",
+"url": "https://txdpsscheduler.com",
+"fact": "In May 2026 the wait at the Pflugerville Mega Center was 12 to 16 weeks, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/blog/dmv-appointment-austin-texas"
+},
+{
+"name": "San Antonio",
+"slug": "san-antonio",
+"country": "США",
+"url": "https://txdpsscheduler.com",
+"source": "https://getdmvapt.com/blog/texas-dmv-appointment-guide-2026"
+},
+{
+"name": "Lewisville",
+"slug": "lewisville",
+"country": "США",
+"url": "https://public.txdpsscheduler.com",
+"fact": "In December 2026 the Texas DPS wait-time table showed about 31 days for a renewal appointment.",
+"source": "https://www.dps.texas.gov/apps/Viewer/Document/Vue/WAITTIMES"
+},
+{
+"name": "Denton",
+"slug": "denton",
+"country": "США",
+"url": "https://public.txdpsscheduler.com",
+"source": "https://www.dps.texas.gov/apps/Viewer/Document/Vue/WAITTIMES"
+},
+{
+"name": "Grand Prairie",
+"slug": "grand-prairie",
+"country": "США",
+"url": "https://public.txdpsscheduler.com",
+"fact": "In December 2026 the Texas DPS wait-time table showed 27 days for a renewal and 24 days for a first license.",
+"source": "https://www.dps.texas.gov/apps/Viewer/Document/Vue/WAITTIMES"
+},
+{
+"name": "Cleburne",
+"slug": "cleburne",
+"country": "США",
+"url": "https://public.txdpsscheduler.com",
+"fact": "In December 2026 the Texas DPS wait-time table showed 25 days for a renewal and 20 days for a first license.",
+"source": "https://www.dps.texas.gov/apps/Viewer/Document/Vue/WAITTIMES"
+},
+{
+"name": "Weatherford",
+"slug": "weatherford",
+"country": "США",
+"url": "https://public.txdpsscheduler.com",
+"fact": "In December 2026 the Texas DPS wait-time table showed 22 days for a renewal and 21 days for a first license.",
+"source": "https://www.dps.texas.gov/apps/Viewer/Document/Vue/WAITTIMES"
+},
+{
+"name": "Decatur",
+"slug": "decatur",
+"country": "США",
+"url": "https://public.txdpsscheduler.com",
+"fact": "In December 2026 the Texas DPS wait-time table showed 22 days for a renewal and 19 days for a first license.",
+"source": "https://www.dps.texas.gov/apps/Viewer/Document/Vue/WAITTIMES"
+},
+{
+"name": "Waxahachie",
+"slug": "waxahachie",
+"country": "США",
+"url": "https://public.txdpsscheduler.com",
+"fact": "In December 2026 the Texas DPS wait-time table showed 20 days for a renewal and 18 days for a first license.",
+"source": "https://www.dps.texas.gov/apps/Viewer/Document/Vue/WAITTIMES"
+},
+{
+"name": "Flower Mound",
+"slug": "flower-mound",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 41 days for a renewal and 38 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Marlin",
+"slug": "marlin",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 40 days for a renewal and 37 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Terrell",
+"slug": "terrell",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 34 days for a renewal and 31 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Lake Worth",
+"slug": "lake-worth",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 33 days for a renewal and 30 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Rockwall",
+"slug": "rockwall",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 32 days for a renewal and 31 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Castroville",
+"slug": "castroville",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 31 days for a renewal and 29 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Hillsboro",
+"slug": "hillsboro",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 30 days for a renewal and 26 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Meridian",
+"slug": "meridian",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 30 days for a renewal and 29 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Waco",
+"slug": "waco",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 28 days for a renewal and 26 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Lampasas",
+"slug": "lampasas",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 28 days for a renewal and 26 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Athens, Texas",
+"slug": "athens-texas",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait for a renewal or replacement was 28 days, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Gonzales",
+"slug": "gonzales",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait for a renewal or replacement was 28 days, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Lockhart",
+"slug": "lockhart",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait for a renewal or replacement was 27 days, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Pearsall",
+"slug": "pearsall",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 27 days for a renewal and 25 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Mineral Wells",
+"slug": "mineral-wells",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 26 days for a renewal and 25 days for a first license or ID, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Universal City",
+"slug": "universal-city",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait for a renewal or replacement was 26 days, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Fairfield",
+"slug": "fairfield",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 26 days for a first license or ID and 25 days for a renewal, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Hamilton, Texas",
+"slug": "hamilton-texas",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait was 26 days for a first license or ID and 25 days for a renewal, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Greenville, Texas",
+"slug": "greenville-texas",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait for a renewal or replacement was 25 days, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+},
+{
+"name": "Jourdanton",
+"slug": "jourdanton",
+"country": "США",
+"url": "https://public.txdpsscheduler.com/",
+"fact": "In December 2026 the wait for a renewal or replacement was 25 days, according to a service that tracks appointments.",
+"source": "https://getdmvapt.com/texas-dps-wait-times"
+}
+]
+}
+]

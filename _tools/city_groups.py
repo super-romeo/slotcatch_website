@@ -1,4 +1,7 @@
-"""Одна услуга во многих городах: страницы и строки базы из city_groups.json (пишется из итогов поиска, читает passport_pages.py)."""
+"""Одна услуга во многих городах: страницы и строки базы из city_groups/*.json (пишется из итогов поиска, читает passport_pages.py).
+
+Файлы порциями: тест visa_bot_italy не пускает файлы больше 200 КБ.
+"""
 import json
 import re
 from collections import defaultdict
@@ -6,7 +9,28 @@ from pathlib import Path
 
 import consulate_pages
 
-FAMILIES = Path(__file__).with_name("city_groups.json")
+FOLDER = Path(__file__).with_name("city_groups")
+
+
+def load():
+    return [f for p in sorted(FOLDER.glob("*.json")) for f in json.loads(p.read_text(encoding="utf-8"))]
+
+
+def save(families, limit=170_000):
+    FOLDER.mkdir(exist_ok=True)
+    for p in FOLDER.glob("*.json"):
+        p.unlink()
+    part, size, n = [], 0, 0
+    for f in [*families, None]:
+        new = len(json.dumps(f, ensure_ascii=False, indent=0).encode()) if f else 0
+        if part and (f is None or size + new > limit):
+            (FOLDER / f"{n:02d}.json").write_text(json.dumps(part, ensure_ascii=False, indent=0) + "\n", encoding="utf-8", newline="\n")
+            part, size, n = [], 0, n + 1
+        if f:
+            part.append(f)
+            size += new
+
+
 # чем кончается рассказ о выпуске мест
 NEXT = {
     "en": "New appointments and cancellations appear at different times, so once you order, we check the booking site all day.",
@@ -85,7 +109,7 @@ def build(taken, page, links, row, step1, today):
     for lang, old, new in (("ru", "это консульство", "это учреждение"), ("de", "diese Vertretung", "diese Stelle"), ("es", "este consulado", "esta oficina"), ("fr", "ce consulat", "ce service"), ("it", "il Comune", "l'ufficio")):
         assert old in steps[lang], (lang, steps[lang])
         steps[lang] = steps[lang].replace(old, new)
-    for f in json.loads(FAMILIES.read_text(encoding="utf-8")):
+    for f in load():
         lang, live, by_country = f["lang"], [], defaultdict(list)
         for c in f["cities"]:
             path = f"{lang}/{c['slug']}/{f['part']}"

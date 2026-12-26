@@ -1,0 +1,6010 @@
+[
+{
+"part": "examen-pratique-permis-de-conduire",
+"lang": "fr",
+"h1": "Rendez-vous examen pratique de conduite à {city}",
+"place": "Service des automobiles et de la navigation (SAN) à {city}",
+"service": "Examen pratique de conduite",
+"release": "Le rendez-vous se prend en ligne sur le site officiel du canton de Vaud, avec les numéros NIP et PID du permis d'élève. Il peut être annulé jusqu'à 5 jours ouvrables avant l'examen.",
+"portal_url": "https://www.vd.ch/prestation/prendre-un-rendez-vous-pour-lexamen-pratique-de-conduite",
+"ru_office": "Автомобильная служба кантона Во (SAN)",
+"ru_service": "Практический экзамен на права",
+"ru_client": "Ученики автошкол кантона Во",
+"ru_scarcity": "Дефицит не проверен: никаких доказательств нехватки мест не найдено.",
+"ru_blockers": "Для входа нужны NIP и PID с ученических прав, почта и телефон. Записаться можно и письмом, по телефону, почтой или у стойки. Савиньи работает с апреля 2026, по выдержкам из поиска — один день в неделю. Правил о записи другим лицом не найдено. До первого заказа посмотреть календарь.",
+"profit": 2,
+"cities": [
+{
+"name": "Aigle",
+"slug": "aigle",
+"country": "Швейцария",
+"url": "https://www.vd.ch/prestation/prendre-un-rendez-vous-pour-lexamen-pratique-de-conduite"
+},
+{
+"name": "Cossonay",
+"slug": "cossonay",
+"country": "Швейцария",
+"url": "https://www.vd.ch/prestation/prendre-un-rendez-vous-pour-lexamen-pratique-de-conduite"
+},
+{
+"name": "Nyon",
+"slug": "nyon",
+"country": "Швейцария",
+"url": "https://www.vd.ch/prestation/prendre-un-rendez-vous-pour-lexamen-pratique-de-conduite"
+},
+{
+"name": "Savigny",
+"slug": "savigny",
+"country": "Швейцария",
+"url": "https://www.vd.ch/prestation/prendre-un-rendez-vous-pour-lexamen-pratique-de-conduite"
+},
+{
+"name": "Yverdon-les-Bains",
+"slug": "yverdon-les-bains",
+"country": "Швейцария",
+"url": "https://www.vd.ch/prestation/prendre-un-rendez-vous-pour-lexamen-pratique-de-conduite"
+}
+]
+},
+{
+"part": "praktische-fuehrerpruefung",
+"lang": "de",
+"h1": "Termin praktische Führerprüfung in {city}",
+"place": "Strassenverkehrsamt Kanton Zürich, Prüfstelle {city}",
+"service": "Praktische Führerprüfung",
+"release": "Prüfungstermine werden online beim Strassenverkehrsamt des Kantons Zürich gebucht. Laut Strassenverkehrsamt (Stand Dezember 2026) sind häufig alle Termine schon einige Wochen im Voraus vergeben. Ein Termin lässt sich bis 10 Arbeitstage vor der Prüfung kostenlos verschieben oder absagen.",
+"portal_url": "https://www.zh.ch/de/mobilitaet/fuehrerausweis-fahren-lernen/fahren-lernen/praktische-fuehrerpruefung.html",
+"ru_office": "Управление дорожного движения кантона Цюрих",
+"ru_service": "Практический экзамен на права (авто, мотоцикл)",
+"ru_client": "Ученики автошкол кантона Цюрих",
+"ru_scarcity": "Официальная страница (без даты, прочитана 26.12.2026): часто все места заняты на несколько недель вперёд. По отдельным площадкам не проверено.",
+"ru_blockers": "Для входа нужен FABER-PIN с ученических прав или письма о допуске; теория сдана заранее. Автоинструкторам в их отдельном планировщике запрещено передавать места третьим лицам и держать их про запас; для личного входа такого правила не найдено. Сам портал не открывали — проверить до первого заказа.",
+"profit": 3,
+"cities": [
+{
+"name": "Winterthur",
+"slug": "winterthur",
+"country": "Швейцария",
+"url": "https://portal.stva.zh.ch/ecari-dispoweb/ui/app/init/#/conduite/prive/login"
+},
+{
+"name": "Bassersdorf",
+"slug": "bassersdorf",
+"country": "Швейцария",
+"url": "https://portal.stva.zh.ch/ecari-dispoweb/ui/app/init/#/conduite/prive/login"
+},
+{
+"name": "Bülach",
+"slug": "bulach",
+"country": "Швейцария",
+"url": "https://portal.stva.zh.ch/ecari-dispoweb/ui/app/init/#/conduite/prive/login"
+},
+{
+"name": "Hinwil",
+"slug": "hinwil",
+"country": "Швейцария",
+"url": "https://portal.stva.zh.ch/ecari-dispoweb/ui/app/init/#/conduite/prive/login"
+},
+{
+"name": "Regensdorf",
+"slug": "regensdorf",
+"country": "Швейцария",
+"url": "https://portal.stva.zh.ch/ecari-dispoweb/ui/app/init/#/conduite/prive/login"
+}
+]
+},
+{
+"part": "mawid-jawaz-safar-suri",
+"lang": "ar",
+"h1": "موعد جواز السفر السوري في {city}",
+"place": "البعثة السورية في {city}",
+"service": "جواز السفر السوري",
+"release": "تُحجز مواعيد الخدمات القنصلية مسبقاً عبر الإنترنت من خلال تطبيق MOFA SY التابع لوزارة الخارجية السورية. وتطلب الوزارة عدم التعامل مع الوسطاء والسماسرة، وتقول إن الخدمات تُقدَّم عبر منصتها الرسمية فقط.",
+"portal_url": "https://mofaex.gov.sy/en/eservices-app",
+"ru_office": "Посольство или консульство Сирии",
+"ru_service": "Сирийский паспорт и консульские услуги",
+"ru_client": "Граждане Сирии, живущие за границей",
+"ru_scarcity": "Дефицит не проверен: свидетельств за 2026 год нет ни по одному городу. Газета Enab Baladi в ноябре 2025 (видели только в выдаче поиска) писала о постепенном добавлении мест.",
+"ru_blockers": "ЗАПРЕТ: министерство пишет не иметь дела с посредниками и брокерами, услуги — только через его платформу; об отмене чужих записей не сказано. Запись в мобильном приложении (Android, iOS), вероятно нужна учётная запись с национальным номером. Список городов взят со страницы миссий, выдаёт ли каждая места — не проверено; возможно пересечение с прежним списком в Эр-Рияде и Джидде. До первого заказа проверить приложение для нужного города.",
+"profit": 2,
+"cities": [
+{
+"name": "الرياض",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "جدة",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "أبوظبي",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "دبي",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "عمّان",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "مدينة الكويت",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "الدوحة",
+"slug": "doha",
+"country": "Катар",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "المنامة",
+"slug": "manama",
+"country": "Бахрейн",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "مسقط",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "يريفان",
+"slug": "yerevan",
+"country": "Армения",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "بكين",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "نيودلهي",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "جاكرتا",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "بغداد",
+"slug": "baghdad",
+"country": "Ирак",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "طهران",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "طوكيو",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "كوالالمبور",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "بيونغ يانغ",
+"slug": "pyongyang",
+"country": "КНДР",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "إسلام آباد",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "نيقوسيا",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "باريس",
+"slug": "paris",
+"country": "Франция",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "روما",
+"slug": "rome",
+"country": "Италия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "فيينا",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "مينسك",
+"slug": "minsk",
+"country": "Белоруссия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "بروكسل",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "صوفيا",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "موسكو",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "بلغراد",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "مدريد",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "ستوكهولم",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "بوخارست",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "أثينا",
+"slug": "athens",
+"country": "Греция",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "براغ",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "بودابست",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "وارسو",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "جنيف",
+"slug": "geneva",
+"country": "Швейцария",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "القاهرة",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "نواكشوط",
+"slug": "nouakchott",
+"country": "Мавритания",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "أبوجا",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "داكار",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "بريتوريا",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "دار السلام",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "تونس",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "طرابلس",
+"slug": "tripoli",
+"country": "Ливия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "بوينس آيرس",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "برازيليا",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "ساو باولو",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "سانتياغو",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "هافانا",
+"slug": "havana",
+"country": "Куба",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "كاراكاس",
+"slug": "caracas",
+"country": "Венесуэла",
+"url": "https://mofaex.gov.sy/en/diplomatic-missions"
+},
+{
+"name": "بيروت",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://mofaex.gov.sy/en/eservices-app",
+"source": "not stated"
+}
+]
+},
+{
+"part": "taiwan-huzhao-yuyue",
+"lang": "zh",
+"h1": "{city}台灣護照預約",
+"place": "台灣駐{city}辦事處",
+"service": "台灣護照與領務預約",
+"release": "護照及其他領務的臨櫃時間可透過辦事處公布的線上預約系統預約。各辦事處自行決定開放預約的時段。",
+"portal_url": "https://www.boca.gov.tw/sp-foof-arealp-All-1.html",
+"ru_office": "Представительство Тайваня",
+"ru_service": "Тайваньский паспорт, заверение документов",
+"ru_client": "Граждане Тайваня, живущие за границей",
+"ru_scarcity": "Дефицит не доказан. Лос-Анджелес (объявление 26.05.2026) пишет о растущем спросе и добавил онлайн-места с 1 июня 2026, но не пишет, что места кончаются. По прочим городам не проверено.",
+"ru_blockers": "Учётная запись на первых страницах не требуется, дальше не проверено. Сан-Франциско: одно место — на одного человека и одну услугу, 25 записанных и 15 без записи в день. Многие офисы принимают и без записи или почтой — спрос может быть слабым. У Праги, Гааги, Йокогамы и Ванкувера прямая ссылка на календарь у части источников не найдена.",
+"profit": 2,
+"cities": [
+{
+"name": "洛杉磯",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://www.taiwanembassy.org/uslax_en/post/16080.html",
+"fact": "洛杉磯辦事處於2026年5月公告，因需求增加，自2026年6月1日起增加線上預約名額，並開放預約未來三個月的時段。"
+},
+{
+"name": "舊金山",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://roc-taiwan.org/ussfo/post/13162.html"
+},
+{
+"name": "溫哥華",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://taiwanembassy.org/cayvr_en/post/8159.html"
+},
+{
+"name": "華盛頓",
+"slug": "washington",
+"country": "США",
+"url": "https://front.eqlvms.net/USA/App/Choose"
+},
+{
+"name": "倫敦",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://trointheuk.simplybook.me/v2/",
+"fact": "截至2026年12月，倫敦辦事處開放預約的時段為七天後至一個月內。"
+},
+{
+"name": "華沙",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://tro-tajwanu.appointlet.com"
+},
+{
+"name": "釜山",
+"slug": "busan",
+"country": "Южная Корея",
+"url": "https://calendar.app.google/s7NfLwS8jG6SMA2d8"
+},
+{
+"name": "開普敦",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://calendar.app.google/hzVsQ42h5s7DupEU6"
+},
+{
+"name": "布拉格",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://www.boca.gov.tw/sp-foof-countrycp-01-55-97d44-03-1.html"
+},
+{
+"name": "海牙",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://www.boca.gov.tw/sp-foof-countrycp-01-57-0527d-03-1.html"
+},
+{
+"name": "橫濱",
+"slug": "yokohama",
+"country": "Япония",
+"url": "https://www.boca.gov.tw/sp-foof-countrycp-01-30-147e1-03-1.html"
+}
+]
+},
+{
+"part": "taiwan-huzhao-yuyue",
+"lang": "zh",
+"h1": "{city}台灣護照預約",
+"place": "台灣駐{city}辦事處",
+"service": "台灣護照與領務預約",
+"release": "護照及其他領務的臨櫃時間可在官方線上系統預約。每月15日開放下一個月的時段。辦事處規定，一個預約僅限一位申請人，代親友預約多個時段者不予受理。",
+"portal_url": "https://front.eqlvms.net/NYC/APP/Choose",
+"ru_office": "Представительство Тайваня",
+"ru_service": "Тайваньский паспорт, заверение документов",
+"ru_client": "Граждане Тайваня, живущие на северо-востоке США",
+"ru_scarcity": "Дефицит не проверен; известен только день выкладки — 15-е число каждого месяца.",
+"ru_blockers": "ОГРАНИЧЕНИЕ: несколько записей, сделанных одним человеком за родных или друзей, не принимаются; одна запись — на одного заявителя. Код подтверждения приходит на почту. Есть приём и без онлайн-записи. До первого заказа решить, допустима ли запись одного клиента на его почту.",
+"profit": 2,
+"cities": [
+{
+"name": "紐約",
+"slug": "new-york",
+"country": "США",
+"url": "https://www.taiwanembassy.org/usnyc_en/post/6310.html",
+"fact": "截至2026年12月，紐約辦事處於每月15日開放下一個月的預約時段。辦事處規定，一個預約僅限一位申請人，代親友預約多個時段者不予受理。"
+}
+]
+},
+{
+"part": "taiwan-huzhao-yuyue",
+"lang": "zh",
+"h1": "{city}台灣護照預約",
+"place": "台灣駐{city}代表處",
+"service": "台灣護照與領務預約",
+"release": "週五僅受理線上預約者，週一至週四可現場排隊辦理。預約日期於每週五上午8時更新。預約網站禁止轉售預約及收費代他人預約，此類預約可能被取消。",
+"portal_url": "https://booking.ebica.jp/webrsv/plan_search/e014059901/22521?isfixshop=true",
+"ru_office": "Представительство Тайваня",
+"ru_service": "Тайваньский паспорт, заверение документов",
+"ru_client": "Граждане Тайваня, живущие в Японии",
+"ru_scarcity": "Дефицит не проверен; известен день выкладки — каждую пятницу в 08:00. С понедельника по четверг принимают без записи.",
+"ru_blockers": "ЗАПРЕТ: система ebica запрещает перепродажу и платную запись за других и может такие записи отменить — проверяющий советовал город убрать. Без отдельного решения заказы не брать.",
+"profit": 1,
+"cities": [
+{
+"name": "東京",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://booking.ebica.jp/webrsv/plan_search/e014059901/22521?isfixshop=true",
+"fact": "截至2026年12月，東京代表處每週五上午8時更新可預約日期。週五僅受理線上預約者，週一至週四可現場排隊辦理。預約網站禁止轉售預約及收費代他人預約，此類預約可能被取消。"
+}
+]
+},
+{
+"part": "tcf-canada-exam",
+"lang": "en",
+"h1": "TCF Canada exam in {city} at Ashton Testing Services",
+"place": "Ashton Testing Services, {city}",
+"service": "TCF Canada exam",
+"release": "Registration is online on the test centre's own website, with payment by card. In December 2026 the centre marked all eight listed sessions, from 16 January to 16 February, as full.",
+"portal_url": "https://ashtontesting.ca/tcf-canada-test/",
+"ru_office": "Экзаменационный центр Ashton Testing Services",
+"ru_service": "Экзамен TCF Canada",
+"ru_client": "Кандидаты на иммиграцию и гражданство Канады",
+"ru_scarcity": "Доказан: 26.12.2026 все восемь сессий с 16 января по 16 февраля заняты (год на странице не указан, выведен 2027).",
+"ru_blockers": "Ванкувер по TCF Canada у нас уже есть — через Альянс Франсез; это второй центр в том же городе, проверить совпадение страниц. Учётная запись не нужна: форма с кодом кандидата и паспортом, сразу оплата 410 долларов картой. Запись нельзя передать другому, имя как в документе. Время открытия неизвестно.",
+"profit": 3,
+"cities": [
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://ashtontesting.ca/tcf-canada-test/",
+"fact": "In December 2026 Ashton Testing Services in Vancouver marked all eight of its listed sessions, from 16 January to 16 February, as full.",
+"source": "https://ashtontesting.ca/tcf-canada-test/"
+}
+]
+},
+{
+"part": "tcf-canada-exam",
+"lang": "en",
+"h1": "TCF Canada and TEF Canada exam booking in {city}",
+"place": "Alliance Française {city}",
+"service": "TCF Canada and TEF Canada",
+"release": "The centre publishes a yearly exam calendar and links to online booking for each exam on its official site.",
+"portal_url": "https://www.afdubai.org/canada-immigration-exams-alliance-francaise-dubai/",
+"ru_office": "Альянс Франсез",
+"ru_service": "Экзамены TCF Canada и TEF Canada",
+"ru_client": "Жители ОАЭ, подающие на иммиграцию в Канаду",
+"ru_scarcity": "Дефицит не проверен: страница (без даты, прочитана 26.12.2026) пишет лишь, что число мест ограничено.",
+"ru_blockers": "Сам шаг записи и список сессий не видели, календарь 2027 (PDF) не открывали. Вход и правила о записи другим лицом не указаны. До первого заказа пройти форму до оплаты.",
+"profit": 2,
+"cities": [
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://www.afdubai.org/canada-immigration-exams-alliance-francaise-dubai/",
+"source": "https://www.afdubai.org/canada-immigration-exams-alliance-francaise-dubai/"
+}
+]
+},
+{
+"part": "inscription-tcf-canada",
+"lang": "fr",
+"h1": "Inscription au TCF Canada à {city}",
+"place": "Institut français de Côte d'Ivoire à {city}",
+"service": "Examen TCF Canada",
+"release": "Les inscriptions se font en ligne pendant de courtes périodes de deux jours, et la plateforme ouvre à 8 h le premier jour. Pour les séances du 3 au 16 février 2027, la période est fixée aux 4 et 5 janvier 2027. En décembre 2026, l'Institut français prévenait que les places partent vite.",
+"portal_url": "https://examens.institutfrancais.ci/public/sessions",
+"ru_office": "Французский институт Кот-д'Ивуара",
+"ru_service": "Экзамен TCF Canada",
+"ru_client": "Жители Кот-д'Ивуара, подающие на иммиграцию в Канаду",
+"ru_scarcity": "Институт пишет на странице (без даты, прочитана 26.12.2026), что места уходят быстро; конкретной распроданной сессии не видели.",
+"ru_blockers": "На сайте есть личный кабинет и предварительная запись; без присланного подтверждения оплаты запись недействительна. О записи другим лицом не сказано. Окно 18–19 января видели только для TCF Québec. Ближайшее окно — 4 января 2027 в 8:00.",
+"profit": 3,
+"cities": [
+{
+"name": "Abidjan",
+"slug": "abidjan",
+"country": "Кот-д'Ивуар",
+"url": "https://examens.institutfrancais.ci/public/sessions",
+"fact": "En décembre 2026, l'Institut français à Abidjan annonçait des inscriptions les 4 et 5 janvier 2027, dès 8 h, pour les séances du 3 au 16 février, en précisant que les places partent vite.",
+"source": "https://examens.institutfrancais.ci/public/sessions"
+}
+]
+},
+{
+"part": "inscription-tcf-canada",
+"lang": "fr",
+"h1": "Inscription au TCF Canada à {city}",
+"place": "Alliance Française de {city}",
+"service": "Examen TCF Canada",
+"release": "Les inscriptions en ligne ouvrent à un jour et une heure annoncés à l'avance. Pour les séances de janvier et février 2027, elles ont ouvert le 1er décembre 2026 à 10 h et fermé le 15 décembre à 12 h. Le reçu de paiement doit être envoyé en ligne dans les 48 heures, sinon la préinscription est annulée.",
+"portal_url": "https://www.alliancefrancaisebamenda.net/examens/inscription.php",
+"ru_office": "Альянс Франсез",
+"ru_service": "Экзамен TCF Canada",
+"ru_client": "Жители Камеруна, подающие на иммиграцию в Канаду",
+"ru_scarcity": "Дефицит не доказан: в объявлении ноября 2026 сказано лишь, что число мест ограничено.",
+"ru_blockers": "Нужен код кандидата и код из SMS. Оплата в банке Afriland First Bank, квитанция на имя кандидата в течение 48 часов — платит сам клиент. Замены кандидата и возврата нет. О записи другим лицом не сказано.",
+"profit": 2,
+"cities": [
+{
+"name": "Bamenda",
+"slug": "bamenda",
+"country": "Камерун",
+"url": "https://www.alliancefrancaisebamenda.net/examens/inscription.php",
+"fact": "En novembre 2026, le centre de Bamenda a annoncé l'ouverture des inscriptions pour janvier et février 2027 le 1er décembre 2026 à 10 h, heure du Cameroun.",
+"source": "https://www.cameroondesks.com/2026/11/inscriptions-tcf-canada-delf-et-dalf-alliance-francaise-bamenda-janvier-fevrier-com.html"
+}
+]
+},
+{
+"part": "tcf-exam",
+"lang": "en",
+"h1": "TCF exam registration in {city}",
+"place": "Alliance Française de {city}",
+"service": "TCF French test",
+"release": "Registration is online on the centre's website and opens separately for each exam date. For the exam of 22 January 2027 it opened on 8 November 2026.",
+"portal_url": "https://www.afmelbourne.com.au/exams/tcf-tp-canada/",
+"ru_office": "Альянс Франсез",
+"ru_service": "Экзамен TCF tout public",
+"ru_client": "Те, кому нужен сертификат по французскому, в Австралии",
+"ru_scarcity": "26.12.2026: обязательная часть экзамена 22 января 2027 распродана до конца записи (8 января). Это одна сессия; по TCF Canada дат нет и дефицит не показан.",
+"ru_blockers": "Вход не указан, запись через страницу заказа. О записи другим лицом на странице не сказано, общие условия не читали — прочитать до первого заказа.",
+"profit": 3,
+"cities": [
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://www.afmelbourne.com.au/exams/tcf-tp-canada/",
+"fact": "In December 2026 the centre in Melbourne showed the compulsory tests of the 22 January 2027 exam as sold out, before registration was due to close.",
+"source": "https://www.afmelbourne.com.au/products/examens-af-2026-june-tcf-canada/"
+}
+]
+},
+{
+"part": "inscription-tef-canada",
+"lang": "fr",
+"h1": "Inscription au TEF Canada à {city}",
+"place": "Institut français de Côte d'Ivoire, {city}",
+"service": "Examen TEF Canada",
+"release": "Les inscriptions se font en ligne pendant de courtes périodes annoncées à l'avance : en novembre 2026, elles ont ouvert à 8 h pour deux jours, les 23 et 24, pour les épreuves du 27 au 29 janvier 2027. Après la préinscription, il faut envoyer la preuve de paiement, sans quoi l'inscription n'est pas valable.",
+"portal_url": "https://examens.institutfrancais.ci/public/sessions",
+"ru_office": "Французский институт Кот-д'Ивуара, служба сертификации",
+"ru_service": "Экзамен TEF Canada (там же TEFAQ и TEF IRN)",
+"ru_client": "Кандидаты на иммиграцию в Канаду из Кот-д'Ивуара",
+"ru_scarcity": "26.12.2026 на календаре института висело предупреждение, что места уходят быстро; оно относится ко всем экзаменам, распроданная сессия TEF не названа. Окно записи 23-24.11.2026 закрыто.",
+"ru_blockers": "Нужна учётная запись на сайте; после предзаписи надо отправить подтверждение оплаты, иначе запись недействительна. Правило о записи третьим лицом не найдено. До первого заказа узнать дату следующего окна TEF.",
+"profit": 3,
+"cities": [
+{
+"name": "Abidjan",
+"slug": "abidjan",
+"country": "Кот-д'Ивуар",
+"url": "https://examens.institutfrancais.ci/public/sessions",
+"fact": "En décembre 2026, le calendrier des examens de l'Institut français avertissait que les places partaient vite, tous examens confondus.",
+"source": "https://examens.institutfrancais.ci/public/sessions"
+}
+]
+},
+{
+"part": "test-leben-in-deutschland",
+"lang": "de",
+"h1": "Test Leben in Deutschland in {city}",
+"place": "Alpha-Zentrum {city}",
+"service": "Test „Leben in Deutschland“",
+"release": "Die Anmeldung läuft online über ein Formular, für jeden Prüfungstermin einzeln. Für die Termine gilt eine Anmeldefrist.",
+"portal_url": "https://www.alpha-zentrum.de/pr%C3%BCfungen/test-leben-in-deutschland/anmeldung/",
+"ru_office": "Alpha-Zentrum",
+"ru_service": "Тест «Жизнь в Германии» (засчитывается как тест на гражданство)",
+"ru_client": "Иностранцы, оформляющие гражданство или постоянное проживание в Германии",
+"ru_scarcity": "26.12.2026 центр писал, что экзамены часто заполняются до конца срока записи. На 12 и 26.01.2027, судя по отметкам на странице, оставалось мало мест, но не ноль.",
+"ru_blockers": "Учётная запись не упомянута; к форме прикладывают сканы удостоверения личности. Правило о третьих лицах не указано. Проверить, когда открывают новые даты.",
+"profit": 3,
+"cities": [
+{
+"name": "Göttingen",
+"slug": "gottingen",
+"country": "Германия",
+"url": "https://www.alpha-zentrum.de/pr%C3%BCfungen/test-leben-in-deutschland/anmeldung/",
+"fact": "Im Dezember 2026 wies das Alpha-Zentrum darauf hin, dass die Prüfungen oft schon vor Ablauf der Anmeldefrist ausgebucht sind.",
+"source": "https://www.alpha-zentrum.de/pr%C3%BCfungen/test-leben-in-deutschland/anmeldung/"
+}
+]
+},
+{
+"part": "test-leben-in-deutschland",
+"lang": "de",
+"h1": "Test Leben in Deutschland in {city}",
+"place": "inlingua {city}",
+"service": "Test „Leben in Deutschland“",
+"release": "Die Anmeldung ist nur online möglich. Neue Plätze werden an einem angekündigten Tag für die nächsten Termine freigegeben, eine Warteliste gibt es nicht. Bezahlt wird online per PayPal.",
+"portal_url": "https://www.inlingua-berlin.de/pruefungen/test-leben-in-deutschland/",
+"ru_office": "Языковая школа inlingua",
+"ru_service": "Тест «Жизнь в Германии» (засчитывается как тест на гражданство)",
+"ru_client": "Иностранцы, оформляющие гражданство или постоянное проживание в Германии",
+"ru_scarcity": "26.12.2026 на странице школы: свободных мест нет; следующая выкладка 17.02.2027 примерно с 12:00 на конец марта.",
+"ru_blockers": "Оплата только PayPal и сразу при записи: решить, кто платит сбор. Учётная запись не упомянута, правило о третьих лицах не указано. Другое место сдачи, чем берлинские VHS, которые у нас уже есть.",
+"profit": 3,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.inlingua-berlin.de/pruefungen/test-leben-in-deutschland/",
+"fact": "Im Dezember 2026 meldete inlingua Berlin keine freien Plätze; die nächste Freigabe war für den 17. Februar 2027 ab etwa 12 Uhr angekündigt, für Termine Ende März 2027.",
+"source": "https://www.inlingua-berlin.de/pruefungen/test-leben-in-deutschland/"
+}
+]
+},
+{
+"part": "testdaf-exam",
+"lang": "en",
+"h1": "TestDaF exam registration in {city}",
+"place": "TestDaF test centre in {city}",
+"service": "TestDaF German exam",
+"release": "Seats are booked online through a participant account at g.a.s.t., the organisation that runs TestDaF. You choose a test centre and an exam date, and each exam date has its own registration period. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"portal_url": "https://account.gast.de/login?product-id=1",
+"ru_office": "Экзаменационный центр TestDaF (запись через g.a.s.t.)",
+"ru_service": "Экзамен по немецкому TestDaF",
+"ru_client": "Абитуриенты и студенты, которым нужен немецкий для вуза в Германии",
+"ru_scarcity": "26.12.2026 счётчик g.a.s.t. показывал 0 мест на ближайшие даты (20.01 и/или 03.03.2027) во всех центрах, кроме Найроби: там на март оставалось 2. Раскупили места или их не выкладывали, система не говорит. Тегеран, Решт, Веллингтон, Кабул, Никосия: дефицит не подтверждён. Хошимин и Тбилиси: слабый, на поздние даты 80 и 30 мест.",
+"ru_blockers": "Нужна учётная запись участника g.a.s.t. Третье лицо записывает только с оригиналом доверенности (условия, п. 2.1, редакция 2021 года): до первого заказа решить, как её получать. Запись на даты с апреля 2027 открывается 04.01.2027 в 08:00 по Германии. Кабул: оплата только кредитной картой. Тегеран и Решт: ноль может означать другое распределение мест; поздних дат нет. По данным сборщика, места есть в Андижане и Ширазе (не проверено).",
+"profit": 3,
+"cities": [
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"fact": "In December 2026 the official TestDaF booking system showed no free seats in Baku for the exams of 20 January and 3 March 2027; registration for the 14 April exam, with 12 seats, was set to open on 4 January 2027 at 08:00 German time. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/1078"
+},
+{
+"name": "Yerevan",
+"slug": "yerevan",
+"country": "Армения",
+"fact": "In December 2026 the official TestDaF booking system showed no free seats in Yerevan for the exams of 20 January and 3 March 2027, and only 2 to 5 seats for each exam from April to June, with registration set to open on 4 January 2027 at 08:00 German time. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/1152"
+},
+{
+"name": "Tashkent",
+"slug": "tashkent",
+"country": "Узбекистан",
+"fact": "In December 2026 the official TestDaF booking system showed no free seats in Tashkent for the exams of 20 January and 3 March 2027; registration for the 14 April exam, with 20 seats, was set to open on 4 January 2027 at 08:00 German time. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/203"
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/1771"
+},
+{
+"name": "Rasht",
+"slug": "rasht",
+"country": "Иран",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/1992"
+},
+{
+"name": "Iași",
+"slug": "iasi",
+"country": "Румыния",
+"fact": "In December 2026 the official TestDaF booking system showed no free seats in Iași for the exams of 20 January and 3 March 2027; registration for the April exam, with 6 seats, and the May exam, with 16, was set to open on 4 January 2027 at 08:00 German time. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/321"
+},
+{
+"name": "Poznań",
+"slug": "poznan",
+"country": "Польша",
+"fact": "In December 2026 the official TestDaF booking system showed no free seats in Poznań for the exams of 20 January and 3 March 2027; registration for the May exam, with 10 seats, and the June exam, with 5, was set to open on 4 January 2027 at 08:00 German time. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/1571"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"fact": "In December 2026 the official TestDaF booking system showed no free seats in Ho Chi Minh City for the digital exam of 3 March 2027; registration for the paper-based exam of 13 May, with 80 seats, was set to open on 4 January 2027 at 08:00 German time. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/1810"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"fact": "In December 2026 the official TestDaF booking system showed no free seats in Tbilisi for the exam of 20 January 2027; registration for the exams from 14 April, with 30 seats each, was set to open on 4 January 2027 at 08:00 German time. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/96"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"fact": "In December 2026 the official TestDaF booking system showed no free seats in Singapore for the exam of 20 January 2027, and only 4 seats each for 14 April and 11 November, with registration set to open on 4 January 2027 at 08:00 German time. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/151"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"fact": "In December 2026 the official TestDaF booking system showed no free seats in Nairobi for the exam of 20 January 2027 and 2 seats for 3 March; registration for the 14 April exam, also with 2 seats, was set to open on 4 January 2027 at 08:00 German time. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/241"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/133"
+},
+{
+"name": "Kabul",
+"slug": "kabul",
+"country": "Афганистан",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/10011"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"fact": "In December 2026 the official TestDaF booking system listed exams in Nicosia on 8 June and 11 November 2027, with registration set to open on 4 January 2027. Under the TestDaF terms, another person may register you only with your original written authorisation.",
+"source": "https://api.gast.de/event/api/public/center-search/center/details/206"
+}
+]
+},
+{
+"part": "thai-passport",
+"lang": "en",
+"h1": "Thai passport appointment in {city}",
+"place": "Thai consular office in {city}",
+"service": "Thai passport appointment",
+"release": "Appointments are booked online, in the booking system that the Thai office in the city uses. The applicant must come to the appointment in person.",
+"portal_url": "https://cas.consular.go.th/",
+"ru_office": "Посольство, консульство или представительство Таиланда",
+"ru_service": "Загранпаспорт Таиланда за рубежом",
+"ru_client": "Граждане Таиланда, живущие за границей",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке мест не найдено. 26.12.2026 общий портал не показал дат нигде, кроме Сеула, причина неизвестна.",
+"ru_blockers": "Системы записи разные: cas.consular.go.th, qpassport.in.th (Лондон, Сингапур, Копенгаген), queue.mfa.go.th (Берлин и Мюнхен, нужен логин с паролем), свои календари (Брюссель, Берн, Вашингтон, Претория). Запрета записи другими не видно, заявитель приходит лично. До первого заказа проверить, какая система действует в городе и есть ли там места; в Вашингтоне ссылка на запись не найдена, в CAS услуга не проверена для Мюнхена, Брюсселя, Пекина и Циндао.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://cas.consular.go.th/",
+"fact": "In December 2026 the Thai consular booking system was set to take passport bookings in Rome up to 30 days ahead."
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://queue.mfa.go.th/th/munich/login"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://cas.consular.go.th/"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://cas.consular.go.th/",
+"fact": "In December 2026 the Thai consular booking system was set to take passport bookings in Prague up to 45 days ahead."
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань",
+"url": "https://cas.consular.go.th/"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://cas.consular.go.th/"
+},
+{
+"name": "Qingdao",
+"slug": "qingdao",
+"country": "Китай",
+"url": "https://cas.consular.go.th/"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://cas.consular.go.th/",
+"fact": "In December 2026 the Thai consular booking system was set to take passport bookings in Riyadh only up to 5 days ahead."
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://queue.mfa.go.th/th/berlin/login"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://www.thaiembassy.ch/Appointment"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://washingtondc.thaiembassy.org/en/page/online-appointment-for-thai-passport"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://rtepretoria.setmore.com/"
+}
+]
+},
+{
+"part": "thai-passport-in-thailand",
+"lang": "en",
+"h1": "Passport office appointment in {city}, Thailand",
+"place": "Passport office in {city}",
+"service": "Thai passport appointment",
+"release": "Appointments can be booked online in advance on the official passport booking site of the Department of Consular Affairs.",
+"portal_url": "https://www.qpassport.in.th/#/landing",
+"ru_office": "Паспортный офис Департамента консульских дел Таиланда",
+"ru_service": "Загранпаспорт Таиланда внутри страны",
+"ru_client": "Граждане Таиланда, живущие в стране",
+"ru_scarcity": "Дефицит не проверен: данных о нехватке мест не найдено.",
+"ru_blockers": "Возможно, принимают и без записи: проверить первым делом. Вход и правила о третьих лицах не проверены, шаги записи не пройдены. В Бангкоке несколько офисов. Клиенты ищут по-тайски, страница на английском.",
+"profit": 2,
+"cities": [
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Thanyaburi",
+"slug": "thanyaburi",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Bang Yai",
+"slug": "bang-yai",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Phitsanulok",
+"slug": "phitsanulok",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Nakhon Sawan",
+"slug": "nakhon-sawan",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Chiang Rai",
+"slug": "chiang-rai",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Chiang Mai",
+"slug": "chiang-mai",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Udon Thani",
+"slug": "udon-thani",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Khon Kaen",
+"slug": "khon-kaen",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Nakhon Ratchasima",
+"slug": "nakhon-ratchasima",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Ubon Ratchathani",
+"slug": "ubon-ratchathani",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Buriram",
+"slug": "buriram",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Nong Khai",
+"slug": "nong-khai",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Chanthaburi",
+"slug": "chanthaburi",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Pattaya",
+"slug": "pattaya",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Sa Kaeo",
+"slug": "sa-kaeo",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Nakhon Si Thammarat",
+"slug": "nakhon-si-thammarat",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Surat Thani",
+"slug": "surat-thani",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Songkhla",
+"slug": "songkhla",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Phuket",
+"slug": "phuket",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Yala",
+"slug": "yala",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+},
+{
+"name": "Prachuap Khiri Khan",
+"slug": "prachuap-khiri-khan",
+"country": "Таиланд",
+"url": "https://www.qpassport.in.th/#/landing"
+}
+]
+},
+{
+"part": "document-legalization",
+"lang": "en",
+"h1": "Document legalization appointment in {city}",
+"place": "Legalization office of the Thai Ministry of Foreign Affairs, {city}",
+"service": "Document legalization",
+"release": "Appointments are booked online on qLegal, the booking site of the Department of Consular Affairs. The site asks each person to reserve only once per week.",
+"portal_url": "https://qlegal.consular.go.th/customer/create",
+"ru_office": "Региональный офис легализации МИД Таиланда",
+"ru_service": "Легализация документов",
+"ru_client": "Иностранцы и тайцы, которым нужны документы для брака, визы, работы за границей",
+"ru_scarcity": "Дефицит в региональных офисах не проверен; руководство 2026 года говорит об ограниченном числе мест только в Бангкоке.",
+"ru_blockers": "Вход не нужен, подробности приходят на почту. В форме есть подача за другого человека; подающему нужна доверенность (Паттайя: с гербовой маркой 10 бат, семье не нужна). Не чаще одной записи в неделю на человека, до 5 человек в записи. Проверить заполненность календарей.",
+"profit": 2,
+"cities": [
+{
+"name": "Pattaya",
+"slug": "pattaya",
+"country": "Таиланд",
+"url": "https://qlegal.consular.go.th/customer/create"
+},
+{
+"name": "Chiang Mai",
+"slug": "chiang-mai",
+"country": "Таиланд",
+"url": "https://qlegal.consular.go.th/customer/create"
+},
+{
+"name": "Ubon Ratchathani",
+"slug": "ubon-ratchathani",
+"country": "Таиланд",
+"url": "https://qlegal.consular.go.th/customer/create"
+},
+{
+"name": "Phuket",
+"slug": "phuket",
+"country": "Таиланд",
+"url": "https://qlegal.consular.go.th/customer/create"
+},
+{
+"name": "Hua Hin",
+"slug": "hua-hin",
+"country": "Таиланд",
+"url": "https://qlegal.consular.go.th/customer/create"
+}
+]
+},
+{
+"part": "topik-exam",
+"lang": "en",
+"h1": "TOPIK exam registration in {city}",
+"place": "TOPIK Nepal test site in {city}",
+"service": "TOPIK Korean exam",
+"release": "Applications are made online during a short window of only a few days, which can close weeks before the exam. For the exam of 17 May 2026, the window ran from 13 April at 10:00 to 16 April. The Korean Embassy's notice said it would close early if the maximum capacity was reached.",
+"portal_url": "https://np.mofa.go.kr/np-en/brd/m_25533/view.do?seq=175",
+"ru_office": "TOPIK Nepal (объявление посольства Республики Корея)",
+"ru_service": "Экзамен по корейскому TOPIK",
+"ru_client": "Жители Непала, которым нужен корейский для учёбы или работы в Корее",
+"ru_scarcity": "Дефицит не доказан: посольство в апреле 2026 предупреждало о досрочном закрытии при заполнении, но что места кончились, не подтверждено.",
+"ru_blockers": "Ссылка на форму публикуется на странице TOPIK Nepal в Facebook; вход и правила о третьих лицах не указаны. Окно апреля 2026 прошло: узнать дату следующего. Клиенты могут искать по слову Kathmandu.",
+"profit": 2,
+"cities": [
+{
+"name": "Lalitpur",
+"slug": "lalitpur",
+"country": "Непал",
+"url": "https://np.mofa.go.kr/np-en/brd/m_25533/view.do?seq=175",
+"fact": "In April 2026 the Korean Embassy in Nepal announced a four-day online application window for the May exam in Lalitpur, with early closure once the maximum capacity was reached.",
+"source": "https://np.mofa.go.kr/np-en/brd/m_25533/view.do?seq=175"
+}
+]
+},
+{
+"part": "topik-exam",
+"lang": "en",
+"h1": "TOPIK exam registration in {city}",
+"place": "TOPIK test centre in {city}",
+"service": "TOPIK Korean language exam",
+"release": "Registration opens in short windows announced in advance for each exam session. Seats are limited and given first come, first served, and there is no waiting list.",
+"portal_url": "https://hk.korean-culture.org/en/1073/board/745/read/141772",
+"ru_office": "Экзамен TOPIK в Гонконге (объявление Корейского культурного центра)",
+"ru_service": "Регистрация на экзамен по корейскому языку TOPIK I и II (бумажный)",
+"ru_client": "Изучающие корейский: для учёбы, работы или визы в Корею",
+"ru_scarcity": "Дефицит не проверен: известна только квота 2026 года — 500 мест на TOPIK I и 500 на TOPIK II, четыре окна примерно по 10 дней, открытие в 9:00. Сообщений, что места кончились, не найдено.",
+"ru_blockers": "Ссылка ведёт на расписание, сама форма регистрации не найдена; связь с организатором — topik@kis.edu.hk. Вход и правила о записи третьими лицами не указаны. До первого заказа: найти форму и расписание следующего года.",
+"profit": 2,
+"cities": [
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://hk.korean-culture.org/en/1073/board/745/read/141772",
+"fact": "For 2026 the Korean Cultural Center listed four registration windows, opening at 9:00 on 12 January, 13 April, 6 July and 24 August 2026, with 500 seats for TOPIK I and 500 for TOPIK II.",
+"source": "https://hk.korean-culture.org/en/1073/board/745/read/141772"
+}
+]
+},
+{
+"part": "topik-exam",
+"lang": "en",
+"h1": "TOPIK exam registration in {city}",
+"place": "Korean Education Center in {city}",
+"service": "TOPIK Korean language exam",
+"release": "The exam is held once a year in the area, and registration is online only, through the Korean Education Center's form. Seats are given first come, first served during a short registration window. The photo ID shown at the exam must match the application.",
+"portal_url": "https://www.kecny.org/topik",
+"ru_office": "Корейский образовательный центр (площадка TOPIK на Манхэттене)",
+"ru_service": "Регистрация на экзамен по корейскому языку TOPIK I и II",
+"ru_client": "Изучающие корейский и корейская диаспора Нью-Йорка",
+"ru_scarcity": "Подтверждён: Korea Daily 05.02.2026 — площадка на Манхэттене (40 мест) заполнилась примерно за неделю после открытия регистрации 26.01.2026.",
+"ru_blockers": "Экзамен раз в год; следующее окно ожидается в начале 2027 года, но не объявлено. Фото-документ должен совпадать с заявкой. Правила о записи третьими лицами не указаны. До первого заказа: проверить поля формы на kecny.org и дату открытия. Другие площадки — Бейсайд и Кортленд. Часть людей ищет по-корейски, такого языка у страниц нет.",
+"profit": 3,
+"cities": [
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://www.kecny.org/topik",
+"fact": "In February 2026 the newspaper Korea Daily reported that the 40-seat Manhattan site had filled up within about a week of registration opening on 26 January 2026.",
+"source": "https://www.koreadaily.com/article/20260205213728159"
+}
+]
+},
+{
+"part": "topik-exam",
+"lang": "en",
+"h1": "TOPIK exam registration in {city}",
+"place": "Korean Education Centre, TOPIK India, {city}",
+"service": "TOPIK Korean language exam",
+"release": "Registration is online, with separate forms for TOPIK I and TOPIK II, and seats are given first come, first served. There is a reserve list of 50. Only one application per person is accepted.",
+"portal_url": "https://kectopikindia.org",
+"ru_office": "Корейский образовательный центр, TOPIK India",
+"ru_service": "Регистрация на экзамен по корейскому языку TOPIK I и II",
+"ru_client": "Изучающие корейский в Индии: студенты и соискатели работы",
+"ru_scarcity": "По стороннему блогу об экзамене ноября 2026 года, места в Дели раньше расходились за минуты; официального подтверждения нет. Регистрация открылась 12.08.2026 в 10:00.",
+"ru_blockers": "Одна заявка на человека; нужны фото, подпись и скан документа; оплата после письма с подтверждением. Правила о третьих лицах не указаны. Дата закрытия 14 августа не подтверждена. До первого заказа: узнать дату следующего окна и подготовить файлы заранее.",
+"profit": 4,
+"cities": [
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://kectopikindia.org",
+"fact": "Registration for the November 2026 exam opened on 12 August 2026 at 10:00. Seats are given first come, first served, with a reserve list of 50, and only one application per person is accepted.",
+"source": "https://learnkorean.in/?p=15128"
+}
+]
+},
+{
+"part": "topik-exam",
+"lang": "en",
+"h1": "TOPIK exam registration in {city}",
+"place": "InKo Centre, TOPIK Centre {city}",
+"service": "TOPIK Korean language exam",
+"release": "Registration is through online forms on the InKo Centre website, separate for TOPIK I and TOPIK II. Seats are given first come, first served. A place is confirmed only by the centre's e-mail.",
+"portal_url": "https://inkocentre.org/topik_2026.html",
+"ru_office": "InKo Centre (центр TOPIK)",
+"ru_service": "Регистрация на экзамен по корейскому языку TOPIK I и II",
+"ru_client": "Изучающие корейский на юге Индии",
+"ru_scarcity": "Дефицит не проверен: известна только малая квота 2026 года — по 100 мест на TOPIK I и TOPIK II. Сообщений, что места кончились, не найдено.",
+"ru_blockers": "Входа нет, две формы Google. Правила о записи третьими лицами не указаны. До первого заказа: узнать дату следующего окна (в 2026 году — 6 августа, 10:00) и поля формы.",
+"profit": 2,
+"cities": [
+{
+"name": "Chennai",
+"slug": "chennai",
+"country": "Индия",
+"url": "https://inkocentre.org/topik_2026.html",
+"fact": "For the November 2026 exam the InKo Centre opened registration on 6 August 2026 at 10:00, with 100 seats for TOPIK I and 100 for TOPIK II.",
+"source": "https://inkocentre.org/topik_2026.html"
+}
+]
+},
+{
+"part": "turkish-consulate-appointment",
+"lang": "en",
+"h1": "Turkish consular appointment in {city}",
+"place": "Turkish embassy or consulate in {city}",
+"service": "Turkish passport and consular services",
+"release": "Appointments for passports, ID cards, civil registry, notary and other consular services are booked online on Turkey's official consular portal. Booking asks for a Turkish ID number or Blue Card number and an e-mail address. Each appointment is for one person and one procedure.",
+"portal_url": "https://www.konsolosluk.gov.tr/",
+"ru_office": "Посольство или консульство Турции",
+"ru_service": "Запись граждан Турции: паспорт, удостоверение личности, загс, нотариат, военный учёт",
+"ru_client": "Граждане Турции и владельцы «Голубой карты», живущие за границей",
+"ru_scarcity": "Дефицит не проверен. Турецкий налоговый сайт 14.08.2026 без ссылки на источник писал, что нотариальную запись в Берлине, Мюнхене и Франкфурте ждут 3–4 недели; это срок ожидания, а не отсутствие мест.",
+"ru_blockers": "Нужен турецкий номер удостоверения (T.C. kimlik no) или номер «Голубой карты» и почта; учётная запись не описана. Запрета на запись третьими лицами не найдено, но turkiye.de советует не обращаться к продавцам записи. Одна запись на человека и на процедуру. Открыты сайты только 11 представительств, остальные не проверены. До первого заказа: посмотреть календарь нужного города. Клиенты ищут по-турецки, такого языка у страниц нет.",
+"profit": 2,
+"cities": [
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://boston-bk.mfa.gov.tr"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://houston-bk.mfa.gov.tr"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://losangeles-bk.mfa.gov.tr"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://miami-bk.mfa.gov.tr"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://newyork-bk.mfa.gov.tr"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://sikago-bk.mfa.gov.tr"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://vasington-be.mfa.gov.tr"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://berlin-bk.mfa.gov.tr"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://dusseldorf-bk.mfa.gov.tr"
+},
+{
+"name": "Essen",
+"slug": "essen",
+"country": "Германия",
+"url": "https://essen-bk.mfa.gov.tr"
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://frankfurt-bk.mfa.gov.tr"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://hamburg-bk.mfa.gov.tr"
+},
+{
+"name": "Hannover",
+"slug": "hannover",
+"country": "Германия",
+"url": "https://hannover-bk.mfa.gov.tr"
+},
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия",
+"url": "https://karlsruhe-bk.mfa.gov.tr"
+},
+{
+"name": "Kassel",
+"slug": "kassel",
+"country": "Германия",
+"url": "https://kassel-bk.mfa.gov.tr"
+},
+{
+"name": "Cologne",
+"slug": "cologne",
+"country": "Германия",
+"url": "https://koln-bk.mfa.gov.tr"
+},
+{
+"name": "Mainz",
+"slug": "mainz",
+"country": "Германия",
+"url": "https://mainz-bk.mfa.gov.tr"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://munih-bk.mfa.gov.tr"
+},
+{
+"name": "Münster",
+"slug": "munster",
+"country": "Германия",
+"url": "https://munster-bk.mfa.gov.tr"
+},
+{
+"name": "Nuremberg",
+"slug": "nuremberg",
+"country": "Германия",
+"url": "https://nurnberg-bk.mfa.gov.tr"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://stuttgart-bk.mfa.gov.tr"
+},
+{
+"name": "Bregenz",
+"slug": "bregenz",
+"country": "Австрия",
+"url": "https://bregenz-bk.mfa.gov.tr"
+},
+{
+"name": "Salzburg",
+"slug": "salzburg",
+"country": "Австрия",
+"url": "https://salzburg-bk.mfa.gov.tr"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://viyana-bk.mfa.gov.tr"
+},
+{
+"name": "Antwerp",
+"slug": "antwerp",
+"country": "Бельгия",
+"url": "https://anvers-bk.mfa.gov.tr"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://bruksel-bk.mfa.gov.tr"
+},
+{
+"name": "Bordeaux",
+"slug": "bordeaux",
+"country": "Франция",
+"url": "https://bordo-bk.mfa.gov.tr"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://lyon-bk.mfa.gov.tr"
+},
+{
+"name": "Marseille",
+"slug": "marseille",
+"country": "Франция",
+"url": "https://marsilya-bk.mfa.gov.tr"
+},
+{
+"name": "Nantes",
+"slug": "nantes",
+"country": "Франция",
+"url": "https://nant-bk.mfa.gov.tr"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://paris-bk.mfa.gov.tr"
+},
+{
+"name": "Strasbourg",
+"slug": "strasbourg",
+"country": "Франция",
+"url": "https://strazburg-bk.mfa.gov.tr"
+},
+{
+"name": "Amsterdam",
+"slug": "amsterdam",
+"country": "Нидерланды",
+"url": "https://amsterdam-bk.mfa.gov.tr"
+},
+{
+"name": "Deventer",
+"slug": "deventer",
+"country": "Нидерланды",
+"url": "https://deventer-bk.mfa.gov.tr"
+},
+{
+"name": "Rotterdam",
+"slug": "rotterdam",
+"country": "Нидерланды",
+"url": "https://rotterdam-bk.mfa.gov.tr"
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://edinburg-bk.mfa.gov.tr"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://londra-bk.mfa.gov.tr"
+},
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://manchester-bk.mfa.gov.tr"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://dublin-be.mfa.gov.tr"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://barselona-bk.mfa.gov.tr"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://madrid-be.mfa.gov.tr"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://stokholm-be.mfa.gov.tr"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://kopenhag-be.mfa.gov.tr"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://oslo-be.mfa.gov.tr"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://helsinki-be.mfa.gov.tr"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://bern-be.mfa.gov.tr"
+},
+{
+"name": "Geneva",
+"slug": "geneva",
+"country": "Швейцария",
+"url": "https://cenevre-bk.mfa.gov.tr"
+},
+{
+"name": "Zurich",
+"slug": "zurich",
+"country": "Швейцария",
+"url": "https://zurih-bk.mfa.gov.tr"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://milano-bk.mfa.gov.tr"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://roma-be.mfa.gov.tr"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://lizbon-be.mfa.gov.tr"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург",
+"url": "https://luksemburg-be.mfa.gov.tr"
+},
+{
+"name": "Valletta",
+"slug": "valletta",
+"country": "Мальта",
+"url": "https://valetta-be.mfa.gov.tr"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Komotini",
+"slug": "komotini",
+"country": "Греция",
+"url": "https://gumulcine-bk.mfa.gov.tr"
+},
+{
+"name": "Rhodes",
+"slug": "rhodes",
+"country": "Греция",
+"url": "https://rodos-bk.mfa.gov.tr"
+},
+{
+"name": "Thessaloniki",
+"slug": "thessaloniki",
+"country": "Греция",
+"url": "https://selanik-bk.mfa.gov.tr"
+},
+{
+"name": "Famagusta",
+"slug": "famagusta",
+"country": "Кипр",
+"url": "https://gazimagusa-bk.mfa.gov.tr"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://lefkosa-be.mfa.gov.tr"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://prag-be.mfa.gov.tr"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://varsova-be.mfa.gov.tr"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://budapeste-be.mfa.gov.tr"
+},
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://bratislava-be.mfa.gov.tr"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://ljubljana-be.mfa.gov.tr"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://zagreb-be.mfa.gov.tr"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://belgrad-be.mfa.gov.tr"
+},
+{
+"name": "Novi Pazar",
+"slug": "novi-pazar",
+"country": "Сербия",
+"url": "https://yenipazar-bk.mfa.gov.tr"
+},
+{
+"name": "Niš",
+"slug": "nis",
+"country": "Сербия",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Sarajevo",
+"slug": "sarajevo",
+"country": "Босния и Герцеговина",
+"url": "https://saraybosna-be.mfa.gov.tr"
+},
+{
+"name": "Mostar",
+"slug": "mostar",
+"country": "Босния и Герцеговина",
+"url": "https://mostar-bk.mfa.gov.tr"
+},
+{
+"name": "Banja Luka",
+"slug": "banja-luka",
+"country": "Босния и Герцеговина",
+"url": "https://banjaluka-bk.mfa.gov.tr"
+},
+{
+"name": "Podgorica",
+"slug": "podgorica",
+"country": "Черногория",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Pristina",
+"slug": "pristina",
+"country": "Косово",
+"url": "https://pristine-be.mfa.gov.tr"
+},
+{
+"name": "Prizren",
+"slug": "prizren",
+"country": "Косово",
+"url": "https://prizren-bk.mfa.gov.tr"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония",
+"url": "https://uskup-be.mfa.gov.tr"
+},
+{
+"name": "Tirana",
+"slug": "tirana",
+"country": "Албания",
+"url": "https://tiran-be.mfa.gov.tr"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://sofya-be.mfa.gov.tr"
+},
+{
+"name": "Plovdiv",
+"slug": "plovdiv",
+"country": "Болгария",
+"url": "https://filibe-bk.mfa.gov.tr"
+},
+{
+"name": "Burgas",
+"slug": "burgas",
+"country": "Болгария",
+"url": "https://burgaz-bk.mfa.gov.tr"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://bukres-be.mfa.gov.tr"
+},
+{
+"name": "Constanța",
+"slug": "constanta",
+"country": "Румыния",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau",
+"country": "Молдавия",
+"url": "https://kisinev-be.mfa.gov.tr"
+},
+{
+"name": "Comrat",
+"slug": "comrat",
+"country": "Молдавия",
+"url": "https://komrat-bk.mfa.gov.tr"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://kiev-be.mfa.gov.tr"
+},
+{
+"name": "Odesa",
+"slug": "odesa",
+"country": "Украина",
+"url": "https://odessa-bk.mfa.gov.tr"
+},
+{
+"name": "Minsk",
+"slug": "minsk",
+"country": "Белоруссия",
+"url": "https://minsk-be.mfa.gov.tr"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://tallin-be.mfa.gov.tr"
+},
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://riga-be.mfa.gov.tr"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://vilnius-be.mfa.gov.tr"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://moskova-be.mfa.gov.tr"
+},
+{
+"name": "Saint Petersburg",
+"slug": "saint-petersburg",
+"country": "Россия",
+"url": "https://stpetersburg-bk.mfa.gov.tr"
+},
+{
+"name": "Kazan",
+"slug": "kazan",
+"country": "Россия",
+"url": "https://kazan-bk.mfa.gov.tr"
+},
+{
+"name": "Krasnodar",
+"slug": "krasnodar",
+"country": "Россия",
+"url": "https://krasnodar-bk.mfa.gov.tr"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://tiflis-be.mfa.gov.tr"
+},
+{
+"name": "Batumi",
+"slug": "batumi",
+"country": "Грузия",
+"url": "https://batum-bk.mfa.gov.tr"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://baku-be.mfa.gov.tr"
+},
+{
+"name": "Ganja",
+"slug": "ganja",
+"country": "Азербайджан",
+"url": "https://gence-bk.mfa.gov.tr"
+},
+{
+"name": "Nakhchivan",
+"slug": "nakhchivan",
+"country": "Азербайджан",
+"url": "https://nahcivan-bk.mfa.gov.tr"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://astana-be.mfa.gov.tr"
+},
+{
+"name": "Almaty",
+"slug": "almaty",
+"country": "Казахстан",
+"url": "https://almati-bk.mfa.gov.tr"
+},
+{
+"name": "Aktau",
+"slug": "aktau",
+"country": "Казахстан",
+"url": "https://aktau-bk.mfa.gov.tr"
+},
+{
+"name": "Turkistan",
+"slug": "turkistan",
+"country": "Казахстан",
+"url": "https://turkistan-bk.mfa.gov.tr"
+},
+{
+"name": "Bishkek",
+"slug": "bishkek",
+"country": "Киргизия",
+"url": "https://biskek-be.mfa.gov.tr"
+},
+{
+"name": "Tashkent",
+"slug": "tashkent",
+"country": "Узбекистан",
+"url": "https://taskent-be.mfa.gov.tr"
+},
+{
+"name": "Samarkand",
+"slug": "samarkand",
+"country": "Узбекистан",
+"url": "https://semerkant-bk.mfa.gov.tr"
+},
+{
+"name": "Dushanbe",
+"slug": "dushanbe",
+"country": "Таджикистан",
+"url": "https://dusanbe-be.mfa.gov.tr"
+},
+{
+"name": "Ashgabat",
+"slug": "ashgabat",
+"country": "Туркмения",
+"url": "https://askabat-be.mfa.gov.tr"
+},
+{
+"name": "Kabul",
+"slug": "kabul",
+"country": "Афганистан",
+"url": "https://kabil-be.mfa.gov.tr"
+},
+{
+"name": "Herat",
+"slug": "herat",
+"country": "Афганистан",
+"url": "https://herat-bk.mfa.gov.tr"
+},
+{
+"name": "Mazar-i-Sharif",
+"slug": "mazar-i-sharif",
+"country": "Афганистан",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://islamabad-be.mfa.gov.tr"
+},
+{
+"name": "Karachi",
+"slug": "karachi",
+"country": "Пакистан",
+"url": "https://karaci-bk.mfa.gov.tr"
+},
+{
+"name": "Lahore",
+"slug": "lahore",
+"country": "Пакистан",
+"url": "https://lahor-bk.mfa.gov.tr"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://yenidelhi-be.mfa.gov.tr"
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://mumbai-bk.mfa.gov.tr"
+},
+{
+"name": "Hyderabad",
+"slug": "hyderabad",
+"country": "Индия",
+"url": "https://haydarabad-bk.mfa.gov.tr"
+},
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://dakka-be.mfa.gov.tr"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://kolombo-be.mfa.gov.tr"
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://tahran-be.mfa.gov.tr"
+},
+{
+"name": "Tabriz",
+"slug": "tabriz",
+"country": "Иран",
+"url": "https://tebriz-bk.mfa.gov.tr"
+},
+{
+"name": "Urmia",
+"slug": "urmia",
+"country": "Иран",
+"url": "https://urumiye-bk.mfa.gov.tr"
+},
+{
+"name": "Mashhad",
+"slug": "mashhad",
+"country": "Иран",
+"url": "https://meshed-bk.mfa.gov.tr"
+},
+{
+"name": "Baghdad",
+"slug": "baghdad",
+"country": "Ирак",
+"url": "https://bagdat-be.mfa.gov.tr"
+},
+{
+"name": "Basra",
+"slug": "basra",
+"country": "Ирак",
+"url": "https://basra-bk.mfa.gov.tr"
+},
+{
+"name": "Erbil",
+"slug": "erbil",
+"country": "Ирак",
+"url": "https://erbil-bk.mfa.gov.tr"
+},
+{
+"name": "Mosul",
+"slug": "mosul",
+"country": "Ирак",
+"url": "https://musul-bk.mfa.gov.tr"
+},
+{
+"name": "Najaf",
+"slug": "najaf",
+"country": "Ирак",
+"url": "https://necef-bk.mfa.gov.tr"
+},
+{
+"name": "Sulaymaniyah",
+"slug": "sulaymaniyah",
+"country": "Ирак",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Damascus",
+"slug": "damascus",
+"country": "Сирия",
+"url": "https://sam-be.mfa.gov.tr"
+},
+{
+"name": "Aleppo",
+"slug": "aleppo",
+"country": "Сирия",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://beyrut-be.mfa.gov.tr"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://amman-be.mfa.gov.tr"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://telaviv-be.mfa.gov.tr"
+},
+{
+"name": "Jerusalem",
+"slug": "jerusalem",
+"country": "Израиль",
+"url": "https://kudus-bk.mfa.gov.tr"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://riyad-be.mfa.gov.tr"
+},
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://cidde-bk.mfa.gov.tr"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://kuveyt-be.mfa.gov.tr"
+},
+{
+"name": "Manama",
+"slug": "manama",
+"country": "Бахрейн",
+"url": "https://manama-be.mfa.gov.tr"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://doha-be.mfa.gov.tr"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://dubai-bk.mfa.gov.tr"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://muskat-be.mfa.gov.tr"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://kahire-be.mfa.gov.tr"
+},
+{
+"name": "Alexandria",
+"slug": "alexandria",
+"country": "Египет",
+"url": "https://iskenderiye-bk.mfa.gov.tr"
+},
+{
+"name": "Tripoli",
+"slug": "tripoli",
+"country": "Ливия",
+"url": "https://trablus-be.mfa.gov.tr"
+},
+{
+"name": "Benghazi",
+"slug": "benghazi",
+"country": "Ливия",
+"url": "https://bingazi-bk.mfa.gov.tr"
+},
+{
+"name": "Misrata",
+"slug": "misrata",
+"country": "Ливия",
+"url": "https://misurata-bk.mfa.gov.tr"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://tunus-be.mfa.gov.tr"
+},
+{
+"name": "Khartoum",
+"slug": "khartoum",
+"country": "Судан",
+"url": "https://hartum-be.mfa.gov.tr"
+},
+{
+"name": "Juba",
+"slug": "juba",
+"country": "Южный Судан",
+"url": "https://juba-be.mfa.gov.tr"
+},
+{
+"name": "Nouakchott",
+"slug": "nouakchott",
+"country": "Мавритания",
+"url": "https://nuaksot-be.mfa.gov.tr"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://dakar-be.mfa.gov.tr"
+},
+{
+"name": "Banjul",
+"slug": "banjul",
+"country": "Гамбия",
+"url": "https://banjul-be.mfa.gov.tr"
+},
+{
+"name": "Bissau",
+"slug": "bissau",
+"country": "Гвинея-Бисау",
+"url": "https://bissau-be.mfa.gov.tr"
+},
+{
+"name": "Conakry",
+"slug": "conakry",
+"country": "Гвинея",
+"url": "https://konakri-be.mfa.gov.tr"
+},
+{
+"name": "Freetown",
+"slug": "freetown",
+"country": "Сьерра-Леоне",
+"url": "https://freetown-be.mfa.gov.tr"
+},
+{
+"name": "Bamako",
+"slug": "bamako",
+"country": "Мали",
+"url": "https://bamako-be.mfa.gov.tr"
+},
+{
+"name": "Ouagadougou",
+"slug": "ouagadougou",
+"country": "Буркина-Фасо",
+"url": "https://vagadugu-be.mfa.gov.tr"
+},
+{
+"name": "Niamey",
+"slug": "niamey",
+"country": "Нигер",
+"url": "https://niamey-be.mfa.gov.tr"
+},
+{
+"name": "Abidjan",
+"slug": "abidjan",
+"country": "Кот-д'Ивуар",
+"url": "https://abidjan-be.mfa.gov.tr"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://akra-be.mfa.gov.tr"
+},
+{
+"name": "Lomé",
+"slug": "lome",
+"country": "Того",
+"url": "https://lome-be.mfa.gov.tr"
+},
+{
+"name": "Cotonou",
+"slug": "cotonou",
+"country": "Бенин",
+"url": "https://kotonu-be.mfa.gov.tr"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://abuja-be.mfa.gov.tr"
+},
+{
+"name": "N'Djamena",
+"slug": "ndjamena",
+"country": "Чад",
+"url": "https://encemine-be.mfa.gov.tr"
+},
+{
+"name": "Yaoundé",
+"slug": "yaounde",
+"country": "Камерун",
+"url": "https://yaounde-be.mfa.gov.tr"
+},
+{
+"name": "Malabo",
+"slug": "malabo",
+"country": "Экваториальная Гвинея",
+"url": "https://malabo-be.mfa.gov.tr"
+},
+{
+"name": "Libreville",
+"slug": "libreville",
+"country": "Габон",
+"url": "https://librevil-be.mfa.gov.tr"
+},
+{
+"name": "Brazzaville",
+"slug": "brazzaville",
+"country": "Республика Конго",
+"url": "https://brazavil-be.mfa.gov.tr"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://kinsasa-be.mfa.gov.tr"
+},
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://luanda-be.mfa.gov.tr"
+},
+{
+"name": "Bujumbura",
+"slug": "bujumbura",
+"country": "Бурунди",
+"url": "https://bujumbura-be.mfa.gov.tr"
+},
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://kigali-be.mfa.gov.tr"
+},
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://kampala-be.mfa.gov.tr"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://nairobi-be.mfa.gov.tr"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://darusselam-be.mfa.gov.tr"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://addisababa-be.mfa.gov.tr"
+},
+{
+"name": "Asmara",
+"slug": "asmara",
+"country": "Эритрея",
+"url": "https://asmara-be.mfa.gov.tr"
+},
+{
+"name": "Djibouti",
+"slug": "djibouti",
+"country": "Джибути",
+"url": "https://cibuti-be.mfa.gov.tr"
+},
+{
+"name": "Mogadishu",
+"slug": "mogadishu",
+"country": "Сомали",
+"url": "https://mogadisu-be.mfa.gov.tr"
+},
+{
+"name": "Hargeisa",
+"slug": "hargeisa",
+"country": "Сомали",
+"url": "https://hargeysa-bk.mfa.gov.tr"
+},
+{
+"name": "Lusaka",
+"slug": "lusaka",
+"country": "Замбия",
+"url": "https://lusaka-be.mfa.gov.tr"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве",
+"url": "https://harare-be.mfa.gov.tr"
+},
+{
+"name": "Gaborone",
+"slug": "gaborone",
+"country": "Ботсвана",
+"url": "https://gaboron-be.mfa.gov.tr"
+},
+{
+"name": "Windhoek",
+"slug": "windhoek",
+"country": "Намибия",
+"url": "https://windhoek-be.mfa.gov.tr"
+},
+{
+"name": "Maputo",
+"slug": "maputo",
+"country": "Мозамбик",
+"url": "https://maputo-be.mfa.gov.tr"
+},
+{
+"name": "Antananarivo",
+"slug": "antananarivo",
+"country": "Мадагаскар",
+"url": "https://antananarivo-be.mfa.gov.tr"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://capetown-bk.mfa.gov.tr"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://montreal-bk.mfa.gov.tr"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://ottava-be.mfa.gov.tr"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://toronto-bk.mfa.gov.tr"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://vancouver-bk.mfa.gov.tr"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://meksika-be.mfa.gov.tr"
+},
+{
+"name": "Guatemala City",
+"slug": "guatemala-city",
+"country": "Гватемала",
+"url": "https://guatemala-be.mfa.gov.tr"
+},
+{
+"name": "San Salvador",
+"slug": "san-salvador",
+"country": "Сальвадор",
+"url": "https://sansalvador-be.mfa.gov.tr"
+},
+{
+"name": "San José",
+"slug": "san-jose",
+"country": "Коста-Рика",
+"url": "https://sanhose-be.mfa.gov.tr"
+},
+{
+"name": "Panama City",
+"slug": "panama-city",
+"country": "Панама",
+"url": "https://panama-be.mfa.gov.tr"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://havana-be.mfa.gov.tr"
+},
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://santodomingo-be.mfa.gov.tr"
+},
+{
+"name": "Port of Spain",
+"slug": "port-of-spain",
+"country": "Тринидад и Тобаго",
+"url": "https://portofspain-be.mfa.gov.tr"
+},
+{
+"name": "Caracas",
+"slug": "caracas",
+"country": "Венесуэла",
+"url": "https://karakas-be.mfa.gov.tr"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://bogota-be.mfa.gov.tr"
+},
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор",
+"url": "https://kito-be.mfa.gov.tr"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://lima-be.mfa.gov.tr"
+},
+{
+"name": "La Paz",
+"slug": "la-paz",
+"country": "Боливия",
+"url": "https://lapaz-be.mfa.gov.tr"
+},
+{
+"name": "Asunción",
+"slug": "asuncion",
+"country": "Парагвай",
+"url": "https://asuncion-be.mfa.gov.tr"
+},
+{
+"name": "Montevideo",
+"slug": "montevideo",
+"country": "Уругвай",
+"url": "https://montevideo-be.mfa.gov.tr"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://santiago-be.mfa.gov.tr"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://buenosaires-be.mfa.gov.tr"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://saopaulo-bk.mfa.gov.tr"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://pekin-be.mfa.gov.tr"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Chengdu",
+"slug": "chengdu",
+"country": "Китай",
+"url": "https://cengdu-bk.mfa.gov.tr"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://hongkong-bk.mfa.gov.tr"
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань",
+"url": "https://taipei-to.mfa.gov.tr"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://tokyo-be.mfa.gov.tr"
+},
+{
+"name": "Nagoya",
+"slug": "nagoya",
+"country": "Япония",
+"url": "https://nagoya-bk.mfa.gov.tr"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://seul-be.mfa.gov.tr"
+},
+{
+"name": "Ulaanbaatar",
+"slug": "ulaanbaatar",
+"country": "Монголия",
+"url": "https://ulanbator-be.mfa.gov.tr"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://bangkok-be.mfa.gov.tr"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://hanoi-be.mfa.gov.tr"
+},
+{
+"name": "Vientiane",
+"slug": "vientiane",
+"country": "Лаос",
+"url": "https://viyentiyan-be.mfa.gov.tr"
+},
+{
+"name": "Phnom Penh",
+"slug": "phnom-penh",
+"country": "Камбоджа",
+"url": "https://punompen-be.mfa.gov.tr"
+},
+{
+"name": "Naypyidaw",
+"slug": "naypyidaw",
+"country": "Мьянма",
+"url": "https://nepido-be.mfa.gov.tr"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://kualalumpur-be.mfa.gov.tr"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://singapur-be.mfa.gov.tr"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://cakarta-be.mfa.gov.tr"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://manila-be.mfa.gov.tr"
+},
+{
+"name": "Bandar Seri Begawan",
+"slug": "bandar-seri-begawan",
+"country": "Бруней",
+"url": "https://www.konsolosluk.gov.tr/"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://kanberra-be.mfa.gov.tr"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://melburn-bk.mfa.gov.tr"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://sidney-bk.mfa.gov.tr"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://wellington-be.mfa.gov.tr"
+}
+]
+},
+{
+"part": "ugandan-passport",
+"lang": "en",
+"h1": "Ugandan passport appointment in {city}",
+"place": "Ugandan passport enrolment centre in {city}",
+"service": "Ugandan e-passport enrolment",
+"release": "Applications for the Ugandan e-passport are made online on the official passport portal. The portal lets an applicant schedule an appointment only after the passport fee has been paid.",
+"portal_url": "https://www.passports.go.ug",
+"ru_office": "Пункт приёма на паспорт Уганды (посольство или региональное отделение иммиграционной службы)",
+"ru_service": "Запись на сдачу биометрии для электронного паспорта Уганды",
+"ru_client": "Граждане Уганды за границей и в региональных городах страны",
+"ru_scarcity": "Дефицит не проверен: источников о нехватке мест нет.",
+"ru_blockers": "Календарь открывается только после заявки и оплаты сбора. Тип учётной записи и правила о третьих лицах не проверены. Не подтверждено, что Мбарару, Гулу и Мбале можно выбрать в календаре. До первого заказа: пройти запись с оплаченной заявкой клиента.",
+"profit": 2,
+"cities": [
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://passports.go.ug"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://passports.go.ug"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://passports.go.ug"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://passports.go.ug"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://passports.go.ug"
+},
+{
+"name": "Mbarara",
+"slug": "mbarara",
+"country": "Уганда",
+"url": "https://www.passports.go.ug"
+},
+{
+"name": "Gulu",
+"slug": "gulu",
+"country": "Уганда",
+"url": "https://www.passports.go.ug"
+},
+{
+"name": "Mbale",
+"slug": "mbale",
+"country": "Уганда",
+"url": "https://www.passports.go.ug"
+}
+]
+},
+{
+"part": "ukrainian-passport-in-ukraine",
+"lang": "en",
+"h1": "Ukrainian passport appointment in {city}",
+"place": "State Migration Service office in {city}",
+"service": "Ukrainian passport and ID card",
+"release": "Online booking opens about 14 working days ahead, and a new day is added every day at 00:00. Only about a third of visits are booked online; the rest go through terminals in the office and the same-day queue. Every booking must carry the real details of the person being served, and mismatched details can lead to cancellation.",
+"portal_url": "https://cherga.dmsu.gov.ua/",
+"ru_office": "Отделение Государственной миграционной службы Украины (ГМСУ)",
+"ru_service": "Подача документов на загранпаспорт и ID-карту внутри Украины",
+"ru_client": "Граждане Украины, живущие в стране",
+"ru_scarcity": "Официальный FAQ ГМСУ говорит, что в некоторых отделениях места разбирают за несколько минут, пик — с февраля по июль. FAQ без даты и без названий отделений, поэтому дефицит 2026 года и по городам не подтверждён.",
+"ru_blockers": "Входа на первом шаге нет; нужны настоящие данные клиента и телефон, число записей на один номер ограничено. FAQ советует не покупать талоны у посторонних: чужие данные ведут к отмене. Запись на настоящие данные клиента прямо не запрещена. Во время воздушной тревоги приёма нет. До первого заказа: пройти следующие шаги мастера и проверить, что отделение есть в списке. Клиенты ищут по-украински, такого языка у страниц нет.",
+"profit": 3,
+"cities": [
+{
+"name": "Vinnytsia",
+"slug": "vinnytsia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Bar",
+"slug": "bar",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Bershad",
+"slug": "bershad",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Haisyn",
+"slug": "haisyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Zhmerynka",
+"slug": "zhmerynka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Illintsi",
+"slug": "illintsi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Koziatyn",
+"slug": "koziatyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Kalynivka",
+"slug": "kalynivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Kryzhopil",
+"slug": "kryzhopil",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Lypovets",
+"slug": "lypovets",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Mohyliv-Podilskyi",
+"slug": "mohyliv-podilskyi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Pohrebyshche",
+"slug": "pohrebyshche",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Tulchyn",
+"slug": "tulchyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Hnivan",
+"slug": "hnivan",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Khmilnyk",
+"slug": "khmilnyk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Sharhorod",
+"slug": "sharhorod",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Yampil",
+"slug": "yampil",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/vinnytsia"
+},
+{
+"name": "Lutsk",
+"slug": "lutsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Novovolynsk",
+"slug": "novovolynsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Volodymyr",
+"slug": "volodymyr",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Horokhiv",
+"slug": "horokhiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Kamin-Kashyrskyi",
+"slug": "kamin-kashyrskyi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Kivertsi",
+"slug": "kivertsi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Kovel",
+"slug": "kovel",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Liubeshiv",
+"slug": "liubeshiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Liuboml",
+"slug": "liuboml",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Manevychi",
+"slug": "manevychi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Ratne",
+"slug": "ratne",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Stara Vyzhivka",
+"slug": "stara-vyzhivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/volyn"
+},
+{
+"name": "Dnipro",
+"slug": "dnipro",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Vilnohirsk",
+"slug": "vilnohirsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Kamianske",
+"slug": "kamianske",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Zhovti Vody",
+"slug": "zhovti-vody",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Kryvyi Rih",
+"slug": "kryvyi-rih",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Nikopol",
+"slug": "nikopol",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Samar",
+"slug": "samar",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Pavlohrad",
+"slug": "pavlohrad",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Shakhtarske",
+"slug": "shakhtarske",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Verkhnodniprovsk",
+"slug": "verkhnodniprovsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Synelnykove",
+"slug": "synelnykove",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Tomakivka",
+"slug": "tomakivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/dnipro"
+},
+{
+"name": "Zhytomyr",
+"slug": "zhytomyr",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Andrushivka",
+"slug": "andrushivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Baranivka",
+"slug": "baranivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Berdychiv",
+"slug": "berdychiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Khoroshiv",
+"slug": "khoroshiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Yemilchyne",
+"slug": "yemilchyne",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Korosten",
+"slug": "korosten",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Korostyshiv",
+"slug": "korostyshiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Liubar",
+"slug": "liubar",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Malyn",
+"slug": "malyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Zviahel",
+"slug": "zviahel",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Ovruch",
+"slug": "ovruch",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Olevsk",
+"slug": "olevsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Popilnia",
+"slug": "popilnia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Radomyshl",
+"slug": "radomyshl",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Cherniakhiv",
+"slug": "cherniakhiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Chudniv",
+"slug": "chudniv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Romaniv",
+"slug": "romaniv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zhytomyr"
+},
+{
+"name": "Uzhhorod",
+"slug": "uzhhorod",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Onokivtsi",
+"slug": "onokivtsi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Mukachevo",
+"slug": "mukachevo",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Berehove",
+"slug": "berehove",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Vynohradiv",
+"slug": "vynohradiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Irshava",
+"slug": "irshava",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Rakhiv",
+"slug": "rakhiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Svaliava",
+"slug": "svaliava",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Tiachiv",
+"slug": "tiachiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Kinchesh",
+"slug": "kinchesh",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Khust",
+"slug": "khust",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Perechyn",
+"slug": "perechyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Velykyi Bereznyi",
+"slug": "velykyi-bereznyi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Volovets",
+"slug": "volovets",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Mizhhiria",
+"slug": "mizhhiria",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zakarpattia"
+},
+{
+"name": "Ivano-Frankivsk",
+"slug": "ivano-frankivsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Yaremche",
+"slug": "yaremche",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Horodenka",
+"slug": "horodenka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Dolyna",
+"slug": "dolyna",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Kolomyia",
+"slug": "kolomyia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Kosiv",
+"slug": "kosiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Nadvirna",
+"slug": "nadvirna",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Bohorodchany",
+"slug": "bohorodchany",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Halych",
+"slug": "halych",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Rohatyn",
+"slug": "rohatyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Tysmenytsia",
+"slug": "tysmenytsia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/services/online.html"
+},
+{
+"name": "Kropyvnytskyi",
+"slug": "kropyvnytskyi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Oleksandriia",
+"slug": "oleksandriia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Oleksandrivka",
+"slug": "oleksandrivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Bobrynets",
+"slug": "bobrynets",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Haivoron",
+"slug": "haivoron",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Holovanivsk",
+"slug": "holovanivsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Dobrovelychkivka",
+"slug": "dobrovelychkivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Dolynska",
+"slug": "dolynska",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Znamianka",
+"slug": "znamianka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Mala Vyska",
+"slug": "mala-vyska",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Novoarkhanhelsk",
+"slug": "novoarkhanhelsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Novomyrhorod",
+"slug": "novomyrhorod",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Novoukrainka",
+"slug": "novoukrainka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Petrove",
+"slug": "petrove",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Svitlovodsk",
+"slug": "svitlovodsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Blahovishchenske",
+"slug": "blahovishchenske",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Lviv",
+"slug": "lviv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Sheptytskyi",
+"slug": "sheptytskyi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Brody",
+"slug": "brody",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Busk",
+"slug": "busk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Horodok, Lviv Oblast",
+"slug": "horodok-lviv-oblast",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Drohobych",
+"slug": "drohobych",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Zolochiv",
+"slug": "zolochiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Kamianka-Buzka",
+"slug": "kamianka-buzka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Mostyska",
+"slug": "mostyska",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Zhovkva",
+"slug": "zhovkva",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Mykolaiv, Lviv Oblast",
+"slug": "mykolaiv-lviv-oblast",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Sambir",
+"slug": "sambir",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Skole",
+"slug": "skole",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Staryi Sambir",
+"slug": "staryi-sambir",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Stryi",
+"slug": "stryi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Turka",
+"slug": "turka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Yavoriv",
+"slug": "yavoriv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/zmu"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Bila Tserkva",
+"slug": "bila-tserkva",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Volodarka",
+"slug": "volodarka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Tarashcha",
+"slug": "tarashcha",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Tetiiv",
+"slug": "tetiiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Brovary",
+"slug": "brovary",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Baryshivka",
+"slug": "baryshivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Zghurivka",
+"slug": "zghurivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Irpin",
+"slug": "irpin",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Havronshchyna",
+"slug": "havronshchyna",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Boryspil",
+"slug": "boryspil",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Yahotyn",
+"slug": "yahotyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Ivankiv",
+"slug": "ivankiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Obukhiv",
+"slug": "obukhiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Vasylkiv",
+"slug": "vasylkiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Myronivka",
+"slug": "myronivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Fastiv",
+"slug": "fastiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Vita-Poshtova",
+"slug": "vita-poshtova",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cmu"
+},
+{
+"name": "Mykolaiv",
+"slug": "mykolaiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/mykolaiv"
+},
+{
+"name": "Pervomaisk",
+"slug": "pervomaisk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/mykolaiv"
+},
+{
+"name": "Pivdennoukrainsk",
+"slug": "pivdennoukrainsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/mykolaiv"
+},
+{
+"name": "Bashtanka",
+"slug": "bashtanka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/mykolaiv"
+},
+{
+"name": "Bratske",
+"slug": "bratske",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/mykolaiv"
+},
+{
+"name": "Voznesensk",
+"slug": "voznesensk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/mykolaiv"
+},
+{
+"name": "Domanivka",
+"slug": "domanivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/mykolaiv"
+},
+{
+"name": "Novyi Buh",
+"slug": "novyi-buh",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/mykolaiv"
+},
+{
+"name": "Nova Odesa",
+"slug": "nova-odesa",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/mykolaiv"
+},
+{
+"name": "Snihurivka",
+"slug": "snihurivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/mykolaiv"
+},
+{
+"name": "Odesa",
+"slug": "odesa",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Bilhorod-Dnistrovskyi",
+"slug": "bilhorod-dnistrovskyi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Izmail",
+"slug": "izmail",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Chornomorsk",
+"slug": "chornomorsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Teplodar",
+"slug": "teplodar",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Artsyz",
+"slug": "artsyz",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Maiaky",
+"slug": "maiaky",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Berezivka",
+"slug": "berezivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Bolhrad",
+"slug": "bolhrad",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Kiliia",
+"slug": "kiliia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Podilsk",
+"slug": "podilsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Okny",
+"slug": "okny",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Liubashivka",
+"slug": "liubashivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Mykolaivka",
+"slug": "mykolaivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Ovidiopol",
+"slug": "ovidiopol",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Rozdilna",
+"slug": "rozdilna",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Reni",
+"slug": "reni",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Sarata",
+"slug": "sarata",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Bessarabske",
+"slug": "bessarabske",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Tatarbunary",
+"slug": "tatarbunary",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Shyriaieve",
+"slug": "shyriaieve",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Dobroslav",
+"slug": "dobroslav",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/odesa"
+},
+{
+"name": "Poltava",
+"slug": "poltava",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Horishni Plavni",
+"slug": "horishni-plavni",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Hadiach",
+"slug": "hadiach",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Hlobyne",
+"slug": "hlobyne",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Zinkiv",
+"slug": "zinkiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Karlivka",
+"slug": "karlivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Kobeliaky",
+"slug": "kobeliaky",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Kremenchuk",
+"slug": "kremenchuk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Lokhvytsia",
+"slug": "lokhvytsia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Lubny",
+"slug": "lubny",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Myrhorod",
+"slug": "myrhorod",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Novi Sanzhary",
+"slug": "novi-sanzhary",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Pyriatyn",
+"slug": "pyriatyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Reshetylivka",
+"slug": "reshetylivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Khorol",
+"slug": "khorol",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Chutove",
+"slug": "chutove",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/poltava"
+},
+{
+"name": "Rivne",
+"slug": "rivne",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Varash",
+"slug": "varash",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Berezne",
+"slug": "berezne",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Hoshcha",
+"slug": "hoshcha",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Dubno",
+"slug": "dubno",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Dubrovytsia",
+"slug": "dubrovytsia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Zarichne",
+"slug": "zarichne",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Zdolbuniv",
+"slug": "zdolbuniv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Kostopil",
+"slug": "kostopil",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Mlyniv",
+"slug": "mlyniv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Rokytne",
+"slug": "rokytne",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Sarny",
+"slug": "sarny",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Radyvyliv",
+"slug": "radyvyliv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/rivne"
+},
+{
+"name": "Sumy",
+"slug": "sumy",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Okhtyrka",
+"slug": "okhtyrka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Hlukhiv",
+"slug": "hlukhiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Konotop",
+"slug": "konotop",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Krolevets",
+"slug": "krolevets",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Lebedyn",
+"slug": "lebedyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Lypova Dolyna",
+"slug": "lypova-dolyna",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Nedryhailiv",
+"slug": "nedryhailiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Putyvl",
+"slug": "putyvl",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Romny",
+"slug": "romny",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Trostianets",
+"slug": "trostianets",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Shostka",
+"slug": "shostka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/sumy"
+},
+{
+"name": "Ternopil",
+"slug": "ternopil",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Borshchiv",
+"slug": "borshchiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Buchach",
+"slug": "buchach",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Husiatyn",
+"slug": "husiatyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Zalishchyky",
+"slug": "zalishchyky",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Zbarazh",
+"slug": "zbarazh",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Zboriv",
+"slug": "zboriv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Kozova",
+"slug": "kozova",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Kremenets",
+"slug": "kremenets",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Lanivtsi",
+"slug": "lanivtsi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Pidvolochysk",
+"slug": "pidvolochysk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Terebovlia",
+"slug": "terebovlia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Chortkiv",
+"slug": "chortkiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Berezhany",
+"slug": "berezhany",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/ternopil"
+},
+{
+"name": "Kharkiv",
+"slug": "kharkiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Liubotyn",
+"slug": "liubotyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Balakliia",
+"slug": "balakliia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Barvinkove",
+"slug": "barvinkove",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Bohodukhiv",
+"slug": "bohodukhiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Valky",
+"slug": "valky",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Zmiiv",
+"slug": "zmiiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Derhachi",
+"slug": "derhachi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Izium",
+"slug": "izium",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Berestyn",
+"slug": "berestyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Krasnokutsk",
+"slug": "krasnokutsk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Lozova",
+"slug": "lozova",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Zlatopil",
+"slug": "zlatopil",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Sakhnivshchyna",
+"slug": "sakhnivshchyna",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Chuhuiv",
+"slug": "chuhuiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kharkiv"
+},
+{
+"name": "Kherson",
+"slug": "kherson",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/kherson"
+},
+{
+"name": "Khmelnytskyi",
+"slug": "khmelnytskyi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Kamianets-Podilskyi",
+"slug": "kamianets-podilskyi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Netishyn",
+"slug": "netishyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Bilohiria",
+"slug": "bilohiria",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Vinkivtsi",
+"slug": "vinkivtsi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Volochysk",
+"slug": "volochysk",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Horodok, Khmelnytskyi Oblast",
+"slug": "horodok-khmelnytskyi-oblast",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Dunaivtsi",
+"slug": "dunaivtsi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Krasyliv",
+"slug": "krasyliv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Letychiv",
+"slug": "letychiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Polonne",
+"slug": "polonne",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Starokostiantyniv",
+"slug": "starokostiantyniv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Teofipol",
+"slug": "teofipol",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Chemerivtsi",
+"slug": "chemerivtsi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Shepetivka",
+"slug": "shepetivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/khmelnytskyi"
+},
+{
+"name": "Cherkasy",
+"slug": "cherkasy",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Uman",
+"slug": "uman",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Horodyshche",
+"slug": "horodyshche",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Zhashkiv",
+"slug": "zhashkiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Zvenyhorodka",
+"slug": "zvenyhorodka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Zolotonosha",
+"slug": "zolotonosha",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Kaniv",
+"slug": "kaniv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Korsun-Shevchenkivskyi",
+"slug": "korsun-shevchenkivskyi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Mankivka",
+"slug": "mankivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Monastyryshche",
+"slug": "monastyryshche",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Smila",
+"slug": "smila",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Talne",
+"slug": "talne",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Chornobai",
+"slug": "chornobai",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Chyhyryn",
+"slug": "chyhyryn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Shpola",
+"slug": "shpola",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/cpmu"
+},
+{
+"name": "Chernivtsi",
+"slug": "chernivtsi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Vyzhnytsia",
+"slug": "vyzhnytsia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Hlyboka",
+"slug": "hlyboka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Zastavna",
+"slug": "zastavna",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Kelmentsi",
+"slug": "kelmentsi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Kitsman",
+"slug": "kitsman",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Novoselytsia",
+"slug": "novoselytsia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Putyla",
+"slug": "putyla",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Sokyriany",
+"slug": "sokyriany",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Storozhynets",
+"slug": "storozhynets",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Khotyn",
+"slug": "khotyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernivtsi"
+},
+{
+"name": "Chernihiv",
+"slug": "chernihiv",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Bakhmach",
+"slug": "bakhmach",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Bobrovytsia",
+"slug": "bobrovytsia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Borzna",
+"slug": "borzna",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Horodnia",
+"slug": "horodnia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Ichnia",
+"slug": "ichnia",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Kozelets",
+"slug": "kozelets",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Korop",
+"slug": "korop",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Koriukivka",
+"slug": "koriukivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Mena",
+"slug": "mena",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Nizhyn",
+"slug": "nizhyn",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Novhorod-Siverskyi",
+"slug": "novhorod-siverskyi",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Nosivka",
+"slug": "nosivka",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Pryluky",
+"slug": "pryluky",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+},
+{
+"name": "Ripky",
+"slug": "ripky",
+"country": "Украина",
+"url": "https://dmsu.gov.ua/chernihiv"
+}
+]
+},
+{
+"part": "uk-visa",
+"lang": "en",
+"h1": "UK visa appointment in {city}",
+"place": "UK visa application centre, British Embassy in {city}",
+"service": "UK visa biometrics appointment",
+"release": "The visa application centre sees applicants by appointment only. The appointment is booked online at the end of the UK visa application on GOV.UK.",
+"portal_url": "https://www.gov.uk/government/publications/cuba-apply-for-a-uk-visa/how-to-apply-for-a-uk-visa-in-cuba",
+"ru_office": "Визовый центр Великобритании в посольстве",
+"ru_service": "Биометрия для визы Великобритании",
+"ru_client": "Заявители на визу Великобритании на Кубе",
+"ru_scarcity": "Дефицит не проверен: источников о нехватке мест нет.",
+"ru_blockers": "Запись стоит внутри личной оплаченной заявки клиента на GOV.UK, нужен доступ к ней. Правила о третьих лицах не указаны. До первого заказа: посмотреть календарь в заявке клиента.",
+"profit": 2,
+"cities": [
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://www.gov.uk/government/publications/cuba-apply-for-a-uk-visa/how-to-apply-for-a-uk-visa-in-cuba"
+}
+]
+},
+{
+"part": "uk-visa",
+"lang": "en",
+"h1": "UK visa appointment in {city}",
+"place": "UK visa application centre in {city}",
+"service": "UK visa biometrics appointment",
+"release": "You submit the visa application on GOV.UK first, and only then can you book a visit to the visa application centre online. GOV.UK says most centres offer free appointments within 5 working days, and some locations charge for a standard appointment.",
+"portal_url": "https://www.gov.uk/find-a-visa-application-centre",
+"ru_office": "Визовый центр Великобритании (VFS Global)",
+"ru_service": "Виза в Великобританию: сдача биометрии и документов (гости, учёба, работа, семья)",
+"ru_client": "Заявители на британскую визу, уже подавшие анкету на GOV.UK",
+"ru_scarcity": "Дефицит не найден: GOV.UK пишет, что в большинстве центров бесплатные места есть в течение 5 рабочих дней (декабрь 2026). По городам отдельно не проверено.",
+"ru_blockers": "Сперва поданная анкета на GOV.UK и вход в кабинет записи VFS; правила VFS о записи третьими лицами не прочитаны. Список городов — из перечня 2021 года, подтверждён не для всех стран: перед первым заказом проверить, что центр работает. Барранкилья, Гвадалахара и Монтеррей — только премиум-центры.",
+"profit": 2,
+"cities": [
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://visa.vfsglobal.com/ago/en/gbr/attend-centre"
+},
+{
+"name": "Gaborone",
+"slug": "gaborone",
+"country": "Ботсвана",
+"url": "https://visa.vfsglobal.com/bwa/en/gbr/attend-centre"
+},
+{
+"name": "Yaoundé",
+"slug": "yaounde",
+"country": "Камерун",
+"url": "https://visa.vfsglobal.com/cmr/en/gbr/attend-centre"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://visa.vfsglobal.com/cod/en/gbr/attend-centre"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://visa.vfsglobal.com/eth/en/gbr/attend-centre"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://visa.vfsglobal.com/gha/en/gbr/attend-centre"
+},
+{
+"name": "Abidjan",
+"slug": "abidjan",
+"country": "Кот-д'Ивуар",
+"url": "https://visa.vfsglobal.com/civ/en/gbr/attend-centre"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://visa.vfsglobal.com/ken/en/gbr/attend-centre"
+},
+{
+"name": "Mombasa",
+"slug": "mombasa",
+"country": "Кения",
+"url": "https://visa.vfsglobal.com/ken/en/gbr/attend-centre"
+},
+{
+"name": "Antananarivo",
+"slug": "antananarivo",
+"country": "Мадагаскар",
+"url": "https://visa.vfsglobal.com/mdg/en/gbr/attend-centre"
+},
+{
+"name": "Lilongwe",
+"slug": "lilongwe",
+"country": "Малави",
+"url": "https://visa.vfsglobal.com/mwi/en/gbr/attend-centre"
+},
+{
+"name": "Port Louis",
+"slug": "port-louis",
+"country": "Маврикий",
+"url": "https://visa.vfsglobal.com/mus/en/gbr/attend-centre"
+},
+{
+"name": "Maputo",
+"slug": "maputo",
+"country": "Мозамбик",
+"url": "https://visa.vfsglobal.com/moz/en/gbr/attend-centre"
+},
+{
+"name": "Windhoek",
+"slug": "windhoek",
+"country": "Намибия",
+"url": "https://visa.vfsglobal.com/nam/en/gbr/attend-centre"
+},
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://visa.vfsglobal.com/rwa/en/gbr/attend-centre"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://visa.vfsglobal.com/sen/en/gbr/attend-centre"
+},
+{
+"name": "Freetown",
+"slug": "freetown",
+"country": "Сьерра-Леоне",
+"url": "https://visa.vfsglobal.com/sle/en/gbr/attend-centre"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/gbr/attend-centre"
+},
+{
+"name": "Durban",
+"slug": "durban",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/gbr/attend-centre"
+},
+{
+"name": "Johannesburg",
+"slug": "johannesburg",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/gbr/attend-centre"
+},
+{
+"name": "Port Elizabeth",
+"slug": "port-elizabeth",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/gbr/attend-centre"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/gbr/attend-centre"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://visa.vfsglobal.com/tza/en/gbr/attend-centre"
+},
+{
+"name": "Banjul",
+"slug": "banjul",
+"country": "Гамбия",
+"url": "https://visa.vfsglobal.com/gmb/en/gbr/attend-centre"
+},
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://visa.vfsglobal.com/uga/en/gbr/attend-centre"
+},
+{
+"name": "Lusaka",
+"slug": "lusaka",
+"country": "Замбия",
+"url": "https://visa.vfsglobal.com/zmb/en/gbr/attend-centre"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве",
+"url": "https://visa.vfsglobal.com/zwe/en/gbr/attend-centre"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://visa.vfsglobal.com/tun/en/gbr/attend-centre"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://visa.vfsglobal.com/egy/en/gbr/attend-centre"
+},
+{
+"name": "Alexandria",
+"slug": "alexandria",
+"country": "Египет",
+"url": "https://visa.vfsglobal.com/egy/en/gbr/attend-centre"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://visa.vfsglobal.com/arg/en/gbr/attend-centre"
+},
+{
+"name": "Nassau",
+"slug": "nassau",
+"country": "Багамы",
+"url": "https://visa.vfsglobal.com/bhs/en/gbr/attend-centre"
+},
+{
+"name": "Bridgetown",
+"slug": "bridgetown",
+"country": "Барбадос",
+"url": "https://visa.vfsglobal.com/brb/en/gbr/attend-centre"
+},
+{
+"name": "Hamilton",
+"slug": "hamilton",
+"country": "Бермуды",
+"url": "https://visa.vfsglobal.com/bmu/en/gbr/attend-centre"
+},
+{
+"name": "La Paz",
+"slug": "la-paz",
+"country": "Боливия",
+"url": "https://visa.vfsglobal.com/bol/en/gbr/attend-centre"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://visa.vfsglobal.com/bra/en/gbr/attend-centre"
+},
+{
+"name": "Porto Alegre",
+"slug": "porto-alegre",
+"country": "Бразилия",
+"url": "https://visa.vfsglobal.com/bra/en/gbr/attend-centre"
+},
+{
+"name": "Recife",
+"slug": "recife",
+"country": "Бразилия",
+"url": "https://visa.vfsglobal.com/bra/en/gbr/attend-centre"
+},
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия",
+"url": "https://visa.vfsglobal.com/bra/en/gbr/attend-centre"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://visa.vfsglobal.com/bra/en/gbr/attend-centre"
+},
+{
+"name": "Edmonton",
+"slug": "edmonton",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/gbr/attend-centre"
+},
+{
+"name": "Halifax",
+"slug": "halifax",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/gbr/attend-centre"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/gbr/attend-centre"
+},
+{
+"name": "St. John's",
+"slug": "st-johns",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/gbr/attend-centre"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/gbr/attend-centre"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/gbr/attend-centre"
+},
+{
+"name": "George Town",
+"slug": "george-town",
+"country": "Каймановы острова",
+"url": "https://visa.vfsglobal.com/cym/en/gbr/attend-centre"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://visa.vfsglobal.com/chl/en/gbr/attend-centre"
+},
+{
+"name": "Barranquilla",
+"slug": "barranquilla",
+"country": "Колумбия",
+"url": "https://visa.vfsglobal.com/col/en/gbr/attend-centre"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://visa.vfsglobal.com/col/en/gbr/attend-centre"
+},
+{
+"name": "Cali",
+"slug": "cali",
+"country": "Колумбия",
+"url": "https://visa.vfsglobal.com/col/en/gbr/attend-centre"
+},
+{
+"name": "Medellín",
+"slug": "medellin",
+"country": "Колумбия",
+"url": "https://visa.vfsglobal.com/col/en/gbr/attend-centre"
+},
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://visa.vfsglobal.com/dom/en/gbr/attend-centre"
+},
+{
+"name": "Guayaquil",
+"slug": "guayaquil",
+"country": "Эквадор",
+"url": "https://visa.vfsglobal.com/ecu/en/gbr/attend-centre"
+},
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор",
+"url": "https://visa.vfsglobal.com/ecu/en/gbr/attend-centre"
+},
+{
+"name": "Guatemala City",
+"slug": "guatemala-city",
+"country": "Гватемала",
+"url": "https://visa.vfsglobal.com/gtm/en/gbr/"
+},
+{
+"name": "Georgetown",
+"slug": "georgetown",
+"country": "Гайана",
+"url": "https://visa.vfsglobal.com/guy/en/gbr/attend-centre"
+},
+{
+"name": "Kingston",
+"slug": "kingston",
+"country": "Ямайка",
+"url": "https://visa.vfsglobal.com/jam/en/gbr/attend-centre"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Мексика",
+"url": "https://visa.vfsglobal.com/mex/en/gbr/attend-centre"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://visa.vfsglobal.com/mex/en/gbr/attend-centre"
+},
+{
+"name": "Monterrey",
+"slug": "monterrey",
+"country": "Мексика",
+"url": "https://visa.vfsglobal.com/mex/en/gbr/attend-centre"
+},
+{
+"name": "Panama City",
+"slug": "panama-city",
+"country": "Панама",
+"url": "https://visa.vfsglobal.com/pan/en/gbr/attend-centre"
+},
+{
+"name": "Asunción",
+"slug": "asuncion",
+"country": "Парагвай",
+"url": "https://visa.vfsglobal.com/pry/en/gbr/"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://visa.vfsglobal.com/per/en/gbr/attend-centre"
+},
+{
+"name": "Castries",
+"slug": "castries",
+"country": "Сент-Люсия",
+"url": "https://visa.vfsglobal.com/lca/en/gbr/attend-centre"
+},
+{
+"name": "Paramaribo",
+"slug": "paramaribo",
+"country": "Суринам",
+"url": "https://visa.vfsglobal.com/sur/en/gbr/attend-centre"
+},
+{
+"name": "Port of Spain",
+"slug": "port-of-spain",
+"country": "Тринидад и Тобаго",
+"url": "https://visa.vfsglobal.com/tto/en/gbr/attend-centre"
+},
+{
+"name": "Montevideo",
+"slug": "montevideo",
+"country": "Уругвай",
+"url": "https://visa.vfsglobal.com/ury/en/gbr/"
+},
+{
+"name": "Atlanta",
+"slug": "atlanta",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/gbr/attend-centre"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/gbr/attend-centre"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/gbr/attend-centre"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/gbr/attend-centre"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/gbr/attend-centre"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/gbr/attend-centre"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/gbr/attend-centre"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/gbr/attend-centre"
+},
+{
+"name": "Seattle",
+"slug": "seattle",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/gbr/attend-centre"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/gbr/attend-centre"
+},
+{
+"name": "Caracas",
+"slug": "caracas",
+"country": "Венесуэла",
+"url": "https://visa.vfsglobal.com/ven/en/gbr/attend-centre"
+},
+{
+"name": "Adelaide",
+"slug": "adelaide",
+"country": "Австралия",
+"url": "https://visa.vfsglobal.com/aus/en/gbr/attend-centre"
+},
+{
+"name": "Brisbane",
+"slug": "brisbane",
+"country": "Австралия",
+"url": "https://visa.vfsglobal.com/aus/en/gbr/attend-centre"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://visa.vfsglobal.com/aus/en/gbr/attend-centre"
+},
+{
+"name": "Hobart",
+"slug": "hobart",
+"country": "Австралия",
+"url": "https://visa.vfsglobal.com/aus/en/gbr/attend-centre"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://visa.vfsglobal.com/aus/en/gbr/attend-centre"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://visa.vfsglobal.com/aus/en/gbr/attend-centre"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://visa.vfsglobal.com/aus/en/gbr/attend-centre"
+},
+{
+"name": "Bandar Seri Begawan",
+"slug": "bandar-seri-begawan",
+"country": "Бруней",
+"url": "https://visa.vfsglobal.com/brn/en/gbr/attend-centre"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Changsha",
+"slug": "changsha",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Chengdu",
+"slug": "chengdu",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Chongqing",
+"slug": "chongqing",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Fuzhou",
+"slug": "fuzhou",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Hangzhou",
+"slug": "hangzhou",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Jinan",
+"slug": "jinan",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Kunming",
+"slug": "kunming",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Nanjing",
+"slug": "nanjing",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Shenyang",
+"slug": "shenyang",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Shenzhen",
+"slug": "shenzhen",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Wuhan",
+"slug": "wuhan",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Xi'an",
+"slug": "xian",
+"country": "Китай",
+"url": "https://visa.vfsglobal.com/chn/en/gbr/attend-centre"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://visa.vfsglobal.com/hkg/en/gbr/attend-centre"
+},
+{
+"name": "Suva",
+"slug": "suva",
+"country": "Фиджи",
+"url": "https://visa.vfsglobal.com/fji/en/gbr/attend-centre"
+},
+{
+"name": "Bali",
+"slug": "bali",
+"country": "Индонезия",
+"url": "https://visa.vfsglobal.com/idn/en/gbr/attend-centre"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://visa.vfsglobal.com/idn/en/gbr/attend-centre"
+},
+{
+"name": "Surabaya",
+"slug": "surabaya",
+"country": "Индонезия",
+"url": "https://visa.vfsglobal.com/idn/en/gbr/attend-centre"
+},
+{
+"name": "Osaka",
+"slug": "osaka",
+"country": "Япония",
+"url": "https://visa.vfsglobal.com/jpn/en/gbr/attend-centre"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://visa.vfsglobal.com/jpn/en/gbr/attend-centre"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://visa.vfsglobal.com/mys/en/gbr/attend-centre"
+},
+{
+"name": "Kota Kinabalu",
+"slug": "sabah",
+"country": "Малайзия",
+"url": "https://visa.vfsglobal.com/mys/en/gbr/attend-centre"
+},
+{
+"name": "Kuching",
+"slug": "sarawak",
+"country": "Малайзия",
+"url": "https://visa.vfsglobal.com/mys/en/gbr/attend-centre"
+},
+{
+"name": "Ulaanbaatar",
+"slug": "ulaanbaatar",
+"country": "Монголия",
+"url": "https://visa.vfsglobal.com/mng/en/gbr/attend-centre"
+},
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"url": "https://visa.vfsglobal.com/nzl/en/gbr/attend-centre"
+},
+{
+"name": "Christchurch",
+"slug": "christchurch",
+"country": "Новая Зеландия",
+"url": "https://visa.vfsglobal.com/nzl/en/gbr/attend-centre"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://visa.vfsglobal.com/nzl/en/gbr/attend-centre"
+},
+{
+"name": "Port Moresby",
+"slug": "port-moresby",
+"country": "Папуа — Новая Гвинея",
+"url": "https://visa.vfsglobal.com/png/en/gbr/attend-centre"
+},
+{
+"name": "Cebu",
+"slug": "cebu",
+"country": "Филиппины",
+"url": "https://visa.vfsglobal.com/phl/en/gbr/attend-centre"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://visa.vfsglobal.com/phl/en/gbr/attend-centre"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://visa.vfsglobal.com/sgp/en/gbr/attend-centre"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://visa.vfsglobal.com/kor/en/gbr/attend-centre"
+},
+{
+"name": "Kaohsiung",
+"slug": "kaohsiung",
+"country": "Тайвань",
+"url": "https://visa.vfsglobal.com/twn/en/gbr/attend-centre"
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань",
+"url": "https://visa.vfsglobal.com/twn/en/gbr/attend-centre"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://visa.vfsglobal.com/aze/en/gbr/attend-centre"
+},
+{
+"name": "Manama",
+"slug": "manama",
+"country": "Бахрейн",
+"url": "https://visa.vfsglobal.com/bhr/en/gbr/attend-centre"
+},
+{
+"name": "North Nicosia",
+"slug": "north-nicosia",
+"country": "Кипр",
+"url": "https://visa.vfsglobal.com/xxt/en/gbr/"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://visa.vfsglobal.com/cyp/en/gbr/attend-centre"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://visa.vfsglobal.com/geo/en/gbr/attend-centre"
+},
+{
+"name": "Baghdad",
+"slug": "baghdad",
+"country": "Ирак",
+"url": "https://visa.vfsglobal.com/irq/en/gbr/attend-centre"
+},
+{
+"name": "Basra",
+"slug": "basra",
+"country": "Ирак",
+"url": "https://visa.vfsglobal.com/irq/en/gbr/attend-centre"
+},
+{
+"name": "Erbil",
+"slug": "erbil",
+"country": "Ирак",
+"url": "https://visa.vfsglobal.com/irq/en/gbr/attend-centre"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://visa.vfsglobal.com/isr/en/gbr/attend-centre"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://visa.vfsglobal.com/jor/en/gbr/attend-centre"
+},
+{
+"name": "Almaty",
+"slug": "almaty",
+"country": "Казахстан",
+"url": "https://visa.vfsglobal.com/kaz/en/gbr/attend-centre"
+},
+{
+"name": "Atyrau",
+"slug": "atyrau",
+"country": "Казахстан",
+"url": "https://visa.vfsglobal.com/kaz/en/gbr/attend-centre"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://visa.vfsglobal.com/kaz/en/gbr/attend-centre"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://visa.vfsglobal.com/kwt/en/gbr/attend-centre"
+},
+{
+"name": "Bishkek",
+"slug": "bishkek",
+"country": "Киргизия",
+"url": "https://visa.vfsglobal.com/kgz/en/gbr/attend-centre"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://visa.vfsglobal.com/lbn/en/gbr/attend-centre"
+},
+{
+"name": "Jerusalem",
+"slug": "jerusalem",
+"country": "Палестина",
+"url": "https://visa.vfsglobal.com/pse/en/gbr/attend-centre"
+},
+{
+"name": "Ramallah",
+"slug": "ramallah",
+"country": "Палестина",
+"url": "https://visa.vfsglobal.com/pse/en/gbr/attend-centre"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://visa.vfsglobal.com/omn/en/gbr/attend-centre"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://visa.vfsglobal.com/pak/en/gbr/attend-centre"
+},
+{
+"name": "Karachi",
+"slug": "karachi",
+"country": "Пакистан",
+"url": "https://visa.vfsglobal.com/pak/en/gbr/attend-centre"
+},
+{
+"name": "Lahore",
+"slug": "lahore",
+"country": "Пакистан",
+"url": "https://visa.vfsglobal.com/pak/en/gbr/attend-centre"
+},
+{
+"name": "Mirpur",
+"slug": "mirpur",
+"country": "Пакистан",
+"url": "https://visa.vfsglobal.com/pak/en/gbr/attend-centre"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://visa.vfsglobal.com/qat/en/gbr/attend-centre"
+},
+{
+"name": "Al Khobar",
+"slug": "al-khobar",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/gbr/attend-centre"
+},
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/gbr/attend-centre"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/gbr/attend-centre"
+},
+{
+"name": "Dushanbe",
+"slug": "dushanbe",
+"country": "Таджикистан",
+"url": "https://visa.vfsglobal.com/tjk/en/gbr/attend-centre"
+},
+{
+"name": "Ashgabat",
+"slug": "ashgabat",
+"country": "Туркмения",
+"url": "https://visa.vfsglobal.com/tkm/en/gbr/attend-centre"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://visa.vfsglobal.com/are/en/gbr/attend-centre"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://visa.vfsglobal.com/are/en/gbr/attend-centre"
+},
+{
+"name": "Tashkent",
+"slug": "tashkent",
+"country": "Узбекистан",
+"url": "https://visa.vfsglobal.com/uzb/en/gbr/attend-centre"
+},
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://visa.vfsglobal.com/bgd/en/gbr/attend-centre"
+},
+{
+"name": "Sylhet",
+"slug": "sylhet",
+"country": "Бангладеш",
+"url": "https://visa.vfsglobal.com/bgd/en/gbr/attend-centre"
+},
+{
+"name": "Thimphu",
+"slug": "thimphu",
+"country": "Бутан",
+"url": "https://visa.vfsglobal.com/btn/en/gbr/attend-centre"
+},
+{
+"name": "Yangon",
+"slug": "yangon",
+"country": "Мьянма",
+"url": "https://visa.vfsglobal.com/mmr/en/gbr/attend-centre"
+},
+{
+"name": "Phnom Penh",
+"slug": "phnom-penh",
+"country": "Камбоджа",
+"url": "https://visa.vfsglobal.com/khm/en/gbr/attend-centre"
+},
+{
+"name": "Ahmedabad",
+"slug": "ahmedabad",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Bangalore",
+"slug": "bangalore",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Chandigarh",
+"slug": "chandigarh",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Chennai",
+"slug": "chennai",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Cochin",
+"slug": "cochin",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Goa",
+"slug": "goa",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Gurgaon",
+"slug": "gurgaon",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Hyderabad",
+"slug": "hyderabad",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Jaipur",
+"slug": "jaipur",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Jalandhar",
+"slug": "jalandhar",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Kolkata",
+"slug": "kolkata",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Lucknow",
+"slug": "lucknow",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Mysore",
+"slug": "mysore",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Pune",
+"slug": "pune",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Trivandrum",
+"slug": "trivandrum",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/gbr/attend-centre"
+},
+{
+"name": "Vientiane",
+"slug": "vientiane",
+"country": "Лаос",
+"url": "https://visa.vfsglobal.com/lao/en/gbr/attend-centre"
+},
+{
+"name": "Kathmandu",
+"slug": "kathmandu",
+"country": "Непал",
+"url": "https://visa.vfsglobal.com/npl/en/gbr/attend-centre"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://visa.vfsglobal.com/lka/en/gbr/attend-centre"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://visa.vfsglobal.com/tha/en/gbr/attend-centre"
+},
+{
+"name": "Chiang Mai",
+"slug": "chiang-mai",
+"country": "Таиланд",
+"url": "https://visa.vfsglobal.com/tha/en/gbr/attend-centre"
+},
+{
+"name": "Da Nang",
+"slug": "da-nang",
+"country": "Вьетнам",
+"url": "https://visa.vfsglobal.com/vnm/en/gbr/attend-centre"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://visa.vfsglobal.com/vnm/en/gbr/attend-centre"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://visa.vfsglobal.com/vnm/en/gbr/attend-centre"
+},
+{
+"name": "Tirana",
+"slug": "tirana",
+"country": "Албания",
+"url": "https://visa.vfsglobal.com/alb/en/gbr/attend-centre"
+},
+{
+"name": "Yerevan",
+"slug": "yerevan",
+"country": "Армения",
+"url": "https://visa.vfsglobal.com/arm/en/gbr/attend-centre"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://visa.vfsglobal.com/aut/en/gbr/attend-centre"
+},
+{
+"name": "Minsk",
+"slug": "minsk",
+"country": "Белоруссия",
+"url": "https://visa.vfsglobal.by/blr/en/gbr/attend-centre.html"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://visa.vfsglobal.com/bel/en/gbr/attend-centre"
+},
+{
+"name": "Sarajevo",
+"slug": "sarajevo",
+"country": "Босния и Герцеговина",
+"url": "https://visa.vfsglobal.com/bih/en/gbr/attend-centre"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://visa.vfsglobal.com/bgr/en/gbr/attend-centre"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://visa.vfsglobal.com/hrv/en/gbr/attend-centre"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://visa.vfsglobal.com/cze/en/gbr/attend-centre"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://visa.vfsglobal.com/dnk/en/gbr/attend-centre"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://visa.vfsglobal.com/est/en/gbr/attend-centre"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://visa.vfsglobal.com/fin/en/gbr/attend-centre"
+},
+{
+"name": "Marseille",
+"slug": "marseille",
+"country": "Франция",
+"url": "https://visa.vfsglobal.com/fra/en/gbr/attend-centre"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://visa.vfsglobal.com/fra/en/gbr/attend-centre"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://visa.vfsglobal.com/deu/en/gbr/attend-centre"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://visa.vfsglobal.com/deu/en/gbr/attend-centre"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://visa.vfsglobal.com/grc/en/gbr/attend-centre"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://visa.vfsglobal.com/hun/en/gbr/attend-centre"
+},
+{
+"name": "Reykjavik",
+"slug": "reykjavik",
+"country": "Исландия",
+"url": "https://visa.vfsglobal.com/isl/en/gbr/attend-centre"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://visa.vfsglobal.com/ita/en/gbr/attend-centre"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://visa.vfsglobal.com/ita/en/gbr/attend-centre"
+},
+{
+"name": "Pristina",
+"slug": "pristina",
+"country": "Косово",
+"url": "https://visa.vfsglobal.com/xxk/en/gbr/attend-centre"
+},
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://visa.vfsglobal.com/lva/en/gbr/attend-centre"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://visa.vfsglobal.com/ltu/en/gbr/attend-centre"
+},
+{
+"name": "St Julian's",
+"slug": "st-julians",
+"country": "Мальта",
+"url": "https://visa.vfsglobal.com/mlt/en/gbr/attend-centre"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau",
+"country": "Молдавия",
+"url": "https://visa.vfsglobal.com/mda/en/gbr/attend-centre"
+},
+{
+"name": "Podgorica",
+"slug": "podgorica",
+"country": "Черногория",
+"url": "https://visa.vfsglobal.com/mne/en/gbr/attend-centre"
+},
+{
+"name": "Amsterdam",
+"slug": "amsterdam",
+"country": "Нидерланды",
+"url": "https://visa.vfsglobal.com/nld/en/gbr/attend-centre"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония",
+"url": "https://visa.vfsglobal.com/mkd/en/gbr/attend-centre"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://visa.vfsglobal.com/nor/en/gbr/attend-centre"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://visa.vfsglobal.com/pol/en/gbr/attend-centre"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://visa.vfsglobal.com/prt/en/gbr/attend-centre"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://visa.vfsglobal.com/irl/en/gbr/attend-centre"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://visa.vfsglobal.com/rou/en/gbr/attend-centre"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://visa.vfsglobal.com/srb/en/gbr/attend-centre"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://visa.vfsglobal.com/svn/en/gbr/attend-centre"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://visa.vfsglobal.com/esp/en/gbr/attend-centre"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://visa.vfsglobal.com/esp/en/gbr/attend-centre"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://visa.vfsglobal.com/swe/en/gbr/attend-centre"
+},
+{
+"name": "Geneva",
+"slug": "geneva",
+"country": "Швейцария",
+"url": "https://visa.vfsglobal.com/che/en/gbr/attend-centre"
+},
+{
+"name": "Zurich",
+"slug": "zurich",
+"country": "Швейцария",
+"url": "https://visa.vfsglobal.com/che/en/gbr/attend-centre"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://visa.vfsglobal.com/ukr/en/gbr/attend-centre"
+}
+]
+},
+{
+"part": "nmc-osce-exam",
+"lang": "en",
+"h1": "NMC OSCE exam booking in {city}",
+"place": "NMC OSCE test centre in {city}",
+"service": "NMC OSCE nursing exam",
+"release": "The NMC first confirms that you need the test, and then you book and pay for the OSCE with the test centre. Each approved centre takes bookings online on its own website.",
+"portal_url": "https://www.nmc.org.uk/registration/joining-the-register/toc/toc-2021/osce/",
+"ru_office": "Центр экзамена OSCE, одобренный NMC",
+"ru_service": "Практический экзамен OSCE (Test of Competence, часть 2) для медсестёр и акушерок",
+"ru_client": "Иностранные медсёстры, акушерки и помощники медсестёр, которые регистрируются в NMC",
+"ru_scarcity": "Дефицит не проверен: сообщений о занятых датах нет. Косвенно: в 2026 году центров стало три вместо пяти (Northumbria закрыт 19 февраля, Oxford Brookes — 31 июля).",
+"ru_blockers": "В Лидсе нужен кабинет кандидата (почта и пароль), в Нортгемптоне о кабинете не сказано. Запрета на запись третьими лицами не найдено. Нортгемптон: экзамен в ближайшие две недели — по почте; запись — на странице eligibility-and-booking сайта northampton.ac.uk. Третий центр (Ольстер) в список не попал.",
+"profit": 2,
+"cities": [
+{
+"name": "Leeds",
+"slug": "leeds",
+"country": "Великобритания",
+"url": "https://leedsth.thinkbooker.com/"
+},
+{
+"name": "Northampton",
+"slug": "northampton",
+"country": "Великобритания",
+"fact": "In December 2026 the Northampton test centre said that exam dates after 19 February 2027 were not yet open for booking."
+}
+]
+}
+]

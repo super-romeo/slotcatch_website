@@ -1,0 +1,4387 @@
+[
+{
+"part": "passaporte-policia-federal",
+"lang": "pt",
+"h1": "Agendamento de passaporte na Polícia Federal: {city}",
+"place": "Posto da Polícia Federal ({city})",
+"service": "passaporte na Polícia Federal",
+"release": "O agendamento é feito no site da Polícia Federal depois que o pagamento da taxa é confirmado. Segundo a Polícia Federal, novas vagas são abertas todos os dias e os cancelamentos também liberam horários. O requerente precisa comparecer pessoalmente.",
+"portal_url": "https://www.gov.br/pf/pt-br/assuntos/passaporte",
+"ru_office": "Пост Федеральной полиции Бразилии",
+"ru_service": "Бразильский паспорт внутри страны",
+"ru_client": "Граждане Бразилии, которым нужен загранпаспорт",
+"ru_scarcity": "Дефицит не проверен. Официальные ответы (обновлены в январе 2024): ожидание 1–30 дней. В феврале 2026 Рио добавил около 4 000 мест в неделю; в марте 2026 запись на посту Понтал в Порту-Алегри приостанавливали.",
+"ru_blockers": "Запись только после зачисления пошлины; нужны CPF или номер заявки и дата рождения. Подать или получить паспорт по доверенности нельзя, помощь другому человеку допускается. Полиция предостерегает от платных посредников. Спрос проверять по городам; списки постов сверены только для Акри, Сан-Паулу и Риу-Гранди-ду-Сул.",
+"profit": 2,
+"cities": [
+{
+"name": "Rio Branco",
+"slug": "rio-branco",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/acre/superintendencia-regional-no-acre"
+},
+{
+"name": "Cruzeiro do Sul",
+"slug": "cruzeiro-do-sul",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/acre/superintendencia-regional-no-acre"
+},
+{
+"name": "Epitaciolândia",
+"slug": "epitaciolandia",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/acre/superintendencia-regional-no-acre"
+},
+{
+"name": "Macapá",
+"slug": "macapa",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/amapa/superintendencia-regional-no-amapa"
+},
+{
+"name": "Oiapoque",
+"slug": "oiapoque",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/amapa/superintendencia-regional-no-amapa"
+},
+{
+"name": "Manaus",
+"slug": "manaus",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/amazonas/superintendencia-regional-no-amazonas"
+},
+{
+"name": "Tabatinga",
+"slug": "tabatinga",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/amazonas/superintendencia-regional-no-amazonas"
+},
+{
+"name": "Belém",
+"slug": "belem",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/para/superintendencia-regional-no-para"
+},
+{
+"name": "Altamira",
+"slug": "altamira",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/para/superintendencia-regional-no-para"
+},
+{
+"name": "Marabá",
+"slug": "maraba",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/para/superintendencia-regional-no-para"
+},
+{
+"name": "Santarém",
+"slug": "santarem",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/para/superintendencia-regional-no-para"
+},
+{
+"name": "Redenção",
+"slug": "redencao",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/para/superintendencia-regional-no-para"
+},
+{
+"name": "Porto Velho",
+"slug": "porto-velho",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rondonia/superintendencia-regional-em-rondonia"
+},
+{
+"name": "Guajará-Mirim",
+"slug": "guajara-mirim",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rondonia/superintendencia-regional-em-rondonia"
+},
+{
+"name": "Ji-Paraná",
+"slug": "ji-parana",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rondonia/superintendencia-regional-em-rondonia"
+},
+{
+"name": "Vilhena",
+"slug": "vilhena",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rondonia/superintendencia-regional-em-rondonia"
+},
+{
+"name": "Boa Vista",
+"slug": "boa-vista",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/roraima/superintendencia-regional-em-roraima"
+},
+{
+"name": "Pacaraima",
+"slug": "pacaraima",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/roraima/superintendencia-regional-em-roraima"
+},
+{
+"name": "Palmas",
+"slug": "palmas",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/tocantins/superintendencia-regional-no-tocantins"
+},
+{
+"name": "Araguaína",
+"slug": "araguaina",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/tocantins/superintendencia-regional-no-tocantins"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/distrito-federal/superintendencia-regional-no-distrito-federal"
+},
+{
+"name": "Goiânia",
+"slug": "goiania",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/goias/superintendencia-regional-em-goias"
+},
+{
+"name": "Anápolis",
+"slug": "anapolis",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/goias/superintendencia-regional-em-goias"
+},
+{
+"name": "Jataí",
+"slug": "jatai",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/goias/superintendencia-regional-em-goias"
+},
+{
+"name": "Rio Verde",
+"slug": "rio-verde",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/goias/superintendencia-regional-em-goias"
+},
+{
+"name": "Cuiabá",
+"slug": "cuiaba",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso/superintendencia-regional-no-mato-grosso"
+},
+{
+"name": "Barra do Garças",
+"slug": "barra-do-garcas",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso/superintendencia-regional-no-mato-grosso"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso/superintendencia-regional-no-mato-grosso"
+},
+{
+"name": "Rondonópolis",
+"slug": "rondonopolis",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso/superintendencia-regional-no-mato-grosso"
+},
+{
+"name": "Sinop",
+"slug": "sinop",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso/superintendencia-regional-no-mato-grosso"
+},
+{
+"name": "Campo Grande",
+"slug": "campo-grande",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso-do-sul/superintendencia-regional-no-mato-grosso-do-sul"
+},
+{
+"name": "Corumbá",
+"slug": "corumba",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso-do-sul/superintendencia-regional-no-mato-grosso-do-sul"
+},
+{
+"name": "Dourados",
+"slug": "dourados",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso-do-sul/superintendencia-regional-no-mato-grosso-do-sul"
+},
+{
+"name": "Naviraí",
+"slug": "navirai",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso-do-sul/superintendencia-regional-no-mato-grosso-do-sul"
+},
+{
+"name": "Ponta Porã",
+"slug": "ponta-pora",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso-do-sul/superintendencia-regional-no-mato-grosso-do-sul"
+},
+{
+"name": "Três Lagoas",
+"slug": "tres-lagoas",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/mato-grosso-do-sul/superintendencia-regional-no-mato-grosso-do-sul"
+},
+{
+"name": "Maceió",
+"slug": "maceio",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/alagoas/superintendencia-regional-em-alagoas"
+},
+{
+"name": "Salvador",
+"slug": "salvador",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia"
+},
+{
+"name": "Barreiras",
+"slug": "barreiras",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia"
+},
+{
+"name": "Ilhéus",
+"slug": "ilheus",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia"
+},
+{
+"name": "Juazeiro",
+"slug": "juazeiro",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia"
+},
+{
+"name": "Porto Seguro",
+"slug": "porto-seguro",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia"
+},
+{
+"name": "Vitória da Conquista",
+"slug": "vitoria-da-conquista",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia"
+},
+{
+"name": "Feira de Santana",
+"slug": "feira-de-santana",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/bahia/superintendencia-regional-na-bahia"
+},
+{
+"name": "Fortaleza",
+"slug": "fortaleza",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/ceara/superintendencia-regional-no-ceara"
+},
+{
+"name": "Juazeiro do Norte",
+"slug": "juazeiro-do-norte",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/ceara/superintendencia-regional-no-ceara"
+},
+{
+"name": "Sobral",
+"slug": "sobral",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/ceara/superintendencia-regional-no-ceara"
+},
+{
+"name": "São Luís",
+"slug": "sao-luis",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/maranhao/superintendencia-regional-no-maranhao"
+},
+{
+"name": "Caxias",
+"slug": "caxias",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/maranhao/superintendencia-regional-no-maranhao"
+},
+{
+"name": "Imperatriz",
+"slug": "imperatriz",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/maranhao/superintendencia-regional-no-maranhao"
+},
+{
+"name": "João Pessoa",
+"slug": "joao-pessoa",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/paraiba/superintendencia-regional-na-paraiba"
+},
+{
+"name": "Campina Grande",
+"slug": "campina-grande",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/paraiba/superintendencia-regional-na-paraiba"
+},
+{
+"name": "Patos",
+"slug": "patos",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/paraiba/superintendencia-regional-na-paraiba"
+},
+{
+"name": "Recife",
+"slug": "recife",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/pernambuco/superintendencia-regional-em-pernambuco"
+},
+{
+"name": "Salgueiro",
+"slug": "salgueiro",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/pernambuco/superintendencia-regional-em-pernambuco"
+},
+{
+"name": "Petrolina",
+"slug": "petrolina",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/pernambuco/superintendencia-regional-em-pernambuco"
+},
+{
+"name": "Caruaru",
+"slug": "caruaru",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/pernambuco/superintendencia-regional-em-pernambuco"
+},
+{
+"name": "Teresina",
+"slug": "teresina",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/piaui/superintendencia-regional-no-piaui"
+},
+{
+"name": "Parnaíba",
+"slug": "parnaiba",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/piaui/superintendencia-regional-no-piaui"
+},
+{
+"name": "Natal",
+"slug": "natal",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-norte/superintendencia-regional-no-rio-grande-do-norte"
+},
+{
+"name": "Mossoró",
+"slug": "mossoro",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-norte/superintendencia-regional-no-rio-grande-do-norte"
+},
+{
+"name": "Aracaju",
+"slug": "aracaju",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sergipe/superintendencia-regional-em-sergipe"
+},
+{
+"name": "Vila Velha",
+"slug": "vila-velha",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/espirito-santo/superintendencia-regional-no-espirito-santo"
+},
+{
+"name": "Cachoeiro de Itapemirim",
+"slug": "cachoeiro-de-itapemirim",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/espirito-santo/superintendencia-regional-no-espirito-santo"
+},
+{
+"name": "São Mateus",
+"slug": "sao-mateus",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/espirito-santo/superintendencia-regional-no-espirito-santo"
+},
+{
+"name": "Belo Horizonte",
+"slug": "belo-horizonte",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/minas-gerais/superintendencia-regional-em-minas-gerais"
+},
+{
+"name": "Confins",
+"slug": "confins",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/minas-gerais/superintendencia-regional-em-minas-gerais"
+},
+{
+"name": "Divinópolis",
+"slug": "divinopolis",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/minas-gerais/superintendencia-regional-em-minas-gerais"
+},
+{
+"name": "Governador Valadares",
+"slug": "governador-valadares",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/minas-gerais/superintendencia-regional-em-minas-gerais"
+},
+{
+"name": "Juiz de Fora",
+"slug": "juiz-de-fora",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/minas-gerais/superintendencia-regional-em-minas-gerais"
+},
+{
+"name": "Montes Claros",
+"slug": "montes-claros",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/minas-gerais/superintendencia-regional-em-minas-gerais"
+},
+{
+"name": "Uberaba",
+"slug": "uberaba",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/minas-gerais/superintendencia-regional-em-minas-gerais"
+},
+{
+"name": "Uberlândia",
+"slug": "uberlandia",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/minas-gerais/superintendencia-regional-em-minas-gerais"
+},
+{
+"name": "Varginha",
+"slug": "varginha",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/minas-gerais/superintendencia-regional-em-minas-gerais"
+},
+{
+"name": "Ipatinga",
+"slug": "ipatinga",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/minas-gerais/superintendencia-regional-em-minas-gerais"
+},
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-de-janeiro/superintendencia-regional-no-rio-de-janeiro"
+},
+{
+"name": "Angra dos Reis",
+"slug": "angra-dos-reis",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-de-janeiro/superintendencia-regional-no-rio-de-janeiro"
+},
+{
+"name": "Campos dos Goytacazes",
+"slug": "campos-dos-goytacazes",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-de-janeiro/superintendencia-regional-no-rio-de-janeiro"
+},
+{
+"name": "Macaé",
+"slug": "macae",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-de-janeiro/superintendencia-regional-no-rio-de-janeiro"
+},
+{
+"name": "Cabo Frio",
+"slug": "cabo-frio",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-de-janeiro/superintendencia-regional-no-rio-de-janeiro"
+},
+{
+"name": "Niterói",
+"slug": "niteroi",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-de-janeiro/superintendencia-regional-no-rio-de-janeiro"
+},
+{
+"name": "Nova Iguaçu",
+"slug": "nova-iguacu",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-de-janeiro/superintendencia-regional-no-rio-de-janeiro"
+},
+{
+"name": "Volta Redonda",
+"slug": "volta-redonda",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-de-janeiro/superintendencia-regional-no-rio-de-janeiro"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Guarulhos",
+"slug": "guarulhos",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Santo André",
+"slug": "santo-andre",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Barueri",
+"slug": "barueri",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Araçatuba",
+"slug": "aracatuba",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Araraquara",
+"slug": "araraquara",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Bauru",
+"slug": "bauru",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Campinas",
+"slug": "campinas",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Lorena",
+"slug": "lorena",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Jales",
+"slug": "jales",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Marília",
+"slug": "marilia",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Piracicaba",
+"slug": "piracicaba",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Ribeirão Preto",
+"slug": "ribeirao-preto",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Santos",
+"slug": "santos",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "São José do Rio Preto",
+"slug": "sao-jose-do-rio-preto",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "São José dos Campos",
+"slug": "sao-jose-dos-campos",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "São Sebastião",
+"slug": "sao-sebastiao",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Sorocaba",
+"slug": "sorocaba",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Presidente Prudente",
+"slug": "presidente-prudente",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/sao-paulo/superintendencia-regional-em-sao-paulo"
+},
+{
+"name": "Curitiba",
+"slug": "curitiba",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/parana/superintendencia-regional-no-parana"
+},
+{
+"name": "Cascavel",
+"slug": "cascavel",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/parana/superintendencia-regional-no-parana"
+},
+{
+"name": "Foz do Iguaçu",
+"slug": "foz-do-iguacu",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/parana/superintendencia-regional-no-parana"
+},
+{
+"name": "Guaíra",
+"slug": "guaira",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/parana/superintendencia-regional-no-parana"
+},
+{
+"name": "Guarapuava",
+"slug": "guarapuava",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/parana/superintendencia-regional-no-parana"
+},
+{
+"name": "Londrina",
+"slug": "londrina",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/parana/superintendencia-regional-no-parana"
+},
+{
+"name": "Maringá",
+"slug": "maringa",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/parana/superintendencia-regional-no-parana"
+},
+{
+"name": "Paranaguá",
+"slug": "paranagua",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/parana/superintendencia-regional-no-parana"
+},
+{
+"name": "Ponta Grossa",
+"slug": "ponta-grossa",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/parana/superintendencia-regional-no-parana"
+},
+{
+"name": "Florianópolis",
+"slug": "florianopolis",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/santa-catarina/superintendencia-regional-em-santa-catarina"
+},
+{
+"name": "Chapecó",
+"slug": "chapeco",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/santa-catarina/superintendencia-regional-em-santa-catarina"
+},
+{
+"name": "Criciúma",
+"slug": "criciuma",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/santa-catarina/superintendencia-regional-em-santa-catarina"
+},
+{
+"name": "Dionísio Cerqueira",
+"slug": "dionisio-cerqueira",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/santa-catarina/superintendencia-regional-em-santa-catarina"
+},
+{
+"name": "Itajaí",
+"slug": "itajai",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/santa-catarina/superintendencia-regional-em-santa-catarina"
+},
+{
+"name": "Blumenau",
+"slug": "blumenau",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/santa-catarina/superintendencia-regional-em-santa-catarina"
+},
+{
+"name": "Joinville",
+"slug": "joinville",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/santa-catarina/superintendencia-regional-em-santa-catarina"
+},
+{
+"name": "Lages",
+"slug": "lages",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/santa-catarina/superintendencia-regional-em-santa-catarina"
+},
+{
+"name": "Porto Alegre",
+"slug": "porto-alegre",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul",
+"fact": "Em março de 2026, o Jornal do Comércio noticiou a suspensão dos agendamentos no posto de passaportes do Pontal, em Porto Alegre."
+},
+{
+"name": "Bagé",
+"slug": "bage",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Caxias do Sul",
+"slug": "caxias-do-sul",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Chuí",
+"slug": "chui",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Jaguarão",
+"slug": "jaguarao",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Passo Fundo",
+"slug": "passo-fundo",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Pelotas",
+"slug": "pelotas",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Rio Grande",
+"slug": "rio-grande",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Santa Cruz do Sul",
+"slug": "santa-cruz-do-sul",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Santa Maria",
+"slug": "santa-maria",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Santana do Livramento",
+"slug": "santana-do-livramento",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Santo Ângelo",
+"slug": "santo-angelo",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "São Borja",
+"slug": "sao-borja",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+},
+{
+"name": "Uruguaiana",
+"slug": "uruguaiana",
+"country": "Бразилия",
+"url": "https://www.gov.br/pf/pt-br/acesso-a-informacao/institucional/quem-e-quem/superintendencias-e-delegacias/rio-grande-do-sul/copy_of_superintendencia-regional-do-rio-grande-do-sul"
+}
+]
+},
+{
+"part": "carteira-de-identidade",
+"lang": "pt",
+"h1": "Agendamento da Carteira de Identidade (CIN) em {city}",
+"place": "Posto de identificação da Polícia Científica do RN em {city}",
+"service": "Carteira de Identidade Nacional (CIN)",
+"release": "O agendamento é feito no portal da Polícia Científica do Rio Grande do Norte. Segundo o Portal N10, em novembro de 2026 as vagas eram abertas todos os dias às 8h para o dia seguinte.",
+"portal_url": "https://identidade.pci.rn.gov.br/public/emitir-cin",
+"ru_office": "Пост удостоверений Научной полиции штата Риу-Гранди-ду-Норти",
+"ru_service": "Национальное удостоверение личности Бразилии (CIN), первое или повторное",
+"ru_client": "Жители штата Риу-Гранди-ду-Норти",
+"ru_scarcity": "Портал 26.12.2026: мест нет в Натале, Мосоро, Парнамирине, Сан-Гонсалу-ду-Амаранти, Сеара-Мирин, Пау-дус-Феррус, Санта-Крус, Сан-Мигел, Парельяс; в Куррайс-Новус осталось 2. Один взгляд на следующий день после Рождества.",
+"ru_blockers": "Места дают в 08:00 на следующий день — времени предупредить клиента мало. Для поиска записи нужен CPF, саму форму не открывали. Запрета на помощь не найдено, но ведомство, по прессе, предостерегает от платных посредников. Многие мэрии и палаты принимают без записи (в том числе в Натале, Мосоро, Парнамирине) — спрос слабее.",
+"profit": 3,
+"cities": [
+{
+"name": "Parnamirim",
+"slug": "parnamirim",
+"country": "Бразилия",
+"url": "https://identidade.pci.rn.gov.br/public/emitir-cin",
+"fact": "Em 26 de dezembro de 2026, o portal da Polícia Científica não mostrava vagas em Parnamirim."
+},
+{
+"name": "São Gonçalo do Amarante",
+"slug": "sao-goncalo-do-amarante",
+"country": "Бразилия",
+"url": "https://identidade.pci.rn.gov.br/public/emitir-cin",
+"fact": "Em 26 de dezembro de 2026, o portal da Polícia Científica não mostrava vagas em São Gonçalo do Amarante."
+},
+{
+"name": "Ceará-Mirim",
+"slug": "ceara-mirim",
+"country": "Бразилия",
+"url": "https://identidade.pci.rn.gov.br/public/emitir-cin",
+"fact": "Em 26 de dezembro de 2026, o portal da Polícia Científica não mostrava vagas em Ceará-Mirim."
+},
+{
+"name": "Pau dos Ferros",
+"slug": "pau-dos-ferros",
+"country": "Бразилия",
+"url": "https://identidade.pci.rn.gov.br/public/emitir-cin",
+"fact": "Em 26 de dezembro de 2026, o portal da Polícia Científica não mostrava vagas em Pau dos Ferros."
+},
+{
+"name": "Santa Cruz",
+"slug": "santa-cruz",
+"country": "Бразилия",
+"url": "https://identidade.pci.rn.gov.br/public/emitir-cin",
+"fact": "Em 26 de dezembro de 2026, o portal da Polícia Científica não mostrava vagas em Santa Cruz."
+},
+{
+"name": "São Miguel",
+"slug": "sao-miguel",
+"country": "Бразилия",
+"url": "https://identidade.pci.rn.gov.br/public/emitir-cin",
+"fact": "Em 26 de dezembro de 2026, o portal da Polícia Científica não mostrava vagas em São Miguel."
+},
+{
+"name": "Parelhas",
+"slug": "parelhas",
+"country": "Бразилия",
+"url": "https://identidade.pci.rn.gov.br/public/emitir-cin",
+"fact": "Em 26 de dezembro de 2026, o portal da Polícia Científica não mostrava vagas em Parelhas."
+},
+{
+"name": "Currais Novos",
+"slug": "currais-novos",
+"country": "Бразилия",
+"url": "https://identidade.pci.rn.gov.br/public/emitir-cin",
+"fact": "Em 26 de dezembro de 2026, o portal da Polícia Científica mostrava apenas duas vagas em Currais Novos."
+}
+]
+},
+{
+"part": "bulgarian-passport",
+"lang": "en",
+"h1": "Bulgarian passport appointment in {city}",
+"place": "Bulgarian embassy or consulate in {city}",
+"service": "Bulgarian passport and ID card",
+"release": "Appointments are booked online on the consular portal of the Bulgarian Ministry of Foreign Affairs, in a calendar of free slots for each consular office. The applicant first fills in an electronic application, receives a number for it, and confirms the booking through a link sent by email.",
+"portal_url": "https://consulatebg.eu/",
+"ru_office": "Посольство или консульство Болгарии",
+"ru_service": "Болгарский паспорт, временный паспорт и удостоверение личности за границей",
+"ru_client": "Граждане Болгарии, живущие за границей",
+"ru_scarcity": "Дефицит не проверен: жалоб и сообщений о нехватке мест за 2026 год не найдено.",
+"ru_blockers": "Нужны ЕГН клиента, номер UIN из электронного заявления (кириллицей) и подтверждение по ссылке из письма. На портале запрета записи за другого не видно; в Гааге (не в этом списке) посольство, по выдержке из поиска, её ограничивает — проверить на сайте каждого поста. Оттава принимает и по почте, Париж — и через Calendly.",
+"profit": 2,
+"cities": [
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://consulatebg.eu/book"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://consulatebg.eu/book"
+}
+]
+},
+{
+"part": "bulgaria-long-stay-visa",
+"lang": "en",
+"h1": "Bulgaria long-stay D visa appointment in {city}",
+"place": "VFS Global Bulgaria visa application centre in {city}",
+"service": "Bulgaria long-stay visa (D)",
+"release": "Applications for Bulgarian long-stay visas are accepted at the VFS Global centre by appointment only, and the appointment is booked online. Walk-in visits are not accepted.",
+"portal_url": "https://visa.vfsglobal.com/ind/en/bgr",
+"ru_office": "Визовый центр VFS Global (Болгария)",
+"ru_service": "Долгосрочная виза Болгарии (тип D)",
+"ru_client": "Граждане Индии, едущие в Болгарию работать, учиться или к семье",
+"ru_scarcity": "Дефицит не проверен: источников о нехватке мест нет.",
+"ru_blockers": "Портал VFS от нас не открылся (403), работу центров сейчас не видели; список городов — из прессы за 29.10.2025. Вход и правила VFS о записи другим лицом проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/bgr"
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/bgr"
+},
+{
+"name": "Kolkata",
+"slug": "kolkata",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/bgr"
+},
+{
+"name": "Chennai",
+"slug": "chennai",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/bgr"
+},
+{
+"name": "Bengaluru",
+"slug": "bengaluru",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/bgr"
+},
+{
+"name": "Ahmedabad",
+"slug": "ahmedabad",
+"country": "Индия",
+"url": "https://visa.vfsglobal.com/ind/en/bgr"
+}
+]
+},
+{
+"part": "passeport-camerounais",
+"lang": "fr",
+"h1": "Rendez-vous passeport camerounais : {city}",
+"place": "Ambassade ou consulat du Cameroun ({city})",
+"service": "passeport biométrique camerounais",
+"release": "La demande commence par un pré-enrôlement en ligne sur passcam.cm, suivi d'un rendez-vous pour la prise des données biométriques. Le rendez-vous reste valable dix jours après la date prévue ; passé ce délai, il faut en demander un nouveau par courriel.",
+"portal_url": "https://www.passcam.cm/Missions-Diplomatiques-et-Consulats-du-Cameroun",
+"ru_office": "Посольство или консульство Камеруна",
+"ru_service": "Биометрический паспорт Камеруна (снятие данных)",
+"ru_client": "Граждане Камеруна, живущие за границей",
+"ru_scarcity": "Доказан только для Оттавы: allAfrica, 07.07.2026 — больше двух месяцев без места, даты сдвигают на октябрь 2026 и январь 2027. По остальным городам дефицит не проверен.",
+"ru_blockers": "passcam.cm от нас закрыт проверкой на робота: форму, вход и правила о записи другим лицом не видели. Список городов — из выдержек поиска; один путеводитель пишет, что даты в миссиях просят письмом. Для Оттавы онлайн-запись официально не подтверждена — проверить пост в меню портала до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Marseille",
+"slug": "marseille",
+"country": "Франция",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Londres",
+"slug": "londres",
+"country": "Великобритания",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Bruxelles",
+"slug": "bruxelles",
+"country": "Бельгия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "La Haye",
+"slug": "la-haye",
+"country": "Нидерланды",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Berne",
+"slug": "berne",
+"country": "Швейцария",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Genève",
+"slug": "geneve",
+"country": "Швейцария",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Moscou",
+"slug": "moscou",
+"country": "Россия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Brasilia",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Pékin",
+"slug": "pekin",
+"country": "Китай",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Dubaï",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Riyad",
+"slug": "riyad",
+"country": "Саудовская Аравия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Djeddah",
+"slug": "djeddah",
+"country": "Саудовская Аравия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Le Caire",
+"slug": "le-caire",
+"country": "Египет",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Addis-Abeba",
+"slug": "addis-abeba",
+"country": "Эфиопия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Lagos",
+"slug": "lagos",
+"country": "Нигерия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Calabar",
+"slug": "calabar",
+"country": "Нигерия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Abidjan",
+"slug": "abidjan",
+"country": "Кот-д'Ивуар",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Monrovia",
+"slug": "monrovia",
+"country": "Либерия",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Libreville",
+"slug": "libreville",
+"country": "Габон",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Malabo",
+"slug": "malabo",
+"country": "Экваториальная Гвинея",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Bata",
+"slug": "bata",
+"country": "Экваториальная Гвинея",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Bangui",
+"slug": "bangui",
+"country": "ЦАР",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "N'Djamena",
+"slug": "ndjamena",
+"country": "Чад",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Brazzaville",
+"slug": "brazzaville",
+"country": "Республика Конго",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://www.passcam.cm"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://www.passcam.cm",
+"fact": "En juillet 2026, le site d'information allAfrica citait un demandeur qui cherchait un rendez-vous à Ottawa depuis plus de deux mois et rapportait que les créneaux étaient repoussés à octobre 2026, voire à janvier 2027.",
+"source": "https://fr.allafrica.com/stories/202607070562.html"
+}
+]
+},
+{
+"part": "canadian-passport",
+"lang": "en",
+"h1": "Canadian passport appointment in {city}",
+"place": "Canadian embassy, high commission or consulate in {city}",
+"service": "Canadian passport abroad",
+"release": "Appointments for Canadian citizens are booked online through the Global Affairs Canada appointment system. When a service is fully booked, the system asks applicants to check back the following week.",
+"portal_url": "https://travel.gc.ca/assistance/embassies-consulates",
+"ru_office": "Посольство, высокая комиссия или консульство Канады",
+"ru_service": "Канадский паспорт для граждан за границей",
+"ru_client": "Граждане Канады, живущие или находящиеся за границей",
+"ru_scarcity": "Дефицит не проверен: есть только стандартная надпись портала «всё занято, зайдите на следующей неделе», живые календари не открывали.",
+"ru_blockers": "Вероятно, при записи приходит одноразовый код (не проверено). Правило о записи другим лицом на страницах не указано. Большинство страниц постов не открывали — до первого заказа проверить, что пост принимает на паспорт лично.",
+"profit": 2,
+"cities": [
+{
+"name": "Manama",
+"slug": "manama",
+"country": "Бахрейн",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=MNAMA"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BAIRS"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=CNBRA"
+},
+{
+"name": "Belize City",
+"slug": "belize-city",
+"country": "Белиз",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BLZCT"
+},
+{
+"name": "Bandar Seri Begawan",
+"slug": "bandar-seri-begawan",
+"country": "Бруней",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BSBGN"
+},
+{
+"name": "Ouagadougou",
+"slug": "ouagadougou",
+"country": "Буркина-Фасо",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=OUAGA"
+},
+{
+"name": "Yaoundé",
+"slug": "yaounde",
+"country": "Камерун",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=YUNDE"
+},
+{
+"name": "Phnom Penh",
+"slug": "phnom-penh",
+"country": "Камбоджа",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=PNPEN"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=STAGO"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BEJING"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=GANZU"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=SHNGI"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=HKONG"
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=TAPEI"
+},
+{
+"name": "Abidjan",
+"slug": "abidjan",
+"country": "Кот-д'Ивуар",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=ABDJN"
+},
+{
+"name": "San José",
+"slug": "san-jose",
+"country": "Коста-Рика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=SJCRA"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BGOTA"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=COPEN"
+},
+{
+"name": "Puerto Plata",
+"slug": "puerto-plata",
+"country": "Доминиканская Республика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=PPLAT"
+},
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=SDMGO"
+},
+{
+"name": "Punta Cana",
+"slug": "punta-cana",
+"country": "Доминиканская Республика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=PCANA"
+},
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=QUITO"
+},
+{
+"name": "San Salvador",
+"slug": "san-salvador",
+"country": "Сальвадор",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=SSAL"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=ADDIS"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=HSNKI"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BRLIN"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=DDORF"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=ACCRA"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=ATHNS"
+},
+{
+"name": "Guatemala City",
+"slug": "guatemala-city",
+"country": "Гватемала",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=GTMLA"
+},
+{
+"name": "Georgetown",
+"slug": "georgetown",
+"country": "Гайана",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=GRGTN"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=DELHI"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=JKRTA"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=DUBLN"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=TAVIV"
+},
+{
+"name": "Kingston",
+"slug": "kingston",
+"country": "Ямайка",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=KNGTN"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=TOKYO"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=KWAIT"
+},
+{
+"name": "Vientiane",
+"slug": "vientiane",
+"country": "Лаос",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=VNTNE"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=KLMPR"
+},
+{
+"name": "Bamako",
+"slug": "bamako",
+"country": "Мали",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BMAKO"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=MXICO"
+},
+{
+"name": "Acapulco",
+"slug": "acapulco",
+"country": "Мексика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=APLCO"
+},
+{
+"name": "Cabo San Lucas",
+"slug": "cabo-san-lucas",
+"country": "Мексика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=LCABO"
+},
+{
+"name": "Cancun",
+"slug": "cancun",
+"country": "Мексика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=CNCUN"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Мексика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=GJARA"
+},
+{
+"name": "Mazatlan",
+"slug": "mazatlan",
+"country": "Мексика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=MZLTN"
+},
+{
+"name": "Monterrey",
+"slug": "monterrey",
+"country": "Мексика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=MNTRY"
+},
+{
+"name": "Playa del Carmen",
+"slug": "playa-del-carmen",
+"country": "Мексика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=CRMEN"
+},
+{
+"name": "Puerto Vallarta",
+"slug": "puerto-vallarta",
+"country": "Мексика",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=PVRTA"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=HAGUE"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=WLGTN"
+},
+{
+"name": "Managua",
+"slug": "managua",
+"country": "Никарагуа",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=MNGUA"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=ABUJA"
+},
+{
+"name": "Lagos",
+"slug": "lagos",
+"country": "Нигерия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=LAGOS"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=OSLO"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=MSCAT"
+},
+{
+"name": "Panama City",
+"slug": "panama-city",
+"country": "Панама",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=PANAM"
+},
+{
+"name": "Asunción",
+"slug": "asuncion",
+"country": "Парагвай",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=ASNCN"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=LIMA"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=MANIL"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=LSBON"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=DOHA"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=SEOUL"
+},
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=KGALI"
+},
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=JEDDA"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=RYADH"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=DAKAR"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=PRET"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=CLMBO"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=SPORE"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=STKHM"
+},
+{
+"name": "Geneva",
+"slug": "geneva",
+"country": "Швейцария",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=GENEV"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=DSLAM"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BNGKK"
+},
+{
+"name": "Port of Spain",
+"slug": "port-of-spain",
+"country": "Тринидад и Тобаго",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=PSPAN"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=TUNIS"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=ABDBI"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=DUBAI"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=HANOI"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=HOCHI"
+}
+]
+},
+{
+"part": "canadian-notarial-services",
+"lang": "en",
+"h1": "Canadian notarial services appointment in {city}",
+"place": "Canadian embassy or consulate in {city}",
+"service": "Canadian notarial services",
+"release": "Appointments for notarial services, such as certified copies and witnessed signatures, are booked online through the Global Affairs Canada appointment system. When a service is fully booked, the system asks applicants to check back the following week.",
+"portal_url": "https://travel.gc.ca/assistance/embassies-consulates",
+"ru_office": "Посольство или консульство Канады",
+"ru_service": "Нотариальные услуги: заверенные копии, подписи, аффидевиты",
+"ru_client": "Канадцы за границей и те, кому нужны документы для Канады",
+"ru_scarcity": "Дефицит не проверен: признаков нехватки мест не найдено.",
+"ru_blockers": "Вероятен одноразовый код при записи (не проверено). Правило о записи другим лицом не указано. Список услуг внутри формы не видели; подтверждены только Вена, Бразилиа и Прага. В Гуаякиле тем же путём идут документы о гражданстве.",
+"profit": 2,
+"cities": [
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=VIENN"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BRU"
+},
+{
+"name": "La Paz",
+"slug": "la-paz",
+"country": "Боливия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=LAPAZ"
+},
+{
+"name": "Brasilia",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BRSLA"
+},
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=RIO"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=SPALO"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=PRGUE"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=BERUT"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=CNGNY"
+},
+{
+"name": "Guayaquil",
+"slug": "guayaquil",
+"country": "Эквадор",
+"url": "https://cts-ca.anzus.solutions/?customer=embassyca&wf=appointments&action=schedule&locationId=GQUIL"
+}
+]
+},
+{
+"part": "icbc-road-test",
+"lang": "en",
+"h1": "ICBC road test appointment in {city}",
+"place": "ICBC driver licensing office in {city}",
+"service": "ICBC road test",
+"release": "Road tests are booked with ICBC, and the website and the phone line show the same dates. Earlier dates appear when other people cancel or reschedule.",
+"portal_url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test",
+"ru_office": "ICBC, отделения водительских прав Британской Колумбии",
+"ru_service": "Практический экзамен на права (легковая, мотоцикл, коммерческие классы)",
+"ru_client": "Жители Британской Колумбии, которым нужен практический экзамен по вождению",
+"ru_scarcity": "По этим городам дефицит не проверен. Global News, 7 апреля 2025: ожидание до семи месяцев, хуже всего в Лоуэр-Мейнленд и на острове Ванкувер. Цифр за 2026 нет; второй экзамен отменён в октябре 2026, спрос мог упасть.",
+"ru_blockers": "ICBC просит записываться напрямую и пишет, что сторонние сайты с ней не связаны; запрета или отмены таких записей не найдено. Список городов взят из объявления времён забастовки (октябрь 2025): до первого заказа проверить, что отделение принимает экзамен сейчас. Способ входа не проверен.",
+"profit": 2,
+"cities": [
+{
+"name": "Chetwynd",
+"slug": "chetwynd",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Dease Lake",
+"slug": "dease-lake",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Duncan",
+"slug": "duncan",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Nelson",
+"slug": "nelson",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Port Alberni",
+"slug": "port-alberni",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Prince Rupert",
+"slug": "prince-rupert",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Revelstoke",
+"slug": "revelstoke",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Salmon Arm",
+"slug": "salmon-arm",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Smithers",
+"slug": "smithers",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Stewart",
+"slug": "stewart",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Campbell River",
+"slug": "campbell-river",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Courtenay",
+"slug": "courtenay",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Cranbrook",
+"slug": "cranbrook",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Dawson Creek",
+"slug": "dawson-creek",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Fort St John",
+"slug": "fort-st-john",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Penticton",
+"slug": "penticton",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Quesnel",
+"slug": "quesnel",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Vernon",
+"slug": "vernon",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Terrace",
+"slug": "terrace",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Trail",
+"slug": "trail",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+},
+{
+"name": "Williams Lake",
+"slug": "williams-lake",
+"country": "Канада",
+"url": "https://www.icbc.com/driver-licensing/visit-dl-office/Book-a-road-test"
+}
+]
+},
+{
+"part": "marriage-license-appointment",
+"lang": "en",
+"h1": "Marriage licence appointment in {city}",
+"place": "City of {city} marriage licence office",
+"service": "marriage licence appointment",
+"release": "Marriage licences are issued by appointment only, and walk-ins are not accepted. The online licence application comes first, because its application number is needed to book. Each couple may hold one appointment, additional bookings are cancelled, and at least one of the two must attend.",
+"portal_url": "https://www.toronto.ca/services-payments/venues-facilities-bookings/getting-married/apply-for-a-marriage-licence/booking-a-marriage-licence-appointment/",
+"ru_office": "Мэрия (City Hall и North York Civic Centre)",
+"ru_service": "Запись за разрешением на брак (без церемонии)",
+"ru_client": "Пары, которые женятся в Онтарио",
+"ru_scarcity": "Дефицит не проверен: город пишет только, что приём по записи.",
+"ru_blockers": "Нужен номер онлайн-заявления на разрешение. Одна запись на пару, лишние отменяются. О записи третьими лицами ничего не сказано. До первого заказа открыть календарь и посмотреть свободные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://www.toronto.ca/services-payments/venues-facilities-bookings/getting-married/apply-for-a-marriage-licence/booking-a-marriage-licence-appointment/"
+}
+]
+},
+{
+"part": "road-test-newfoundland-labrador",
+"lang": "en",
+"h1": "Road test appointment in {city}, Newfoundland and Labrador",
+"place": "Motor Registration Division office in {city}",
+"service": "road test",
+"release": "Appointments are booked online in the Motor Registration Division calendar. The road test fee has to be paid at least 24 hours ahead, and the booking asks for the driver licence number and the road test receipt number.",
+"portal_url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8",
+"ru_office": "Motor Registration Division, отделение Ньюфаундленда и Лабрадора",
+"ru_service": "Практический экзамен на права (классы 5, 6, коммерческие)",
+"ru_client": "Жители провинции, сдающие на права, и переехавшие в неё",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первом шаге нет; нужны номер прав и номер квитанции об оплате, при неверных данных запись могут отменить. О третьих лицах ничего не сказано. До первого заказа проверить в календаре, какие отделения дают экзамен онлайн: это видно только после выбора услуги.",
+"profit": 2,
+"cities": [
+{
+"name": "Mount Pearl",
+"slug": "mount-pearl",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+},
+{
+"name": "Bay Roberts",
+"slug": "bay-roberts",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+},
+{
+"name": "Clarenville",
+"slug": "clarenville",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+},
+{
+"name": "Corner Brook",
+"slug": "corner-brook",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+},
+{
+"name": "Gander",
+"slug": "gander",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+},
+{
+"name": "Grand Falls-Windsor",
+"slug": "grand-falls-windsor",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+},
+{
+"name": "Happy Valley-Goose Bay",
+"slug": "happy-valley-goose-bay",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+},
+{
+"name": "Labrador City",
+"slug": "labrador-city",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+},
+{
+"name": "Marystown",
+"slug": "marystown",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+},
+{
+"name": "St. Anthony",
+"slug": "st-anthony",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+},
+{
+"name": "Stephenville",
+"slug": "stephenville",
+"country": "Канада",
+"url": "https://gov-nl-ca.saas.smartcjm.com/m/mrdappointments/extern/calendar/?uid=91352e54-5c34-4e55-975b-d33c8ebe3da8"
+}
+]
+},
+{
+"part": "road-test-nova-scotia",
+"lang": "en",
+"h1": "Road test appointment in {city}, Nova Scotia",
+"place": "Access Nova Scotia centre in {city}",
+"service": "road test",
+"release": "Road tests for all licence classes are booked online on the Nova Scotia government site, at Access Nova Scotia centres that offer driver examination.",
+"portal_url": "https://novascotia.ca/book-a-road-test/",
+"ru_office": "Access Nova Scotia",
+"ru_service": "Практический экзамен на права, все классы",
+"ru_client": "Жители Новой Шотландии, сдающие на права",
+"ru_scarcity": "Дефицит сейчас не проверен. Последняя официальная цифра — около шести недель, февраль 2024 (в августе 2023 было 22 недели).",
+"ru_blockers": "Сам сайт записи нам не открылся (403): вход и правила о третьих лицах не известны. Проверить их и свободные даты до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Halifax",
+"slug": "halifax",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Dartmouth",
+"slug": "dartmouth",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Lower Sackville",
+"slug": "lower-sackville",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Truro",
+"slug": "truro",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Kentville",
+"slug": "kentville",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Bridgewater",
+"slug": "bridgewater",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Yarmouth",
+"slug": "yarmouth",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Amherst",
+"slug": "amherst",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Antigonish",
+"slug": "antigonish",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Digby",
+"slug": "digby",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Port Hawkesbury",
+"slug": "port-hawkesbury",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+},
+{
+"name": "Stellarton",
+"slug": "stellarton",
+"country": "Канада",
+"url": "https://novascotia.ca/book-a-road-test/"
+}
+]
+},
+{
+"part": "drivetest-g2-g-road-test",
+"lang": "en",
+"h1": "DriveTest G2 and G road test in {city}, Ontario",
+"place": "DriveTest centre in {city}",
+"service": "G2 or G road test",
+"release": "Road tests at DriveTest centres are booked online through one booking system on the official DriveTest site. DriveTest says that third-party booking services are not connected with it, and in 2021 the Ontario transport ministry told CTV News that bookings made through third-party websites may not be honoured.",
+"portal_url": "https://drivetest.ca/tests/road-tests/",
+"ru_office": "DriveTest (Онтарио)",
+"ru_service": "Практический экзамен G2 / G",
+"ru_client": "Жители Онтарио, сдающие на права",
+"ru_scarcity": "Дефицит не проверен, скорее слабый: DriveTest сам называет срок до 42 дней в центрах полного дня.",
+"ru_blockers": "Министерство в 2021 году говорило CTV, что записи через сторонние сайты могут не признать; DriveTest пишет, что такие службы с ним не связаны. Сайт нам не открылся (403): центры по городам, вход и правила проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Hamilton",
+"slug": "hamilton",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Канада",
+"url": "https://drivetest.ca/tests/road-tests/"
+}
+]
+},
+{
+"part": "passaporte-cabo-verdiano",
+"lang": "pt",
+"h1": "Agendamento do passaporte cabo-verdiano em {city}",
+"place": "Serviço consular de Cabo Verde em {city}",
+"service": "passaporte cabo-verdiano e CNI",
+"release": "As marcações para passaporte, cartão nacional de identificação, nacionalidade, registo civil e notariado fazem-se online no Portal Consular de Cabo Verde.",
+"portal_url": "https://portalconsular.mnec.gov.cv/marcacao-online",
+"ru_office": "Посольство или генконсульство Кабо-Верде",
+"ru_service": "Паспорт, удостоверение CNI, гражданство, ЗАГС и нотариат",
+"ru_client": "Граждане Кабо-Верде за границей и их потомки",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "На портале есть учётная запись; нужна ли она для самой записи, не сказано. О третьих лицах ничего нет. До первого заказа проверить в форме, открыт ли календарь у нужного города.",
+"profit": 2,
+"cities": [
+{
+"name": "Lisboa",
+"slug": "lisboa",
+"country": "Португалия",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Nice",
+"slug": "nice",
+"country": "Франция",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Roterdão",
+"slug": "roterdao",
+"country": "Нидерланды",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Luxemburgo",
+"slug": "luxemburgo",
+"country": "Люксембург",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Bruxelas",
+"slug": "bruxelas",
+"country": "Бельгия",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Berlim",
+"slug": "berlim",
+"country": "Германия",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Madrid",
+"slug": "madri",
+"country": "Испания",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Roma",
+"slug": "roma",
+"country": "Италия",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Genebra",
+"slug": "genebra",
+"country": "Швейцария",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "São Tomé",
+"slug": "sao-tome",
+"country": "Сан-Томе и Принсипи",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Pequim",
+"slug": "pequim",
+"country": "Китай",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://portalconsular.mnec.gov.cv/marcacao-online"
+}
+]
+},
+{
+"part": "celpip-test",
+"lang": "en",
+"h1": "CELPIP test date in {city}",
+"place": "CELPIP test centre in {city}",
+"service": "CELPIP English test",
+"release": "Sittings are listed on the official CELPIP site and registration is online. Registration closes one business day before the test, or earlier when the sitting is full.",
+"portal_url": "https://www.celpip.ca/take-celpip/find-a-test-date/",
+"ru_office": "Центр экзамена CELPIP",
+"ru_service": "Экзамен по английскому CELPIP для иммиграции в Канаду",
+"ru_client": "Нигерийцы, которые подают на иммиграцию или гражданство Канады",
+"ru_scarcity": "По подсчёту стороннего сайта подготовки на 21 октября 2026 распроданы: Порт-Харкорт 59 из 72 сеансов, Лагос 41 из 58, Абуджа 10 из 18. В Ибадане, Асабе и Кано места были. Официально не подтверждено.",
+"ru_blockers": "celpip.ca нам не открылся (403): вход, оплата и правила о третьих лицах не проверены. Центр в Абудже подтверждён только сторонними источниками — сверить на официальном сайте до первого заказа. Экзамен оплачивается при регистрации.",
+"profit": 3,
+"cities": [
+{
+"name": "Port Harcourt",
+"slug": "port-harcourt",
+"country": "Нигерия",
+"url": "https://www.celpip.ca/take-celpip/find-a-test-date/",
+"fact": "In October 2026 a test-preparation website counted 59 of the 72 listed CELPIP sittings in Port Harcourt as sold out.",
+"source": "https://www.talkdrill.com/blog/exams/celpip/test-dates-and-centres/"
+},
+{
+"name": "Lagos",
+"slug": "lagos",
+"country": "Нигерия",
+"url": "https://www.celpip.ca/region/lagos/",
+"fact": "In October 2026 a test-preparation website counted 41 of the 58 listed CELPIP sittings in Lagos as sold out.",
+"source": "https://www.talkdrill.com/blog/exams/celpip/test-dates-and-centres/"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://www.celpip.ca/take-celpip/find-a-test-date/",
+"fact": "In October 2026 a test-preparation website counted 10 of the 18 listed CELPIP sittings in Abuja as sold out.",
+"source": "https://www.talkdrill.com/blog/exams/celpip/test-dates-and-centres/"
+}
+]
+},
+{
+"part": "hora-licencia-de-conducir",
+"lang": "es",
+"h1": "Hora para licencia de conducir en {city}",
+"place": "Dirección de Tránsito de la Municipalidad de {city}",
+"service": "licencia de conducir",
+"release": "Cada municipalidad entrega las horas en su propia agenda en línea, con su propio calendario de apertura. En enero de 2026 el diario Emol informó que en las municipalidades chilenas las horas se pierden a menudo en pocos minutos.",
+"portal_url": "https://www.lascondes.cl/tramites/transito/licencias-de-conducir/",
+"ru_office": "Муниципалитет, отдел дорожного движения",
+"ru_service": "Водительские права: первые или продление",
+"ru_client": "Жители Чили, которым нужны первые права или продление",
+"ru_scarcity": "Emol, 17 января 2026: места часто уходят за минуты — о муниципалитетах вообще, не о каждом городе. Продлить права, истёкшие в 2025, надо до 31 декабря 2026, потом спрос может упасть.",
+"ru_blockers": "Единого портала нет: у каждого города свой адрес записи, portal_url — только пример (Лас-Кондес), на страницу ставить адрес города. Для Каламы лучше https://municipalidadcalama.reservandotuhora.cl/, нужна учётная запись. Чильян требует проживания в коммуне. Сантьяго (центр), Конститусьон, Консепсьон, Икике и Альто-Осписио нам не открылись, у Ранкагуа и Пичилему содержимое не видно: проверить календарь до первого заказа. О третьих лицах на прочитанных страницах ничего нет.",
+"profit": 4,
+"cities": [
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://tramites.munistgo.cl/SolicitaHoraLicencia/"
+},
+{
+"name": "Calama",
+"slug": "calama",
+"country": "Чили",
+"url": "https://municipalidadcalama.reservandotuhora.cl/"
+},
+{
+"name": "Arica",
+"slug": "arica",
+"country": "Чили",
+"url": "https://www.muniarica.cl/tramites/licencias-de-conducir"
+},
+{
+"name": "Iquique",
+"slug": "iquique",
+"country": "Чили",
+"url": "https://www.municipioiquique.cl/tramites/direccion-transito.html"
+},
+{
+"name": "Alto Hospicio",
+"slug": "alto-hospicio",
+"country": "Чили",
+"url": "https://maho.cl/web/municipalidad/direccion-de-transito-y-transporte-publico/guia-transito-maho/"
+},
+{
+"name": "Rancagua",
+"slug": "rancagua",
+"country": "Чили",
+"url": "https://munirancagua.gob.cl/licencias-de-conducir"
+},
+{
+"name": "Pichilemu",
+"slug": "pichilemu",
+"country": "Чили",
+"url": "https://pichilemu.reservandotuhora.cl/"
+},
+{
+"name": "Talca",
+"slug": "talca",
+"country": "Чили",
+"url": "https://www.talca.cl/transito/agenda"
+},
+{
+"name": "Constitución",
+"slug": "constitucion",
+"country": "Чили",
+"url": "https://sertex1.stonline.cl/Constitucion/Licencias%20de%20Conducir/CuposAtencion/Formularios/usuario.aspx"
+},
+{
+"name": "Chiguayante",
+"slug": "chiguayante",
+"country": "Чили",
+"url": "https://chiguayanteenlinea.cl/reserva-horas-licencia/"
+}
+]
+},
+{
+"part": "cita-registro-civil",
+"lang": "es",
+"h1": "Cita previa en el Registro Civil en {city}",
+"place": "Registro Civil de {city}",
+"service": "nacionalidad y certificados",
+"release": "La cita se pide en línea en la web oficial de Justicia de la Xunta de Galicia, para trámites de nacionalidad y para certificados de nacimiento, matrimonio o defunción. Los expedientes de matrimonio, las inscripciones de nacimiento fuera de plazo y los cambios de nombre se solicitan por correo electrónico. Cada persona puede tener una sola cita activa por trámite, y la cita es personal e intransferible.",
+"portal_url": "https://www.xustiza.gal/servizos/para-a-cidadania/rexistro-civil/cita-previa-no-rexistro-civil",
+"ru_office": "Registro Civil (ЗАГС)",
+"ru_service": "Присяга и гражданство, свидетельства о рождении, браке, смерти",
+"ru_client": "Получающие испанское гражданство и те, кому нужны свидетельства",
+"ru_scarcity": "Дефицит в самой Корунье не проверен. Профсоюз CSIF, 1 октября 2026: по всей Галисии записи блокируются и пропадают впустую, пока другие ждут.",
+"ru_blockers": "Одна действующая запись на человека по услуге, запись личная и не передаётся: сразу бронировать на имя клиента. Запрета записывать за другого не найдено. Сам календарь (xestion.citaxustiza.gal) не открывали — проверить вход и свободные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "A Coruña",
+"slug": "a-coruna",
+"country": "Испания",
+"url": "https://www.xustiza.gal/servizos/para-a-cidadania/rexistro-civil/cita-previa-no-rexistro-civil",
+"source": "https://www.csif.es/es/articulo/galicia/general/97673"
+}
+]
+},
+{
+"part": "class-3-driving-lessons",
+"lang": "en",
+"h1": "Class 3 driving lesson slots in {city}",
+"place": "Driving school in {city} (BBDC, CDC or SSDC)",
+"service": "Class 3 driving lessons",
+"release": "Learners book Class 3 lessons online through their own account with the driving school. In May 2026 the Ministry of Home Affairs said that demand for Class 3 lessons did not match supply. The schools do not allow booking bots and suspend learner accounts found to be using them.",
+"portal_url": "https://info.bbdc.sg/",
+"ru_office": "Автошколы BBDC, CDC и SSDC",
+"ru_service": "Уроки вождения и экзамен класса 3",
+"ru_client": "Ученики автошкол Сингапура",
+"ru_scarcity": "Дефицит уроков подтверждён министерством внутренних дел 6 мая 2026. По экзамену дефицита не видно: ждали около полумесяца в начале 2026 (не подтверждено).",
+"ru_blockers": "Высокий риск: в 2025 школы заблокировали около 13 400 учётных записей по подозрению в ботах, введена капча. Запись только из учётной записи ученика. Условия BBDC не прочитаны — прочитать до первого заказа; обсуждается единая система записи.",
+"profit": 3,
+"cities": [
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://info.bbdc.sg/",
+"source": "https://www.mha.gov.sg/media-room/newsroom/unfair-access-to-driving-lesson-slots-from-bot-usage-and-third-party-services-and-consideration-for-centralised-booking-system/"
+}
+]
+},
+{
+"part": "pasaporte-colombiano",
+"lang": "es",
+"h1": "Cita para pasaporte colombiano en {city}",
+"place": "Consulado de Colombia en {city}",
+"service": "pasaporte colombiano y trámites consulares",
+"release": "Las citas se piden en línea en la página oficial del consulado. La Cancillería está extendiendo a sus consulados una plataforma que comprueba el rostro del solicitante, y algunos consulados de Colombia anulan las citas pedidas a través de intermediarios.",
+"portal_url": "https://www.consulado.gov.co/ayuda/agendamiento-de-citas",
+"ru_office": "Консульство Колумбии",
+"ru_service": "Колумбийский паспорт и другие консульские услуги",
+"ru_client": "Граждане Колумбии за границей",
+"ru_scarcity": "По большинству городов дефицит не проверен. Брюссель пишет о высоком спросе и полностью занятом месяце, Стокгольм — что нет мест, значит всё занято; обе страницы без даты, прочитаны в декабре 2026.",
+"ru_blockers": "Министерство вводит проверку лица заявителя, чтобы убрать посредников: Вашингтон назван среди следующих, затем другие города Испании и Европы. Другие консульства Колумбии отменяют записи через посредников. В Бильбао запись личная и не передаётся. Для Вашингтона расписание противоречиво: пятница 10:00 или 25-е число. Берлин и Франкфурт не подтверждены. Сайты нам не открылись (403): до первого заказа проверить правила и проверку лица в городе клиента.",
+"profit": 2,
+"cities": [
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://washington.consulado.gov.co/ayuda/agendamiento-de-citas"
+},
+{
+"name": "París",
+"slug": "paris",
+"country": "Франция",
+"url": "https://paris.consulado.gov.co/ayuda/agendamiento-de-citas"
+},
+{
+"name": "Bilbao",
+"slug": "bilbao",
+"country": "Испания",
+"url": "https://bilbao.consulado.gov.co/ayuda/agendamiento-de-citas",
+"fact": "Según la página del consulado consultada en diciembre de 2026, en Bilbao las citas se abrían los viernes desde las 9:00 para la semana siguiente. La cita es personal e intransferible, y algunos consulados de Colombia anulan las citas pedidas a través de intermediarios."
+},
+{
+"name": "Berlín",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://berlin.consulado.gov.co/ayuda/agendamiento-de-citas"
+},
+{
+"name": "Fráncfort",
+"slug": "francfort",
+"country": "Германия",
+"url": "https://frankfurt.consulado.gov.co/acerca/atencion_usuario"
+},
+{
+"name": "Ámsterdam",
+"slug": "amsterdam",
+"country": "Нидерланды",
+"url": "https://amsterdam.consulado.gov.co/"
+},
+{
+"name": "Bruselas",
+"slug": "bruselas",
+"country": "Бельгия",
+"url": "https://bruselas.consulado.gov.co/ayuda/agendamiento-de-citas",
+"fact": "Según la página del consulado consultada en diciembre de 2026, en Bruselas las citas del mes siguiente se abrían en los últimos días del mes en curso y, por la alta demanda, el mes completo podía aparecer ocupado. Algunos consulados de Colombia anulan las citas pedidas a través de intermediarios.",
+"source": "https://bruselas.consulado.gov.co/ayuda/agendamiento-de-citas"
+},
+{
+"name": "Estocolmo",
+"slug": "estocolmo",
+"country": "Швеция",
+"url": "https://estocolmo.consulado.gov.co/ayuda/horarios-de-atencion",
+"fact": "Según la página del consulado consultada en diciembre de 2026, en Estocolmo la agenda se abría a mediados de cada mes, solo para el mes siguiente, y las citas canceladas volvían al calendario. Algunos consulados de Colombia anulan las citas pedidas a través de intermediarios.",
+"source": "https://estocolmo.consulado.gov.co/ayuda/horarios-de-atencion"
+}
+]
+},
+{
+"part": "pasaporte-colombia-gobernacion",
+"lang": "es",
+"h1": "Cita para pasaporte en {city}, Colombia",
+"place": "Oficina de pasaportes de la Gobernación en {city}",
+"service": "pasaporte colombiano",
+"release": "La cita se agenda en línea en el sitio oficial de pasaportes del Atlántico, después de hacer el primer pago.",
+"portal_url": "https://pasaportesatlantico.gov.co/",
+"ru_office": "Паспортный отдел департамента (Атлантико)",
+"ru_service": "Колумбийский паспорт внутри страны",
+"ru_client": "Жители Барранкильи и департамента Атлантико",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Запись открывается после первого платежа — его делает клиент. Правил о третьих лицах не найдено. До первого заказа посмотреть свободные даты в календаре.",
+"profit": 2,
+"cities": [
+{
+"name": "Barranquilla",
+"slug": "barranquilla",
+"country": "Колумбия",
+"url": "https://pasaportesatlantico.gov.co/"
+}
+]
+},
+{
+"part": "pasaporte-colombiano",
+"lang": "es",
+"h1": "Cita para pasaporte colombiano en {city}",
+"place": "Consulado de Colombia en {city}",
+"service": "pasaporte colombiano",
+"release": "Las citas se reservan en línea en la página oficial del consulado. Cada vez se abren solo los días más próximos y se ofrecen hasta agotar la disponibilidad. Algunos consulados de Colombia cancelan las citas obtenidas a través de intermediarios.",
+"portal_url": "https://www.cancilleria.gov.co/",
+"ru_office": "Консульство Колумбии",
+"ru_service": "Колумбийский паспорт и другие консульские услуги",
+"ru_client": "Граждане Колумбии, живущие в Канаде",
+"ru_scarcity": "Дефицит не проверен. На сайтах консульств (без даты, прочитано через поисковую выдержку 26.12.2026) сказано, что места дают «до исчерпания»: Торонто — с 8:00 на ближайшие 48 часов, Монреаль — по пятницам с 12:00 на следующую неделю. Сообщений о нехватке нет.",
+"ru_blockers": "Страницы консульств ответили отказом 403, прочитаны не напрямую. Нужен ли вход — не известно. Другие консульства Колумбии отменяют записи, полученные через посредников; для Торонто и Монреаля такого правила не видели — проверить до первого заказа. Ссылки записи: toronto.consulado.gov.co/ayuda/agendamiento-de-citas и montreal.consulado.gov.co/tramites-y-servicios/servicios-consulares; общий адрес семьи — сайт МИД, в файле его не было, открыть и сверить.",
+"profit": 2,
+"cities": [
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://toronto.consulado.gov.co/ayuda/agendamiento-de-citas",
+"fact": "En diciembre de 2026 la página del consulado en Toronto indicaba que las citas se ofrecen desde las 8:00 y solo para las 48 horas siguientes, hasta agotar la disponibilidad. Algunos consulados de Colombia cancelan las citas obtenidas a través de intermediarios.",
+"source": "https://toronto.consulado.gov.co/ayuda/agendamiento-de-citas"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://montreal.consulado.gov.co/tramites-y-servicios/servicios-consulares",
+"fact": "En diciembre de 2026 la página del consulado en Montreal indicaba que las citas se abren los viernes a las 12:00 y solo para la semana siguiente. Algunos consulados de Colombia cancelan las citas obtenidas a través de intermediarios.",
+"source": "https://montreal.consulado.gov.co/tramites-y-servicios/servicios-consulares"
+}
+]
+},
+{
+"part": "cita-pasaporte-colombia",
+"lang": "es",
+"h1": "Cita para pasaporte en {city}",
+"place": "Oficina de Pasaportes de la Gobernación de Antioquia en {city}",
+"service": "pasaporte colombiano",
+"release": "La Gobernación de Antioquia abre unas 2.500 citas al día, de lunes a viernes a las 8:00, en su sede electrónica. La propia página oficial advierte que las citas publicadas se agotan rápido. Antes de reservar hay que hacer un primer pago asociado al documento de identidad del titular.",
+"portal_url": "https://sedeelectronica.antioquia.gov.co/publicaciones/227/solicitud-de-citas-tramite-de-pasaportes/",
+"ru_office": "Паспортная служба правительства департамента Антьокия",
+"ru_service": "Колумбийский паспорт, первый и замена, внутри страны",
+"ru_client": "Жители Медельина и Антьокии, которым нужен загранпаспорт",
+"ru_scarcity": "Подтверждён: официальная страница и El Colombiano (3 августа 2026) пишут, что около 2 500 мест открываются по будням в 8:00 и быстро кончаются.",
+"ru_blockers": "До записи нужен первый платёж, привязанный к номеру документа клиента. Запись бесплатна, власти советуют не пользоваться посредниками; старое объявление называет процедуру личной и бесплатной (страница не открылась, 403). Отмены чужих записей в правилах не нашли. Прямую ссылку записи и необходимость входа проверить.",
+"profit": 3,
+"cities": [
+{
+"name": "Medellín",
+"slug": "medellin",
+"country": "Колумбия",
+"url": "https://sedeelectronica.antioquia.gov.co/publicaciones/227/solicitud-de-citas-tramite-de-pasaportes/",
+"fact": "En agosto de 2026 el diario El Colombiano informó de que las citas de pasaporte en Medellín se abren de lunes a viernes a las 8:00 y pueden agotarse en poco tiempo por la alta demanda.",
+"source": "https://www.elcolombiano.com/antioquia/como-sacar-pasaporte-antioquia-requisitos-costos-cita-2026-PK39553194"
+}
+]
+},
+{
+"part": "pasaporte-costarricense",
+"lang": "es",
+"h1": "Cita para pasaporte costarricense en {city}",
+"place": "Consulado de Costa Rica en {city}",
+"service": "pasaporte y cédula costarricense",
+"release": "El consulado atiende con cita previa. Las citas se reservan en línea en su página oficial de reservas.",
+"portal_url": "https://www.embassycr.org/en/consulados-item",
+"ru_office": "Консульство Коста-Рики",
+"ru_service": "Паспорт и удостоверение личности (cédula) гражданина Коста-Рики",
+"ru_client": "Граждане Коста-Рики, живущие в США и Колумбии",
+"ru_scarcity": "Дефицит не проверен: по паспортам сведений нет. В Боготе высокий спрос назван только для виз.",
+"ru_blockers": "Вход не упомянут. Запись в США — страницы Calendly консульств; виды услуг в Нью-Йорке и Майами не видны, до заказа убедиться, что паспорт там есть. Богота: нужен номер платежа Banco de Occidente, записать может родственник или друг, одна запись на человека, от платных посредников отговаривают.",
+"profit": 2,
+"cities": [
+{
+"name": "Los Ángeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://calendly.com/consuladocostaricalosangeles"
+},
+{
+"name": "Nueva York",
+"slug": "nueva-york",
+"country": "США",
+"url": "https://calendly.com/consuladocostaricanuevayork"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://calendly.com/consuladocostaricamiami"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://www.embajadadecostarica.org/agende-su-cita/",
+"fact": "En diciembre de 2026 la página de la embajada en Bogotá indicaba que el calendario de citas se abre con cerca de un mes y medio de antelación. La embajada admite una sola cita por persona y desaconseja recurrir a intermediarios de pago."
+}
+]
+},
+{
+"part": "croatian-passport",
+"lang": "en",
+"h1": "Croatian passport appointment in {city}",
+"place": "Croatian embassy or consulate in {city}",
+"service": "Croatian passport",
+"release": "Appointments are booked online through the Croatian Consular Portal, whose calendar runs up to 180 days ahead. The person applying for the passport must appear in person. Appointments for minors have to be requested separately.",
+"portal_url": "https://konzularniportal.mvep.hr/",
+"ru_office": "Посольство или консульство Хорватии",
+"ru_service": "Хорватский паспорт и другие консульские услуги для граждан",
+"ru_client": "Граждане Хорватии и потомки хорватов за границей",
+"ru_scarcity": "Подтверждён лишь для части городов, календарь прочитан 26.12.2026: Лондон — нет дней до 28.06.2027, Сидней — до 10.05.2027, Мельбурн — до 09.02.2027; в январе 2027 у Москвы и Бразилиа по одному свободному дню, у Перта и Тузлы по четыре. Большинство прочих открыто.",
+"ru_blockers": "Входа нет: имя, почта, телефон, адрес и капча; для паспорта ещё номера MBG и OIB. Запрета на запись другим лицом не нашли, записываться может только взрослый. Календарь читали по услуге выхода из гражданства, календарь паспорта (после формы с личными данными) не открывали — проверить до первого заказа.",
+"profit": 3,
+"cities": [
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://konzularniportal.mvep.hr/"
+},
+{
+"name": "Zurich",
+"slug": "zurich",
+"country": "Швейцария",
+"url": "https://konzularniportal.mvep.hr/"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1",
+"fact": "In December 2026 the Croatian consular calendar for London, opened for citizenship matters, showed no free day before 28 June 2027."
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1",
+"fact": "In December 2026 the Croatian consular calendar for Sydney, opened for citizenship matters, showed no free day before 10 May 2027."
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1",
+"fact": "In December 2026 the Croatian consular calendar for Melbourne, opened for citizenship matters, showed no free day before 9 February 2027."
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1",
+"fact": "In December 2026 the Croatian consular calendar for Perth, opened for citizenship matters, showed four free days in the whole of January 2027."
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1",
+"fact": "In December 2026 the Croatian consular calendar for Moscow, opened for citizenship matters, showed a single free day in the whole of January 2027."
+},
+{
+"name": "Brasilia",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1",
+"fact": "In December 2026 the Croatian consular calendar for Brasilia, opened for citizenship matters, showed a single free day in the whole of January 2027."
+},
+{
+"name": "Tuzla",
+"slug": "tuzla",
+"country": "Босния и Герцеговина",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1",
+"fact": "In December 2026 the Croatian consular calendar for Tuzla, opened for citizenship matters, showed four free days in the whole of January 2027."
+},
+{
+"name": "Banja Luka",
+"slug": "banja-luka",
+"country": "Босния и Герцеговина",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Livno",
+"slug": "livno",
+"country": "Босния и Герцеговина",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Mostar",
+"slug": "mostar",
+"country": "Босния и Герцеговина",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Sarajevo",
+"slug": "sarajevo",
+"country": "Босния и Герцеговина",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Vitez",
+"slug": "vitez",
+"country": "Босния и Герцеговина",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Pécs",
+"slug": "pecs",
+"country": "Венгрия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Kotor",
+"slug": "kotor",
+"country": "Черногория",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Podgorica",
+"slug": "podgorica",
+"country": "Черногория",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://konzularniportal.mvep.hr/Services/putne-isprave/putovnica?visibility=1"
+}
+]
+},
+{
+"part": "mup-id-card-appointment",
+"lang": "en",
+"h1": "MUP ID card and passport appointment in {city}",
+"place": "Croatian police administrative office (MUP) in {city}",
+"service": "ID card, passport, residence registration",
+"release": "Times are reserved online in eRedomat, the queue system of the Croatian Ministry of the Interior. Each office opens a rolling window, from 3 to 30 days ahead depending on the office. One user can hold only one active number at a time.",
+"portal_url": "https://redomat.mup.hr/",
+"ru_office": "Полиция Хорватии (MUP), окно административных дел",
+"ru_service": "Удостоверение личности, паспорт, регистрация проживания, в части отделов права, машины и вид на жительство",
+"ru_client": "Жители Хорватии и иностранцы, живущие там",
+"ru_scarcity": "Дефицит частичный и не перепроверен. По данным портала 26.12.2026 (праздники): Винковци и Макарска — нет времени во всём окне 7 дней, Риека — первое 14 января, Загреб (Вуковарска), Задар, Сплит, Имотски — 7 января. Во многих отделах время есть в ближайшие дни; публикаций о нехватке нет.",
+"ru_blockers": "Входа не видели, есть reCAPTCHA. Запрета записывать другого в условиях не нашли; один активный номер на устройство (cookie). Последний шаг записи не открывали. Набор услуг у отделов разный, включена ли бронь в каждом — проверить. Есть и живая очередь, это снижает ценность.",
+"profit": 2,
+"cities": [
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Velika Gorica",
+"slug": "velika-gorica",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Zabok",
+"slug": "zabok",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Karlovac",
+"slug": "karlovac",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Varaždin",
+"slug": "varazdin",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Čakovec",
+"slug": "cakovec",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Rijeka",
+"slug": "rijeka",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/",
+"fact": "In late December 2026 the ministry's reservation system showed 14 January 2027 as the first free time for ID cards and passports in Rijeka."
+},
+{
+"name": "Šibenik",
+"slug": "sibenik",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Zadar",
+"slug": "zadar",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Kaštela",
+"slug": "kastela",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Split",
+"slug": "split",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Sinj",
+"slug": "sinj",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Solin",
+"slug": "solin",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Osijek",
+"slug": "osijek",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Rovinj",
+"slug": "rovinj",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Pula",
+"slug": "pula",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Vinkovci",
+"slug": "vinkovci",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/",
+"fact": "In late December 2026 the ministry's reservation system showed no free time for ID cards and passports in Vinkovci in its whole 7-day window."
+},
+{
+"name": "Makarska",
+"slug": "makarska",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/",
+"fact": "In late December 2026 the ministry's reservation system showed no free time for ID cards and passports in Makarska in its whole 7-day window."
+},
+{
+"name": "Imotski",
+"slug": "imotski",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Vrgorac",
+"slug": "vrgorac",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Metković",
+"slug": "metkovic",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+},
+{
+"name": "Dubrovnik",
+"slug": "dubrovnik",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/"
+}
+]
+},
+{
+"part": "czech-passport",
+"lang": "en",
+"h1": "Czech passport appointment in {city}",
+"place": "Consular section of the Czech Embassy in {city}",
+"service": "Czech passport and ID card",
+"release": "The consular section works by appointment only, booked online at least 14 days ahead. Visits are on Monday and Wednesday from 9:30 to 12:00. Each service needs its own booking.",
+"portal_url": "https://mzv.gov.cz/luxembourg/cz/konzularni_informace/index.html",
+"ru_office": "Консульский отдел посольства Чехии",
+"ru_service": "Чешский паспорт, удостоверение личности, ЗАГС, гражданство, заверения",
+"ru_client": "Граждане Чехии, живущие в Люксембурге",
+"ru_scarcity": "Дефицит не проверен: сведений о нехватке нет.",
+"ru_blockers": "Запись на cal.com/konzularnioddelenizuczlucemburk; вход не упомянут, саму форму не открывали. О посредниках ничего не сказано. На каждую услугу отдельная запись; отмена не позже чем за 2 рабочих дня.",
+"profit": 2,
+"cities": [
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург",
+"url": "https://cal.com/konzularnioddelenizuczlucemburk"
+}
+]
+},
+{
+"part": "danish-language-citizenship-test",
+"lang": "en",
+"h1": "Danish language or citizenship test in {city}",
+"place": "Danish language centre in {city}",
+"service": "Danish language or citizenship test",
+"release": "The state tests are held twice a year, and candidates register directly with the language centre. For summer 2027 the written Danish exams are on 11 to 13 May with registration until 1 March, and the citizenship and permanent residence tests are on 26 May with registration until 21 April. The day registration opens differs from centre to centre.",
+"portal_url": "https://danskogproever.dk/sprogcenter/sprogcentre/",
+"ru_office": "Языковой центр Дании",
+"ru_service": "Экзамены Prøve i Dansk 1–3, тест на гражданство (Indfødsretsprøven) и на постоянное проживание (Medborgerskabsprøven)",
+"ru_client": "Иностранцы в Дании, которым нужны гражданство или постоянный вид на жительство",
+"ru_scarcity": "Дефицит не проверен. В магазине Греве «0 из 175 мест» на 25.11.2026, но регистрация уже была закрыта по сроку, распродажу это не доказывает. Центр вправе отказать опоздавшему, если мест нет; Хорсенс закрывает набор на 25 участниках.",
+"ru_blockers": "Нужны имя и номер CPR (у A2B есть отметка для людей без CPR), в Греве ещё гражданство. MitID не видели, но формы Ольборга, Вайле и Нестведа не открывали. О третьих лицах ничего не сказано. Оденсе, Эсбьерг, Обенро, Рённе и Нествед показывали закрытую осень 2026 — найти свежие ссылки. Проверить, какие экзамены даёт город и где сдают в Греве.",
+"profit": 2,
+"cities": [
+{
+"name": "Greve",
+"slug": "greve",
+"country": "Дания",
+"url": "https://www.clavis.org/vare/proever-og-eksamen/indfoedsretsproeven/",
+"source": "https://www.clavis.org/vare/proever-og-eksamen/indfoedsretsproeven/"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://cph.ucplusdansk.dk/vare/proeve-i-dansk-3-sommer-2027/"
+},
+{
+"name": "Holbæk",
+"slug": "holbaek",
+"country": "Дания",
+"url": "https://cph.ucplusdansk.dk/vare/proeve-i-dansk-3-sommer-2027/"
+},
+{
+"name": "Ringsted",
+"slug": "ringsted",
+"country": "Дания",
+"url": "https://cph.ucplusdansk.dk/vare/proeve-i-dansk-3-sommer-2027/"
+},
+{
+"name": "Roskilde",
+"slug": "roskilde",
+"country": "Дания",
+"url": "https://cph.ucplusdansk.dk/vare/proeve-i-dansk-3-sommer-2027/"
+},
+{
+"name": "Ringkøbing",
+"slug": "ringkobing",
+"country": "Дания",
+"url": "https://cph.ucplusdansk.dk/vare/proeve-i-dansk-3-sommer-2027/"
+},
+{
+"name": "Sønderborg",
+"slug": "sonderborg",
+"country": "Дания",
+"url": "https://cph.ucplusdansk.dk/vare/proeve-i-dansk-3-sommer-2027/"
+},
+{
+"name": "Tønder",
+"slug": "tonder",
+"country": "Дания",
+"url": "https://cph.ucplusdansk.dk/vare/proeve-i-dansk-3-sommer-2027/"
+},
+{
+"name": "Frederiksberg",
+"slug": "frederiksberg",
+"country": "Дания",
+"url": "https://speakspeak.dk/proever/indfoedsretsproeven/"
+},
+{
+"name": "Helsingør",
+"slug": "helsingor",
+"country": "Дания",
+"url": "https://speakspeak.dk/proever/indfoedsretsproeven/"
+},
+{
+"name": "Glostrup",
+"slug": "glostrup",
+"country": "Дания",
+"url": "https://vskdansk.dk/vare/proeve-i-dansk-3/"
+},
+{
+"name": "Hillerød",
+"slug": "hillerod",
+"country": "Дания",
+"url": "https://www.scno.dk/prover"
+},
+{
+"name": "Køge",
+"slug": "koge",
+"country": "Дания",
+"url": "https://cdishop.dk/shop/proever-3c1.html"
+},
+{
+"name": "Næstved",
+"slug": "naestved",
+"country": "Дания",
+"url": "https://nk02.nemtilmeld.dk/2587/"
+},
+{
+"name": "Nykøbing Falster",
+"slug": "nykobing-falster",
+"country": "Дания",
+"url": "https://guld-sprog.dk/vidensproever/"
+},
+{
+"name": "Kalundborg",
+"slug": "kalundborg",
+"country": "Дания",
+"url": "https://kalundborgsprogcenter.dk/proever/"
+},
+{
+"name": "Aarhus",
+"slug": "aarhus",
+"country": "Дания",
+"url": "https://www.a2b.dk/shop/produkter/eksamen-og-proever/proeve-i-dansk-3/"
+},
+{
+"name": "Hjørring",
+"slug": "hjorring",
+"country": "Дания",
+"url": "https://www.a2b.dk/shop/produkter/eksamen-og-proever/proeve-i-dansk-3/"
+},
+{
+"name": "Hobro",
+"slug": "hobro",
+"country": "Дания",
+"url": "https://www.a2b.dk/shop/produkter/eksamen-og-proever/proeve-i-dansk-3/"
+},
+{
+"name": "Birkelse",
+"slug": "birkelse",
+"country": "Дания",
+"url": "https://www.a2b.dk/shop/produkter/eksamen-og-proever/proeve-i-dansk-3/"
+},
+{
+"name": "Thisted",
+"slug": "thisted",
+"country": "Дания",
+"url": "https://www.a2b.dk/shop/produkter/eksamen-og-proever/proeve-i-dansk-3/"
+},
+{
+"name": "Herning",
+"slug": "herning",
+"country": "Дания",
+"url": "https://sprogcentermidt.dk/proever/",
+"fact": "The language centre in Herning set 4 January 2027 at 08:00 as the opening of registration for the summer 2027 tests."
+},
+{
+"name": "Horsens",
+"slug": "horsens",
+"country": "Дания",
+"url": "https://sprogcentermidt.dk/proever/",
+"fact": "The language centre in Horsens set 4 January 2027 at 08:00 as the opening of registration for the summer 2027 tests, and it closes registration at 25 participants."
+},
+{
+"name": "Randers",
+"slug": "randers",
+"country": "Дания",
+"url": "https://sprogcenter.randers.dk/proever/proeve-i-dansk-1-2-og-3/",
+"fact": "The language centre in Randers set 1 January 2027 as the opening day of registration for the summer 2027 tests."
+},
+{
+"name": "Viborg",
+"slug": "viborg",
+"country": "Дания",
+"url": "https://sprogcenter.viborg.dk/proever-og-eksamen/danskproever-fakta-og-tilmelding/"
+},
+{
+"name": "Aars",
+"slug": "aars",
+"country": "Дания",
+"url": "https://shop.hfvucnord.dk/formular/tilmelding-til-prver-danskuddannelsen"
+},
+{
+"name": "Aalborg",
+"slug": "aalborg",
+"country": "Дания",
+"url": "https://sprogcentertilmelding.aalborg.dk/prove.aspx"
+},
+{
+"name": "Kolding",
+"slug": "kolding",
+"country": "Дания",
+"url": "https://sprogskolen.kolding.dk/proever/tilmeldinghvordan-foregaar-indfoedsretsproeven",
+"fact": "The language centre in Kolding set 11 January 2027 as the opening day of registration for the summer 2027 tests."
+},
+{
+"name": "Vejle",
+"slug": "vejle",
+"country": "Дания",
+"url": "https://www.sprogcentervejle.dk/da/proever/indfoedsretsproeve/",
+"fact": "The language centre in Vejle set 15 January 2027 as the opening day of registration for the summer 2027 Danish exams and 25 January 2027 for the citizenship test."
+},
+{
+"name": "Odense",
+"slug": "odense",
+"country": "Дания",
+"url": "https://jobogdansk.aof.dk/produkt/proeve-i-dansk-3/"
+},
+{
+"name": "Esbjerg",
+"slug": "esbjerg",
+"country": "Дания",
+"url": "https://jobogdansk.aof.dk/produkt/proeve-i-dansk-3/"
+},
+{
+"name": "Aabenraa",
+"slug": "aabenraa",
+"country": "Дания",
+"url": "https://jobogdansk.aof.dk/produkt/proeve-i-dansk-3/"
+},
+{
+"name": "Rønne",
+"slug": "ronne",
+"country": "Дания",
+"url": "https://jobogdansk.aof.dk/produkt/proeve-i-dansk-3/"
+}
+]
+},
+{
+"part": "danish-passport",
+"lang": "en",
+"h1": "Danish passport appointment in {city}",
+"place": "Danish embassy or consulate in {city}",
+"service": "Danish passport",
+"release": "Appointments are booked online in the official booking calendar of the Danish embassy or consulate.",
+"portal_url": "https://book.um.dk/booking/home",
+"ru_office": "Посольство или консульство Дании",
+"ru_service": "Датский паспорт",
+"ru_client": "Граждане Дании, живущие за границей",
+"ru_scarcity": "Дефицит не подтверждён датой. Лондон (страница без даты): нет мест в пределах шести недель — значит всё занято, в пик долгое ожидание, советуют смотреть каждый день. По другим городам сведений нет.",
+"ru_blockers": "UM.Book входа не требует, насколько видно; Гамбург, Чикаго и Нью-Йорк — SuperSaaS со входом, учётную запись заводить под клиента. О посредниках ничего не сказано. Для Осло, Вены и Хьюстона список услуг не раскрывали — проверить, что паспорт там есть.",
+"profit": 2,
+"cities": [
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://book.um.dk/booking/home?id=86&meetingTypeId=92",
+"fact": "As of December 2026 the Danish embassy in Dublin opens appointments up to 30 days ahead."
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://book.um.dk/booking/home?id=3"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://book.um.dk/booking/home?id=16"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://book.um.dk/booking/home?id=12"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://book.um.dk/booking/home?id=6"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://book.um.dk/booking/home?id=11"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://book.um.dk/booking/home?id=107"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://book.um.dk/booking/home?id=14"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://book.um.dk/booking/home?id=31"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://www.supersaas.com/schedule/login/gklchi/Appointment"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://www.supersaas.com/schedule/login/gklnyc/Consulate_General_New_York"
+},
+{
+"name": "Palo Alto",
+"slug": "palo-alto",
+"country": "США",
+"url": "https://www.supersaas.com/schedule/Konsulatet_Silicon_Valley/Consular_Calendar_Palo_Alto"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://www.supersaas.com/schedule/Konsulatet_Silicon_Valley/Consular_Service_Los_Angeles"
+}
+]
+},
+{
+"part": "siri-biometrics-appointment",
+"lang": "en",
+"h1": "SIRI biometrics appointment in {city}",
+"place": "SIRI citizen centre in {city}",
+"service": "residence permit biometrics",
+"release": "Appointments are booked online on the official SIRI page. SIRI tells applicants to take the first available time and to write to it if nothing can be booked within 14 days. In September 2026 SIRI reported high demand and temporarily extended the deadline for biometrics from 2 to 4 weeks.",
+"portal_url": "https://nyidanmark.dk/en-GB/Contact-us/Contact-SIRI/Book-an-appointment-at-SIRI",
+"ru_office": "Датское агентство SIRI, центр обслуживания",
+"ru_service": "Биометрия для вида на жительство, документы ЕС, разрешение на повторный въезд",
+"ru_client": "Иностранные работники, студенты, члены их семей и граждане ЕС в Дании",
+"ru_scarcity": "Высокий спрос подтверждён SIRI 09.09.2026: срок сдачи биометрии временно продлён с 2 до 4 недель. О полном отсутствии мест не говорится, по городам данных нет.",
+"ru_blockers": "Вход на официальной странице не упомянут; форма cleverQ не загрузилась — открыть до первого заказа. О третьих лицах ничего не сказано. Борнхольм принимает лишь в отдельные вторники. Полный список отделений сверить.",
+"profit": 3,
+"cities": [
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://nyidanmark.dk/en-GB/Contact-us/Contact-SIRI/Book-an-appointment-at-SIRI"
+},
+{
+"name": "Aarhus",
+"slug": "aarhus",
+"country": "Дания",
+"url": "https://nyidanmark.dk/en-GB/Contact-us/Contact-SIRI/Book-an-appointment-at-SIRI"
+},
+{
+"name": "Odense",
+"slug": "odense",
+"country": "Дания",
+"url": "https://nyidanmark.dk/en-GB/Contact-us/Contact-SIRI/Book-an-appointment-at-SIRI"
+},
+{
+"name": "Aalborg",
+"slug": "aalborg",
+"country": "Дания",
+"url": "https://nyidanmark.dk/en-GB/Contact-us/Contact-SIRI/Book-an-appointment-at-SIRI"
+},
+{
+"name": "Esbjerg",
+"slug": "esbjerg",
+"country": "Дания",
+"url": "https://nyidanmark.dk/en-GB/Contact-us/Contact-SIRI/Book-an-appointment-at-SIRI"
+},
+{
+"name": "Sønderborg",
+"slug": "sonderborg",
+"country": "Дания",
+"url": "https://nyidanmark.dk/en-GB/Contact-us/Contact-SIRI/Book-an-appointment-at-SIRI"
+},
+{
+"name": "Rønne",
+"slug": "ronne",
+"country": "Дания",
+"url": "https://nyidanmark.dk/en-GB/Contact-us/Contact-SIRI/Book-an-appointment-at-SIRI"
+}
+]
+},
+{
+"part": "denmark-residence-permit",
+"lang": "en",
+"h1": "Danish residence permit appointment in {city}",
+"place": "Visa application centre for Denmark in {city}",
+"service": "Danish residence and work permit",
+"release": "The application is handed in at the visa application centre that takes Danish cases. Appointments are handled by the centre itself, not by the Danish foreign ministry.",
+"portal_url": "https://um.dk/en/travel-and-residence/where-to-apply",
+"ru_office": "Визовый центр, принимающий дела Дании (VFS Global)",
+"ru_service": "Датский вид на жительство и разрешение на работу: подача за границей",
+"ru_client": "Работники, студенты и члены семей, переезжающие в Данию",
+"ru_scarcity": "Дефицит не проверен ни в одном городе.",
+"ru_blockers": "Страницы VFS автоматически не читались (403); кнопку записи видели только у Ганы и США. Онлайн-запись, вход и правила о третьих лицах проверить в каждом городе до заказа. Баку, Приштина, Лилонгве, Сеул и Коломбо — через центр Норвегии. Ссылки Колумбии, Эквадора и ОАЭ ведут на сайты посольств, часть старых ссылок может не работать. Часть городов пересекается со страницами denmark-visa.",
+"profit": 2,
+"cities": [
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://visa.vfsglobal.com/arg/en/dnk/"
+},
+{
+"name": "Adelaide",
+"slug": "adelaide",
+"country": "Австралия",
+"url": "https://www.vfsglobal.com/denmark/australia/"
+},
+{
+"name": "Brisbane",
+"slug": "brisbane",
+"country": "Австралия",
+"url": "https://www.vfsglobal.com/denmark/australia/"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://www.vfsglobal.com/denmark/australia/"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://www.vfsglobal.com/denmark/australia/"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://www.vfsglobal.com/denmark/australia/"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://www.vfsglobal.com/denmark/australia/"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://visa.vfsglobal.com/aze/en/nor/"
+},
+{
+"name": "Manama",
+"slug": "manama",
+"country": "Бахрейн",
+"url": "https://www.vfsglobal.com/denmark/bahrain/"
+},
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://www.vfsglobal.com/Denmark/Bangladesh/"
+},
+{
+"name": "Minsk",
+"slug": "minsk",
+"country": "Белоруссия",
+"url": "https://visa.vfsglobal.by/blr/en/dnk/"
+},
+{
+"name": "La Paz",
+"slug": "la-paz",
+"country": "Боливия",
+"url": "https://www.vfsglobal.com/Denmark/Bolivia/"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://visa.vfsglobal.com/bra/en/dnk/attend-centre/sao-paulo"
+},
+{
+"name": "Phnom Penh",
+"slug": "phnom-penh",
+"country": "Камбоджа",
+"url": "https://visa.vfsglobal.com/khm/en/dnk"
+},
+{
+"name": "Edmonton",
+"slug": "edmonton",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/dnk/"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/dnk/"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/dnk/"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/dnk/"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://visa.vfsglobal.com/chl/en/dnk"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия"
+},
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://www.vfsglobal.com/Denmark/Egypt/"
+},
+{
+"name": "Alexandria",
+"slug": "alexandria",
+"country": "Египет",
+"url": "https://www.vfsglobal.com/Denmark/Egypt/"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://www.vfsglobal.com/Denmark/Ethiopia/"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://www.vfsglobal.com/denmark/Ghana/"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://visa.vfsglobal.com/hkg/en/dnk/"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://www.vfsglobal.com/Denmark/Indonesia/"
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://visa.vfsglobal.com/irn/en/dnk/"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://www.vfsglobal.com/Denmark/Ireland/"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://www.vfsglobal.com/Denmark/Israel/"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.vfsglobal.com/Denmark/Japan/"
+},
+{
+"name": "Almaty",
+"slug": "almaty",
+"country": "Казахстан"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://www.vfsglobal.com/denmark/kenya/"
+},
+{
+"name": "Pristina",
+"slug": "pristina",
+"country": "Косово",
+"url": "https://visa.vfsglobal.com/xkx/en/nor"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://www.vfsglobal.com/Denmark/Kuwait/"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://www.vfsglobal.com/Denmark/Lebanon/"
+},
+{
+"name": "Lilongwe",
+"slug": "lilongwe",
+"country": "Малави",
+"url": "https://visa.vfsglobal.com/mwi/en/nor"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://visa.vfsglobal.com/mys/en/dnk/"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://www.vfsglobal.com/Denmark/Mexico/English/index.html"
+},
+{
+"name": "Kathmandu",
+"slug": "kathmandu",
+"country": "Непал",
+"url": "https://www.vfsglobal.com/denmark/nepal/"
+},
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"url": "https://www.vfsglobal.com/denmark/newzealand/"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://www.vfsglobal.com/Denmark/Nigeria/"
+},
+{
+"name": "Lagos",
+"slug": "lagos",
+"country": "Нигерия",
+"url": "https://www.vfsglobal.com/Denmark/Nigeria/"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://www.vfsglobal.com/Denmark/Oman/"
+},
+{
+"name": "Ramallah",
+"slug": "ramallah",
+"country": "Палестина",
+"url": "https://visa.vfsglobal.com/pse/en/dnk/"
+},
+{
+"name": "Cebu",
+"slug": "cebu",
+"country": "Филиппины",
+"url": "https://www.vfsglobal.com/Denmark/Philippines/"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://www.vfsglobal.com/Denmark/Philippines/"
+},
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://visa.vfsglobal.com/rwa/en/dnk/"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/dnk/"
+},
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/dnk/"
+},
+{
+"name": "Al Khobar",
+"slug": "al-khobar",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/dnk/"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://visa.vfsglobal.com/sen/en/dnk"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://www.vfsglobal.com/Denmark/Serbia/English/index.html"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://www.vfsglobal.com/Denmark/Singapore/"
+},
+{
+"name": "Johannesburg",
+"slug": "johannesburg",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/dnk"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/dnk"
+},
+{
+"name": "Durban",
+"slug": "durban",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/dnk"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/dnk"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://www.vfsglobal.com/norway/southkorea/english/index.html"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://visa.vfsglobal.com/lka/en/nor"
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань",
+"url": "https://www.vfsglobal.com/Denmark/Taiwan/"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://www.vfsglobal.com/Denmark/Tanzania/"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://visa.vfsglobal.com/tun/en/dnk"
+},
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://www.vfsglobal.com/Denmark/Uganda/"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://www.vfsglobal.com/Denmark/Ukraine/"
+},
+{
+"name": "Lviv",
+"slug": "lviv",
+"country": "Украина",
+"url": "https://www.vfsglobal.com/Denmark/Ukraine/"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://fae.um.dk/en/travel-and-residence/"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://fae.um.dk/en/travel-and-residence/"
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://visa.vfsglobal.com/one-pager/denmark/uk/english/"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://visa.vfsglobal.com/one-pager/denmark/uk/english/"
+},
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://visa.vfsglobal.com/one-pager/denmark/uk/english/"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/dnk/"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/dnk/"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/dnk/"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/dnk/"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/dnk/"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/dnk/"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/dnk/"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/dnk/"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://www.vfsglobal.com/Denmark/Vietnam/"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://www.vfsglobal.com/Denmark/Vietnam/"
+}
+]
+},
+{
+"part": "passeport-congolais-rdc",
+"lang": "fr",
+"h1": "Rendez-vous passeport congolais (RDC) à {city}",
+"place": "Ambassade de la RDC à {city}",
+"service": "passeport biométrique congolais",
+"release": "Le rendez-vous de capture biométrique se prend en ligne sur le site de l'ambassade, après la demande et le paiement sur passeport.gouv.cd. La date choisie doit se situer au moins sept jours ouvrables après le paiement. Le rendez-vous est strictement nominatif.",
+"portal_url": "https://ambardcparis.com/rendez-vous/",
+"ru_office": "Посольство Демократической Республики Конго",
+"ru_service": "Биометрический паспорт ДР Конго: запись на снятие биометрии",
+"ru_client": "Граждане ДР Конго, живущие во Франции",
+"ru_scarcity": "Дефицит не проверен: сведений о нехватке нет.",
+"ru_blockers": "Сначала заявка и оплата на passeport.gouv.cd, дата — не раньше семи рабочих дней после оплаты (объявление от 27.01.2026). Запись строго на имя заявителя, но запрета записать за него не нашли. Вход не упомянут.",
+"profit": 2,
+"cities": [
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://ambardcparis.com/rendez-vous/"
+}
+]
+},
+{
+"part": "romania-residence-permit",
+"lang": "en",
+"h1": "Romanian residence permit appointment in {city}",
+"place": "General Inspectorate for Immigration (IGI) in {city}",
+"service": "Romanian residence permit",
+"release": "Appointments are booked online through an account on the portal of the General Inspectorate for Immigration. Once the confirmation e-mail arrives, the applicant has 4 days to confirm the appointment and upload the documents, otherwise it is cancelled. Under the portal's terms the appointment is personal and cannot be transferred, only the applicant may book, and an account used by someone else may be blocked permanently.",
+"portal_url": "https://portaligi.mai.gov.ro/portaligi/",
+"ru_office": "Генеральный инспекторат по иммиграции Румынии (IGI)",
+"ru_service": "Вид на жительство и продление пребывания в Румынии",
+"ru_client": "Иностранцы, живущие в Румынии",
+"ru_scarcity": "Дефицит не проверен: источника нет.",
+"ru_blockers": "ВЫСОКИЙ РИСК: проверяющий пометил «не продавать». Условия портала запрещают действовать за другого через учётную запись, ботов, скрипты и слежение за календарём; передача пароля может навсегда заблокировать запись клиента. Нужна учётная запись с подтверждённой почтой; 4 дня на подтверждение и загрузку документов. Страницу записи не открывали. До первого заказа решить, берёмся ли вообще.",
+"profit": 1,
+"cities": [
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://portaligi.mai.gov.ro/portaligi/",
+"source": "not stated"
+}
+]
+},
+{
+"part": "dmv-appointment",
+"lang": "en",
+"h1": "DMV appointment in {city}",
+"place": "County Division of Motor Vehicles and Licensing, {city}",
+"service": "driver's license, state ID, vehicle services",
+"release": "Appointments at the Kahului, Kihei and Lahaina offices are booked online on the county website, one appointment per person. The county cancels appointments made by a company or a paid agency. Road tests are booked by phone only.",
+"portal_url": "https://www.mauicounty.gov/DMVLappointments",
+"ru_office": "Управление автотранспорта и лицензий округа Мауи (DMVL)",
+"ru_service": "Водительские права, удостоверение штата, операции с автомобилем",
+"ru_client": "Жители острова Мауи",
+"ru_scarcity": "Дефицит не проверен: источников за 2026 год нет.",
+"ru_blockers": "Запись, сделанную компанией или платным агентством, отменяют на месте. Одна запись на человека. Страница записи не открылась (403), правила взяты из поисковых выдержек; экзамен по вождению — только по телефону.",
+"profit": 2,
+"cities": [
+{
+"name": "Maui",
+"slug": "maui",
+"country": "США",
+"url": "https://www.mauicounty.gov/DMVLappointments"
+}
+]
+},
+{
+"part": "hawaii-drivers-license",
+"lang": "en",
+"h1": "Driver's license appointment in {city}",
+"place": "Driver licensing centers and satellite city halls in {city}",
+"service": "driver's license and state ID",
+"release": "Appointments are booked online in the city's AlohaQ system, and next-day slots are added daily at 4:15 p.m. Slots for extended-hours Saturday renewals open at 4:15 p.m. on the Wednesday before. Each person may hold one appointment, the last name on the ticket must match the applicant, and a ticket cannot be transferred or sold.",
+"portal_url": "https://alohaq.honolulu.gov/?0",
+"ru_office": "Центры водительских прав и районные отделения мэрии (AlohaQ)",
+"ru_service": "Водительские права и удостоверение штата: выдача и продление",
+"ru_client": "Жители острова Оаху, которым нужны права или удостоверение штата",
+"ru_scarcity": "05.08.2026 Hawaii News Now: спрос на очную запись на пике. 30.04.2026 Star-Advertiser (только поисковая выдержка): нехватка записи по острову, два месяца ожидания в Каполеи.",
+"ru_blockers": "Учётная запись не нужна, но приходит код по SMS. Фамилия в талоне должна совпадать с заявителем, талон нельзя передать или продать, одна запись на человека. Проверить: как получать код SMS клиента и открыт ли офис Ваианаэ.",
+"profit": 3,
+"cities": [
+{
+"name": "Honolulu",
+"slug": "honolulu",
+"country": "США",
+"url": "https://alohaq.honolulu.gov/?0",
+"fact": "In August 2026 Hawaii News Now reported that demand for in-person license appointments in Honolulu was at a peak. The last name on the ticket must match the applicant, and a ticket cannot be transferred or sold.",
+"source": "https://www.hawaiinewsnow.com/2026/08/05/honolulu-adjusts-permit-testing-expand-license-renewal-appointments/"
+}
+]
+},
+{
+"part": "hora-licencia-de-conducir",
+"lang": "es",
+"h1": "Hora para licencia de conducir en {city}",
+"place": "Departamento de Tránsito de la Municipalidad de {city}",
+"service": "licencia de conducir",
+"release": "La hora se solicita en línea en el sitio de la municipalidad. Primero se suben los documentos para su revisión y después se envía por WhatsApp el enlace al calendario.",
+"portal_url": "https://www.temuco.cl/tramites-online/reserva-de-horas-licencia-de-conducir/",
+"ru_office": "Управление дорожного движения муниципалитета",
+"ru_service": "Водительские права: продление и первая выдача",
+"ru_client": "Жители Темуко, которым нужны права",
+"ru_scarcity": "Страница муниципалитета 26.12.2026 сообщает, что календарь полон из-за высокого спроса и временно закрыт. Дата самого объявления не указана, оно может быть старым; отдельного источника за 2026 год нет.",
+"ru_blockers": "Запись сейчас закрыта, срок открытия не назван. Сначала проверяют документы, ссылка на календарь приходит в WhatsApp заявителя. Перед первым заказом проверить, открыт ли календарь; правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Temuco",
+"slug": "temuco",
+"country": "Чили",
+"url": "https://www.temuco.cl/tramites-online/reserva-de-horas-licencia-de-conducir/",
+"fact": "En diciembre de 2026 la página de la Municipalidad de Temuco indicaba que la agenda estaba completa por la alta demanda y que el calendario se reabriría más adelante.",
+"source": "https://www.temuco.cl/tramites-online/reserva-de-horas-licencia-de-conducir/"
+}
+]
+},
+{
+"part": "rendez-vous-commission-medicale-permis",
+"lang": "fr",
+"h1": "Rendez-vous commission médicale du permis à {city}",
+"place": "Commission médicale du permis de conduire à {city}",
+"service": "commission médicale du permis",
+"release": "Les rendez-vous se prennent en ligne sur le site de la préfecture de l'Hérault. La préfecture indique ouvrir plus de 150 créneaux chaque lundi à 7 h. La commission est réservée aux habitants du département et aux infractions commises dans l'Hérault.",
+"portal_url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/",
+"ru_office": "Медицинская комиссия по водительским правам, префектура Эро",
+"ru_service": "Медкомиссия для водительских прав",
+"ru_client": "Водители департамента Эро и нарушители, лишённые прав в нём",
+"ru_scarcity": "25.03.2026: больше двух месяцев попыток по понедельникам в 07:00 без места; ответ префектуры 30.03.2026 подтверждает 150 с лишним мест каждый понедельник и около 20 % неявок.",
+"ru_blockers": "Только жители департамента или нарушение, совершённое в нём. Правил о третьих лицах не найдено; страница префектуры не открылась — осмотреть форму до первого заказа.",
+"profit": 4,
+"cities": [
+{
+"name": "Montpellier",
+"slug": "montpellier",
+"country": "Франция",
+"url": "https://www.herault.gouv.fr/demarches/prendre-un-rendez-vous/prendre-un-rendez-vous",
+"fact": "En mars 2026, un usager a signalé sur la plateforme publique Services Publics + plus de deux mois de tentatives le lundi à 7 h sans obtenir de place à Montpellier.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7267997_comission-medicale-pour-permis-de-conduire"
+}
+]
+},
+{
+"part": "rendez-vous-commission-medicale-permis",
+"lang": "fr",
+"h1": "Rendez-vous commission médicale du permis à {city}",
+"place": "Commission médicale du permis de conduire à {city}",
+"service": "commission médicale du permis",
+"release": "Les rendez-vous se prennent en ligne sur le site de la préfecture des Pyrénées-Orientales.",
+"portal_url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/",
+"ru_office": "Медицинская комиссия по водительским правам, префектура Восточных Пиренеев",
+"ru_service": "Медкомиссия для водительских прав",
+"ru_client": "Водители после лишения или приостановки прав и все, кому нужна медкомиссия",
+"ru_scarcity": "03.02.2026: префектура подтверждает среднее ожидание около трёх месяцев из-за большого спроса. Это долгое ожидание, а не отсутствие мест.",
+"ru_blockers": "Подтверждение по ссылке из письма. Календарь на 8 недель и совет «понедельник, 08:00» — из старого ответа, не проверены. Страница не открылась; правил о третьих лицах не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Perpignan",
+"slug": "perpignan",
+"country": "Франция",
+"url": "https://www.pyrenees-orientales.gouv.fr/index.php/booking/create/20835",
+"fact": "En février 2026, la préfecture des Pyrénées-Orientales a confirmé un délai moyen d'environ trois mois en raison du grand nombre de demandes.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7079275_2-mois-perdus"
+}
+]
+},
+{
+"part": "rendez-vous-commission-medicale-permis",
+"lang": "fr",
+"h1": "Rendez-vous commission médicale du permis à {city}",
+"place": "Commission médicale du permis de conduire à {city}",
+"service": "commission médicale du permis",
+"release": "Les rendez-vous se prennent en ligne sur le site des services de l'État dans les Landes. Les places annulées sont remises en ligne aussitôt. Les situations urgentes se signalent par courriel à la sous-préfecture.",
+"portal_url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/",
+"ru_office": "Медицинская комиссия по водительским правам, супрефектура (Ланды)",
+"ru_service": "Медкомиссия для водительских прав",
+"ru_client": "Водители после лишения или приостановки прав и все, кому нужна медкомиссия",
+"ru_scarcity": "03.03.2026: больше двух месяцев попыток без записи; ответ от 04.03.2026 подтверждает, что отменённые места сразу возвращаются в календарь.",
+"ru_blockers": "Расписание выкладки неизвестно, ловить отмены. Правил о третьих лицах и сведений о входе не найдено; страница не открылась — осмотреть до первого заказа.",
+"profit": 3,
+"cities": [
+{
+"name": "Dax",
+"slug": "dax",
+"country": "Франция",
+"url": "https://www.landes.gouv.fr/Demarches/Permis-de-conduire-et-education-routiere/Suspension-invalidation-et-annulation-du-permis-de-conduire/Commission-medicale",
+"fact": "En mars 2026, un usager a signalé sur la plateforme publique Services Publics + plus de deux mois de tentatives sans obtenir de rendez-vous à Dax.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7203737_rdv-impossible-en-ligne"
+}
+]
+}
+]

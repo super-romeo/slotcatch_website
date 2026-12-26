@@ -1,0 +1,349 @@
+[
+{
+"part": "cita-soc",
+"lang": "es",
+"h1": "Cita previa SOC en {city}",
+"place": "Oficina de Treball (SOC) de {city}",
+"service": "Servei d'Ocupació de Catalunya",
+"release": "El SOC atiende en sus oficinas de trabajo con cita previa, que se pide en su sitio oficial.",
+"portal_url": "https://serveiocupacio.gencat.cat/",
+"ru_office": "Служба занятости Каталонии (SOC)",
+"ru_service": "Приём: регистрация ищущего работу",
+"ru_client": "Безработные жители Каталонии",
+"ru_scarcity": "Дефицит не проверен: запись продаёт платный сервис",
+"ru_blockers": "Официальную форму не открывали: вход и правила о записи другим человеком проверить до первого заказа",
+"profit": 2,
+"cities": [
+{
+"name": "Amposta",
+"slug": "amposta",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Badalona",
+"slug": "badalona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Balaguer",
+"slug": "balaguer",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Barberà del Vallès",
+"slug": "barbera-del-valles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Berga",
+"slug": "berga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Blanes",
+"slug": "blanes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cambrils",
+"slug": "cambrils",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cerdanyola del Vallès",
+"slug": "cerdanyola-del-valles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cornellà de Llobregat",
+"slug": "cornella-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Prat de Llobregat",
+"slug": "el-prat-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Vendrell",
+"slug": "el-vendrell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Esplugues de Llobregat",
+"slug": "esplugues-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Figueres",
+"slug": "figueres",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gavà",
+"slug": "gava",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Girona",
+"slug": "girona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Granollers",
+"slug": "granollers",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Igualada",
+"slug": "igualada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "L'Hospitalet de Llobregat",
+"slug": "lhospitalet-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Bisbal d'Empordà",
+"slug": "la-bisbal-demporda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Seu d'Urgell",
+"slug": "la-seu-durgell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lleida",
+"slug": "lleida",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Manresa",
+"slug": "manresa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Martorell",
+"slug": "martorell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mataró",
+"slug": "mataro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mollet del Vallès",
+"slug": "mollet-del-valles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Móra d'Ebre",
+"slug": "mora-debre",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Olot",
+"slug": "olot",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Palamós",
+"slug": "palamos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pineda de Mar",
+"slug": "pineda-de-mar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Premià de Mar",
+"slug": "premia-de-mar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Reus",
+"slug": "reus",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ripoll",
+"slug": "ripoll",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ripollet",
+"slug": "ripollet",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Rubí",
+"slug": "rubi",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sabadell",
+"slug": "sabadell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Salt",
+"slug": "salt",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Adrià del Besòs",
+"slug": "sant-adria-del-besos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Boi de Llobregat",
+"slug": "sant-boi-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Cugat del Vallès",
+"slug": "sant-cugat-del-valles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Feliu de Llobregat",
+"slug": "sant-feliu-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Vicenç dels Horts",
+"slug": "sant-vicenc-dels-horts",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santa Coloma de Gramenet",
+"slug": "santa-coloma-de-gramenet",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Solsona",
+"slug": "solsona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tarragona",
+"slug": "tarragona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Terrassa",
+"slug": "terrassa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tortosa",
+"slug": "tortosa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tremp",
+"slug": "tremp",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tárrega",
+"slug": "tarrega",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valls",
+"slug": "valls",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vic",
+"slug": "vic",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vielha e Mijaran",
+"slug": "vielha-e-mijaran",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Viladecans",
+"slug": "viladecans",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vilafranca del Penedès",
+"slug": "vilafranca-del-penedes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vilanova i la Geltrú",
+"slug": "vilanova-i-la-geltru",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+}
+]
+}
+]

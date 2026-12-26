@@ -1,0 +1,5848 @@
+[
+{
+"part": "prison-visit",
+"lang": "en",
+"h1": "{city} prison visit booking",
+"place": "{city} prison",
+"service": "Social prison visit",
+"release": "Social visits are booked online on the official prison visits site for England and Wales. You need the prisoner's number and date of birth and the visitors' dates of birth, and the visitors must already be on the prisoner's list.",
+"portal_url": "https://prison-visits.service.justice.gov.uk/select-prison",
+"ru_office": "Тюрьма (Англия и Уэльс)",
+"ru_service": "Свидание с заключённым: запись на время",
+"ru_client": "Родные и друзья заключённых",
+"ru_scarcity": "По отдельным тюрьмам дефицит не проверен. Инспекция тюрем 17 марта 2026 писала, что семьям трудно записаться на свидание, — в общем, без слов о занятых местах.",
+"ru_blockers": "Кабинет не упомянут. Нужны номер и дата рождения заключённого и посетитель в его списке (внесение — до 2 недель). Запись за другого, по первому чтению, разрешена, проверкой не подтверждена. В поле города стоит название тюрьмы. У частных тюрем (например, Altcourse, Millsike) может быть своя запись — проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Altcourse",
+"slug": "altcourse",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/altcourse-prison",
+"fact": "Altcourse is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Ashfield",
+"slug": "ashfield",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/ashfield-prison",
+"fact": "Ashfield is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Askham Grange",
+"slug": "askham-grange",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/askham-grange-prison"
+},
+{
+"name": "Aylesbury",
+"slug": "aylesbury",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/aylesbury-yoi"
+},
+{
+"name": "Bedford",
+"slug": "bedford",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/bedford-prison"
+},
+{
+"name": "Belmarsh",
+"slug": "belmarsh",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/belmarsh-prison"
+},
+{
+"name": "Berwyn",
+"slug": "berwyn",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/berwyn-prison"
+},
+{
+"name": "Brinsford",
+"slug": "brinsford",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/brinsford-prison"
+},
+{
+"name": "Bristol",
+"slug": "bristol",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/bristol-prison"
+},
+{
+"name": "Brixton",
+"slug": "brixton",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/brixton-prison"
+},
+{
+"name": "Bronzefield",
+"slug": "bronzefield",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/bronzefield-prison",
+"fact": "Bronzefield is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Buckley Hall",
+"slug": "buckley-hall",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/buckley-hall-prison"
+},
+{
+"name": "Bullingdon",
+"slug": "bullingdon",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/bullingdon-prison"
+},
+{
+"name": "Bure",
+"slug": "bure",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/bure-prison"
+},
+{
+"name": "Cardiff",
+"slug": "cardiff",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/cardiff-prison"
+},
+{
+"name": "Channings Wood",
+"slug": "channings-wood",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/channings-wood-prison"
+},
+{
+"name": "Chelmsford",
+"slug": "chelmsford",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/chelmsford-prison"
+},
+{
+"name": "Coldingley",
+"slug": "coldingley",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/coldingley-prison"
+},
+{
+"name": "Deerbolt",
+"slug": "deerbolt",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/deerbolt-prison"
+},
+{
+"name": "Doncaster",
+"slug": "doncaster",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/doncaster-prison",
+"fact": "Doncaster is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Dovegate",
+"slug": "dovegate",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/dovegate-prison",
+"fact": "Dovegate is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Downview",
+"slug": "downview",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/downview-prison"
+},
+{
+"name": "Drake Hall",
+"slug": "drake-hall",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/drake-hall-prison"
+},
+{
+"name": "Durham",
+"slug": "durham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/durham-prison"
+},
+{
+"name": "East Sutton Park",
+"slug": "east-sutton-park",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/east-sutton-park-prison"
+},
+{
+"name": "Eastwood Park",
+"slug": "eastwood-park",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/eastwood-park-prison"
+},
+{
+"name": "Elmley",
+"slug": "elmley",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/elmley-prison"
+},
+{
+"name": "Erlestoke",
+"slug": "erlestoke",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/erlestoke-prison"
+},
+{
+"name": "Exeter",
+"slug": "exeter",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/exeter-prison"
+},
+{
+"name": "Featherstone",
+"slug": "featherstone",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/featherstone-prison"
+},
+{
+"name": "Five Wells",
+"slug": "five-wells",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/five-wells-prison",
+"fact": "Five Wells is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Ford",
+"slug": "ford",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/ford-prison"
+},
+{
+"name": "Forest Bank",
+"slug": "forest-bank",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/forest-bank-prison",
+"fact": "Forest Bank is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Fosse Way",
+"slug": "fosse-way",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/fosse-way-prison",
+"fact": "Fosse Way is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Foston Hall",
+"slug": "foston-hall",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/foston-hall-prison"
+},
+{
+"name": "Frankland",
+"slug": "frankland",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/frankland-prison"
+},
+{
+"name": "Full Sutton",
+"slug": "full-sutton",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/full-sutton-prison"
+},
+{
+"name": "Garth",
+"slug": "garth",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/garth-prison"
+},
+{
+"name": "Gartree",
+"slug": "gartree",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/gartree-prison"
+},
+{
+"name": "Grendon",
+"slug": "grendon",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/grendon-prison"
+},
+{
+"name": "Guys Marsh",
+"slug": "guys-marsh",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/guys-marsh-prison"
+},
+{
+"name": "Hatfield",
+"slug": "hatfield",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/hatfield-prison"
+},
+{
+"name": "Haverigg",
+"slug": "haverigg",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/haverigg-prison"
+},
+{
+"name": "Hewell",
+"slug": "hewell",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/hewell-prison"
+},
+{
+"name": "High Down",
+"slug": "high-down",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/high-down-prison"
+},
+{
+"name": "Highpoint",
+"slug": "highpoint",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/highpoint-prison"
+},
+{
+"name": "Hindley",
+"slug": "hindley",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/hindley-prison"
+},
+{
+"name": "Hollesley Bay",
+"slug": "hollesley-bay",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/hollesley-bay-prison"
+},
+{
+"name": "Holme House",
+"slug": "holme-house",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/holme-house-prison"
+},
+{
+"name": "Hull",
+"slug": "hull",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/hull-prison"
+},
+{
+"name": "Humber",
+"slug": "humber",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/humber-prison"
+},
+{
+"name": "Huntercombe",
+"slug": "huntercombe",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/huntercombe-prison"
+},
+{
+"name": "Kirkham",
+"slug": "kirkham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/kirkham-prison"
+},
+{
+"name": "Lancaster Farms",
+"slug": "lancaster-farms",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/lancaster-farms-prison"
+},
+{
+"name": "Leeds",
+"slug": "leeds",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/leeds-prison"
+},
+{
+"name": "Leicester",
+"slug": "leicester",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/leicester-prison"
+},
+{
+"name": "Lewes",
+"slug": "lewes",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/lewes-prison"
+},
+{
+"name": "Leyhill",
+"slug": "leyhill",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/leyhill-prison"
+},
+{
+"name": "Lincoln",
+"slug": "lincoln",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/lincoln-prison"
+},
+{
+"name": "Lindholme",
+"slug": "lindholme",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/lindholme-prison"
+},
+{
+"name": "Littlehey",
+"slug": "littlehey",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/littlehey-prison"
+},
+{
+"name": "Liverpool",
+"slug": "liverpool",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/liverpool-prison"
+},
+{
+"name": "Low Newton",
+"slug": "low-newton",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/low-newton-prison"
+},
+{
+"name": "Lowdham Grange",
+"slug": "lowdham-grange",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/lowdham-grange-prison"
+},
+{
+"name": "Maidstone",
+"slug": "maidstone",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/maidstone-prison"
+},
+{
+"name": "Millsike",
+"slug": "millsike",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/millsike-prison",
+"fact": "Millsike is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Moorland",
+"slug": "moorland",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/moorland-prison"
+},
+{
+"name": "Morton Hall",
+"slug": "morton-hall",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/morton-hall-prison"
+},
+{
+"name": "New Hall",
+"slug": "new-hall",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/new-hall-prison"
+},
+{
+"name": "North Sea Camp",
+"slug": "north-sea-camp",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/north-sea-camp-prison"
+},
+{
+"name": "Northumberland",
+"slug": "northumberland",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/northumberland-prison",
+"fact": "Northumberland is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Norwich",
+"slug": "norwich",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/norwich-prison"
+},
+{
+"name": "Nottingham",
+"slug": "nottingham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/nottingham-prison"
+},
+{
+"name": "Oakwood",
+"slug": "oakwood",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/oakwood-prison",
+"fact": "Oakwood is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Onley",
+"slug": "onley",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/onley-prison"
+},
+{
+"name": "Parc",
+"slug": "parc",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/parc-prison-and-yoi",
+"fact": "Parc is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Pentonville",
+"slug": "pentonville",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/pentonville-prison"
+},
+{
+"name": "Peterborough",
+"slug": "peterborough",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/peterborough-prison",
+"fact": "Peterborough is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Portland",
+"slug": "portland",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/portland-prison-and-young-offender-institution"
+},
+{
+"name": "Preston",
+"slug": "preston",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/preston-prison"
+},
+{
+"name": "Ranby",
+"slug": "ranby",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/ranby-prison"
+},
+{
+"name": "Risley",
+"slug": "risley",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/risley-prison"
+},
+{
+"name": "Rochester",
+"slug": "rochester",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/rochester-prison"
+},
+{
+"name": "Rye Hill",
+"slug": "rye-hill",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/rye-hill-prison",
+"fact": "Rye Hill is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "Send",
+"slug": "send",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/send-prison"
+},
+{
+"name": "Spring Hill",
+"slug": "spring-hill",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/spring-hill-prison"
+},
+{
+"name": "Stafford",
+"slug": "stafford",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/stafford-prison"
+},
+{
+"name": "Standford Hill",
+"slug": "standford-hill",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/standford-hill-prison"
+},
+{
+"name": "Stocken",
+"slug": "stocken",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/stocken-prison"
+},
+{
+"name": "Stoke Heath",
+"slug": "stoke-heath",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/stoke-heath-prison"
+},
+{
+"name": "Styal",
+"slug": "styal",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/styal-prison"
+},
+{
+"name": "Sudbury",
+"slug": "sudbury",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/sudbury-prison"
+},
+{
+"name": "Swaleside",
+"slug": "swaleside",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/swaleside-prison"
+},
+{
+"name": "Swansea",
+"slug": "swansea",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/swansea-prison"
+},
+{
+"name": "Swinfen Hall",
+"slug": "swinfen-hall",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/swinfen-hall-prison"
+},
+{
+"name": "Thameside",
+"slug": "thameside",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/thameside-prison",
+"fact": "Thameside is run by a private company, and GOV.UK sends visitors to the prison's own website for when and how to arrange a visit. You need the prisoner's number and date of birth, and the visitors must already be on the prisoner's list."
+},
+{
+"name": "The Mount",
+"slug": "the-mount",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/the-mount-prison"
+},
+{
+"name": "The Verne",
+"slug": "the-verne",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/the-verne-prison"
+},
+{
+"name": "Usk",
+"slug": "usk",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/usk-prison"
+},
+{
+"name": "Wakefield",
+"slug": "wakefield",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/wakefield-prison"
+},
+{
+"name": "Wandsworth",
+"slug": "wandsworth",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/wandsworth-prison"
+},
+{
+"name": "Warren Hill",
+"slug": "warren-hill",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/warren-hill-prison"
+},
+{
+"name": "Wayland",
+"slug": "wayland",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/wayland-prison"
+},
+{
+"name": "Wealstun",
+"slug": "wealstun",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/wealstun-prison"
+},
+{
+"name": "Werrington",
+"slug": "werrington",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/werrington-yoi"
+},
+{
+"name": "Wetherby",
+"slug": "wetherby",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/wetherby-yoi"
+},
+{
+"name": "Whatton",
+"slug": "whatton",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/whatton-prison"
+},
+{
+"name": "Whitemoor",
+"slug": "whitemoor",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/whitemoor-prison"
+},
+{
+"name": "Winchester",
+"slug": "winchester",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/winchester-prison"
+},
+{
+"name": "Woodhill",
+"slug": "woodhill",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/woodhill-prison"
+},
+{
+"name": "Wormwood Scrubs",
+"slug": "wormwood-scrubs",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/wormwood-scrubs-prison"
+},
+{
+"name": "Wymott",
+"slug": "wymott",
+"country": "Великобритания",
+"url": "https://www.gov.uk/guidance/wymott-prison"
+}
+]
+},
+{
+"part": "prison-visit-northern-ireland",
+"lang": "en",
+"h1": "{city} prison visit booking",
+"place": "{city} prison, Northern Ireland",
+"service": "Prison visit",
+"release": "In-person and virtual visits are booked online on nidirect by people who already have a visitor ID number. A first visit is booked by phoning the prison, which gives you that number.",
+"portal_url": "https://www.nidirect.gov.uk/services/book-visit-prison",
+"ru_office": "Тюрьма (Северная Ирландия)",
+"ru_service": "Свидание с заключённым, очное или по видео",
+"ru_client": "Родные и друзья заключённых, уже бывавшие на свидании",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Первое свидание — только по телефону; онлайн нужны номер посетителя, номер заключённого и номер разрешения на визит. О записи третьими лицами не сказано. В поле города стоит название тюрьмы.",
+"profit": 2,
+"cities": [
+{
+"name": "Maghaberry",
+"slug": "maghaberry",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-visit-prison"
+},
+{
+"name": "Magilligan",
+"slug": "magilligan",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-visit-prison"
+},
+{
+"name": "Hydebank Wood",
+"slug": "hydebank-wood",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-visit-prison"
+}
+]
+},
+{
+"part": "mot-test-northern-ireland",
+"lang": "en",
+"h1": "MOT test appointment in {city}",
+"place": "DVA test centre in {city}",
+"service": "MOT vehicle test",
+"release": "MOT tests at DVA centres in Northern Ireland are booked online on nidirect, and waiting times differ between centres. In December 2026 the official nidirect page warned that waits were longer than normal and that a slot might not be available before the current MOT expires.",
+"portal_url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online",
+"ru_office": "Центр техосмотра DVA (Северная Ирландия)",
+"ru_service": "Техосмотр автомобиля (MOT)",
+"ru_client": "Владельцы машин в Северной Ирландии",
+"ru_scarcity": "Умеренный: официальная страница без даты (прочитана в декабре 2026) предупреждает о долгом ожидании; в марте 2026 министр называл в среднем около 32 дней. Что места кончаются, не подтверждено.",
+"ru_blockers": "Кабинет не упомянут, правил о третьих лицах не найдено. Временные освобождения от техосмотра действуют до 31 мая 2027 и снижают спрос. Новые центры Hydebank (Белфаст) и Mallusk, по сообщениям, ещё не открыты — проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Ballymena",
+"slug": "ballymena",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Belfast",
+"slug": "belfast",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Larne",
+"slug": "larne",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Lisburn",
+"slug": "lisburn",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Armagh",
+"slug": "armagh",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Craigavon",
+"slug": "craigavon",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Downpatrick",
+"slug": "downpatrick",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Newry",
+"slug": "newry",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Newtownards",
+"slug": "newtownards",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Enniskillen",
+"slug": "enniskillen",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Coleraine",
+"slug": "coleraine",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Londonderry",
+"slug": "londonderry",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Cookstown",
+"slug": "cookstown",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+},
+{
+"name": "Omagh",
+"slug": "omagh",
+"country": "Великобритания",
+"url": "https://www.nidirect.gov.uk/services/book-your-mot-vehicle-test-online"
+}
+]
+},
+{
+"part": "us-passport",
+"lang": "en",
+"h1": "US passport appointment in {city}",
+"place": "US embassy or consular office in {city}",
+"service": "US passport and citizen services",
+"release": "Appointments for passports, reports of birth abroad and notarial services are booked online. The official help pages for US citizens say new appointments are released periodically, with no fixed date or time, and cancelled ones show up in real time.",
+"portal_url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp",
+"ru_office": "Посольство, консульство или консульское агентство США",
+"ru_service": "Паспорт США, свидетельство о рождении за границей (CRBA), нотариальные услуги",
+"ru_client": "Граждане США за рубежом и родители детей с правом на гражданство США",
+"ru_scarcity": "Дефицит не проверен: официальная справка без даты, общая для всех стран, объясняет, что делать, когда мест нет; жалоб по городам не найдено.",
+"ru_blockers": "Старая система: кабинет не упомянут, выдаёт номер и пароль записи; новая (cacms.state.gov) — не проверено. О записи третьими лицами не сказано. Адрес записи подтверждён только для Бразилии, Лиссабона, Понта-Делгады, Боготы, Лимы, Кампалы и Праи; у Дублина на странице его не нашли. Санта-Крус и Сан-Педро-Сула пишут через Acuity. До первого заказа проверить, какие услуги отделение оказывает, особенно в Порт-о-Пренсе.",
+"profit": 2,
+"cities": [
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Recife",
+"slug": "recife",
+"country": "Бразилия",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Porto Alegre",
+"slug": "porto-alegre",
+"country": "Бразилия",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://cacms.state.gov/s/new-appointment"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://cacms.state.gov/s/new-appointment"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://evisaforms.state.gov/acs"
+},
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор",
+"url": "https://evisaforms.state.gov/acs/default.asp?postcode=QTO&appcode=1"
+},
+{
+"name": "Guayaquil",
+"slug": "guayaquil",
+"country": "Эквадор",
+"url": "https://cacms.state.gov/s/new-appointment"
+},
+{
+"name": "La Paz",
+"slug": "la-paz",
+"country": "Боливия",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Santa Cruz",
+"slug": "santa-cruz",
+"country": "Боливия",
+"url": "https://consularagencysantacruz.acuityscheduling.com/schedule.php"
+},
+{
+"name": "Asunción",
+"slug": "asuncion",
+"country": "Парагвай",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Montevideo",
+"slug": "montevideo",
+"country": "Уругвай",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Paramaribo",
+"slug": "paramaribo",
+"country": "Суринам",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Georgetown",
+"slug": "georgetown",
+"country": "Гайана",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Belmopan",
+"slug": "belmopan",
+"country": "Белиз",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Tegucigalpa",
+"slug": "tegucigalpa",
+"country": "Гондурас",
+"url": "https://evisaforms.state.gov/acs/default.asp?postcode=TGG&appcode=1"
+},
+{
+"name": "San Pedro Sula",
+"slug": "san-pedro-sula",
+"country": "Гондурас",
+"url": "https://conagencysps.acuityscheduling.com/schedule.php"
+},
+{
+"name": "Managua",
+"slug": "managua",
+"country": "Никарагуа",
+"url": "https://evisaforms.state.gov/acs/default.asp?postcode=MNG&appcode=1"
+},
+{
+"name": "San José",
+"slug": "san-jose",
+"country": "Коста-Рика",
+"url": "https://evisaforms.state.gov/acs/make_default.asp?pc=SNJ"
+},
+{
+"name": "Guatemala City",
+"slug": "guatemala-city",
+"country": "Гватемала",
+"url": "https://gt.usembassy.gov/appointments/"
+},
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://evisaforms.state.gov/acs/default.asp?postcode=SDO&appcode=1"
+},
+{
+"name": "Port-au-Prince",
+"slug": "port-au-prince",
+"country": "Гаити",
+"url": "https://evisaforms.state.gov/acs/"
+},
+{
+"name": "Kingston",
+"slug": "kingston",
+"country": "Ямайка",
+"url": "https://jm.usembassy.gov/passports/important-passport-information/#appt"
+},
+{
+"name": "Nassau",
+"slug": "nassau",
+"country": "Багамы",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Bridgetown",
+"slug": "bridgetown",
+"country": "Барбадос",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Port of Spain",
+"slug": "port-of-spain",
+"country": "Тринидад и Тобаго",
+"url": "https://evisaforms.state.gov/acs/default.asp?postcode=PTS&appcode=1"
+},
+{
+"name": "Willemstad",
+"slug": "willemstad",
+"country": "Кюрасао",
+"url": "https://cacms.state.gov/s/new-appointment"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://cacms.state.gov/s/new-appointment"
+},
+{
+"name": "Ponta Delgada",
+"slug": "ponta-delgada",
+"country": "Португалия",
+"url": "https://evisaforms.state.gov/acs/default.asp?postcode=PTD&appcode=1"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://ie.usembassy.gov/passports/important-passport-information/#appt"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://evisaforms.state.gov/acs/default.asp?postcode=KMP&appcode=1"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://evisaforms.state.gov/acs/default.asp?postcode=LUA&appcode=1"
+},
+{
+"name": "Lomé",
+"slug": "lome",
+"country": "Того",
+"url": "https://evisaforms.state.gov/Instructions/ACSSchedulingSystem.asp"
+},
+{
+"name": "Praia",
+"slug": "praia",
+"country": "Кабо-Верде",
+"url": "https://evisaforms.state.gov/acs/default.asp?postcode=PIA&appcode=1"
+},
+{
+"name": "Port Louis",
+"slug": "port-louis",
+"country": "Маврикий",
+"url": "https://evisaforms.state.gov/acs/default.asp?postcode=PTL&appcode=1"
+}
+]
+},
+{
+"part": "delaware-dmv-road-test",
+"lang": "en",
+"h1": "Delaware DMV road test in {city}",
+"place": "Delaware DMV office in {city}",
+"service": "Car or motorcycle road test",
+"release": "Road tests are booked online through My Road Test on the Delaware DMV site, or by phone. Tests are given on weekdays except Wednesday, starting 10 days after you pass the knowledge exam.",
+"portal_url": "https://dmv.de.gov/DriverServices/drivers_license/index.shtml?dc=dr_lic_road",
+"ru_office": "DMV штата Делавэр",
+"ru_service": "Практический экзамен по вождению: машина (класс D) или мотоцикл",
+"ru_client": "Ученики-водители штата Делавэр",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужен ли вход, не сказано: само расписание не открывали. Правил о третьих лицах не найдено. Записаться можно и по телефону. Экзамен — не раньше 10 дней после теории.",
+"profit": 2,
+"cities": [
+{
+"name": "Wilmington",
+"slug": "wilmington",
+"country": "США",
+"url": "https://dmv.de.gov/DriverServices/drivers_license/index.shtml?dc=dr_lic_road"
+},
+{
+"name": "Delaware City",
+"slug": "delaware-city",
+"country": "США",
+"url": "https://dmv.de.gov/DriverServices/drivers_license/index.shtml?dc=dr_lic_road"
+},
+{
+"name": "Dover",
+"slug": "dover",
+"country": "США",
+"url": "https://dmv.de.gov/DriverServices/drivers_license/index.shtml?dc=dr_lic_road"
+},
+{
+"name": "Georgetown",
+"slug": "georgetown",
+"country": "США",
+"url": "https://dmv.de.gov/DriverServices/drivers_license/index.shtml?dc=dr_lic_road"
+}
+]
+},
+{
+"part": "hawaii-county-road-test",
+"lang": "en",
+"h1": "Hawaii County road test in {city}",
+"place": "Hawaii County driver licensing office in {city}",
+"service": "Car road test",
+"release": "Road tests for a car license are booked online on the County of Hawaii scheduler. New appointments open on the first working day of each month for the following month.",
+"portal_url": "https://hawaiicounty.ehawaii.gov/roadtest/wf/index.html",
+"ru_office": "Отдел водительских прав округа Гавайи",
+"ru_service": "Практический экзамен по вождению на машине (класс 3)",
+"ru_client": "Ученики-водители острова Гавайи",
+"ru_scarcity": "Дефицит не проверен. Время выкладки известно: первый рабочий день месяца на следующий месяц.",
+"ru_blockers": "Вход не описан, правил о третьих лицах не найдено. Плата за запись не возвращается — договориться с клиентом, кто её вносит. Мотоцикл — по телефону или почте, грузовики — в офисе.",
+"profit": 2,
+"cities": [
+{
+"name": "Hilo",
+"slug": "hilo",
+"country": "США",
+"url": "https://www.vrl.hawaiicounty.gov/driver-s-licensing/appointments/road-test-appointments"
+},
+{
+"name": "Kailua-Kona",
+"slug": "kailua-kona",
+"country": "США",
+"url": "https://www.vrl.hawaiicounty.gov/driver-s-licensing/appointments/road-test-appointments"
+},
+{
+"name": "Waimea",
+"slug": "waimea",
+"country": "США",
+"url": "https://www.vrl.hawaiicounty.gov/driver-s-licensing/appointments/road-test-appointments"
+},
+{
+"name": "Pahoa",
+"slug": "pahoa",
+"country": "США",
+"url": "https://www.vrl.hawaiicounty.gov/driver-s-licensing/appointments/road-test-appointments"
+}
+]
+},
+{
+"part": "marriage-license-appointment",
+"lang": "en",
+"h1": "Marriage license appointment in {city}",
+"place": "Los Angeles County Clerk office in {city}",
+"service": "Marriage license appointment",
+"release": "You complete the marriage license application online first and then choose an appointment, up to three weeks ahead, first come, first served. The county clerk says that if no appointments are shown, those weeks are already filled.",
+"portal_url": "https://www.lavote.gov/home/county-clerk/marriage-licenses-ceremonies/apply-for-a-marriage-license/apply",
+"ru_office": "Офис клерка округа Лос-Анджелес",
+"ru_service": "Лицензия на брак, в том числе с короткой церемонией",
+"ru_client": "Пары, которые женятся в округе Лос-Анджелес",
+"ru_scarcity": "Дефицит не проверен: справка округа без даты (прочитана 26.12.2026) лишь говорит, что если мест не видно, эти недели заняты.",
+"ru_blockers": "Сперва онлайн-заявление пары (marriage.lavote.net); кабинет не упомянут, правил о третьих лицах не найдено. Отдельная церемония при готовой лицензии — по телефону или в офисе. Офис LAX закрыт на ремонт, открытие ждали к Новому году. Под Лос-Анджелесом собраны три офиса: East Los Angeles, LAX, Florence/Firestone.",
+"profit": 2,
+"cities": [
+{
+"name": "Norwalk",
+"slug": "norwalk",
+"country": "США",
+"url": "https://www.lavote.gov/home/county-clerk/marriage-licenses-ceremonies/apply-for-a-marriage-license/apply"
+},
+{
+"name": "Beverly Hills",
+"slug": "beverly-hills",
+"country": "США",
+"url": "https://www.lavote.gov/home/county-clerk/marriage-licenses-ceremonies/apply-for-a-marriage-license/apply"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://www.lavote.gov/home/county-clerk/marriage-licenses-ceremonies/apply-for-a-marriage-license/apply"
+},
+{
+"name": "Lancaster",
+"slug": "lancaster",
+"country": "США",
+"url": "https://www.lavote.gov/home/county-clerk/marriage-licenses-ceremonies/apply-for-a-marriage-license/apply"
+},
+{
+"name": "Van Nuys",
+"slug": "van-nuys",
+"country": "США",
+"url": "https://www.lavote.gov/home/county-clerk/marriage-licenses-ceremonies/apply-for-a-marriage-license/apply"
+}
+]
+},
+{
+"part": "nc-dmv-appointment",
+"lang": "en",
+"h1": "NC DMV appointment in {city}",
+"place": "NCDMV driver license office in {city}",
+"service": "Driver license or REAL ID",
+"release": "New appointments open online at midnight each weekday for the date seven days ahead, except when that date is a state holiday. A booking must be confirmed within 15 minutes or the slot is released. In February 2026 the TV station ABC11 reported very limited availability at North Carolina DMV offices.",
+"portal_url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de",
+"ru_office": "Отделение водительских прав NCDMV (Северная Каролина)",
+"ru_service": "Водительские права, REAL ID, удостоверение штата",
+"ru_client": "Жители Северной Каролины",
+"ru_scarcity": "По штату: ABC11 4 февраля 2026 сообщал об очень малом числе мест, только у немногих офисов были места на неделю вперёд. Позже данных нет, по городам отдельно не проверено.",
+"ru_blockers": "Кабинет не упомянут, запись ищут по номеру телефона; подтвердить надо за 15 минут — нужна связь с клиентом в полночь. Правил о третьих лицах не найдено. Без записи принимают весь день, пока есть места, — спрос на платную помощь под вопросом. Дарем: офис East Durham в июне 2026 был временно закрыт — проверить.",
+"profit": 3,
+"cities": [
+{
+"name": "Greenville",
+"slug": "greenville",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Monroe",
+"slug": "monroe",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Jacksonville",
+"slug": "jacksonville",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Salisbury",
+"slug": "salisbury",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Clayton",
+"slug": "clayton",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Graham",
+"slug": "graham",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Elizabeth City",
+"slug": "elizabeth-city",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Andrews",
+"slug": "andrews",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Rocky Mount",
+"slug": "rocky-mount",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Wilson",
+"slug": "wilson",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Statesville",
+"slug": "statesville",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Sanford",
+"slug": "sanford",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Smithfield",
+"slug": "smithfield",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Boone",
+"slug": "boone",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Mount Holly",
+"slug": "mount-holly",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Thomasville",
+"slug": "thomasville",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Lincolnton",
+"slug": "lincolnton",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+},
+{
+"name": "Morganton",
+"slug": "morganton",
+"country": "США",
+"url": "https://skiptheline.ncdot.gov/Webapp/Appointment/Index/a7ade79b-996d-4971-8766-97feb75254de"
+}
+]
+},
+{
+"part": "oregon-dmv-appointment",
+"lang": "en",
+"h1": "Oregon DMV appointment in {city}",
+"place": "Oregon DMV office in {city}",
+"service": "Driver license, REAL ID or ID card visit",
+"release": "Appointments are booked online through the official DMV2U site, and the services you can book online differ by office. Oregon DMV says availability can change throughout the day and, if appointments are full, to check back daily for new ones.",
+"portal_url": "https://dmv2u.oregon.gov/eServices/?link=appointment",
+"ru_office": "DMV штата Орегон",
+"ru_service": "Права, REAL ID, удостоверение, дела по машине; во многих офисах — экзамен по вождению класса C",
+"ru_client": "Жители Орегона и ученики-водители",
+"ru_scarcity": "Дефицит не проверен: фраза на страницах офисов «если мест нет, заглядывайте каждый день» постоянная, без даты.",
+"ru_blockers": "Нужен ли вход, не сказано. Запись через друга или родственника DMV прямо советует, о платных посредниках молчит. Dallas, Redmond, St. Helens, Tillamook — онлайн только экзамен по вождению; в Junction City, Lake Oswego, Newport, Sandy экзамена нет; в Enterprise он онлайн не записывается. Есть приём в тот же день и места из резерва.",
+"profit": 2,
+"cities": [
+{
+"name": "Albany",
+"slug": "albany",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Albany.aspx"
+},
+{
+"name": "Astoria",
+"slug": "astoria",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Astoria.aspx"
+},
+{
+"name": "Baker City",
+"slug": "baker-city",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/BakerCity.aspx"
+},
+{
+"name": "Beaverton",
+"slug": "beaverton",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Beaverton.aspx"
+},
+{
+"name": "Bend",
+"slug": "bend",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Bend.aspx"
+},
+{
+"name": "Coos Bay",
+"slug": "coos-bay",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/CoosBay.aspx"
+},
+{
+"name": "Corvallis",
+"slug": "corvallis",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Corvallis.aspx"
+},
+{
+"name": "Enterprise",
+"slug": "enterprise",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Enterprise.aspx"
+},
+{
+"name": "Eugene",
+"slug": "eugene",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Eugenedtc.aspx"
+},
+{
+"name": "Florence",
+"slug": "florence",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Florence.aspx"
+},
+{
+"name": "Gladstone",
+"slug": "gladstone",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Gladstone.aspx"
+},
+{
+"name": "Grants Pass",
+"slug": "grants-pass",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/GrantsPass.aspx"
+},
+{
+"name": "Gresham",
+"slug": "gresham",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Gresham.aspx"
+},
+{
+"name": "Hermiston",
+"slug": "hermiston",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Hermiston.aspx"
+},
+{
+"name": "Hillsboro",
+"slug": "hillsboro",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Hillsboro.aspx"
+},
+{
+"name": "Hood River",
+"slug": "hood-river",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/HoodRiver.aspx"
+},
+{
+"name": "Junction City",
+"slug": "junction-city",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/JctnCity.aspx"
+},
+{
+"name": "Klamath Falls",
+"slug": "klamath-falls",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Klamath.aspx"
+},
+{
+"name": "La Grande",
+"slug": "la-grande",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/LaGrande.aspx"
+},
+{
+"name": "Lake Oswego",
+"slug": "lake-oswego",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/LakeO.aspx"
+},
+{
+"name": "McMinnville",
+"slug": "mcminnville",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/McMinn.aspx"
+},
+{
+"name": "Medford",
+"slug": "medford",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Medford.aspx"
+},
+{
+"name": "Newport",
+"slug": "newport",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Newport.aspx"
+},
+{
+"name": "Ontario",
+"slug": "ontario",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Ontario.aspx"
+},
+{
+"name": "Pendleton",
+"slug": "pendleton",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Pendleton.aspx"
+},
+{
+"name": "Portland",
+"slug": "portland",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/PortlandSE.aspx"
+},
+{
+"name": "Roseburg",
+"slug": "roseburg",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Roseburg.aspx"
+},
+{
+"name": "Salem",
+"slug": "salem",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/SalemS.aspx"
+},
+{
+"name": "Sandy",
+"slug": "sandy",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Sandy.aspx"
+},
+{
+"name": "Sherwood",
+"slug": "sherwood",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Sherwood.aspx"
+},
+{
+"name": "Springfield",
+"slug": "springfield",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Springfield.aspx"
+},
+{
+"name": "The Dalles",
+"slug": "the-dalles",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/TheDalles.aspx"
+},
+{
+"name": "Woodburn",
+"slug": "woodburn",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Woodburn.aspx"
+}
+]
+},
+{
+"part": "oregon-dmv-drive-test",
+"lang": "en",
+"h1": "Oregon DMV drive test appointment in {city}",
+"place": "Oregon DMV office in {city}",
+"service": "behind-the-wheel drive test",
+"release": "Drive test appointments are booked online through DMV2U, the Oregon DMV's official site. The DMV says it offers a limited number of drive tests at select offices and advises checking back daily when appointments are full. The knowledge test and vision screening must be passed first.",
+"portal_url": "https://dmv2u.oregon.gov",
+"ru_office": "DMV штата Орегон",
+"ru_service": "Практический экзамен по вождению, класс C (легковой автомобиль)",
+"ru_client": "Жители Орегона, которые сдают на права и уже прошли теорию и проверку зрения",
+"ru_scarcity": "Дефицит не доказан: DMV пишет о «ограниченном числе» экзаменов и советует при полной записи проверять каждый день; страницы без даты, данных о заполненных календарях нет.",
+"ru_blockers": "Нужны сданная теория и проверка зрения. Правила о записи третьими лицами на страницах отделений не найдены. Проверить вход в DMV2U и какие данные клиента он просит. В Astoria, Klamath Falls и Tillamook онлайн записывают только на обычный экзамен, на местный (для жителей округа) — нет.",
+"profit": 2,
+"cities": [
+{
+"name": "Albany",
+"slug": "albany",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Albany.aspx"
+},
+{
+"name": "Astoria",
+"slug": "astoria",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Astoria.aspx"
+},
+{
+"name": "Beaverton",
+"slug": "beaverton",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Beaverton.aspx"
+},
+{
+"name": "Bend",
+"slug": "bend",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Bend.aspx"
+},
+{
+"name": "Coos Bay",
+"slug": "coos-bay",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/CoosBay.aspx"
+},
+{
+"name": "Corvallis",
+"slug": "corvallis",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Corvallis.aspx"
+},
+{
+"name": "Dallas",
+"slug": "dallas",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Dallas.aspx"
+},
+{
+"name": "Eugene",
+"slug": "eugene",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Eugenedtc.aspx"
+},
+{
+"name": "Florence",
+"slug": "florence",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Florence.aspx"
+},
+{
+"name": "Gladstone",
+"slug": "gladstone",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Gladstone.aspx"
+},
+{
+"name": "Grants Pass",
+"slug": "grants-pass",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/GrantsPass.aspx"
+},
+{
+"name": "Gresham",
+"slug": "gresham",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Gresham.aspx"
+},
+{
+"name": "Hillsboro",
+"slug": "hillsboro",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Hillsboro.aspx"
+},
+{
+"name": "Klamath Falls",
+"slug": "klamath-falls",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Klamath.aspx"
+},
+{
+"name": "McMinnville",
+"slug": "mcminnville",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/McMinn.aspx"
+},
+{
+"name": "Medford",
+"slug": "medford",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Medford.aspx"
+},
+{
+"name": "North Portland",
+"slug": "north-portland",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/PortlandN.aspx"
+},
+{
+"name": "Southeast Portland",
+"slug": "southeast-portland",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/PortlandSE.aspx"
+},
+{
+"name": "Redmond",
+"slug": "redmond",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Redmond.aspx"
+},
+{
+"name": "Roseburg",
+"slug": "roseburg",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Roseburg.aspx"
+},
+{
+"name": "North Salem",
+"slug": "north-salem",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/SalemN.aspx"
+},
+{
+"name": "South Salem",
+"slug": "south-salem",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/SalemS.aspx"
+},
+{
+"name": "Sherwood",
+"slug": "sherwood",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Sherwood.aspx"
+},
+{
+"name": "Springfield",
+"slug": "springfield",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Springfield.aspx"
+},
+{
+"name": "St. Helens",
+"slug": "st-helens",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/StHelens.aspx"
+},
+{
+"name": "Tillamook",
+"slug": "tillamook",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Tillamook.aspx"
+},
+{
+"name": "Woodburn",
+"slug": "woodburn",
+"country": "США",
+"url": "https://www.oregon.gov/odot/DMV/Pages/Offices/Woodburn.aspx"
+}
+]
+},
+{
+"part": "washington-dol-driving-test",
+"lang": "en",
+"h1": "Washington DOL driving test appointment in {city}",
+"place": "Washington State Driver Licensing Office in {city}",
+"service": "behind-the-wheel driving test",
+"release": "Appointments are booked online on the official site of the Washington State Department of Licensing. Each appointment is for one customer.",
+"portal_url": "https://dol.wa.gov/driver-licenses-and-permits/driver-training-and-testing/driver-training-schools-and-testing-locations",
+"ru_office": "Департамент лицензирования штата Вашингтон (DOL)",
+"ru_service": "Практический экзамен по вождению на личные права",
+"ru_client": "Жители штата Вашингтон, которые сдают вождение в государственном отделении, а не в частной школе",
+"ru_scarcity": "Дефицит не проверен. Экзамен значится только в 2 из 43 государственных отделений; в остальных местах его принимают частные школы.",
+"ru_blockers": "Учётная запись не нужна, но есть капча; нужны почта и мобильный телефон. Правил о третьих лицах не найдено. До первого заказа проверить, что система записи предлагает именно экзамен по вождению в этих двух отделениях: её страницу открыть не удалось.",
+"profit": 2,
+"cities": [
+{
+"name": "Lynnwood",
+"slug": "lynnwood",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO023"
+},
+{
+"name": "Lakewood",
+"slug": "lakewood",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO050"
+}
+]
+},
+{
+"part": "dol-appointment",
+"lang": "en",
+"h1": "Washington DOL appointment in {city}",
+"place": "Washington State Driver Licensing Office in {city}",
+"service": "driver licensing office visit",
+"release": "Appointments are booked online on the official site of the Washington State Department of Licensing. Each appointment is for one customer, and an email address and mobile phone number are needed.",
+"portal_url": "https://fortress.wa.gov/dol/dolprod/dsdoffices/",
+"ru_office": "Отделение выдачи прав штата Вашингтон (DOL)",
+"ru_service": "Визит в отделение: водительские права и услуги, которых нет онлайн",
+"ru_client": "Жители штата Вашингтон, которым нужны права, удостоверение или экзамен по теории",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке мест не найдено.",
+"ru_blockers": "Учётная запись не нужна, но есть капча; нужны почта и мобильный телефон (отметка о приходе — по SMS). Правил о третьих лицах не найдено. Проверить, что отделение есть в системе записи и что приём только по записи. Теория на легковые права — только в 9 отделениях: Moses Lake, Seattle, Bellingham, Morton, Omak, North Bend, Port Angeles, Lynnwood, Lakewood. Сиэтл уже есть в нашем списке; в Ванкувере два отделения.",
+"profit": 2,
+"cities": [
+{
+"name": "Moses Lake",
+"slug": "moses-lake",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO026"
+},
+{
+"name": "Kelso",
+"slug": "kelso",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO020"
+},
+{
+"name": "Everett",
+"slug": "everett",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO016"
+},
+{
+"name": "Colville",
+"slug": "colville",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO012"
+},
+{
+"name": "Seattle",
+"slug": "seattle",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO007"
+},
+{
+"name": "Anacortes",
+"slug": "anacortes",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO002"
+},
+{
+"name": "Bellingham",
+"slug": "bellingham",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO005"
+},
+{
+"name": "Ellensburg",
+"slug": "ellensburg",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO014"
+},
+{
+"name": "Lynnwood",
+"slug": "lynnwood",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO023"
+},
+{
+"name": "Hoquiam",
+"slug": "hoquiam",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO001"
+},
+{
+"name": "Bremerton",
+"slug": "bremerton",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO006"
+},
+{
+"name": "Clarkston",
+"slug": "clarkston",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO010"
+},
+{
+"name": "Morton",
+"slug": "morton",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO025"
+},
+{
+"name": "Omak",
+"slug": "omak",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO029"
+},
+{
+"name": "Port Townsend",
+"slug": "port-townsend",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO034"
+},
+{
+"name": "Spokane Valley",
+"slug": "spokane-valley",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO047"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO052"
+},
+{
+"name": "North Bend",
+"slug": "north-bend",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO056"
+},
+{
+"name": "Smokey Point",
+"slug": "smokey-point",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO059"
+},
+{
+"name": "White Salmon",
+"slug": "white-salmon",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO055"
+},
+{
+"name": "Spokane",
+"slug": "spokane",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO046"
+},
+{
+"name": "Tukwila",
+"slug": "tukwila",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO039"
+},
+{
+"name": "Poulsbo",
+"slug": "poulsbo",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO035"
+},
+{
+"name": "Lacey",
+"slug": "lacey",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO030"
+},
+{
+"name": "Oak Harbor",
+"slug": "oak-harbor",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO028"
+},
+{
+"name": "Port Angeles",
+"slug": "port-angeles",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO033"
+},
+{
+"name": "Shoreline",
+"slug": "shoreline",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO044"
+},
+{
+"name": "Sunnyside",
+"slug": "sunnyside",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO048"
+},
+{
+"name": "Walla Walla",
+"slug": "walla-walla",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO053"
+},
+{
+"name": "Union Gap",
+"slug": "union-gap",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO057"
+},
+{
+"name": "Parkland",
+"slug": "parkland",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO063"
+},
+{
+"name": "Kent",
+"slug": "kent",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO064"
+},
+{
+"name": "Ilwaco",
+"slug": "ilwaco",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO058"
+},
+{
+"name": "Wenatchee",
+"slug": "wenatchee",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO054"
+},
+{
+"name": "Lakewood",
+"slug": "lakewood",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO050"
+},
+{
+"name": "Shelton",
+"slug": "shelton",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO045"
+},
+{
+"name": "Pullman",
+"slug": "pullman",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO036"
+},
+{
+"name": "Mount Vernon",
+"slug": "mount-vernon",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO027"
+},
+{
+"name": "Kennewick",
+"slug": "kennewick",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO021"
+},
+{
+"name": "Federal Way",
+"slug": "federal-way",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO017"
+},
+{
+"name": "Centralia",
+"slug": "centralia",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO008"
+},
+{
+"name": "Redmond",
+"slug": "redmond",
+"country": "США",
+"url": "https://dol.wa.gov/node/3308?id=LSO004"
+}
+]
+},
+{
+"part": "pasaporte-uruguayo",
+"lang": "es",
+"h1": "Cita para el pasaporte uruguayo en {city}",
+"place": "Consulado General de Uruguay en {city}",
+"service": "pasaporte y cédula uruguayos",
+"release": "La cita se solicita en línea, en la web oficial del consulado general. Cada consulado tiene su propia página de reservas.",
+"portal_url": "https://www.gub.uy/ministerio-relaciones-exteriores/representaciones-uruguayas-exterior",
+"ru_office": "Генеральное консульство Уругвая",
+"ru_service": "Паспорт, седула и другие консульские услуги для граждан Уругвая",
+"ru_client": "Граждане Уругвая, живущие за границей",
+"ru_scarcity": "Дефицит не доказан: объявлений о нехватке мест нет. В Барселоне в декабре 2026 форма показывала только две записи, обе с пометкой «последнее место».",
+"ru_blockers": "На открытых страницах вход не требуется; нужен ли на следующих шагах номер уругвайского документа — не проверено. Правил о записи третьими лицами не найдено. В Майами и Нью-Йорке сам календарь не видели — проверить до первого заказа. В Буэнос-Айресе готовый паспорт отдают только заявителю.",
+"profit": 2,
+"cities": [
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://turnosconsulado.com.ar/requisitos/pasaporte"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"url": "https://cgvalencia.es/cita_previa.php?consulado=citas",
+"fact": "En diciembre de 2026, el calendario del propio consulado en Valencia permitía reservar con hasta un mes de antelación."
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://consuladouy-bcn.es/httpdocs/pasaporte-adulto/",
+"fact": "En diciembre de 2026, el formulario de citas del propio consulado en Barcelona mostraba solo dos opciones, ambas señaladas como último cupo."
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://embassyofuruguay.us/miami/index.php/es/iniciar-tramites/"
+},
+{
+"name": "Nueva York",
+"slug": "nueva-york",
+"country": "США",
+"url": "https://embassyofuruguay.us/newyork/index.php/es/iniciar-tramites/"
+}
+]
+},
+{
+"part": "cita-previa-itv",
+"lang": "es",
+"h1": "Cita previa para la ITV en {city}",
+"place": "ITV del Consell Insular en {city}",
+"service": "inspección técnica de vehículos",
+"release": "La cita se reserva en línea en la web oficial, eligiendo estación, fecha y hora. Desde el 26 de agosto de 2026 la tarifa se paga al reservar; sin el pago, la cita no queda confirmada. Se puede anular sin coste hasta 24 horas antes.",
+"portal_url": "https://itv.conselldeivissa.es/cita-previa-itv-ibiza/",
+"ru_office": "Техосмотр (ITV) Островного совета Ибицы",
+"ru_service": "Технический осмотр автомобиля (ITV)",
+"ru_client": "Владельцы машин на Ибице",
+"ru_scarcity": "Дефицит подтверждён газетой Noudiari 27 мая 2026: запись в Recinto Ferial — на сентябрь, в Santa Gertrudis — на октябрь. После новых постов и предоплаты с 26 августа 2026 ожидание могло сократиться.",
+"ru_blockers": "Пошлина платится сразу при записи — решить, кто её вносит. Предоплату ввели в том числе против перепродажи записи; прямого запрета на помощь не найдено. Проверить, нужен ли вход на сайт и каков срок ожидания сейчас.",
+"profit": 3,
+"cities": [
+{
+"name": "Ibiza",
+"slug": "ibiza",
+"country": "Испания",
+"url": "https://itv.conselldeivissa.es/cita-previa-itv-ibiza/",
+"fact": "En mayo de 2026, el diario local Noudiari informó de que las citas se daban para septiembre en el Recinto Ferial y para octubre en Santa Gertrudis. Desde el 26 de agosto de 2026 la tarifa se paga al reservar; sin el pago, la cita no queda confirmada.",
+"source": "https://www.noudiari.es/?p=546654"
+}
+]
+},
+{
+"part": "kfz-zulassung-termin",
+"lang": "de",
+"h1": "Termin bei der Kfz-Zulassungsstelle in {city}",
+"place": "Zulassungsbehörde {city}",
+"service": "Kfz-Zulassung",
+"release": "Termine werden online gebucht und in regelmäßigen Abständen freigegeben. Sind alle vergeben, rät die Behörde, es an den Folgetagen ab 7 Uhr erneut zu versuchen. Autohäusern, Zulassungsdiensten und dem Kraftfahrzeughandel steht der Online-Terminkalender nach Angaben der Behörde nicht zur Verfügung.",
+"portal_url": "https://www.wiesbaden.de/vv/oe/07/34/Zulassungsbehoerde",
+"ru_office": "Ведомство регистрации автомобилей",
+"ru_service": "Запись на регистрацию автомобиля",
+"ru_client": "Частные владельцы машин в Висбадене",
+"ru_scarcity": "Ведомство само пишет: если все места разобраны, пробовать в следующие дни с 7 утра (страница действовала в декабре 2026). Цифр об ожидании нет.",
+"ru_blockers": "Онлайн-календарь закрыт для автосалонов, служб регистрации и торговцев машинами: платная запись за клиента, вероятно, попадает под запрет — решить до первого заказа. О частном лице, которое записывает другого, ничего не сказано. Адрес записи dtms.wiesbaden.de при проверке не ответил; нужен ли вход — неизвестно.",
+"profit": 3,
+"cities": [
+{
+"name": "Wiesbaden",
+"slug": "wiesbaden",
+"country": "Германия",
+"url": "https://dtms.wiesbaden.de/DTMSTerminWeb/",
+"fact": "Im Dezember 2026 riet die Zulassungsbehörde Wiesbaden auf ihrer Internetseite, es bei vergebenen Terminen an den Folgetagen ab 7 Uhr erneut zu versuchen. Autohäusern, Zulassungsdiensten und dem Kraftfahrzeughandel steht der Online-Terminkalender nach Angaben der Behörde nicht zur Verfügung.",
+"source": "https://www.wiesbaden.de/vv/oe/07/34/Zulassungsbehoerde"
+}
+]
+},
+{
+"part": "vietnamese-passport",
+"lang": "en",
+"h1": "Vietnamese passport appointment in {city}",
+"place": "Embassy of Vietnam in {city}",
+"service": "Vietnamese passport",
+"release": "Appointments are requested online on the embassy's own booking page.",
+"portal_url": "https://ambassade-vietnam.com/dat-lich-hen-truc-tuyen/",
+"ru_office": "Посольство Вьетнама",
+"ru_service": "Вьетнамский паспорт и консульские услуги для своих граждан",
+"ru_client": "Граждане Вьетнама, живущие в Европе",
+"ru_scarcity": "Дефицит не проверен: жалоб и объявлений о нехватке мест за 2026 год не найдено.",
+"ru_blockers": "Единого портала нет: у каждого посольства своя страница (Вена — Setmore, Париж — свой календарь). В Лондоне сама форма выбора времени не видна — проверить до первого заказа. В Париже срочные случаи принимают без записи, обычный паспорт можно оформить почтой; электронный с 1 апреля 2026 — только лично. Запрета на запись за другого не найдено, вход не проверен. В Вене одна запись — одно дело.",
+"profit": 2,
+"cities": [
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://vnembassyat.setmore.com"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://ambassade-vietnam.com/dat-lich-hen-truc-tuyen/"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://vietnamembassy.org.uk/vi/book-appointment/"
+}
+]
+},
+{
+"part": "japan-visa",
+"lang": "en",
+"h1": "Japan visa appointment in {city}",
+"place": "Embassy of Japan in {city}",
+"service": "visa to Japan",
+"release": "Visa section appointments are booked online in the embassy's official reservation system.",
+"portal_url": "https://www.my.emb-japan.go.jp/itprtop_en/index.html",
+"ru_office": "Посольство Японии, визовый отдел",
+"ru_service": "Виза в Японию",
+"ru_client": "Жители Малайзии, которым нужна виза в Японию",
+"ru_scarcity": "Дефицит не подтверждён: в выдаче поиска было объявление «всё занято до 26 декабря» от 5 декабря без года, вероятно 2025; страница посольства не открылась.",
+"ru_blockers": "Вход на странице записи не упомянут. По непроверенным данным, запись нельзя отменить или изменить (мера против перепродажи), хотя сайт записи даёт порядок отмены; посредники для групповых заявок должны регистрироваться. Проверить правила и календарь до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://malaysia.rsvsys.jp",
+"source": "https://www.my.emb-japan.go.jp/itpr_en/visit.html"
+}
+]
+},
+{
+"part": "japan-visa",
+"lang": "en",
+"h1": "Japan visa appointment in {city}",
+"place": "Consulate General of Japan in {city}",
+"service": "visa to Japan",
+"release": "Visa applicants need an appointment, which is booked online on the consulate's official site. The consulate does not take appointments by phone.",
+"portal_url": "https://www.ny.us.emb-japan.go.jp/itprtop_en/index.html",
+"ru_office": "Генеральное консульство Японии",
+"ru_service": "Виза в Японию",
+"ru_client": "Жители консульского округа Нью-Йорка, которым нужна виза в Японию",
+"ru_scarcity": "По выдержкам с сайта консульства от 25 мая 2026: записаться очень трудно из-за высокого спроса и малого числа мест. Сама страница при проверке не открылась.",
+"ru_blockers": "Страница отвечает отказом (403): вход, правила о третьих лицах и время выкладки мест неизвестны. До первого заказа подтвердить, что на визу записывают онлайн, и что клиент живёт в округе консульства.",
+"profit": 3,
+"cities": [
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://www.ny.us.emb-japan.go.jp/itpr_en/appointment.html",
+"fact": "In May 2026 the consulate said on its website that appointments were very difficult to make because of high demand and limited availability.",
+"source": "https://www.ny.us.emb-japan.go.jp/itpr_en/appointment.html"
+}
+]
+},
+{
+"part": "mawid-jawaz-yamani",
+"lang": "ar",
+"h1": "حجز موعد جواز السفر اليمني في {city}",
+"place": "القسم القنصلي اليمني في {city}",
+"service": "تجديد جواز السفر اليمني",
+"release": "يُحجز الموعد عبر الإنترنت على الموقع الرسمي للبعثة اليمنية، باختيار التاريخ والوقت من المواعيد المتاحة.",
+"portal_url": "https://yemenembassy-sa.org/pro/appointments.php",
+"ru_office": "Посольство Йемена (Эр-Рияд) и генеральное консульство Йемена (Джидда)",
+"ru_service": "Продление йеменского паспорта, доверенности, заверение документов",
+"ru_client": "Граждане Йемена, живущие в Саудовской Аравии",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке мест не найдено; неофициальный справочник (11 декабря 2026) пишет лишь, что без записи не принимают.",
+"ru_blockers": "Нужны саудовский мобильный номер и код из SMS. Страницы записи закрыты проверкой на робота (403), сведения — из неофициального справочника; прочитать сами страницы до первого заказа. На продление заявитель приходит лично, доверенность не принимают. Запрета на запись за другого не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "الرياض",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://yemenembassy-sa.org/pro/appointments.php"
+},
+{
+"name": "جدة",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://yemencg-sa.org/pro/appointments.php"
+}
+]
+},
+{
+"part": "zimbabwean-passport",
+"lang": "en",
+"h1": "Zimbabwean passport appointment in {city}",
+"place": "Embassy of Zimbabwe in {city}",
+"service": "Zimbabwean passport",
+"release": "Appointments are booked online on the embassy's own booking page.",
+"portal_url": "https://zimembassydc.org/passport-information/",
+"ru_office": "Посольство Зимбабве",
+"ru_service": "Заявление на паспорт Зимбабве",
+"ru_client": "Граждане Зимбабве, живущие в США и Германии",
+"ru_scarcity": "Дефицит не проверен: сведений о нехватке мест нет.",
+"ru_blockers": "Заявитель приходит лично для отпечатков. Вашингтон: запись через Calendly без входа, но страница при проверке была пустой, у сайта сломан сертификат. Берлин: есть страница входа, обязателен ли он и есть ли паспорт среди услуг записи — проверить. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://calendly.com/zimembassydc/passport-renewal-application"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.zimembassyberlin.gov.zw/?page_id=717"
+}
+]
+},
+{
+"part": "cita-sepe",
+"lang": "es",
+"h1": "Cita previa SEPE para el paro en {city}",
+"place": "oficina de prestaciones del SEPE en {city}",
+"service": "prestación o subsidio por desempleo",
+"release": "Para ser atendido en una oficina de prestaciones del SEPE hace falta cita previa, que se pide en su sede electrónica. Solo se atiende a la persona cuyo nombre y DNI o NIE coinciden con los de la cita.",
+"portal_url": "https://sede.sepe.gob.es/portalSede/procedimientos-y-servicios/personas/proteccion-por-desempleo/cita-previa.html",
+"ru_office": "SEPE, отделения по пособиям (служба занятости Испании)",
+"ru_service": "Приём по пособию по безработице",
+"ru_client": "Потерявшие работу жители, оформляющие пособие или субсидию",
+"ru_scarcity": "В этом городе дефицит не проверен: офис — из каталога платного сервиса записи. Diario de León, 12.06.2025: в Мадриде и Гвадалахаре записаться невозможно, на Балеарах, в Аликанте, Жироне и Льейде — практически невозможно. El Debate по проверке OCU, 16.03.2026: в Бильбао и Овьедо ждать 28–32 дня (это долгое ожидание, а не отсутствие мест). Мерида, Навальмораль, Кабеса-дель-Буэй — примеры из авторской колонки El Salto от 03.06.2026: предлагают отделения за 86–134 км.",
+"ru_blockers": "Запись только на имя и DNI/NIE самого клиента, иностранцу вне ЕС нужен ещё TIE; клиент должен быть зарегистрирован как ищущий работу. Форма записи не открывалась: вход и капча не проверены. Пресса (que.es, 06.07.2025) пишет, что добывать записи SEPE ради прибыли по ложным или чужим данным может быть преступлением и что SEPE обращался в прокуратуру, — разобрать до первого заказа. Отделения в Мериде, Навальморале и Кабеса-дель-Буэй не сверены с официальным справочником, последнее самое слабое. Со слов организатора протеста в Мериде (октябрь 2025), запись закрывается 21-го числа каждого месяца — не проверено.",
+"profit": 2,
+"cities": [
+{
+"name": "A Cañiza",
+"slug": "a-caniza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "A Estrada",
+"slug": "a-estrada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "A Pobra de Trives",
+"slug": "a-pobra-de-trives",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Aguilar de Campoo",
+"slug": "aguilar-de-campoo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Aguilar de la Frontera",
+"slug": "aguilar-de-la-frontera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alaquas",
+"slug": "alaquas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Albacete",
+"slug": "albacete",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Albox",
+"slug": "albox",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alburquerque",
+"slug": "alburquerque",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Albuñol",
+"slug": "albunol",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcalá de Guadaíra",
+"slug": "alcala-de-guadaira",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcalá de Henares",
+"slug": "alcala-de-henares",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcalá de los Gazules",
+"slug": "alcala-de-los-gazules",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcalá del Valle",
+"slug": "alcala-del-valle",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcalá la Real",
+"slug": "alcala-la-real",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcantarilla",
+"slug": "alcantarilla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcaraz",
+"slug": "alcaraz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcaudete",
+"slug": "alcaudete",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcañiz",
+"slug": "alcaniz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcorcón",
+"slug": "alcorcon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcoy",
+"slug": "alcoy",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcázar de San Juan",
+"slug": "alcazar-de-san-juan",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alcúdia",
+"slug": "alcudia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alfaro",
+"slug": "alfaro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Algeciras",
+"slug": "algeciras",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Algodonales",
+"slug": "algodonales",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alhama de Granada",
+"slug": "alhama-de-granada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alhama de Murcia",
+"slug": "alhama-de-murcia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Aller",
+"slug": "aller",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almadén",
+"slug": "almaden",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almagro",
+"slug": "almagro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almansa",
+"slug": "almansa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almazán",
+"slug": "almazan",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almendralejo",
+"slug": "almendralejo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almería",
+"slug": "almeria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almodóvar del Río",
+"slug": "almodovar-del-rio",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almonte",
+"slug": "almonte",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Almuñécar",
+"slug": "almunecar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alquife",
+"slug": "alquife",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alsasua",
+"slug": "alsasua",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Alzira",
+"slug": "alzira",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Amposta",
+"slug": "amposta",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Andorra",
+"slug": "andorra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Andújar",
+"slug": "andujar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Antequera",
+"slug": "antequera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Aoiz",
+"slug": "aoiz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Aracena",
+"slug": "aracena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arahal",
+"slug": "arahal",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Aranda de Duero",
+"slug": "aranda-de-duero",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Aranjuez",
+"slug": "aranjuez",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Archena",
+"slug": "archena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Archidona",
+"slug": "archidona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arcos de la Frontera",
+"slug": "arcos-de-la-frontera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arenas de San Pedro",
+"slug": "arenas-de-san-pedro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arganda del Rey",
+"slug": "arganda-del-rey",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Armilla",
+"slug": "armilla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arnedo",
+"slug": "arnedo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arrecife",
+"slug": "arrecife",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arucas",
+"slug": "arucas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Arévalo",
+"slug": "arevalo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "As Pontes de García Rodríguez",
+"slug": "as-pontes-de-garcia-rodriguez",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Astorga",
+"slug": "astorga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Avilés",
+"slug": "aviles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ayamonte",
+"slug": "ayamonte",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ayora",
+"slug": "ayora",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Azuaga",
+"slug": "azuaga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Azuqueca de Henares",
+"slug": "azuqueca-de-henares",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Badajoz",
+"slug": "badajoz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Badalona",
+"slug": "badalona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Baena",
+"slug": "baena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Baeza",
+"slug": "baeza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Bailén",
+"slug": "bailen",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Baiona",
+"slug": "baiona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Balaguer",
+"slug": "balaguer",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Barakaldo",
+"slug": "barakaldo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Barbastro",
+"slug": "barbastro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Barbate",
+"slug": "barbate",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Barberà del Vallès",
+"slug": "barbera-del-valles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Barcarrota",
+"slug": "barcarrota",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Basauri",
+"slug": "basauri",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Baza",
+"slug": "baza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Beas del Segura",
+"slug": "beas-del-segura",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Beasain",
+"slug": "beasain",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Becerreá",
+"slug": "becerrea",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Belmonte",
+"slug": "belmonte",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Bembibre",
+"slug": "bembibre",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Benalmádena",
+"slug": "benalmadena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Benalup",
+"slug": "benalup",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Benavente",
+"slug": "benavente",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Benidorm",
+"slug": "benidorm",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Berga",
+"slug": "berga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Berja",
+"slug": "berja",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Betanzos",
+"slug": "betanzos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Binéfar",
+"slug": "binefar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Blanes",
+"slug": "blanes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Boiro",
+"slug": "boiro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Bollullos de la Mitación",
+"slug": "bollullos-de-la-mitacion",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Bornos",
+"slug": "bornos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Briviesca",
+"slug": "briviesca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Bujalance",
+"slug": "bujalance",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Bullas",
+"slug": "bullas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Burela",
+"slug": "burela",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Burgos",
+"slug": "burgos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Burjassot",
+"slug": "burjassot",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Béjar",
+"slug": "bejar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cabra",
+"slug": "cabra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Calahorra",
+"slug": "calahorra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Calamocha",
+"slug": "calamocha",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Calasparra",
+"slug": "calasparra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Calatayud",
+"slug": "calatayud",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Caldas de Reis",
+"slug": "caldas-de-reis",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Calpe",
+"slug": "calpe",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Calvià",
+"slug": "calvia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Camas",
+"slug": "camas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cambados",
+"slug": "cambados",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cambrils",
+"slug": "cambrils",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Campanario",
+"slug": "campanario",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Campillo de Arenas",
+"slug": "campillo-de-arenas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Campillos",
+"slug": "campillos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cangas de Morrazo",
+"slug": "cangas-de-morrazo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cangas de Narcea",
+"slug": "cangas-de-narcea",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cangas de Onis",
+"slug": "cangas-de-onis",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Canjayar",
+"slug": "canjayar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cantillana",
+"slug": "cantillana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cantoria",
+"slug": "cantoria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Caravaca de la Cruz",
+"slug": "caravaca-de-la-cruz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Carballo",
+"slug": "carballo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Carcaixent",
+"slug": "carcaixent",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Carlet",
+"slug": "carlet",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Carmona",
+"slug": "carmona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Carrión de los Condes",
+"slug": "carrion-de-los-condes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cartagena",
+"slug": "cartagena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Casar de Palomero",
+"slug": "casar-de-palomero",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Caspe",
+"slug": "caspe",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Castellón",
+"slug": "castellon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Castro Urdiales",
+"slug": "castro-urdiales",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Castro del Río",
+"slug": "castro-del-rio",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Castuera",
+"slug": "castuera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Catarroja",
+"slug": "catarroja",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Caudete",
+"slug": "caudete",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cazorla",
+"slug": "cazorla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cañete",
+"slug": "canete",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cee",
+"slug": "cee",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cehegín",
+"slug": "cehegin",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Celanova",
+"slug": "celanova",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cerdanyola del Vallès",
+"slug": "cerdanyola-del-valles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cervera del Río Alhama",
+"slug": "cervera-del-rio-alhama",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ceuta",
+"slug": "ceuta",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Chantada",
+"slug": "chantada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Chelva",
+"slug": "chelva",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Chiclana de la Frontera",
+"slug": "chiclana-de-la-frontera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Chipiona",
+"slug": "chipiona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Chiva",
+"slug": "chiva",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cieza",
+"slug": "cieza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cifuentes",
+"slug": "cifuentes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cistierna",
+"slug": "cistierna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ciudad Real",
+"slug": "ciudad-real",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ciudad Rodrigo",
+"slug": "ciudad-rodrigo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ciutadella de Menorca",
+"slug": "ciutadella-de-menorca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Colindres",
+"slug": "colindres",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Collado Villalba",
+"slug": "collado-villalba",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Colmenar Viejo",
+"slug": "colmenar-viejo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Conil de la Frontera",
+"slug": "conil-de-la-frontera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Constantina",
+"slug": "constantina",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Coria",
+"slug": "coria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cornellà de Llobregat",
+"slug": "cornella-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cortegana",
+"slug": "cortegana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "A Coruña",
+"slug": "a-coruna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Coslada",
+"slug": "coslada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Coín",
+"slug": "coin",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Crevillente",
+"slug": "crevillente",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cuenca",
+"slug": "cuenca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cuéllar",
+"slug": "cuellar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Cádiz",
+"slug": "cadiz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Córdoba",
+"slug": "cordoba",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Daimiel",
+"slug": "daimiel",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Dénia",
+"slug": "denia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Don Benito",
+"slug": "don-benito",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Dos Hermanas",
+"slug": "dos-hermanas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Durango",
+"slug": "durango",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Dúrcal",
+"slug": "durcal",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Eibar",
+"slug": "eibar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Eivissa",
+"slug": "eivissa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ejea de los Caballeros",
+"slug": "ejea-de-los-caballeros",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Burgo de Osma",
+"slug": "el-burgo-de-osma",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Ejido",
+"slug": "el-ejido",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Prat de Llobregat",
+"slug": "el-prat-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Puerto de Santa María",
+"slug": "el-puerto-de-santa-maria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Saucejo",
+"slug": "el-saucejo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Tiemblo",
+"slug": "el-tiemblo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Vendrell",
+"slug": "el-vendrell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Elche",
+"slug": "elche",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Elche de la Sierra",
+"slug": "elche-de-la-sierra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Elda",
+"slug": "elda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Errenteria",
+"slug": "errenteria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Espera",
+"slug": "espera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Esplugues de Llobregat",
+"slug": "esplugues-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Estella/Lizarra",
+"slug": "estella-lizarra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Estepa",
+"slug": "estepa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Estepona",
+"slug": "estepona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Fabero",
+"slug": "fabero",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Felanitx",
+"slug": "felanitx",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ferrol",
+"slug": "ferrol",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Figueres",
+"slug": "figueres",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Fortuna",
+"slug": "fortuna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Fraga",
+"slug": "fraga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Fregenal de la Sierra",
+"slug": "fregenal-de-la-sierra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Fuengirola",
+"slug": "fuengirola",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Fuenlabrada",
+"slug": "fuenlabrada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Fuente Obejuna",
+"slug": "fuente-obejuna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Fuente Palmera",
+"slug": "fuente-palmera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Fuente de Cantos",
+"slug": "fuente-de-cantos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gandia",
+"slug": "gandia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gavà",
+"slug": "gava",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gernika",
+"slug": "gernika",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Getafe",
+"slug": "getafe",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Getxo",
+"slug": "getxo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gijón",
+"slug": "gijon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Grado",
+"slug": "grado",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gran Tarajal",
+"slug": "gran-tarajal",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Granada",
+"slug": "granada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Granadilla de Abona",
+"slug": "granadilla-de-abona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Granollers",
+"slug": "granollers",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Guadix",
+"slug": "guadix",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Guardo",
+"slug": "guardo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Guareña",
+"slug": "guarena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Guia de Isora",
+"slug": "guia-de-isora",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Guijuelo",
+"slug": "guijuelo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Gáldar",
+"slug": "galdar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Güímar",
+"slug": "guimar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Haro",
+"slug": "haro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Hellín",
+"slug": "hellin",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Herrera del Duque",
+"slug": "herrera-del-duque",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Hervás",
+"slug": "hervas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Hinojosa del Duque",
+"slug": "hinojosa-del-duque",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Hoyos",
+"slug": "hoyos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Huelva",
+"slug": "huelva",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Huesca",
+"slug": "huesca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Huércal-Overa",
+"slug": "huercal-overa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Huéscar",
+"slug": "huescar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ibi",
+"slug": "ibi",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Icod de los Vinos",
+"slug": "icod-de-los-vinos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Igualada",
+"slug": "igualada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Illescas",
+"slug": "illescas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Inca",
+"slug": "inca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Infiesto",
+"slug": "infiesto",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ingenio",
+"slug": "ingenio",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Irun",
+"slug": "irun",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Isla Cristina",
+"slug": "isla-cristina",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Iznalloz",
+"slug": "iznalloz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Jaca",
+"slug": "jaca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Jaraíz de la Vera",
+"slug": "jaraiz-de-la-vera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Jaén",
+"slug": "jaen",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Jerez de la Frontera",
+"slug": "jerez-de-la-frontera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Jerez de los Caballeros",
+"slug": "jerez-de-los-caballeros",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Jimena de la Frontera",
+"slug": "jimena-de-la-frontera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Jumilla",
+"slug": "jumilla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Jódar",
+"slug": "jodar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "L'Hospitalet de Llobregat",
+"slug": "lhospitalet-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Barca de la Florida",
+"slug": "la-barca-de-la-florida",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Bañeza",
+"slug": "la-baneza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Bisbal d'Empordà",
+"slug": "la-bisbal-demporda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Carlota",
+"slug": "la-carlota",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Carolina",
+"slug": "la-carolina",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Línea de la Concepción",
+"slug": "la-linea-de-la-concepcion",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Orotava",
+"slug": "la-orotava",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Palma del Condado",
+"slug": "la-palma-del-condado",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Puebla de Cazalla",
+"slug": "la-puebla-de-cazalla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Puebla del Rio",
+"slug": "la-puebla-del-rio",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Puerta de Segura",
+"slug": "la-puerta-de-segura",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Rambla",
+"slug": "la-rambla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Roda",
+"slug": "la-roda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Seu d'Urgell",
+"slug": "la-seu-durgell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Solana",
+"slug": "la-solana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "La Unión",
+"slug": "la-union",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lalín",
+"slug": "lalin",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Langreo",
+"slug": "langreo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Las Cabezas de San Juan",
+"slug": "las-cabezas-de-san-juan",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Las Palmas",
+"slug": "las-palmas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lasarte",
+"slug": "lasarte",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lebrija",
+"slug": "lebrija",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Leganés",
+"slug": "leganes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lena",
+"slug": "lena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lepe",
+"slug": "lepe",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "León",
+"slug": "leon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Linares",
+"slug": "linares",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Llanes",
+"slug": "llanes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Llerena",
+"slug": "llerena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Llíria",
+"slug": "lliria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Llodio/Laudio",
+"slug": "llodio-laudio",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lodosa",
+"slug": "lodosa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Logroño",
+"slug": "logrono",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Loja",
+"slug": "loja",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lora del Río",
+"slug": "lora-del-rio",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lorca",
+"slug": "lorca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Los Barrios",
+"slug": "los-barrios",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Los Cristianos",
+"slug": "los-cristianos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Los Llanos de Aridane",
+"slug": "los-llanos-de-aridane",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Los Palacios",
+"slug": "los-palacios",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Luarca",
+"slug": "luarca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lucena",
+"slug": "lucena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lugo",
+"slug": "lugo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mairena del Alcor",
+"slug": "mairena-del-alcor",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Majadahonda",
+"slug": "majadahonda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Maliaño",
+"slug": "maliano",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Manacor",
+"slug": "manacor",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Manises",
+"slug": "manises",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Manresa",
+"slug": "manresa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Manzanares",
+"slug": "manzanares",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Marbella",
+"slug": "marbella",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Marchena",
+"slug": "marchena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Martorell",
+"slug": "martorell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Martos",
+"slug": "martos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mataró",
+"slug": "mataro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mazarrón",
+"slug": "mazarron",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Maó",
+"slug": "mao",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Medina de Rioseco",
+"slug": "medina-de-rioseco",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Medina del Campo",
+"slug": "medina-del-campo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Meliana",
+"slug": "meliana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Melide",
+"slug": "melide",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Melilla",
+"slug": "melilla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mengíbar",
+"slug": "mengibar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Miajadas",
+"slug": "miajadas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mieres",
+"slug": "mieres",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Miranda de Ebro",
+"slug": "miranda-de-ebro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Moguer",
+"slug": "moguer",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Molina de Aragón",
+"slug": "molina-de-aragon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Molina de Segura",
+"slug": "molina-de-segura",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mollet del Vallès",
+"slug": "mollet-del-valles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mondoñedo",
+"slug": "mondonedo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mondragón/Arrasate",
+"slug": "mondragon-arrasate",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Monforte de Lemos",
+"slug": "monforte-de-lemos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Montefrío",
+"slug": "montefrio",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Montijo",
+"slug": "montijo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Montilla",
+"slug": "montilla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Montoro",
+"slug": "montoro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Monzón",
+"slug": "monzon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mora",
+"slug": "mora",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Moratalla",
+"slug": "moratalla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Morón de la Frontera",
+"slug": "moron-de-la-frontera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Motilla del Palancar",
+"slug": "motilla-del-palancar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Motril",
+"slug": "motril",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mula",
+"slug": "mula",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mungia",
+"slug": "mungia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Murcia",
+"slug": "murcia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Málaga",
+"slug": "malaga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Móra d'Ebre",
+"slug": "mora-debre",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Móstoles",
+"slug": "mostoles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Navia",
+"slug": "navia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Nerja",
+"slug": "nerja",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Nerva",
+"slug": "nerva",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Novelda",
+"slug": "novelda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Nájera",
+"slug": "najera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "O Barco de Valdeorras",
+"slug": "o-barco-de-valdeorras",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "O Carballiño",
+"slug": "o-carballino",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "O Porriño",
+"slug": "o-porrino",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ocaña",
+"slug": "ocana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Olivenza",
+"slug": "olivenza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Olot",
+"slug": "olot",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Olula del Río",
+"slug": "olula-del-rio",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Olvera",
+"slug": "olvera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Onda",
+"slug": "onda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ondarroa",
+"slug": "ondarroa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ontinyent",
+"slug": "ontinyent",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Orcera",
+"slug": "orcera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ordes",
+"slug": "ordes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Orellana la Vieja",
+"slug": "orellana-la-vieja",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Orihuela",
+"slug": "orihuela",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Osuna",
+"slug": "osuna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ourense",
+"slug": "ourense",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Palencia",
+"slug": "palencia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Palma del Río",
+"slug": "palma-del-rio",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pamplona",
+"slug": "pamplona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Parla",
+"slug": "parla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pastrana",
+"slug": "pastrana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Paterna",
+"slug": "paterna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Paterna Rivera",
+"slug": "paterna-rivera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Petrer",
+"slug": "petrer",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Peñafiel",
+"slug": "penafiel",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Peñaranda de Bracamonte",
+"slug": "penaranda-de-bracamonte",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Peñarroya",
+"slug": "penarroya",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Piedrabuena",
+"slug": "piedrabuena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Piedrahita",
+"slug": "piedrahita",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pilas",
+"slug": "pilas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pineda de Mar",
+"slug": "pineda-de-mar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pinos Puente",
+"slug": "pinos-puente",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pinto",
+"slug": "pinto",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Plasencia",
+"slug": "plasencia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ponferrada",
+"slug": "ponferrada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ponteareas",
+"slug": "ponteareas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pontevedra",
+"slug": "pontevedra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Porcuna",
+"slug": "porcuna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Posadas",
+"slug": "posadas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pozo Alcón",
+"slug": "pozo-alcon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pozoblanco",
+"slug": "pozoblanco",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Pravia",
+"slug": "pravia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Premià de Mar",
+"slug": "premia-de-mar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Priego de Córdoba",
+"slug": "priego-de-cordoba",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puebla de Guzmán",
+"slug": "puebla-de-guzman",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puebla de Sanabria",
+"slug": "puebla-de-sanabria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puente Genil",
+"slug": "puente-genil",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puerto Real",
+"slug": "puerto-real",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puerto Serrano",
+"slug": "puerto-serrano",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puerto de la Cruz",
+"slug": "puerto-de-la-cruz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puerto del Rosario",
+"slug": "puerto-del-rosario",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Puertollano",
+"slug": "puertollano",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Quesada",
+"slug": "quesada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Quintanar de la Orden",
+"slug": "quintanar-de-la-orden",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Redondela",
+"slug": "redondela",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Reinosa",
+"slug": "reinosa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Requena",
+"slug": "requena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Reus",
+"slug": "reus",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ribadavia",
+"slug": "ribadavia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ribadeo",
+"slug": "ribadeo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ripoll",
+"slug": "ripoll",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ripollet",
+"slug": "ripollet",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Rivas",
+"slug": "rivas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ronda",
+"slug": "ronda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Roquetas de Mar",
+"slug": "roquetas-de-mar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Rota",
+"slug": "rota",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Rubí",
+"slug": "rubi",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Rute",
+"slug": "rute",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sabadell",
+"slug": "sabadell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sabiñánigo",
+"slug": "sabinanigo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sagunto",
+"slug": "sagunto",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Salamanca",
+"slug": "salamanca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Salas de los Infantes",
+"slug": "salas-de-los-infantes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Salt",
+"slug": "salt",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Cristóbal de La Laguna",
+"slug": "san-cristobal-de-la-laguna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Fernando",
+"slug": "san-fernando",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Fernando de Maspalomas",
+"slug": "san-fernando-de-maspalomas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Javier",
+"slug": "san-javier",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San José de la Rinconada",
+"slug": "san-jose-de-la-rinconada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Juan de Aznalfarache",
+"slug": "san-juan-de-aznalfarache",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Roque",
+"slug": "san-roque",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Sebastián de los Reyes",
+"slug": "san-sebastian-de-los-reyes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Sebastián de La Gomera",
+"slug": "san-sebastian-de-la-gomera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Sebastián/Donostia",
+"slug": "san-sebastian-donostia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Vicente de la Barquera",
+"slug": "san-vicente-de-la-barquera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sanlúcar de Barrameda",
+"slug": "sanlucar-de-barrameda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sanlúcar la Mayor",
+"slug": "sanlucar-la-mayor",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Adrià de Besòs",
+"slug": "sant-adria-de-besos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Antoni de Portmany",
+"slug": "sant-antoni-de-portmany",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Boi de Llobregat",
+"slug": "sant-boi-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Cugat del Vallès",
+"slug": "sant-cugat-del-valles",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Feliu de Llobregat",
+"slug": "sant-feliu-de-llobregat",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sant Vicenç dels Horts",
+"slug": "sant-vicenc-dels-horts",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santa Coloma de Gramenet",
+"slug": "santa-coloma-de-gramenet",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santa Cruz de Tenerife",
+"slug": "santa-cruz-de-tenerife",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santa Cruz de La Palma",
+"slug": "santa-cruz-de-la-palma",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santa Eulària Des Rius",
+"slug": "santa-eularia-des-rius",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santa Fe",
+"slug": "santa-fe",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santander",
+"slug": "santander",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santesteban",
+"slug": "santesteban",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santiago de Compostela",
+"slug": "santiago-de-compostela",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santo Domingo de la Calzada",
+"slug": "santo-domingo-de-la-calzada",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Santurtzi",
+"slug": "santurtzi",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sarria",
+"slug": "sarria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Segorbe",
+"slug": "segorbe",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Segovia",
+"slug": "segovia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sestao",
+"slug": "sestao",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sevilla",
+"slug": "sevilla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Siero",
+"slug": "siero",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sigüenza",
+"slug": "siguenza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Silla",
+"slug": "silla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Solsona",
+"slug": "solsona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Soria",
+"slug": "soria",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Sueca",
+"slug": "sueca",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tabernas",
+"slug": "tabernas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tacoronte",
+"slug": "tacoronte",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tafalla",
+"slug": "tafalla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Talavera de la Reina",
+"slug": "talavera-de-la-reina",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tarancón",
+"slug": "tarancon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tarazona",
+"slug": "tarazona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tarifa",
+"slug": "tarifa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tarragona",
+"slug": "tarragona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tegueste",
+"slug": "tegueste",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Telde",
+"slug": "telde",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Terrassa",
+"slug": "terrassa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Teruel",
+"slug": "teruel",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Teverga",
+"slug": "teverga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tineo",
+"slug": "tineo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Toledo",
+"slug": "toledo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tolosa",
+"slug": "tolosa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tomelloso",
+"slug": "tomelloso",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tordesillas",
+"slug": "tordesillas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Toro",
+"slug": "toro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torredonjimeno",
+"slug": "torredonjimeno",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torrejón de Ardoz",
+"slug": "torrejon-de-ardoz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torrelavega",
+"slug": "torrelavega",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torremolinos",
+"slug": "torremolinos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torrent",
+"slug": "torrent",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torrevieja",
+"slug": "torrevieja",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torrijos",
+"slug": "torrijos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Torrox",
+"slug": "torrox",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tortosa",
+"slug": "tortosa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Totana",
+"slug": "totana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Trebujena",
+"slug": "trebujena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tremp",
+"slug": "tremp",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Trujillo",
+"slug": "trujillo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tudela",
+"slug": "tudela",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tui",
+"slug": "tui",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Tárrega",
+"slug": "tarrega",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ubrique",
+"slug": "ubrique",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ugíjar",
+"slug": "ugijar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Utrera",
+"slug": "utrera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Utrillas",
+"slug": "utrillas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valdemoro",
+"slug": "valdemoro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valdepeñas",
+"slug": "valdepenas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valencia de Alcántara",
+"slug": "valencia-de-alcantara",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valencia de Don Juan",
+"slug": "valencia-de-don-juan",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vall Duixó",
+"slug": "vall-duixo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valladolid",
+"slug": "valladolid",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valls",
+"slug": "valls",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valverde de el Hierro",
+"slug": "valverde-de-el-hierro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Valverde del Camino",
+"slug": "valverde-del-camino",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vecindario",
+"slug": "vecindario",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vegadeo",
+"slug": "vegadeo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vejer de la Frontera",
+"slug": "vejer-de-la-frontera",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vélez-Málaga",
+"slug": "velez-malaga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Venta de Baños",
+"slug": "venta-de-banos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Verín",
+"slug": "verin",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Viana do Bolo",
+"slug": "viana-do-bolo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vic",
+"slug": "vic",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Viella",
+"slug": "viella",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vigo",
+"slug": "vigo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vila-real",
+"slug": "vila-real",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Viladecans",
+"slug": "viladecans",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vilafranca del Penedès",
+"slug": "vilafranca-del-penedes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vilagarcía de Arousa",
+"slug": "vilagarcia-de-arousa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vilalba",
+"slug": "vilalba",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vilanova i la Geltrú",
+"slug": "vilanova-i-la-geltru",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villablino",
+"slug": "villablino",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villacarrillo",
+"slug": "villacarrillo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villacañas",
+"slug": "villacanas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villafranca de los Barros",
+"slug": "villafranca-de-los-barros",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villajoyosa",
+"slug": "villajoyosa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villalon de Campos",
+"slug": "villalon-de-campos",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villamartín",
+"slug": "villamartin",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villanueva de Córdoba",
+"slug": "villanueva-de-cordoba",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villanueva de la Serena",
+"slug": "villanueva-de-la-serena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villanueva de los Infantes",
+"slug": "villanueva-de-los-infantes",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villarcayo",
+"slug": "villarcayo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villarrobledo",
+"slug": "villarrobledo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Villena",
+"slug": "villena",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vinaròs",
+"slug": "vinaros",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vitigudino",
+"slug": "vitigudino",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Vitoria-Gasteiz",
+"slug": "vitoria-gasteiz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Viveiro",
+"slug": "viveiro",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Xinzo de Limia",
+"slug": "xinzo-de-limia",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Xixona/Jijona",
+"slug": "xixona-jijona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Xàtiva",
+"slug": "xativa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Yecla",
+"slug": "yecla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Zafra",
+"slug": "zafra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Zalla",
+"slug": "zalla",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Zamora",
+"slug": "zamora",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Zarautz",
+"slug": "zarautz",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Zumarraga",
+"slug": "zumarraga",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Águilas",
+"slug": "aguilas",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Álora",
+"slug": "alora",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ávila",
+"slug": "avila",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Écija",
+"slug": "ecija",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Íscar",
+"slug": "iscar",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Órgiva",
+"slug": "orgiva",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Úbeda",
+"slug": "ubeda",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+}
+]
+},
+{
+"part": "cita-previa-dni-pasaporte",
+"lang": "es",
+"h1": "Cita previa DNI y pasaporte en {city}",
+"place": "Unidad de documentación de la Policía Nacional en {city}",
+"service": "DNI y pasaporte",
+"release": "Para hacer o renovar el DNI y el pasaporte es imprescindible la cita previa. La cita se pide en línea en el portal oficial de la Policía Nacional.",
+"portal_url": "https://www.citapreviadnie.es/",
+"ru_office": "Отделение документов Национальной полиции Испании",
+"ru_service": "Удостоверение личности DNI и паспорт Испании",
+"ru_client": "Граждане Испании, которым нужно получить или продлить DNI и паспорт",
+"ru_scarcity": "В этом городе дефицит не проверен: офис — из каталога платного сервиса записи. Подтверждён только в Памплоне: 13.05.2026 профсоюз полиции SUP сообщил об ожидании до двух месяцев. По остальным городам дефицит не проверен.",
+"ru_blockers": "Шаги после первой страницы портала не открывались: вход, выбор отделения и правила о третьих лицах проверить. Список отделений — из документа полиции (май 2025).",
+"profit": 2,
+"cities": [
+{
+"name": "Almansa",
+"slug": "almansa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Calahorra",
+"slug": "calahorra",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Castelló de la Plana",
+"slug": "castello-de-la-plana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Colmenar Viejo",
+"slug": "colmenar-viejo",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Eivissa",
+"slug": "eivissa",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "El Vendrell",
+"slug": "el-vendrell",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Langreo/Llangreu",
+"slug": "langreo-llangreu",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Las Rozas de Madrid",
+"slug": "las-rozas-de-madrid",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Lleida",
+"slug": "lleida",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Mahón",
+"slug": "mahon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Monzón",
+"slug": "monzon",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "O Barco de Valdeorras",
+"slug": "o-barco-de-valdeorras",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Onteniente",
+"slug": "onteniente",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Portugalete",
+"slug": "portugalete",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Bartolomé de Tirajana",
+"slug": "san-bartolome-de-tirajana",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "San Cristóbal de La Laguna",
+"slug": "san-cristobal-de-la-laguna",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+},
+{
+"name": "Ubrique",
+"slug": "ubrique",
+"country": "Испания",
+"source": "https://yatengocita.com/sitemaps/es.xml"
+}
+]
+}
+]

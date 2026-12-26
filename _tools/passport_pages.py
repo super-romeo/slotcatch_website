@@ -32,7 +32,9 @@ def q(s):
 
 def slug(s):
     s = "".join(TR.get(c, c) for c in s.lower())
-    s = unicodedata.normalize("NFKD", s.replace("ß", "ss")).encode("ascii", "ignore").decode()
+    for x, y in (("ß", "ss"), ("ø", "o"), ("æ", "ae"), ("å", "a"), ("ł", "l"), ("đ", "d"), ("ð", "d"), ("þ", "th"), ("ı", "i"), ("œ", "oe")):
+        s = s.replace(x, y)
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
     return re.sub(r"[^a-z0-9]+", "-", s.replace("'", "")).strip("-")
 
 

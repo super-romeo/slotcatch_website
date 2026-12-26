@@ -1,0 +1,3268 @@
+[
+{
+"part": "us-visa-interview",
+"lang": "en",
+"h1": "US visa interview appointment in {city}",
+"place": "U.S. Embassy or Consulate in {city}",
+"service": "US visa interview",
+"release": "You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk.",
+"portal_url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"ru_office": "Посольство или консульство США (страны вне сайта ais.usvisa-info.com)",
+"ru_service": "Собеседование на неиммиграционную визу США: туризм, учёба, работа",
+"ru_client": "Граждане и жители Австралии без права безвизового въезда, Пакистана, Ганы, Либерии, Турции, Китая, Шри-Ланки, приезжие в Германии, Швейцарии и Японии",
+"ru_scarcity": "Месяцев до ближайшей даты B1/B2 на 17.09.2026: Сидней 21, Монровия 18, Исламабад 12,5, Карачи и Мельбурн 7,5, Иерусалим 5,5, Аккра, Анкара и Стамбул 4,5, Франкфурт и Токио 2,5, Берн, Коломбо и Ухань 2. На 18.12.2026: Пекин 6, Шанхай 3,5, Гуанчжоу 2,5. Цифры скачут: Аккра на 24.11.2026 — уже 9,5; в Сиднее обычное ожидание было 4 месяца при ближайшей дате через 21.",
+"ru_blockers": "Сайты записи этих стран не открылись, правила о посредниках и ботах не прочитаны; отмена записей доказана только для Индии. Для каждой страны сперва узнать сайт записи, его правила и предел переносов. Граждане стран из прокламации 10998 (39 стран) визу B, F, M, J могут не получить — проверять гражданство до приёма заявки.",
+"profit": 2,
+"cities": [
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 17 September 2026 the State Department listed a 21-month wait for the next available visitor visa interview in Sydney. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 17 September 2026 the State Department listed a 7.5-month wait for the next available visitor visa interview in Melbourne. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Monrovia",
+"slug": "monrovia",
+"country": "Либерия",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 17 September 2026 the State Department listed an 18-month wait for the next available visitor visa interview in Monrovia. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 24 November 2026 the State Department listed a 9.5-month wait for a visitor visa interview in Accra. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 24 November 2026 the State Department listed a 12.5-month wait for a visitor visa interview in Islamabad. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Karachi",
+"slug": "karachi",
+"country": "Пакистан",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 17 September 2026 the State Department listed a 7.5-month wait for the next available visitor visa interview in Karachi. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Jerusalem",
+"slug": "jerusalem",
+"country": "Израиль",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 17 September 2026 the State Department listed a 5.5-month wait for the next available visitor visa interview in Jerusalem. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 18 December 2026 the State Department listed a 6-month wait for the next available visitor visa interview in Beijing. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 18 December 2026 the State Department listed a 3.5-month wait for the next available visitor visa interview in Shanghai. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 18 December 2026 the State Department listed a 2.5-month wait for the next available visitor visa interview in Guangzhou. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Wuhan",
+"slug": "wuhan",
+"country": "Китай",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 17 September 2026 the State Department listed a 2-month wait for the next available visitor visa interview in Wuhan. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 24 November 2026 the State Department listed a 2.5-month wait for a visitor visa interview in Frankfurt. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 17 September 2026 the State Department listed a 2-month wait for the next available visitor visa interview in Bern. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 24 November 2026 the State Department listed a 2.5-month wait for a visitor visa interview in Tokyo. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "On 17 September 2026 the State Department listed a 2-month wait for the next available visitor visa interview in Colombo. You are expected to book your interview in the country where you live or hold citizenship. US embassies and consulates regularly add new interview slots, so earlier dates can appear after you have booked. US missions do act against bookings made by others: in March 2025 the embassy in India cancelled about 2,000 appointments made by bots and suspended the accounts behind them, so an appointment booked for you by someone else may be at risk."
+}
+]
+},
+{
+"part": "us-visa-interview",
+"lang": "ar",
+"h1": "موعد مقابلة التأشيرة الأمريكية في {city}",
+"place": "السفارة أو القنصلية الأمريكية في {city}",
+"service": "مقابلة التأشيرة الأمريكية",
+"release": "يُطلب من المتقدم حجز المقابلة في بلد إقامته أو جنسيته. تضيف السفارات والقنصليات الأمريكية مواعيد جديدة بانتظام، لذلك قد تظهر مواعيد أقرب بعد الحجز. ألغت السفارة الأمريكية في الهند في مارس 2025 نحو 2000 موعد حجزتها برامج آلية وأوقفت الحسابات المرتبطة بها، لذلك قد يكون الموعد الذي يحجزه لك شخص آخر معرضًا للإلغاء.",
+"portal_url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"ru_office": "Посольство или консульство США в арабской стране",
+"ru_service": "Собеседование на неиммиграционную визу США: туризм, учёба, работа",
+"ru_client": "Граждане и жители ОАЭ, Алжира, Марокко, Туниса, Омана, Катара, Ливана, Ирака; в Заливе — много приезжих работников",
+"ru_scarcity": "Месяцев до ближайшей даты B1/B2: Дубай и Абу-Даби по 10 на 24.11.2026; на 17.09.2026 — Алжир 12,5, Багдад и Эрбиль 6, Бейрут и Маскат 4, Доха 3,5, Касабланка 3, Тунис 2,5. У Алжира среднее ожидание тогда же было меньше полумесяца — спрос проверить.",
+"ru_blockers": "Сайты записи и посольств не открылись, местные правила о посредниках не прочитаны. Граждане Сирии, Йемена, Ливии, Судана и Сомали под полным запретом виз, Мавритании — под частичным: в Заливе таких жителей много, гражданство спрашивать первым. Багдад и Бейрут могут прерывать приём — проверить перед запуском страницы.",
+"profit": 2,
+"cities": [
+{
+"name": "دبي",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "في 24 نوفمبر 2026 أشارت وزارة الخارجية الأمريكية إلى انتظار مدته 10 أشهر لمقابلة تأشيرة الزيارة في دبي. يُطلب من المتقدم حجز المقابلة في بلد إقامته أو جنسيته. تضيف السفارات والقنصليات الأمريكية مواعيد جديدة بانتظام، لذلك قد تظهر مواعيد أقرب بعد الحجز. ألغت السفارة الأمريكية في الهند في مارس 2025 نحو 2000 موعد حجزتها برامج آلية وأوقفت الحسابات المرتبطة بها، لذلك قد يكون الموعد الذي يحجزه لك شخص آخر معرضًا للإلغاء."
+},
+{
+"name": "أبوظبي",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "في 24 نوفمبر 2026 أشارت وزارة الخارجية الأمريكية إلى انتظار مدته 10 أشهر لمقابلة تأشيرة الزيارة في أبوظبي. يُطلب من المتقدم حجز المقابلة في بلد إقامته أو جنسيته. تضيف السفارات والقنصليات الأمريكية مواعيد جديدة بانتظام، لذلك قد تظهر مواعيد أقرب بعد الحجز. ألغت السفارة الأمريكية في الهند في مارس 2025 نحو 2000 موعد حجزتها برامج آلية وأوقفت الحسابات المرتبطة بها، لذلك قد يكون الموعد الذي يحجزه لك شخص آخر معرضًا للإلغاء."
+},
+{
+"name": "بغداد",
+"slug": "baghdad",
+"country": "Ирак",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "في 17 سبتمبر 2026 أشارت وزارة الخارجية الأمريكية إلى أن أقرب مقابلة لتأشيرة الزيارة في بغداد بعد 6 أشهر. يُطلب من المتقدم حجز المقابلة في بلد إقامته أو جنسيته. تضيف السفارات والقنصليات الأمريكية مواعيد جديدة بانتظام، لذلك قد تظهر مواعيد أقرب بعد الحجز. ألغت السفارة الأمريكية في الهند في مارس 2025 نحو 2000 موعد حجزتها برامج آلية وأوقفت الحسابات المرتبطة بها، لذلك قد يكون الموعد الذي يحجزه لك شخص آخر معرضًا للإلغاء."
+},
+{
+"name": "أربيل",
+"slug": "erbil",
+"country": "Ирак",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "في 17 سبتمبر 2026 أشارت وزارة الخارجية الأمريكية إلى أن أقرب مقابلة لتأشيرة الزيارة في أربيل بعد 6 أشهر. يُطلب من المتقدم حجز المقابلة في بلد إقامته أو جنسيته. تضيف السفارات والقنصليات الأمريكية مواعيد جديدة بانتظام، لذلك قد تظهر مواعيد أقرب بعد الحجز. ألغت السفارة الأمريكية في الهند في مارس 2025 نحو 2000 موعد حجزتها برامج آلية وأوقفت الحسابات المرتبطة بها، لذلك قد يكون الموعد الذي يحجزه لك شخص آخر معرضًا للإلغاء."
+},
+{
+"name": "بيروت",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "في 17 سبتمبر 2026 أشارت وزارة الخارجية الأمريكية إلى أن أقرب مقابلة لتأشيرة الزيارة في بيروت بعد 4 أشهر. يُطلب من المتقدم حجز المقابلة في بلد إقامته أو جنسيته. تضيف السفارات والقنصليات الأمريكية مواعيد جديدة بانتظام، لذلك قد تظهر مواعيد أقرب بعد الحجز. ألغت السفارة الأمريكية في الهند في مارس 2025 نحو 2000 موعد حجزتها برامج آلية وأوقفت الحسابات المرتبطة بها، لذلك قد يكون الموعد الذي يحجزه لك شخص آخر معرضًا للإلغاء."
+},
+{
+"name": "مسقط",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "في 17 سبتمبر 2026 أشارت وزارة الخارجية الأمريكية إلى أن أقرب مقابلة لتأشيرة الزيارة في مسقط بعد 4 أشهر. يُطلب من المتقدم حجز المقابلة في بلد إقامته أو جنسيته. تضيف السفارات والقنصليات الأمريكية مواعيد جديدة بانتظام، لذلك قد تظهر مواعيد أقرب بعد الحجز. ألغت السفارة الأمريكية في الهند في مارس 2025 نحو 2000 موعد حجزتها برامج آلية وأوقفت الحسابات المرتبطة بها، لذلك قد يكون الموعد الذي يحجزه لك شخص آخر معرضًا للإلغاء."
+},
+{
+"name": "الدوحة",
+"slug": "doha",
+"country": "Катар",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "في 17 سبتمبر 2026 أشارت وزارة الخارجية الأمريكية إلى أن أقرب مقابلة لتأشيرة الزيارة في الدوحة بعد 3.5 أشهر. يُطلب من المتقدم حجز المقابلة في بلد إقامته أو جنسيته. تضيف السفارات والقنصليات الأمريكية مواعيد جديدة بانتظام، لذلك قد تظهر مواعيد أقرب بعد الحجز. ألغت السفارة الأمريكية في الهند في مارس 2025 نحو 2000 موعد حجزتها برامج آلية وأوقفت الحسابات المرتبطة بها، لذلك قد يكون الموعد الذي يحجزه لك شخص آخر معرضًا للإلغاء."
+},
+{
+"name": "تونس العاصمة",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/global-visa-wait-times.html",
+"fact": "في 17 سبتمبر 2026 أشارت وزارة الخارجية الأمريكية إلى أن أقرب مقابلة لتأشيرة الزيارة في تونس العاصمة بعد 2.5 شهر. يُطلب من المتقدم حجز المقابلة في بلد إقامته أو جنسيته. تضيف السفارات والقنصليات الأمريكية مواعيد جديدة بانتظام، لذلك قد تظهر مواعيد أقرب بعد الحجز. ألغت السفارة الأمريكية في الهند في مارس 2025 نحو 2000 موعد حجزتها برامج آلية وأوقفت الحسابات المرتبطة بها، لذلك قد يكون الموعد الذي يحجزه لك شخص آخر معرضًا للإلغاء."
+}
+]
+},
+{
+"part": "goethe-exam-india",
+"lang": "en",
+"h1": "Goethe exam registration in {city}",
+"place": "Goethe exam centre in {city}",
+"service": "Goethe-Zertifikat exam registration",
+"release": "Each exam date has its own online registration opening, and places go first come, first served. Goethe-Institut terms prohibit commercial third parties from securing several exam places and passing them on for payment. If it suspects this, the institute can withdraw from the contract and block further bookings, so a place booked through someone else may be cancelled.",
+"portal_url": "https://www.goethe.de/ins/in/en/spr/prf.html",
+"ru_office": "Goethe-Institut / Goethe-Zentrum",
+"ru_service": "Экзамен Goethe",
+"ru_client": "Кандидаты в Индии: виза воссоединения, учёба, работа в Германии",
+"ru_scarcity": "Места уходят за 5-15 минут, по словам языковой школы (04.2026, из таблицы). Дели: запись на A2 Fit 11.03.2027 открывается 05.01.2027 в 10:00 (выдача поиска по goethe.de, 26.12.2026).",
+"ru_blockers": "Условия Goethe (PDF прочитан): запрещена коммерческая запись нескольких мест ради передачи за деньги, при подозрении отменяют и блокируют запись. Записывать только на имя клиента, без запаса мест. Мумбаи не признаёт запись через посредника (из таблицы, сам не проверил). Хайдарабад: оплата только со счёта кандидата, чужой платёж отклоняют и не возвращают. Нужен загранпаспорт. Страницы goethe.de напрямую не открылись (403): перед публикацией сверить глазами.",
+"profit": 4,
+"cities": [
+{
+"name": "New Delhi",
+"slug": "new-delhi",
+"country": "Индия",
+"url": "https://goethe.de/ins/in/en/sta/new/prf.html",
+"fact": "Booking for the Goethe-Zertifikat A2 Fit in Deutsch exam of 11 March 2027 was set to open on 5 January 2027 at 10:00. Each exam date has its own online registration opening, and places go first come, first served. Goethe-Institut terms prohibit commercial third parties from securing several exam places and passing them on for payment. If it suspects this, the institute can withdraw from the contract and block further bookings, so a place booked through someone else may be cancelled."
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://goethe.de/ins/in/en/m/sta/mum/prf.html"
+},
+{
+"name": "Bangalore",
+"slug": "bangalore",
+"country": "Индия",
+"url": "https://www.goethe.de/ins/in/en/sta/ban.html",
+"fact": "In December 2026 the institute listed a Goethe-Zertifikat A2 Fit in Deutsch exam for 3 April 2027. Each exam date has its own online registration opening, and places go first come, first served. Goethe-Institut terms prohibit commercial third parties from securing several exam places and passing them on for payment. If it suspects this, the institute can withdraw from the contract and block further bookings, so a place booked through someone else may be cancelled."
+},
+{
+"name": "Hyderabad",
+"slug": "hyderabad",
+"country": "Индия",
+"url": "https://hyderabad.german.in/exam-guidelines",
+"fact": "For the A2 exam of 12 February 2026 the centre opened registration on 26 December 2025 and accepted payment only from the candidate's own bank account. Each exam date has its own online registration opening, and places go first come, first served. Goethe-Institut terms prohibit commercial third parties from securing several exam places and passing them on for payment. If it suspects this, the institute can withdraw from the contract and block further bookings, so a place booked through someone else may be cancelled."
+}
+]
+},
+{
+"part": "goethe-exam-cairo",
+"lang": "ar",
+"h1": "التسجيل في امتحان جوته في {city}",
+"place": "معهد جوته في {city}",
+"service": "التسجيل في امتحان شهادة جوته",
+"release": "ينشر المعهد لكل موعد امتحان فترة للتسجيل عبر الإنترنت، وتُدفع الرسوم عند الحجز. تحظر شروط معهد جوته على الجهات التجارية حجز عدة أماكن ونقلها إلى المتقدمين مقابل المال. وإذا اشتبه المعهد في ذلك يحق له إلغاء الحجز ومنع الحجوزات التالية، ولذلك قد يُلغى مكان حجزه لك شخص آخر.",
+"portal_url": "https://www.goethe.de/ins/eg/de/sta/kai/prf.html",
+"ru_office": "Goethe-Institut",
+"ru_service": "Экзамен Goethe",
+"ru_client": "Кандидаты в Египте: виза, учёба, работа в Германии",
+"ru_scarcity": "По словам школы, места уходят быстрее минуты (05.2026, из таблицы).",
+"ru_blockers": "Запрет коммерческой записи нескольких мест и право отменить (PDF условий прочитан). Оплата международной картой; имя и дата рождения - точно как в документе. Страница Каира напрямую не открылась (403), порядок взят из выдачи поиска: сверить глазами.",
+"profit": 4,
+"cities": [
+{
+"name": "القاهرة",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://www.goethe.de/ins/eg/de/sta/kai/prf.html"
+}
+]
+},
+{
+"part": "goethe-exam-shanghai",
+"lang": "zh",
+"h1": "{city}歌德学院德语考试报名",
+"place": "{city}歌德学院",
+"service": "歌德证书考试报名",
+"release": "考试在网上报名，没有固定截止日期，报满即止。在读学员与非在读学员的报名开始时间不同。歌德学院的条款禁止商业第三方抢占多个考位并有偿转让；如有合理怀疑，学院可解除合同并限制后续报名，因此由他人代报的考位可能被取消。",
+"portal_url": "https://goethe.de/ins/cn/zh/spr/prf/anm.html",
+"ru_office": "Goethe-Institut",
+"ru_service": "Экзамен Goethe",
+"ru_client": "Кандидаты в Китае: учёба, работа, виза в Германию",
+"ru_scarcity": "Январь 2027: мест нет, лист ожидания (из таблицы).",
+"ru_blockers": "Запрет коммерческой записи нескольких мест и право отменить (PDF условий прочитан). Есть лист ожидания: ловится только новое открытие записи. Вся переписка идёт на почту самого кандидата. Страница goethe.de напрямую не открылась (403): сверить порядок именно для Шанхая.",
+"profit": 3,
+"cities": [
+{
+"name": "上海",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://goethe.de/ins/cn/zh/spr/prf/anm.html"
+}
+]
+},
+{
+"part": "goethe-exam-kathmandu",
+"lang": "en",
+"h1": "Goethe B1 and B2 exam registration in {city}",
+"place": "Goethe-Zentrum in {city}",
+"service": "Goethe B1 and B2 exam registration",
+"release": "Registration for the B1 and B2 exams opens on dates announced on the centre's Facebook and Instagram pages, through an online form, first come, first served. Applicants beyond the available seats go on a waiting list for the next exam date. The examinee must fill in and sign the exam form, forms signed by anyone else are not accepted, and seats cannot be transferred.",
+"portal_url": "https://www.goethe-kathmandu.edu.np/german-exams/how-does-it-work/",
+"ru_office": "Goethe-Zentrum",
+"ru_service": "Экзамен Goethe B1 и B2",
+"ru_client": "Кандидаты в Непале: учёба и работа в Германии",
+"ru_scarcity": "Прочитано 26.12.2026: B2 на 10-11 января 2027 закрыт, лист ожидания; даты B1 ещё не объявлены. Мест около 70 на все уровни.",
+"ru_blockers": "A1 и A2 - только лично на месте, их не берём. Форму подписывает сам кандидат, затем он приходит в центр. Ссылка на форму появляется только в Facebook центра. Следующая запись открывается, когда разобран лист ожидания, поэтому ловить можно редко.",
+"profit": 2,
+"cities": [
+{
+"name": "Kathmandu",
+"slug": "kathmandu",
+"country": "Непал",
+"url": "https://www.goethe-kathmandu.edu.np/german-exams/how-does-it-work/",
+"fact": "In December 2026 the centre's schedule showed the B2 exams of 10 and 11 January 2027 as closed. Registration for the B1 and B2 exams opens on dates announced on the centre's Facebook and Instagram pages, through an online form, first come, first served. Applicants beyond the available seats go on a waiting list for the next exam date. The examinee must fill in and sign the exam form, forms signed by anyone else are not accepted, and seats cannot be transferred."
+}
+]
+},
+{
+"part": "buergeramt",
+"lang": "de",
+"h1": "Bürgeramt-Termin in {city}: Anmeldung, Ausweis, Pass",
+"place": "Bürgeramt in {city}",
+"service": "Termin im Bürgeramt",
+"release": "Neue zusätzliche Termine werden täglich online eingestellt, soweit es die Organisation der Ämter zulässt. Die Stadt warnt, dass Termine, die über einen Zwischenhändler erworben werden, von den Ämtern nicht anerkannt werden. In dringenden Fällen kann man auch ohne Termin im Bürgeramt vorsprechen.",
+"portal_url": "https://service.berlin.de/terminvereinbarung/",
+"ru_office": "Бюргерамт",
+"ru_service": "Регистрация, паспорт, удостоверение",
+"ru_client": "Жители Берлина и переехавшие",
+"ru_scarcity": "Город сообщает, что место за 14 дней есть (2026, из таблицы); пресса пишет, что записаться стало легче. Нехватка слабая.",
+"ru_blockers": "Страница города прочитана: записи, купленные у посредника, ведомства не признают. Клиент может прийти и получить отказ. Часть услуг принимают без записи. Уголовной ответственности за продажу записи поиском не нашёл.",
+"profit": 1,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://service.berlin.de/terminvereinbarung/"
+}
+]
+},
+{
+"part": "einbuergerungstest-termin",
+"lang": "de",
+"h1": "Einbürgerungstest in {city}: Termin zur Anmeldung",
+"place": "Volkshochschule in {city}",
+"service": "Anmeldetermin zum Einbürgerungstest",
+"release": "Online bucht man einen Termin zur Anmeldung an einer Volkshochschule; Formular und Zahlung folgen vor Ort, das Prüfungsdatum erfährt man dabei. Die Nachfrage ist sehr hoch: Werden keine Termine angezeigt, sind alle ausgebucht, neue kommen regelmäßig hinzu. Die Stadt warnt, dass über Zwischenhändler erworbene Termine von den Ämtern nicht anerkannt werden.",
+"portal_url": "https://www.berlin.de/vhs/deutscher-einbuergerungstest/",
+"ru_office": "Народный университет (VHS)",
+"ru_service": "Экзамен на гражданство (Einbürgerungstest)",
+"ru_client": "Подающие на гражданство Германии",
+"ru_scarcity": "Страница VHS (прочитана 26.12.2026): спрос очень высок, если дат нет - всё занято. Панков: 160 мест в месяц, листа ожидания нет (из таблицы).",
+"ru_blockers": "Берлин не признаёт записи, купленные у посредника. Анкету клиент заполняет на месте. У Панкова своя страница и свой порядок: там анкету шлёт сам заявитель. Онлайн-ссылки видел у Митте и Трептов-Кёпеника, прочие районы проверить.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.berlin.de/vhs/deutscher-einbuergerungstest/"
+}
+]
+},
+{
+"part": "mexico-naturalizacion-cita",
+"lang": "es",
+"h1": "Cita para naturalización mexicana en {city}",
+"place": "Secretaría de Relaciones Exteriores en {city}",
+"service": "Cita para iniciar la naturalización",
+"release": "La SRE libera las citas en línea cada semana, sin día ni hora fijos, y hace falta un prerregistro en su sistema. La cita es gratuita, personal e intransferible. La SRE advierte que no tiene gestores autorizados ni asigna citas a través de sitios ajenos.",
+"portal_url": "https://portales.sre.gob.mx/tramites-dgaj/obtencion-de-cita-para-iniciar-el-tramite-de-naturalizacion",
+"ru_office": "МИД Мексики (SRE)",
+"ru_service": "Гражданство Мексики: запись на подачу",
+"ru_client": "Иностранцы с видом на жительство в Мексике",
+"ru_scarcity": "Декабрь 2026 разобран; места на январь 2027 обещали открыть в последнюю неделю декабря (UnoTV, 09.12.2026). Май 2026 кончился меньше чем за день (из таблицы).",
+"ru_blockers": "SRE не признаёт gestores и чужие сайты, запись нельзя передать: записывать только на имя клиента. Нужна предварительная регистрация в SINNA с компьютера и письмо-подтверждение на почту. Сайт SRE закрыт проверкой браузера, порядок взят из двух статей UnoTV. Прямого указания, что такие записи отменяют, не нашёл.",
+"profit": 4,
+"cities": [
+{
+"name": "Ciudad de México",
+"slug": "ciudad-de-mexico",
+"country": "Мексика",
+"url": "https://portales.sre.gob.mx/tramites-dgaj/obtencion-de-cita-para-iniciar-el-tramite-de-naturalizacion",
+"fact": "Las citas de diciembre de 2026 se agotaron, y la SRE anunció que las de enero de 2027 se abrirían en la última semana de diciembre. La SRE libera las citas en línea cada semana, sin día ni hora fijos, y hace falta un prerregistro en su sistema. La cita es gratuita, personal e intransferible. La SRE advierte que no tiene gestores autorizados ni asigna citas a través de sitios ajenos."
+}
+]
+},
+{
+"part": "detran-sp-exame-pratico",
+"lang": "pt",
+"h1": "Agendar exame prático do Detran-SP em {city}",
+"place": "Detran-SP em {city}",
+"service": "Exame prático de direção",
+"release": "O exame prático é agendado no portal do Detran-SP, conforme a disponibilidade de vagas. Quem não encontra vaga na própria cidade em até 15 dias pode agendar em um município vizinho. O agendamento é pessoal e intransferível: vale apenas para o próprio candidato.",
+"portal_url": "https://detran.sp.gov.br/agendar-pratico",
+"ru_office": "Detran-SP",
+"ru_service": "Практический экзамен по вождению",
+"ru_client": "Кандидаты на права в штате Сан-Паулу, в том числе без автошколы",
+"ru_scarcity": "Прямых жалоб не нашли. 15.12.2026 Detran-SP добавил 12 987 мест в столице и 19 городах, следя за неудовлетворённым спросом: косвенный признак нехватки.",
+"ru_blockers": "Запись личная и непередаваемая (из таблицы; сайт Detran-SP не ответил). Порядок входа не проверен: если нужен личный Gov.br, направление отпадает. Пошлину платит кандидат при записи.",
+"profit": 2,
+"cities": [
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://detran.sp.gov.br/agendar-pratico"
+},
+{
+"name": "Campinas",
+"slug": "campinas",
+"country": "Бразилия",
+"url": "https://detran.sp.gov.br/agendar-pratico"
+},
+{
+"name": "Guarulhos",
+"slug": "guarulhos",
+"country": "Бразилия",
+"url": "https://detran.sp.gov.br/agendar-pratico"
+},
+{
+"name": "São Bernardo do Campo",
+"slug": "sao-bernardo-do-campo",
+"country": "Бразилия",
+"url": "https://detran.sp.gov.br/agendar-pratico"
+},
+{
+"name": "Santo André",
+"slug": "santo-andre",
+"country": "Бразилия",
+"url": "https://detran.sp.gov.br/agendar-pratico"
+},
+{
+"name": "Osasco",
+"slug": "osasco",
+"country": "Бразилия",
+"url": "https://detran.sp.gov.br/agendar-pratico"
+},
+{
+"name": "Sorocaba",
+"slug": "sorocaba",
+"country": "Бразилия",
+"url": "https://detran.sp.gov.br/agendar-pratico"
+},
+{
+"name": "Santos",
+"slug": "santos",
+"country": "Бразилия",
+"url": "https://detran.sp.gov.br/agendar-pratico"
+},
+{
+"name": "Jundiaí",
+"slug": "jundiai",
+"country": "Бразилия",
+"url": "https://detran.sp.gov.br/agendar-pratico"
+},
+{
+"name": "Mogi das Cruzes",
+"slug": "mogi-das-cruzes",
+"country": "Бразилия",
+"url": "https://detran.sp.gov.br/agendar-pratico"
+}
+]
+},
+{
+"part": "us-embassy-citizen-services-tashkent",
+"lang": "en",
+"h1": "US Embassy {city} appointment: passport, birth, notary",
+"place": "US Embassy in {city}",
+"service": "US passport, birth report, notary",
+"release": "American Citizen Services are by advance appointment, requested online through the embassy's ACS Navigator on Mondays from 8:00 a.m. to 12:00 p.m. The embassy does not accept passport applications by mail. The embassy has announced that it cancels appointments made by intermediaries, so a booking made by someone else may be lost.",
+"portal_url": "https://uz.usembassy.gov/services/",
+"ru_office": "Посольство США",
+"ru_service": "Паспорт США, рождение, нотариат",
+"ru_client": "Граждане США в Узбекистане",
+"ru_scarcity": "О нехватке не нашли. Запрос принимают только по понедельникам с 8:00 до 12:00 (выдача поиска по сайту посольства, 26.12.2026).",
+"ru_blockers": "С 24.08.2026 записи от посредников отменяют (из таблицы; само объявление не открылось, 403, текст перечитать до публикации). Обычный приём не ведётся 30.12.2026-01.01.2027. Спрос узкий, риск отмены прямой.",
+"profit": 1,
+"cities": [
+{
+"name": "Tashkent",
+"slug": "tashkent",
+"country": "Узбекистан",
+"url": "https://uz.usembassy.gov/services/"
+}
+]
+},
+{
+"part": "us-passport-agency",
+"lang": "en",
+"h1": "Urgent US passport appointment in {city}",
+"place": "US Passport Agency in {city}",
+"service": "Urgent US passport appointment",
+"release": "Passport agencies serve by appointment only customers who travel abroad within 14 calendar days or need a foreign visa within 28 days. The official online system is free, and appointments cannot be transferred. The State Department warns that it may not honor appointments booked through third parties and says any request to pay for an appointment should be considered fraudulent.",
+"portal_url": "https://travel.state.gov/en/passports/apply/get-fast/make-appointment.html",
+"ru_office": "Паспортное агентство Госдепартамента",
+"ru_service": "Срочный паспорт США",
+"ru_client": "Граждане США со срочной поездкой",
+"ru_scarcity": "Наличие места не гарантируют (из таблицы); свежих чисел по городам нет.",
+"ru_blockers": "Госдепартамент прямо называет плату за запись признаком мошенничества и может не принять чужую запись: клиент срочный, цена ошибки - сорванная поездка. Нужны коды на почту и телефон клиента, место держат 15 минут. Принимают только того, на чьё имя запись. Страницы не открылись (403), порядок из выдачи поиска по travel.state.gov.",
+"profit": 1,
+"cities": [
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://travel.state.gov/en/passports/apply/get-fast/make-appointment/new-york.html"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://travel.state.gov/en/passports/apply/get-fast/make-appointment/boston.html"
+},
+{
+"name": "Atlanta",
+"slug": "atlanta",
+"country": "США",
+"url": "https://travel.state.gov/en/passports/apply/get-fast/make-appointment/atlanta.html"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://travel.state.gov/en/passports/apply/get-fast/make-appointment/houston.html"
+},
+{
+"name": "Seattle",
+"slug": "seattle",
+"country": "США",
+"url": "https://travel.state.gov/en/passports/apply/get-fast/make-appointment/seattle.html"
+}
+]
+},
+{
+"part": "italy-visa-colombo",
+"lang": "en",
+"h1": "Italy visa appointment in {city}",
+"place": "Italy visa application centre in {city}",
+"service": "Italy Schengen visa appointment",
+"release": "Appointment slots open periodically, typically once a month, on the visa centre's booking site. If none are available for your visa category, the embassy advises waiting a few days and trying again, not booking another category. The embassy says appointments must be booked directly by the applicant and not through agencies or intermediaries, so a booking made by someone else may be refused.",
+"portal_url": "https://ambcolombo.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/",
+"ru_office": "Визовый центр Италии (VFS)",
+"ru_service": "Шенгенская виза Италии",
+"ru_client": "Граждане Шри-Ланки: семья, работа, туризм",
+"ru_scarcity": "Места открывают обычно раз в месяц (страница посольства прочитана 26.12.2026).",
+"ru_blockers": "Посольство требует, чтобы записывался сам заявитель, без агентств. Об отмене прямо не пишет. Вход через кабинет VFS; коды и привязку к заявителю проверить: сайт VFS не открылся (403).",
+"profit": 3,
+"cities": [
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://ambcolombo.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/dove-chiedere-un-visto/"
+}
+]
+},
+{
+"part": "france-visa",
+"lang": "en",
+"h1": "France visa appointment in {city}",
+"place": "Visa section of the French Embassy in {city}",
+"service": "France visa appointment",
+"release": "The online calendar opens about 60 days ahead, and a fully booked month no longer appears in it. Appointments are regularly cancelled, and slots are released every week for the following week. Each applicant, including children, must book their own appointment, one passport per appointment, so a booking made for you by someone else goes against the embassy's instructions.",
+"portal_url": "https://france-visas.gouv.fr/en/coree-du-sud",
+"ru_office": "Посольство Франции",
+"ru_service": "Виза во Францию",
+"ru_client": "Жители Кореи: учёба, работа, долгие поездки; иностранцы, которым нужна шенгенская виза",
+"ru_scarcity": "Места освобождаются каждую неделю на следующую; календарь на 60-61 день вперёд (выдача поиска по france-visas.gouv.fr, часть текста старше полугода).",
+"ru_blockers": "Каждый заявитель записывается сам, одна запись - один паспорт. Прямого запрета посредников или отмены в прочитанном нет. Студентам - сначала собеседование Campus France. Страница напрямую не открылась (403).",
+"profit": 3,
+"cities": [
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://france-visas.gouv.fr/en/coree-du-sud"
+}
+]
+},
+{
+"part": "romanian-passport",
+"lang": "en",
+"h1": "Romanian passport appointment in {city}",
+"place": "Romanian consulate in {city}",
+"service": "Romanian passport appointment",
+"release": "Appointments are free and are booked on econsulat.ro. In August 2026 the Foreign Ministry said new slots would always be released on the first working day of each month. The ministry says only the applicant may book, through their own account, so a booking made by someone else goes against its rules.",
+"portal_url": "https://www.econsulat.ro/",
+"ru_office": "Консульство Румынии",
+"ru_service": "Румынский паспорт",
+"ru_client": "Граждане Румынии за рубежом",
+"ru_scarcity": "Бонн: 5-6 месяцев (07.2025). Новые места - в первый рабочий день месяца (Mediafax, 06.08.2026).",
+"ru_blockers": "МИД: записывается только сам заявитель через свою учётную запись (ответ омбудсмену, прочитан). Министр назвала сборы посредников незаконными; уголовных дел о продаже записи не нашёл, проверить до запуска. Порядок МИД ввёл именно против посредников. Сайты mae.ro не ответили (503), города из выдачи поиска. Румынского языка в списке разрешённых нет, поэтому английский.",
+"profit": 4,
+"cities": [
+{
+"name": "Bonn",
+"slug": "bonn",
+"country": "Германия",
+"url": "https://bonn.mae.ro/",
+"fact": "In July 2025 a resident told reporters that finding a passport appointment in Bonn could take 5 to 6 months. Appointments are free and are booked on econsulat.ro. In August 2026 the Foreign Ministry said new slots would always be released on the first working day of each month. The ministry says only the applicant may book, through their own account, so a booking made by someone else goes against its rules."
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://muenchen.mae.ro/node/413"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://cglondra.mae.ro/node/829"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://paris.mae.ro/node/260"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://madrid.mae.ro/node/258"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://bruxelles.mae.ro/node/258"
+}
+]
+},
+{
+"part": "greek-passport",
+"lang": "en",
+"h1": "Greek passport appointment in {city}",
+"place": "Greek consular office in {city}",
+"service": "Greek passport appointment",
+"release": "New appointments are released online every week. Appointments are personal, and only parents, children and spouses may book for each other. A booking made by anyone else goes against the consulate's rules and may be refused.",
+"portal_url": "https://www.mfa.gr/uk/en/services/citizen-services/appointment-booking-system/",
+"ru_office": "Консульство Греции",
+"ru_service": "Греческий паспорт",
+"ru_client": "Граждане Греции в Великобритании и на Кипре",
+"ru_scarcity": "Лондон - новые места по пятницам около 12:00; Никосия - каждую неделю (из таблицы, Лондон подтверждён выдачей поиска по mfa.gr).",
+"ru_blockers": "Запись именная, за другого - только родители, дети и супруги. Учётная запись строго личная, передавать доступ запрещено. Страницы mfa.gr не открылись (403). Отмена чужих записей прямо не описана.",
+"profit": 3,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.mfa.gr/uk/en/services/citizen-services/appointment-booking-system/"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://www.mfa.gr/cyprus/en/services/appointment-booking-system"
+}
+]
+},
+{
+"part": "bulgarian-passport",
+"lang": "en",
+"h1": "Bulgarian passport appointment in {city}",
+"place": "Bulgarian Embassy in {city}",
+"service": "Bulgarian passport or ID card",
+"release": "The consular section works only by appointment, and appointments for a Bulgarian passport or identity card can be booked online. The embassy asks anyone booking for another person to show proof of family relationship or a notarised power of attorney, so a booking made by someone else without it may be refused.",
+"portal_url": "https://www.consulatebg.eu",
+"ru_office": "Посольство Болгарии",
+"ru_service": "Болгарский паспорт и удостоверение",
+"ru_client": "Граждане Болгарии в Нидерландах",
+"ru_scarcity": "Жалоб на нехватку не нашли.",
+"ru_blockers": "За другого - только супруг, ребёнок или нотариальная доверенность (сообщение посольства 2021 года, видел в выдаче поиска; сам сайт закрыт проверкой браузера). Действует ли правило сейчас, проверить. Без доверенности клиенту могут отказать.",
+"profit": 1,
+"cities": [
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://www.mfa.bg/embassies/netherlands"
+}
+]
+},
+{
+"part": "myanmar-passport",
+"lang": "en",
+"h1": "Myanmar passport appointment in {city}",
+"place": "Embassy of Myanmar in {city}",
+"service": "Myanmar passport renewal",
+"release": "The embassy has taken passport appointments online since 1 April 2024. A family member or trusted acquaintance may apply for someone with a formal authorisation letter. In February 2025 the embassy said it was checking appointments suspected of being bought for profit and cancelling them, so a paid booking may be lost.",
+"portal_url": "https://www.myanmar-embassy-tokyo.net",
+"ru_office": "Посольство Мьянмы",
+"ru_service": "Паспорт Мьянмы",
+"ru_client": "Граждане Мьянмы в Японии",
+"ru_scarcity": "Места скупали и перепродавали (02.2025); свежих сведений нет.",
+"ru_blockers": "Посольство проверяет и отменяет купленные записи (статья Eleven Myanmar прочитана). Адрес сайта посольства - из справочника, страницу записи не нашёл: без неё страницу не публиковать. Паспорта, просроченные больше пяти лет, в Токио не продлевают (DVB).",
+"profit": 1,
+"cities": [
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.myanmar-embassy-tokyo.net"
+}
+]
+},
+{
+"part": "honduras-pasaporte-cita",
+"lang": "es",
+"h1": "Cita para pasaporte hondureño en {city}",
+"place": "Consulado de Honduras en {city}",
+"service": "Cita para pasaporte hondureño",
+"release": "La cita se programa en la plataforma oficial: se elige el consulado, el servicio y una fecha disponible en el calendario, y la confirmación llega por correo. Las citas consulares son intransferibles. La Cancillería ha pedido a los hondureños que no paguen a tramitadores.",
+"portal_url": "https://asuntosconsulares.inm.gob.hn",
+"ru_office": "Генконсульство Гондураса",
+"ru_service": "Паспорт Гондураса",
+"ru_client": "Гондурасцы в США",
+"ru_scarcity": "По обвинению, в Атланте места в очереди продавали за взятки с 08.2024 по 03.2026; свежих чисел нет.",
+"ru_blockers": "РЕШИТЬ ДО ПУБЛИКАЦИИ, прежде всего Атланту: идёт уголовное дело. Обвиняют бывшего консула, её сыновей и бывшего сотрудника во взятках и отмывании; фирма, бравшая с клиентов около 300 $ за поездку и запись, платила взятки, обвинений ей не названо. Сама продажа записи преступлением не названа, поэтому семья оставлена. Идёт проверка всей консульской сети. Сайт записи не ответил, прежний адрес citaconsular.sreci.gob.hn не находится.",
+"profit": 2,
+"cities": [
+{
+"name": "Atlanta",
+"slug": "atlanta",
+"country": "США",
+"url": "https://asuntosconsulares.inm.gob.hn"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://asuntosconsulares.inm.gob.hn"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://asuntosconsulares.inm.gob.hn"
+}
+]
+},
+{
+"part": "ram-mandir-aarti-pass",
+"lang": "en",
+"h1": "Ram Mandir aarti pass booking in {city}",
+"place": "Shri Ram Janmabhoomi temple in {city}",
+"service": "Ram Mandir aarti pass",
+"release": "Free aarti and Sugam Darshan passes are booked online on the temple trust's official portal, with a mobile number and a one-time code. The visitor shows the same government photo ID that was used in the booking. The trust states that it has not authorised any agents to make online bookings.",
+"portal_url": "https://online.srjbtkshetra.org/",
+"ru_office": "Храмовый фонд Shri Ram Janmabhoomi Teerth Kshetra (храм Рамы)",
+"ru_service": "Бесплатный пропуск на церемонию аарти",
+"ru_client": "Паломники и туристы, в том числе индийцы из-за рубежа",
+"ru_scarcity": "Дефицит не проверен: о быстром расходе пропусков пишет только коммерческий туроператор (ноябрь 2026), его страница противоречит сама себе.",
+"ru_blockers": "Фонд официально пишет, что не уполномочивает агентов на онлайн-бронь; отмена таких броней не упомянута. Нужны мобильный номер и одноразовый код клиента, на входе тот же документ. Перед первым заказом проверить, как и когда выкладывают даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Ayodhya",
+"slug": "ayodhya",
+"country": "Индия",
+"url": "https://online.srjbtkshetra.org/",
+"source": "https://vrindavanmathuratourism.com/blogs/book-ram-mandir-aarti-pass-vip-darshan-in-ayodhya-2026-book-now"
+}
+]
+},
+{
+"part": "albanian-passport",
+"lang": "en",
+"h1": "Albanian passport appointment in {city}",
+"place": "Embassy of Albania in {city}",
+"service": "Albanian biometric passport",
+"release": "Appointments for the Albanian biometric passport are booked online only. The applicant attends in person to give fingerprints.",
+"portal_url": "https://e-albania.al/",
+"ru_office": "Посольство Албании",
+"ru_service": "Биометрический паспорт и удостоверение личности Албании",
+"ru_client": "Граждане Албании за рубежом",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужен личный кабинет клиента на e-Albania (личный номер, пароль, код из почты). Правила о третьих лицах не найдены. Прямая ссылка на услугу для Парижа 26.12.2026 отвечала 404: перед первым заказом найти рабочую форму.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://ambasadat.gov.al/united-kingdom/en/newsroom/pyetje-te-shpeshta/"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://e-albania.al/"
+}
+]
+},
+{
+"part": "amc-clinical-exam",
+"lang": "en",
+"h1": "AMC clinical exam places in {city}",
+"place": "AMC national test centre in {city}",
+"service": "AMC clinical examination",
+"release": "The Australian Medical Council opens clinical exam places in staged rounds. Eligible candidates submit their preferred dates online, and places are given in the order of submission.",
+"portal_url": "https://www.amc.org.au/assessment/clinical-exam/",
+"ru_office": "Австралийский медицинский совет (AMC)",
+"ru_service": "Клинический экзамен AMC для врачей с зарубежным дипломом",
+"ru_client": "Врачи с зарубежным дипломом, которые хотят работать в Австралии",
+"ru_scarcity": "Дефицит подтверждён: на 26.12.2026 на странице AMC места на февраль–июнь 2027 распределены, лист ожидания заполнен.",
+"ru_blockers": "Нужен кабинет кандидата AMC с уже подтверждённым допуском. Это подача предпочтений по датам, а не выбор места; порядок раундов известен по стороннему пособию. Город назван в пособиях, а не на странице AMC. Условия кабинета о третьих лицах не читали. Дождаться объявления раунда на июль–декабрь 2027.",
+"profit": 3,
+"cities": [
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://www.amc.org.au/assessment/clinical-exam/",
+"fact": "In December 2026 the Australian Medical Council reported that clinical exam placements for February to June 2027 were finalised, that its lists for both in-person and online exams were full, and that scheduling for July to December 2027 would be announced in the coming months.",
+"source": "https://www.amc.org.au/assessment/clinical-exam/"
+}
+]
+},
+{
+"part": "agendamento-consulado-angola",
+"lang": "pt",
+"h1": "Agendamento no Consulado de Angola – {city}",
+"place": "Serviços consulares de Angola – {city}",
+"service": "bilhete de identidade e atos consulares",
+"release": "O atendimento é marcado online, na página de agendamento indicada pelos serviços consulares de Angola.",
+"portal_url": "https://consuladogeral-angola.pt/",
+"ru_office": "Консульство Анголы (в Гааге консульский отдел посольства)",
+"ru_service": "Паспорт, удостоверение личности (Bilhete de Identidade) и другие консульские услуги",
+"ru_client": "Граждане Анголы за рубежом",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке мест не найдено.",
+"ru_blockers": "Лиссабон и Фару: кабинет по телефону или почте с паролем, подтверждение по SMS; запись нельзя перенести, только отменить и взять заново. Порту: страница только об удостоверении личности. Фару отдельно не подтверждён, точный адрес в Нидерландах не подтверждён. Вашингтон закрыт до 4 января 2027. Запрета на третьих лиц не найдено, заявитель приходит лично.",
+"profit": 2,
+"cities": [
+{
+"name": "Lisboa",
+"slug": "lisboa",
+"country": "Португалия",
+"url": "https://www.sigaconangola.com/ords/r/sigacon/agendamento"
+},
+{
+"name": "Porto",
+"slug": "porto",
+"country": "Португалия"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://www.angola.org/consulado/agendar"
+},
+{
+"name": "Faro",
+"slug": "faro",
+"country": "Португалия",
+"url": "https://www.sigaconangola.com/ords/r/sigacon/agendamento"
+},
+{
+"name": "Haia",
+"slug": "haia",
+"country": "Нидерланды",
+"url": "https://form.jotform.com/233032617862050"
+}
+]
+},
+{
+"part": "dirco-apostille-appointment",
+"lang": "en",
+"h1": "DIRCO apostille appointment in {city}",
+"place": "DIRCO Legalisation Section in {city}",
+"service": "apostille and document legalisation",
+"release": "Since 1 September 2026 DIRCO has served individual clients by online booking only, without walk-ins. It offers 80 slots a day, with none on Wednesdays. Online booking is for individual clients, and someone outside the family may submit documents for one acquaintance only, with a special power of attorney.",
+"portal_url": "https://dirco.gov.za/legalisation-bookings/",
+"ru_office": "Отдел легализации МИД ЮАР (DIRCO)",
+"ru_service": "Апостиль и легализация документов ЮАР",
+"ru_client": "Граждане ЮАР и иностранцы, которым нужен апостиль для работы, учёбы или брака за рубежом",
+"ru_scarcity": "Дефицит не проверен: известен дневной предел в 80 мест, о заполненном календаре никто не пишет.",
+"ru_blockers": "Онлайн-запись только для частных лиц, агентства принимают по средам. Не родственник подаёт только за одного знакомого и по особой доверенности: документы клиент подаёт сам. Закрыто с 16.12.2026 до 06.01.2027. Нужен ли вход, не указано.",
+"profit": 2,
+"cities": [
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://dirco.gov.za/legalisation-bookings/",
+"source": "https://dirco.gov.za/legalisation-services/"
+}
+]
+},
+{
+"part": "australian-passport",
+"lang": "en",
+"h1": "Australian passport appointment in {city}",
+"place": "Australian embassy, high commission or consulate in {city}",
+"service": "Australian passport application",
+"release": "Passport appointments are booked online. Each Australian embassy, high commission or consulate has its own booking page and its own calendar.",
+"portal_url": "https://www.passports.gov.au/",
+"ru_office": "Посольство, высокая комиссия или консульство Австралии",
+"ru_service": "Подача на австралийский паспорт (во многих местах и нотариальные услуги)",
+"ru_client": "Граждане Австралии за рубежом",
+"ru_scarcity": "Неровно. Пекин: занято до 8 недель вперёд (страница посольства, декабрь 2026). США: страница советует следить за отменами, если мест нет. Коломбо: занято до недели вперёд. По остальным городам дефицит не проверен.",
+"ru_blockers": "Вход не нужен (Setmore), запрета на запись за другого не найдено. Каир: запись на имя того, кто придёт. Шанхай: вторая запись на то же заявление отменяет все. Бангкок: лишние записи могут отменить. Претория: агенты не уполномочены действовать за паспортную службу. Перед заказом проверить паспортную запись в Дублине, Сантьяго, Аддис-Абебе, Дохе, Белграде, Копенгагене и Лиссабоне.",
+"profit": 3,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://booking.setmore.com/scheduleappointment/5a5af2dd-de8e-41ea-a480-d012dd60f26c"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://australianembassyberlin.setmore.com/"
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://australianconsulatefrankfurt.setmore.com/"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://aushighcommottawa.setmore.com"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://australianconsulategeneraltoronto.setmore.com"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://usa.embassy.gov.au/passport-locations",
+"fact": "In December 2026 the Australian Embassy's page on passport offices in the United States advised people who find no appointments to check regularly for cancellations."
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://usa.embassy.gov.au/passport-locations",
+"fact": "In December 2026 the Australian Embassy's page on passport offices in the United States advised people who find no appointments to check regularly for cancellations."
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://usa.embassy.gov.au/passport-locations",
+"fact": "In December 2026 the Australian Embassy's page on passport offices in the United States advised people who find no appointments to check regularly for cancellations."
+},
+{
+"name": "Honolulu",
+"slug": "honolulu",
+"country": "США",
+"url": "https://usa.embassy.gov.au/passport-locations",
+"fact": "In December 2026 the Australian Embassy's page on passport offices in the United States advised people who find no appointments to check regularly for cancellations."
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://australianembassybuenosaires.setmore.com/"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://ausembchile.setmore.com/"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://australianembassybogota.setmore.com/"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://australianembassylima.setmore.com/"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://ausembbrussels.setmore.com"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://my.setmore.com/bookanappointmentv3.do?uniqueKey=0ce550dd-e9b5-4e5a-b0ac-86160d2fd370"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://my.setmore.com/bookanappointmentv3.do?uniqueKey=878bc53c-850c-4c88-adf1-473d7c6924f4"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://australianembassydublin.setmore.com/"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://australianembassywarsaw.setmore.com/"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://my.setmore.com/bookingpage/4600b6ac-3b82-4bce-a2e8-666b3b9dffb9"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://my.setmore.com/bookingpage/9837de54eac023d7ad05ec4e49f59661c32c62d1"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://australianembassymadrid.setmore.com/bookappointment"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://australianembassysweden.setmore.com/"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://booking.setmore.com/scheduleappointment/7df5120c-11fe-418c-9f72-77ccb7f14dcc"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://australianembassyinaddisababa.setmore.com/"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://australianhighcommissionghana.setmore.com/"
+},
+{
+"name": "Port Louis",
+"slug": "port-louis",
+"country": "Маврикий",
+"url": "https://aushighcommportlouis.setmore.com/"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://australianhighcommissionnigeria.setmore.com/"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://australianhighcommissionpretoria.setmore.com/"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве",
+"url": "https://australianembassyharare.setmore.com/"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://my.setmore.com/bookingpage/542af82b-f52c-462f-a1c3-6768b7f3e45e"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://australianembassyamman.setmore.com/"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://australianembassykuwait.setmore.com/"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://booking.setmore.com/scheduleappointment/c85b55f6-2cee-4afa-8584-500160f48549"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://my.setmore.com/bookingpage/663f5d23-0863-4bf6-950c-f667862b0cc8"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://my.setmore.com/bookingpage/361f4b4b-81dd-43b3-a0b8-64b2edf7b83e"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://australianembassyabudhabi.setmore.com/"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://consulardubai.setmore.com/"
+},
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://australianhighcommissionbangladesh0126.setmore.com",
+"fact": "As of December 2026, the Australian high commission opened its calendar two months ahead, according to its website."
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://booking.setmore.com/scheduleappointment/498c03bc-15fd-41d9-a321-996e2cf3c2a3",
+"fact": "As of December 2026, the Australian high commission opened its calendar one month ahead, according to its website."
+},
+{
+"name": "Kathmandu",
+"slug": "kathmandu",
+"country": "Непал",
+"url": "https://australianembassynepal.setmore.com/"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://australianhighcommissoncolombo.setmore.com/"
+},
+{
+"name": "Phnom Penh",
+"slug": "phnom-penh",
+"country": "Камбоджа",
+"url": "https://ausembcam.setmore.com/",
+"fact": "As of December 2026, the Australian embassy opened its calendar four weeks ahead, according to its website."
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://acgsh.setmore.com/",
+"fact": "As of December 2026, the Australian consulate-general opened its calendar four weeks ahead, according to its website."
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://acggz.setmore.com/",
+"fact": "As of December 2026, the Australian consulate-general opened its calendar three weeks ahead, according to its website."
+},
+{
+"name": "Chengdu",
+"slug": "chengdu",
+"country": "Китай",
+"url": "https://acgcd.setmore.com/",
+"fact": "As of December 2026, the Australian consulate-general opened its calendar three weeks ahead, according to its website."
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://acghk.setmore.com/",
+"fact": "As of December 2026, the Australian consulate-general opened its calendar two months ahead, according to its website."
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань",
+"url": "https://aotw.setmore.com/"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://australianembassyjakarta4513.setmore.com/"
+},
+{
+"name": "Bali",
+"slug": "bali",
+"country": "Индонезия",
+"url": "https://australianconsulategeneralbali.setmore.com/"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://my.setmore.com/shortBookingPage/9d100dff-8373-469d-bfc3-9d98d9acf406"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://ahckl.setmore.com/",
+"fact": "As of December 2026, the Australian high commission opened its calendar two months ahead, according to its website."
+},
+{
+"name": "Yangon",
+"slug": "yangon",
+"country": "Мьянма",
+"url": "https://consularyangon.setmore.com/bookappointment",
+"fact": "As of December 2026, the Australian embassy opened its calendar four weeks ahead, according to its website."
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://auph.setmore.com"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://australianhighcommissionsingapore.setmore.com/"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://aeb.setmore.com/",
+"fact": "As of December 2026, the Australian embassy opened its calendar two months ahead, according to its website."
+},
+{
+"name": "Phuket",
+"slug": "phuket",
+"country": "Таиланд",
+"url": "https://acgphuket.setmore.com/"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://my.setmore.com/bookingpage/c419a3ea-24cc-4a19-838d-baa4c2953937"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://my.setmore.com/bookingpage/175683f7-7d94-4bff-ba1d-70e0e871dce7"
+},
+{
+"name": "Dili",
+"slug": "dili",
+"country": "Восточный Тимор",
+"url": "https://australianembassydili.setmore.com/",
+"fact": "As of December 2026, the Australian embassy opened its calendar two months ahead, according to its website."
+},
+{
+"name": "Suva",
+"slug": "suva",
+"country": "Фиджи",
+"url": "https://my.setmore.com/bookanappointmentv3.do?uniqueKey=499110c0-d00f-4779-a3ea-3cc01e5a04bc"
+},
+{
+"name": "Port Moresby",
+"slug": "port-moresby",
+"country": "Папуа — Новая Гвинея",
+"url": "https://australianhighcommissionpassportandnoarialservices.setmore.com/bookappointment"
+},
+{
+"name": "Honiara",
+"slug": "honiara",
+"country": "Соломоновы Острова",
+"url": "https://booking.setmore.com/scheduleappointment/8486fe6e-53e6-40f4-a561-a9c1d614c78d",
+"fact": "As of December 2026, the Australian high commission opened its calendar two months ahead, according to its website."
+},
+{
+"name": "Port Vila",
+"slug": "port-vila",
+"country": "Вануату",
+"url": "https://pvla.setmore.com/"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://australianembassyathens.setmore.com/"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://booking.setmore.com/scheduleappointment/334b0203-2138-4cc2-bb6a-1c0efcc9c11a"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://my.setmore.com/bookanappointmentv3.do?uniqueKey=ca919bb1-01b2-4860-83b8-c084eb22a0b2"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://booking.setmore.com/scheduleappointment/7f3527a5-da71-4bb4-9e29-20711f61a9ab"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://australianhighcommissionislamabad.setmore.com/"
+}
+]
+},
+{
+"part": "bupa-visa-medical",
+"lang": "en",
+"h1": "Bupa visa medical appointment in {city}",
+"place": "Bupa Medical Visa Services in {city}",
+"service": "Australian visa medical examination",
+"release": "Medical examinations for an Australian visa are booked online with Bupa Medical Visa Services. Dates with free times are marked green on the calendar, and availability is updated regularly. The booking needs a HAP ID, a passport and a card payment.",
+"portal_url": "https://bmvs.onlineappointmentscheduling.net.au/oasis/",
+"ru_office": "Bupa Medical Visa Services",
+"ru_service": "Медосмотр для австралийской визы",
+"ru_client": "Заявители на австралийскую визу, которые уже в Австралии",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Вход не нужен, бронь за другого человека разрешена самим сайтом. Нужны HAP ID, паспорт и оплата картой при записи: заранее решить, чьей картой платим.",
+"profit": 2,
+"cities": [
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://bmvs.onlineappointmentscheduling.net.au/oasis/"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://bmvs.onlineappointmentscheduling.net.au/oasis/"
+},
+{
+"name": "Parramatta",
+"slug": "parramatta",
+"country": "Австралия",
+"url": "https://bmvs.onlineappointmentscheduling.net.au/oasis/"
+},
+{
+"name": "Brisbane",
+"slug": "brisbane",
+"country": "Австралия",
+"url": "https://bmvs.onlineappointmentscheduling.net.au/oasis/"
+},
+{
+"name": "Southport",
+"slug": "southport",
+"country": "Австралия",
+"url": "https://bmvs.onlineappointmentscheduling.net.au/oasis/"
+},
+{
+"name": "Adelaide",
+"slug": "adelaide",
+"country": "Австралия",
+"url": "https://bmvs.onlineappointmentscheduling.net.au/oasis/"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://bmvs.onlineappointmentscheduling.net.au/oasis/"
+},
+{
+"name": "Dandenong",
+"slug": "dandenong",
+"country": "Австралия",
+"url": "https://bmvs.onlineappointmentscheduling.net.au/oasis/"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://bmvs.onlineappointmentscheduling.net.au/oasis/"
+}
+]
+},
+{
+"part": "practical-driving-test-qld",
+"lang": "en",
+"h1": "Practical driving test booking in {city}",
+"place": "Transport and Main Roads driving test centre in {city}",
+"service": "practical driving test",
+"release": "Practical driving tests for cars and trucks are booked online with Queensland Transport and Main Roads. Cancelling a test needs at least two business days' notice.",
+"portal_url": "https://www.service.transport.qld.gov.au/SBSExternal/public/WelcomeDrivingTest.xhtml",
+"ru_office": "Департамент транспорта и дорог Квинсленда (TMR)",
+"ru_service": "Практический экзамен по вождению",
+"ru_client": "Ученики-водители и новые жители, меняющие права",
+"ru_scarcity": "Долгое ожидание: по ответу парламента 206-2026 в среднем 37–39 рабочих дней (март 2025 – февраль 2026) в Хеленсвейле, Логане и Ипсвиче, цифры видны в выдержке поиска. По другим городам не проверено. 31.07.2026 объявили 13 новых экзаменаторов, ожидание могло сократиться.",
+"ru_blockers": "Кабинет не нужен: данные прав и оплата картой. Инструктор может записать ученика, о других лицах не сказано, условия брони не читали. Часть владельцев иностранных прав онлайн записаться не может. До 25 лет нужен одобренный журнал, для легковых пройденный тест на опасности. Проверить, что центры Хеленсвейл, Ипсвич и Маккай есть в форме.",
+"profit": 3,
+"cities": [
+{
+"name": "Helensvale",
+"slug": "helensvale",
+"country": "Австралия",
+"url": "https://www.service.transport.qld.gov.au/SBSExternal/public/WelcomeDrivingTest.xhtml",
+"fact": "From March 2025 to February 2026 the average wait for a test in Helensvale was 39 working days, according to an answer given to the Queensland Parliament."
+},
+{
+"name": "Southport",
+"slug": "southport",
+"country": "Австралия",
+"url": "https://www.service.transport.qld.gov.au/SBSExternal/public/WelcomeDrivingTest.xhtml",
+"fact": "In December 2026 the Queensland Government website listed Southport among the high-demand areas with Saturday driving tests."
+},
+{
+"name": "Logan City",
+"slug": "logan-city",
+"country": "Австралия",
+"url": "https://www.service.transport.qld.gov.au/SBSExternal/public/WelcomeDrivingTest.xhtml",
+"fact": "From March 2025 to February 2026 the average wait for a test in Logan City was 38 working days, according to an answer given to the Queensland Parliament."
+},
+{
+"name": "Maroochydore",
+"slug": "maroochydore",
+"country": "Австралия",
+"url": "https://www.service.transport.qld.gov.au/SBSExternal/public/WelcomeDrivingTest.xhtml",
+"fact": "In December 2026 the Queensland Government website listed Maroochydore among the high-demand areas with Saturday driving tests."
+},
+{
+"name": "Mackay",
+"slug": "mackay",
+"country": "Австралия",
+"url": "https://www.service.transport.qld.gov.au/SBSExternal/public/WelcomeDrivingTest.xhtml"
+}
+]
+},
+{
+"part": "practical-driving-assessment-wa",
+"lang": "en",
+"h1": "Practical driving assessment booking in {city}",
+"place": "Driving assessment centre in {city}",
+"service": "practical driving assessment",
+"release": "Practical driving assessments are booked online through DoTDirect, up to six months ahead. Since 1 April 2026, changes and cancellations need 48 hours' notice.",
+"portal_url": "https://www.transport.wa.gov.au/",
+"ru_office": "Департамент транспорта Западной Австралии (DoTDirect)",
+"ru_service": "Практический экзамен по вождению (PDA)",
+"ru_client": "Ученики-водители и новые жители Западной Австралии",
+"ru_scarcity": "Дефицит не проверен: 1 апреля 2026 правительство штата писало, что часть экзаменов бронируют на полгода вперёд, цифр ожидания нет.",
+"ru_blockers": "Нужен кабинет DoTDirect клиента. Инструкторы записывают учеников из своего кабинета, о других лицах не сказано. Проверить категорию экзамена в Банбери, Олбани, Джералдтоне, Калгурли, Бруме, Каррате и Карнарвоне, а также сам экзамен в Джундалупе.",
+"profit": 2,
+"cities": [
+{
+"name": "Joondalup",
+"slug": "joondalup",
+"country": "Австралия",
+"url": "https://transport.wa.gov.au/licensing/assessment-centre.asp"
+},
+{
+"name": "Mirrabooka",
+"slug": "mirrabooka",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/mirrabooka-service-centre"
+},
+{
+"name": "Cannington",
+"slug": "cannington",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/cannington-service-centre"
+},
+{
+"name": "Success",
+"slug": "success",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/success-service-centre"
+},
+{
+"name": "Kelmscott",
+"slug": "kelmscott",
+"country": "Австралия",
+"url": "https://transport.wa.gov.au/about-us/contact/find-location/kelmscott-driving-assessment-centre"
+},
+{
+"name": "Rockingham",
+"slug": "rockingham",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/rockingham-service-centre"
+},
+{
+"name": "Mandurah",
+"slug": "mandurah",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/mandurah-service-centre"
+},
+{
+"name": "Bunbury",
+"slug": "bunbury",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/bunbury-service-centre"
+},
+{
+"name": "Albany",
+"slug": "albany",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/albany-service-centre"
+},
+{
+"name": "Geraldton",
+"slug": "geraldton",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/geraldton-service-centre"
+},
+{
+"name": "Kalgoorlie",
+"slug": "kalgoorlie",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/kalgoorlie-service-centre"
+},
+{
+"name": "Broome",
+"slug": "broome",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/broome-service-centre"
+},
+{
+"name": "Karratha",
+"slug": "karratha",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/karratha-service-centre"
+},
+{
+"name": "Carnarvon",
+"slug": "carnarvon",
+"country": "Австралия",
+"url": "https://www.transport.wa.gov.au/about-us/contact/find-location/carnarvon-service-centre"
+}
+]
+},
+{
+"part": "oesterreichischer-reisepass",
+"lang": "de",
+"h1": "Termin für den österreichischen Reisepass in {city}",
+"place": "Österreichische Vertretung in {city}",
+"service": "österreichischer Reisepass",
+"release": "Termine werden online über das Terminsystem des österreichischen Außenministeriums gebucht. Für jede antragstellende Person ist ein eigener Termin nötig. Der Antrag wird persönlich gestellt.",
+"portal_url": "https://appointment.bmeia.gv.at/",
+"ru_office": "Посольство или генконсульство Австрии",
+"ru_service": "Австрийский паспорт и удостоверение личности",
+"ru_client": "Граждане Австрии за рубежом",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "До выбора услуги вход не нужен, правил о третьих лицах на портале нет, подача лично. Паспортную услугу видели в Лондоне, Мюнхене, Каире, Нью-Йорке, Токио, Джакарте, Дохе и Сан-Франциско; в остальных городах открыть список услуг перед первым заказом.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://appointment.bmeia.gv.at/?office=london"
+},
+{
+"name": "Den Haag",
+"slug": "den-haag",
+"country": "Нидерланды",
+"url": "https://appointment.bmeia.gv.at/?office=den-haag"
+},
+{
+"name": "Brüssel",
+"slug": "brussel",
+"country": "Бельгия",
+"url": "https://appointment.bmeia.gv.at/?office=bruessel"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://appointment.bmeia.gv.at/?office=bern"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://appointment.bmeia.gv.at/?office=paris"
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://appointment.bmeia.gv.at/?office=muenchen"
+},
+{
+"name": "Kopenhagen",
+"slug": "kopenhagen",
+"country": "Дания",
+"url": "https://appointment.bmeia.gv.at/?office=kopenhagen"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://appointment.bmeia.gv.at/?office=helsinki"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://appointment.bmeia.gv.at/?office=dublin"
+},
+{
+"name": "Athen",
+"slug": "athen",
+"country": "Греция",
+"url": "https://appointment.bmeia.gv.at/?office=athen"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://appointment.bmeia.gv.at/?office=washington"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://appointment.bmeia.gv.at/?office=new-york"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://appointment.bmeia.gv.at/?office=los-angeles"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://appointment.bmeia.gv.at/?office=san-francisco"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://appointment.bmeia.gv.at/?office=ottawa"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://appointment.bmeia.gv.at/?office=tel-aviv"
+},
+{
+"name": "Kairo",
+"slug": "kairo",
+"country": "Египет",
+"url": "https://appointment.bmeia.gv.at/?office=kairo"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://appointment.bmeia.gv.at/?office=doha"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://appointment.bmeia.gv.at/?office=nairobi"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://appointment.bmeia.gv.at/?office=pretoria"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://appointment.bmeia.gv.at/?office=buenos-aires"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://appointment.bmeia.gv.at/?office=brasilia"
+},
+{
+"name": "Peking",
+"slug": "peking",
+"country": "Китай",
+"url": "https://appointment.bmeia.gv.at/?office=peking"
+},
+{
+"name": "Tokio",
+"slug": "tokio",
+"country": "Япония",
+"url": "https://appointment.bmeia.gv.at/?office=tokio"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://appointment.bmeia.gv.at/?office=seoul"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://appointment.bmeia.gv.at/?office=hanoi"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://appointment.bmeia.gv.at/?office=jakarta"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://appointment.bmeia.gv.at/?office=manila"
+}
+]
+},
+{
+"part": "austria-settlement-permit-without-employment",
+"lang": "en",
+"h1": "Austria settlement permit appointment in {city}",
+"place": "Austrian embassy or consulate in {city}",
+"service": "settlement permit without employment",
+"release": "Appointments for the Austrian settlement permit without gainful employment are opened once a year, for a yearly quota. For the 2027 quota, a priority round for people with a reservation code came first, and open booking began on 15 December 2026 at 08:00 Vienna time. An appointment does not guarantee a quota place.",
+"portal_url": "https://appointment.bmeia.gv.at/",
+"ru_office": "Посольство или консульство Австрии",
+"ru_service": "ВНЖ Австрии без права на работу по квоте (NBoE 2027)",
+"ru_client": "Обеспеченные люди и пенсионеры, переезжающие в Австрию без работы",
+"ru_scarcity": "По посольствам дефицит не проверен. В самой Вене записи на 4 января 2027 разобраны (страница города, 1 декабря 2026), квота годовая.",
+"ru_blockers": "Сезонно: один круг в год, следующий вероятен осенью 2027, но не объявлен. Вход не нужен. В льготном круге нужен свой код на каждого заявителя, включая детей, данные потом не меняются. Даты круга не перепроверены. Календарь видели более чем у 35 представительств; Тегеран, Токио, Тайбэй и ряд других не ответили, проверить перед заказом. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://appointment.bmeia.gv.at/?Office=ABU-DHABI"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://appointment.bmeia.gv.at/?Office=ABUJA"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://appointment.bmeia.gv.at/?Office=ACCRA"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://appointment.bmeia.gv.at/?Office=ADDIS-ABEBA"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://appointment.bmeia.gv.at/?Office=AGRAM"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://appointment.bmeia.gv.at/?Office=AMMAN"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://appointment.bmeia.gv.at/?Office=ASTANA"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://appointment.bmeia.gv.at/?Office=ATHEN"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://appointment.bmeia.gv.at/?Office=BAKU"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://appointment.bmeia.gv.at/?Office=BANGKOK"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://appointment.bmeia.gv.at/?Office=BEIRUT"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://appointment.bmeia.gv.at/?Office=BELGRAD"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://appointment.bmeia.gv.at/?Office=BERLIN"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://appointment.bmeia.gv.at/?Office=BERN"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://appointment.bmeia.gv.at/?Office=BOGOTA"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://appointment.bmeia.gv.at/?Office=BRASILIA"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://appointment.bmeia.gv.at/?Office=BRUESSEL"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://appointment.bmeia.gv.at/?Office=BUDAPEST"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://appointment.bmeia.gv.at/?Office=BUENOS-AIRES"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://appointment.bmeia.gv.at/?Office=BUKAREST"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://appointment.bmeia.gv.at/?Office=CANBERRA"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau",
+"country": "Молдавия",
+"url": "https://appointment.bmeia.gv.at/?Office=CHISINAU"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://appointment.bmeia.gv.at/?Office=DAKAR"
+},
+{
+"name": "Damascus",
+"slug": "damascus",
+"country": "Сирия",
+"url": "https://appointment.bmeia.gv.at/?Office=DAMASKUS"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://appointment.bmeia.gv.at/?Office=DEN-HAAG"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://appointment.bmeia.gv.at/?Office=DOHA"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://appointment.bmeia.gv.at/?Office=DUBLIN"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://appointment.bmeia.gv.at/?Office=HANOI"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://appointment.bmeia.gv.at/?Office=HAVANNA"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://appointment.bmeia.gv.at/?Office=HELSINKI"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://appointment.bmeia.gv.at/?Office=HONGKONG"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://appointment.bmeia.gv.at/?Office=ISLAMABAD"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://appointment.bmeia.gv.at/?Office=JAKARTA"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://appointment.bmeia.gv.at/?Office=KAIRO"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://appointment.bmeia.gv.at/?Office=KOPENHAGEN"
+},
+{
+"name": "Kraków",
+"slug": "krakow",
+"country": "Польша",
+"url": "https://appointment.bmeia.gv.at/?Office=KRAKAU"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://appointment.bmeia.gv.at/?Office=KUALA-LUMPUR"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://appointment.bmeia.gv.at/?Office=KUWAIT"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://appointment.bmeia.gv.at/?Office=KYJIW"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://appointment.bmeia.gv.at/?Office=LAIBACH"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://appointment.bmeia.gv.at/?Office=LIMA"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://appointment.bmeia.gv.at/?Office=LISSABON"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://appointment.bmeia.gv.at/?Office=LONDON"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://appointment.bmeia.gv.at/?Office=LOS-ANGELES"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург",
+"url": "https://appointment.bmeia.gv.at/?Office=LUXEMBURG"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://appointment.bmeia.gv.at/?Office=MADRID"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://appointment.bmeia.gv.at/?Office=MAILAND"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://appointment.bmeia.gv.at/?Office=MANILA"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://appointment.bmeia.gv.at/?Office=MASKAT"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://appointment.bmeia.gv.at/?Office=MEXIKO"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://appointment.bmeia.gv.at/?Office=MOSKAU"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://appointment.bmeia.gv.at/?Office=MUENCHEN"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://appointment.bmeia.gv.at/?Office=NAIROBI"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://appointment.bmeia.gv.at/?Office=NEW-DELHI"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://appointment.bmeia.gv.at/?Office=NEW-YORK"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://appointment.bmeia.gv.at/?Office=NIKOSIA"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://appointment.bmeia.gv.at/?Office=OSLO"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://appointment.bmeia.gv.at/?Office=OTTAWA"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://appointment.bmeia.gv.at/?Office=PARIS"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://appointment.bmeia.gv.at/?Office=PEKING"
+},
+{
+"name": "Podgorica",
+"slug": "podgorica",
+"country": "Черногория",
+"url": "https://appointment.bmeia.gv.at/?Office=PODGORICA"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://appointment.bmeia.gv.at/?Office=PRAG"
+},
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://appointment.bmeia.gv.at/?Office=PRESSBURG"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://appointment.bmeia.gv.at/?Office=PRETORIA"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://appointment.bmeia.gv.at/?Office=RIYADH"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://appointment.bmeia.gv.at/?Office=ROM"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://appointment.bmeia.gv.at/?Office=SANTIAGO-DE-CHILE"
+},
+{
+"name": "Sarajevo",
+"slug": "sarajevo",
+"country": "Босния и Герцеговина",
+"url": "https://appointment.bmeia.gv.at/?Office=SARAJEWO"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://appointment.bmeia.gv.at/?Office=SEOUL"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://appointment.bmeia.gv.at/?Office=SHANGHAI"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://appointment.bmeia.gv.at/?Office=SINGAPUR"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония",
+"url": "https://appointment.bmeia.gv.at/?Office=SKOPJE"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://appointment.bmeia.gv.at/?Office=SOFIA"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://appointment.bmeia.gv.at/?Office=STOCKHOLM"
+},
+{
+"name": "Strasbourg",
+"slug": "strasbourg",
+"country": "Франция",
+"url": "https://appointment.bmeia.gv.at/?Office=STRASSBURG"
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань",
+"url": "https://appointment.bmeia.gv.at/?Office=TAIPEI"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://appointment.bmeia.gv.at/?Office=TALLINN"
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://appointment.bmeia.gv.at/?Office=TEHERAN"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://appointment.bmeia.gv.at/?Office=TEL-AVIV"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://appointment.bmeia.gv.at/?Office=TIFLIS"
+},
+{
+"name": "Tirana",
+"slug": "tirana",
+"country": "Албания",
+"url": "https://appointment.bmeia.gv.at/?Office=TIRANA"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://appointment.bmeia.gv.at/?Office=TOKIO"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://appointment.bmeia.gv.at/?Office=TUNIS"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://appointment.bmeia.gv.at/?Office=WARSCHAU"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://appointment.bmeia.gv.at/?Office=WASHINGTON"
+}
+]
+},
+{
+"part": "austria-residence-permit",
+"lang": "en",
+"h1": "Austria residence permit appointment in {city}",
+"place": "Austrian embassy or consulate in {city}",
+"service": "Austrian residence permit application",
+"release": "Appointments are booked online in the appointment system of the Austrian foreign ministry. The applicant chooses the embassy or consulate first and then the matching calendar.",
+"portal_url": "https://appointment.bmeia.gv.at/",
+"ru_office": "Посольство или консульство Австрии",
+"ru_service": "ВНЖ Австрии (учёба, работа, семья), местами виза D",
+"ru_client": "Студенты, работники и члены семей, переезжающие в Австрию",
+"ru_scarcity": "Дефицит не проверен. Косвенный признак: посольство в Исламабаде, где запись по почте, предупреждает о долгом ожидании.",
+"ru_blockers": "Вход не нужен, форму брони не открывали, правил о третьих лицах не найдено. Набор видов ВНЖ разный: в Тбилиси только студенческий 2026, в Баку постоянное проживание, в Брюсселе общий консульский календарь. Сверить вид ВНЖ клиента до заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://appointment.bmeia.gv.at/?Office=ADDIS-ABEBA"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://appointment.bmeia.gv.at/?Office=ASTANA"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://appointment.bmeia.gv.at/?Office=BAKU"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://appointment.bmeia.gv.at/?Office=PEKING"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://appointment.bmeia.gv.at/?Office=BEIRUT"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://appointment.bmeia.gv.at/?Office=BOGOTA"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://appointment.bmeia.gv.at/?Office=BRASILIA"
+},
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://appointment.bmeia.gv.at/?Office=PRESSBURG"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://appointment.bmeia.gv.at/?Office=BRUESSEL"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://appointment.bmeia.gv.at/?Office=BUENOS-AIRES"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://appointment.bmeia.gv.at/?Office=KAIRO"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://appointment.bmeia.gv.at/?Office=DAKAR"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://appointment.bmeia.gv.at/?Office=HANOI"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://appointment.bmeia.gv.at/?Office=HAVANNA"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://appointment.bmeia.gv.at/?Office=HONGKONG"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://appointment.bmeia.gv.at/?Office=JAKARTA"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://appointment.bmeia.gv.at/?Office=KUALA-LUMPUR"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://appointment.bmeia.gv.at/?Office=MANILA"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://appointment.bmeia.gv.at/?Office=MOSKAU"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://appointment.bmeia.gv.at/?Office=MUENCHEN"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://appointment.bmeia.gv.at/?Office=NAIROBI"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://appointment.bmeia.gv.at/?Office=NEW-YORK"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://appointment.bmeia.gv.at/?Office=OTTAWA"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://appointment.bmeia.gv.at/?Office=PRETORIA"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://appointment.bmeia.gv.at/?Office=SEOUL"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://appointment.bmeia.gv.at/?Office=SHANGHAI"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://appointment.bmeia.gv.at/?Office=TIFLIS"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://appointment.bmeia.gv.at/?Office=TEL-AVIV"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://appointment.bmeia.gv.at/?Office=WASHINGTON"
+}
+]
+},
+{
+"part": "azerbaijani-passport",
+"lang": "en",
+"h1": "Azerbaijani passport appointment in {city}",
+"place": "Embassy or consulate of Azerbaijan in {city}",
+"service": "Azerbaijani passport renewal",
+"release": "Appointments are booked online on the portal of the Ministry of Foreign Affairs of Azerbaijan, where the applicant chooses the mission, the service, the date and the time. Each service and each family member needs a separate booking.",
+"portal_url": "https://appointment.mfa.gov.az/en/register",
+"ru_office": "Посольство или консульство Азербайджана",
+"ru_service": "Паспорт Азербайджана и другие консульские услуги",
+"ru_client": "Граждане Азербайджана за рубежом",
+"ru_scarcity": "Дефицит не проверен: жалоб на нехватку мест не найдено на трёх языках.",
+"ru_blockers": "Вход не нужен, правил о третьих лицах не найдено. Отмена по ссылке из письма: почта должна быть доступна нам. Для России и СНГ стоит подумать о страницах на русском.",
+"profit": 2,
+"cities": [
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://moscow.mfa.gov.az"
+},
+{
+"name": "Saint Petersburg",
+"slug": "saint-petersburg",
+"country": "Россия",
+"url": "https://stpetersburg.mfa.gov.az"
+},
+{
+"name": "Yekaterinburg",
+"slug": "yekaterinburg",
+"country": "Россия",
+"url": "https://yekaterinburg.mfa.gov.az"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://berlin.mfa.gov.az/"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://london.mfa.gov.az"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://paris.mfa.gov.az"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://madrid.mfa.gov.az"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://rome.mfa.gov.az"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://vienna.mfa.gov.az"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://bern.mfa.gov.az"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://brussels.mfa.gov.az"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://thehague.mfa.gov.az"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://stockholm.mfa.gov.az"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://warsaw.mfa.gov.az"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://prague.mfa.gov.az"
+},
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://bratislava.mfa.gov.az/en"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://budapest.mfa.gov.az"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://bucharest.mfa.gov.az"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://sofia.mfa.gov.az"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://athens.mfa.gov.az"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://zagreb.mfa.gov.az"
+},
+{
+"name": "Podgorica",
+"slug": "podgorica",
+"country": "Черногория",
+"url": "https://podgorica.mfa.gov.az"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau",
+"country": "Молдавия",
+"url": "https://chisinau.mfa.gov.az"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://tallinn.mfa.gov.az"
+},
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://riga.mfa.gov.az"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://vilnius.mfa.gov.az"
+},
+{
+"name": "Minsk",
+"slug": "minsk",
+"country": "Белоруссия",
+"url": "https://minsk.mfa.gov.az"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://tbilisi.mfa.gov.az"
+},
+{
+"name": "Batumi",
+"slug": "batumi",
+"country": "Грузия",
+"url": "https://batumi.mfa.gov.az"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://astana.mfa.gov.az"
+},
+{
+"name": "Aktau",
+"slug": "aktau",
+"country": "Казахстан",
+"url": "https://aktau.mfa.gov.az"
+},
+{
+"name": "Dushanbe",
+"slug": "dushanbe",
+"country": "Таджикистан",
+"url": "https://dushanbe.mfa.gov.az"
+},
+{
+"name": "Ashgabat",
+"slug": "ashgabat",
+"country": "Туркмения",
+"url": "https://ashgabat.mfa.gov.az"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://washington.mfa.gov.az"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://losangeles.mfa.gov.az/"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://buenosaires.mfa.gov.az"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://brasilia.mfa.gov.az"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://abudhabi.mfa.gov.az"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://dubai.mfa.gov.az"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://riyadh.mfa.gov.az"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://doha.mfa.gov.az"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://kuwait.mfa.gov.az"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://muscat.mfa.gov.az/az"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://amman.mfa.gov.az"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://beirut.mfa.gov.az"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://appointment.mfa.gov.az/en/register"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://addisababa.mfa.gov.az"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://islamabad.mfa.gov.az"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://newdelhi.mfa.gov.az"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://beijing.mfa.gov.az"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://seoul.mfa.gov.az"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://tokyo.mfa.gov.az"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://hanoi.mfa.gov.az"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://kualalumpur.mfa.gov.az"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://jakarta.mfa.gov.az"
+}
+]
+},
+{
+"part": "bangladeshi-passport",
+"lang": "en",
+"h1": "Bangladeshi e-passport appointment in {city}",
+"place": "Bangladesh e-passport office in {city}",
+"service": "Bangladeshi e-passport biometrics",
+"release": "Appointments are booked online. The booking page and its rules differ from one Bangladeshi mission to another.",
+"portal_url": "https://epassport.gov.bd/landing",
+"ru_office": "Посольство, консульство или пункт приёма Бангладеш",
+"ru_service": "Электронный паспорт Бангладеш: подача и биометрия",
+"ru_client": "Граждане Бангладеш, работающие за рубежом",
+"ru_scarcity": "Париж: нехватка мест по прессе июля 2026 (город уже есть на сайте). Лондон: на 26.12.2026 страница пишет, что в текущем месяце мест может не быть. Милан сам ограничивает запись. Саудовская Аравия: с 9 сентября 2026 только по записи после наплыва, о нехватке мест не сказано. По остальным городам дефицит не проверен.",
+"ru_blockers": "Рим: загрузка PDF заявления и код из почты. Копенгаген и Лондон: кабинет клиента. Саудовские пункты: паспорт и номер OID из заявления. Милан: при паспорте, действующем дольше 3 месяцев, просят не записываться. Правил о третьих лицах для записи не найдено. Не проверены до конца формы Берлина, Сиднея, Копенгагена и Куала-Лумпура (внешний центр ESKL).",
+"profit": 3,
+"cities": [
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://www.bdembassyrome.com/e-passport",
+"fact": "As of December 2026, the embassy's booking page accepted e-passport applications only within a weekly online window."
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://passport.bcgmilan.it",
+"fact": "In December 2026 the consulate's booking page gave priority to expired passports and asked people whose passport was valid for more than three months not to book."
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://citabdmadrid.com/"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://citabdmadrid.com/"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://calendly.com/consular-berlin-mofa/10"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://appointment.bangladeshembassy.dk/"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://csat.mofa.gov.bd/appointment"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://calendly.com/reception-bdhc/consular"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://booking.cgbdsyd.com/"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://www.expatservicesmy.com/#/book-appointment"
+},
+{
+"name": "Dammam",
+"slug": "dammam",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Jubail",
+"slug": "jubail",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Al Hasa",
+"slug": "al-hasa",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Al Kharj",
+"slug": "al-kharj",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Buraidah",
+"slug": "buraidah",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Hail",
+"slug": "hail",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Hafar Al Batin",
+"slug": "hafar-al-batin",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Arar",
+"slug": "arar",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Sakaka",
+"slug": "sakaka",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Quraiyat",
+"slug": "quraiyat",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Tabarjal",
+"slug": "tabarjal",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Dawadmi",
+"slug": "dawadmi",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "Wadi Al Dawasir",
+"slug": "wadi-al-dawasir",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://epassport.gov.bd/landing",
+"fact": "In December 2026 the High Commission's website warned that, because of very high demand, there might be no appointments left in the current month.",
+"source": "https://bhclondon.org.uk/e-passport-application"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://passportriyadh.com/appointment",
+"source": "https://www.visaverge.com/passport/bangladesh-new-e-passport-biometrics-appointment-only-via-passportriyadhcom/"
+}
+]
+},
+{
+"part": "belgisch-paspoort-vliegende-consul",
+"lang": "nl",
+"h1": "Afspraak Belgisch paspoort bij de vliegende consul in {city}",
+"place": "Vliegende consul van België in {city}",
+"service": "Belgisch paspoort en eID",
+"release": "Het Belgische consulaat-generaal in Atlanta plant de vliegende consul op 17 en 18 februari 2027. De link om online een afspraak te maken gaat enkele weken voor het bezoek open. Is er geen afspraak meer te maken, dan is de missie volgens het consulaat volzet.",
+"portal_url": "https://unitedstates.diplomatie.belgium.be/en/consular-services/flying-consul-missions",
+"ru_office": "Выездной консул генконсульства Бельгии в Атланте",
+"ru_service": "Биометрия на бельгийский паспорт и удостоверение eID",
+"ru_client": "Бельгийцы, живущие в Техасе и вокруг, далеко от консульства",
+"ru_scarcity": "Дефицит не проверен: страница лишь поясняет, что пустой календарь значит «всё занято», про сам Даллас этого не сказано (прочитано 26.12.2026).",
+"ru_blockers": "Разовое событие: 17–18.02.2027, после него страницу снять. За ссылкой записи капча, форма не видна. Когда мест нет — лист ожидания письмом в Атланту. Правило о записи другим лицом не указано; вероятно, нужен учёт в консульстве.",
+"profit": 2,
+"cities": [
+{
+"name": "Dallas",
+"slug": "dallas",
+"country": "США",
+"url": "https://appointment.cloud.diplomatie.be/Home/Index/055a9efb-7099-4859-afdb-31c1c10850f7/en-US",
+"source": "https://unitedstates.diplomatie.belgium.be/en/consular-services/flying-consul-missions"
+}
+]
+},
+{
+"part": "belgian-passport",
+"lang": "en",
+"h1": "Belgian passport appointment in {city}",
+"place": "Belgian embassy or consulate in {city}",
+"service": "Belgian passport and eID",
+"release": "Appointments for Belgian passports and identity cards are booked online through e-Appointment, the booking system of the Belgian foreign ministry. Each embassy or consulate has its own calendar there.",
+"portal_url": "https://diplomatie.belgium.be/en/embassies-and-consulates",
+"ru_office": "Посольство или консульство Бельгии",
+"ru_service": "Бельгийский паспорт, eID и Kids-ID для граждан за границей",
+"ru_client": "Граждане Бельгии, живущие за границей",
+"ru_scarcity": "Дефицит не проверен. Только Хельсинки пишет, что онлайн-мест мало, и советует письмо (страница обновлена 20.01.2026); о том, что места кончаются, не сказано нигде.",
+"ru_blockers": "На портале капча, услуги внутри формы не видели. Хельсинки и Абу-Даби обслуживают только стоящих на консульском учёте. Лондон разрешает запись за другого. Претория и Кейптаун: запись на имя того, кто придёт. По остальным правило не указано. До первого заказа открыть форму и проверить учёт клиента.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://appointment.cloud.diplomatie.be/Home/Index/5e7ee2d4-28db-4e03-98c6-e527fcfc594f/en-US"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://appointment.diplomatie.be/Home/Index/172c988b-c3dc-4e87-8382-6803a40dd992"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://appointment.diplomatie.be/Home/Index/1ce164a7-08d9-4023-bad6-577ddccdc39e/en-US",
+"fact": "In January 2026 the Belgian embassy in Helsinki stated on its website that online appointments were limited and advised passport applicants to write by email."
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://appointment.diplomatie.be/Home/Index/6cb822e5-d6f7-4203-a64b-ce9e359b65b3/en-us"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://appointment.diplomatie.be/Home/Index/8491d455-fcfa-4297-923a-d729246ffc3a/en-US"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://appointment.diplomatie.be/Home/Index/895a390f-998e-4ccc-a734-64c65c653916"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://appointment.diplomatie.be/Home/Index/4ed71f5e-d388-4179-a6fd-97a4f10216e9"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://appointment.diplomatie.be/Home/Index/2a155af4-4f31-41da-a378-54b5cf6d2a02"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://appointment.diplomatie.be/Home/Index/afe7db7b-9cf7-4a39-bd84-edf2c020f2a8/en-US"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://appointment.diplomatie.be/Home/Index/3803bfe5-1332-4a85-bacb-371375e79eb9/en-US"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://appointment.diplomatie.be/Home/Index/1e31cad6-99ac-4467-b467-91bbaff0b639/en-US"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://appointment.diplomatie.be/Home/Index/6f3f32d2-46b5-4f79-854e-2f5cd1e4b916/en-US"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://appointment.diplomatie.be/Home/Index/1b4b2a82-2adb-4eaa-b821-ffd64a2c841b/en-US"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://appointment.diplomatie.be/Home/Index/6684689d-3004-4937-9ad4-43eb3531ed23"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://appointment.diplomatie.be/Home/Index/e161eb8b-ecd6-483e-a289-db11cc1b282a/nl-BE"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://appointment.diplomatie.be/Home/Index/55f32369-4a37-43ad-89a7-1a20e0ed4c9a/nl-BE"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"country": "Испания",
+"url": "https://appointment.diplomatie.be/Home/Index/cf9b1d36-a1c4-40c6-962e-64fd327fec68/nl-BE"
+},
+{
+"name": "Santa Cruz de Tenerife",
+"slug": "santa-cruz-de-tenerife",
+"country": "Испания",
+"url": "https://appointment.diplomatie.be/Home/Index/0ee74109-fad5-496e-969d-1993587765c3/nl-BE"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://appointment.diplomatie.be/Home/Index/ace306ea-c863-41dd-8f1d-57e999219500/nl-BE"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург",
+"url": "https://appointment.diplomatie.be/Home/Index/223097ae-1ece-4fd6-a2f5-d3e12be894dd/fr-BE"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://appointment.diplomatie.be/Home/Index/e0eb1356-4dce-498b-810b-e66e63d81d07/nl-BE"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://appointment.diplomatie.be/Home/Index/57f27fb4-7196-44b5-8edd-a35a63d36c78"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://appointment.diplomatie.be/Home/Index/df8bd39e-24f8-43c2-a1d2-d4765eb630c6/en-US"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://appointment.diplomatie.be/Home/Index/7989e838-2d88-4f23-ad39-bafd08b90e10"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://appointment.diplomatie.be/Home/Index/e58fe8db-2156-4ed8-829f-9c4a074a1b98/en-US"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://appointment.diplomatie.be/Home/Index/89b8da56-63a2-47e3-8500-c3e9486b87ee"
+},
+{
+"name": "Jerusalem",
+"slug": "jerusalem",
+"country": "Израиль",
+"url": "https://appointment.diplomatie.be/Home/Index/b81de6ef-2fa3-4f34-b424-93756c1b3ecc"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://appointment.diplomatie.be/Home/Index/9ab89c92-47d9-4378-90ce-6eeffa84c110/en-US"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://appointment.diplomatie.be/Home/Index/ad271ade-6fd1-441c-9cb8-fca12c18b31f/EN-us"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://appointment.diplomatie.be/Home/Index/d69fd281-9f85-434e-9be4-c52e50695099/en-US"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://appointment.diplomatie.be/Home/Index/f3d94c42-1a2e-4271-b870-668dfc296ede"
+},
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://appointment.cloud.diplomatie.be/Home/Index/5e8581b5-de05-4f28-9d34-9c6ef7fbd120/en-US"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://appointment.diplomatie.be/Home/Index/c4ee5646-8224-4c34-8ba6-b68c951952f8/fr-BE"
+},
+{
+"name": "Abidjan",
+"slug": "abidjan",
+"country": "Кот-д'Ивуар",
+"url": "https://appointment.diplomatie.be/Home/Index/297c5094-0179-45d4-9ee2-1a9a8ff1a220/fr-BE"
+}
+]
+},
+{
+"part": "mahakal-bhasma-aarti-booking",
+"lang": "en",
+"h1": "Mahakal Bhasma Aarti online booking in {city}",
+"place": "Shri Mahakaleshwar Temple in {city}",
+"service": "Bhasma Aarti pass",
+"release": "Passes for the early morning Bhasma Aarti are booked online in advance for a chosen date, and each devotee needs photo ID. Since June 2026 one mobile number can be used for only one booking every three months, according to Navbharat Live.",
+"portal_url": "https://shrimahakaleshwar.com",
+"ru_office": "Храм Шри Махакалешвар",
+"ru_service": "Пропуск на церемонию Бхасма Аарти (4 утра)",
+"ru_client": "Паломники и туристы из Индии и из-за границы",
+"ru_scarcity": "Частный путеводитель в 2026 году писал, что мест нет до мая 2026 и их разбирают за месяцы; даты на странице расходятся. Официального подтверждения нет.",
+"ru_blockers": "Официальный сайт от нас не открылся, форму не видели. Одна запись на номер телефона раз в 3 месяца (с июня 2026) — нужен номер самого клиента. Пропуск не передаётся, на входе документ и биометрия. Запрета на помощь в записи не найдено. Источники расходятся об окне записи (30, 60 или 90 дней) — проверить; один называет открытие в 08:00 и срочную квоту за день.",
+"profit": 3,
+"cities": [
+{
+"name": "Ujjain",
+"slug": "ujjain",
+"country": "Индия",
+"url": "https://shrimahakaleshwar.com",
+"fact": "Passes for the early morning Bhasma Aarti are booked online in advance for a chosen date, and each devotee needs photo ID. Since June 2026 one mobile number can be used for only one booking every three months, according to Navbharat Live.",
+"source": "https://www.ujjaindarshan.com/?p=1861"
+}
+]
+},
+{
+"part": "pasaporte-boliviano",
+"lang": "es",
+"h1": "Cita para pasaporte boliviano en {city}",
+"place": "Consulado General de Bolivia en {city}",
+"service": "pasaporte boliviano",
+"release": "Según una guía no oficial de 2026, la cita para el pasaporte se pide en línea y es gratuita.",
+"portal_url": "https://consulados.cancilleria.gob.bo/madrid/",
+"ru_office": "Генеральное консульство Боливии",
+"ru_service": "Боливийский паспорт",
+"ru_client": "Граждане Боливии, живущие в Испании",
+"ru_scarcity": "Слабо: единственный источник — неофициальный путеводитель 2026 года: места дают блоками, паспортные кончаются первыми, отменённые возвращаются.",
+"ru_blockers": "Прежний адрес записи (portalmre.rree.gob.bo) не существует. Страница консульства на consulados.cancilleria.gob.bo закрыта от нас защитой, форму записи не видели — до первого заказа найти рабочий адрес. Нужен ли вход и можно ли записывать за другого — неизвестно.",
+"profit": 3,
+"cities": [
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"fact": "En 2026, una guía no oficial de trámites en Madrid señalaba que las citas del consulado se publicaban por bloques y que las de pasaporte eran las primeras en agotarse.",
+"source": "https://vidaenmadrid.com/como-pedir-cita-previa-consulado-de-bolivia-en-madrid/",
+"url": "https://consulados.cancilleria.gob.bo/madrid/"
+}
+]
+}
+]

@@ -8,12 +8,12 @@ layout: null
   <url><loc>{{ site.url }}/en/schengen-visa-appointments/</loc></url>
 {%- assign directions = site.html_pages | where: "layout", "direction" | sort: "url" %}
 {%- for p in directions %}
-{%- if p.mass %}{% unless site.data.google_open contains p.group %}{% continue %}{% endunless %}{% endif %}
-  {% assign day = site.data.lastmod[p.url] %}<url><loc>{{ site.url }}{{ p.url }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
+{%- if p.mass %}{% unless site.data.google_open contains p.group or site.data.google_open contains "all" %}{% continue %}{% endunless %}{% endif %}
+  {% assign day = site.data.lastmod[p.url] | default: site.data.lastmod.all %}<url><loc>{{ site.url }}{{ p.url }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
 {%- endfor %}
 {%- assign hubs = site.html_pages | where: "layout", "base" | where: "tool", "passport" | sort: "url" %}
 {%- for p in hubs %}
-{%- if p.mass %}{% unless site.data.google_open contains p.group %}{% continue %}{% endunless %}{% endif %}
-  {% assign day = site.data.lastmod[p.url] %}<url><loc>{{ site.url }}{{ p.url }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
+{%- if p.mass %}{% unless site.data.google_open contains p.group or site.data.google_open contains "all" %}{% continue %}{% endunless %}{% endif %}
+  {% assign day = site.data.lastmod[p.url] | default: site.data.lastmod.all %}<url><loc>{{ site.url }}{{ p.url }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
 {%- endfor %}
 </urlset>

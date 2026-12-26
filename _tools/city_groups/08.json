@@ -1,0 +1,4430 @@
+[
+{
+"part": "norwegian-passport",
+"lang": "en",
+"h1": "Norwegian passport appointment in {city}",
+"place": "Norwegian embassy in {city}",
+"service": "Norwegian passport",
+"release": "Passport visits are booked online, in the embassy's own calendar, which is linked from its page on norway.no.",
+"portal_url": "https://www.norway.no/en/",
+"ru_office": "Посольство Норвегии",
+"ru_service": "Норвежский паспорт и первый личный номер",
+"ru_client": "Граждане Норвегии за границей и их дети",
+"ru_scarcity": "По этим городам дефицит не проверен. Копенгаген (другая страница) 04.11.2026 сообщал, что мест нет или почти нет",
+"ru_blockers": "Мадрид, Варшава, Каир и Аддис-Абеба — нужна учётная запись в календаре (почта). Мадрид и Варшава: одна запись на человека, на имя заявителя. Мадрид открывает время за 60 дней. Каир принимает только по средам. Бангкок онлайн — только замена паспорта, первый паспорт и личный номер через письмо. Берн не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://www.supersaas.com/schedule/Norges_Ambassade_Madrid/Timebestilling"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://www.supersaas.com/schedule/login/Norway-Cairo/Appointment_booking"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://www.supersaas.com/schedule/Norwegian_Embassy/Timebestilling"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://ventus.enalog.se/Booking/Booking/Index/EmbassyBangkok",
+"fact": "In Bangkok only passport renewals are booked online; an application for a first passport or a personal number starts with an email to the embassy."
+},
+{
+"name": "Washington DC",
+"slug": "washington-dc",
+"country": "США",
+"url": "https://ventus.enalog.se/Booking/Booking/Index/WashingtonDC"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://book.timify.com/services?accountId=5ed7526996212520b8efd9e9&hideCloseButton=true"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://www.supersaas.com/schedule/Norwegian_Embassy_UAE/Passport_Appointment"
+}
+]
+},
+{
+"part": "norway-residence-permit-police",
+"lang": "en",
+"h1": "Residence permit police appointment in {city}",
+"place": "Police immigration office in {city}",
+"service": "Norwegian residence permit appointment",
+"release": "After applying online with the immigration directorate UDI, the applicant books the police appointment from the UDI application portal. The police add new appointments continuously. According to UDI, each person needs their own appointment.",
+"portal_url": "https://www.politiet.no/tjenester/opphold-i-norge-og-asyl/ventetider/",
+"ru_office": "Полиция Норвегии, приём иностранцев",
+"ru_service": "Запись в полицию для вида на жительство (первый, продление, семья, учёба, постоянный)",
+"ru_client": "Иностранцы в Норвегии, подавшие заявление в UDI",
+"ru_scarcity": "Доказан цифрами полиции: Sør-Vest до 24 недель (24.09.2026), Осло до 16 (23.12.2026), Vest до 13 (01.09.2026), Trøndelag и Agder до 12, Sør-Øst до 10, Troms до 9, Øst до 7 (декабрь 2026)",
+"ru_blockers": "Запись — только после подачи заявления и из профиля UDI клиента; вход по почте без норвежской электронной подписи до конца не подтверждён. Запрета на помощь не нашли, запись отдельная на каждого. В округе Vest запись нельзя перенести. Часть продлений идёт без приёма. Для округов уточнить город участка.",
+"profit": 3,
+"cities": [
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://www.politiet.no/tjenester/opphold-i-norge-og-asyl/ventetider/oslo",
+"fact": "In December 2026 the police gave a wait of up to 16 weeks for an appointment in Oslo."
+},
+{
+"name": "Stavanger",
+"slug": "stavanger",
+"country": "Норвегия",
+"url": "https://www.politiet.no/tjenester/opphold-i-norge-og-asyl/ventetider/sor-vest",
+"fact": "In September 2026 the police gave a wait of up to 24 weeks for an appointment in the Sør-Vest district, which includes Stavanger."
+},
+{
+"name": "Bergen",
+"slug": "bergen",
+"country": "Норвегия",
+"url": "https://www.politiet.no/tjenester/opphold-i-norge-og-asyl/ventetider/vest",
+"fact": "In September 2026 the police gave a wait of up to 13 weeks for an appointment in the Vest district, which includes Bergen."
+},
+{
+"name": "Trondheim",
+"slug": "trondheim",
+"country": "Норвегия",
+"url": "https://www.politiet.no/tjenester/opphold-i-norge-og-asyl/ventetider/trondelag",
+"fact": "In December 2026 the police gave a wait of up to 12 weeks for an appointment in the Trøndelag district, which includes Trondheim."
+},
+{
+"name": "Agder",
+"slug": "agder",
+"country": "Норвегия",
+"url": "https://www.politiet.no/tjenester/opphold-i-norge-og-asyl/ventetider/agder",
+"fact": "In December 2026 the police gave a wait of up to 12 weeks for an appointment in the Agder district."
+},
+{
+"name": "the Sør-Øst Police District",
+"slug": "the-sor-ost-police-district",
+"country": "Норвегия",
+"url": "https://www.politiet.no/tjenester/opphold-i-norge-og-asyl/ventetider/sor-ost",
+"fact": "In December 2026 the police gave a wait of up to 10 weeks for an appointment in the Sør-Øst district."
+},
+{
+"name": "Troms",
+"slug": "troms",
+"country": "Норвегия",
+"url": "https://www.politiet.no/tjenester/opphold-i-norge-og-asyl/ventetider/troms",
+"fact": "In December 2026 the police gave a wait of up to 9 weeks for an appointment in the Troms district."
+},
+{
+"name": "the Øst Police District",
+"slug": "the-ost-police-district",
+"country": "Норвегия",
+"url": "https://www.politiet.no/tjenester/opphold-i-norge-og-asyl/ventetider/ost",
+"fact": "In December 2026 the police gave a wait of up to 7 weeks for an appointment in the Øst district."
+}
+]
+},
+{
+"part": "norwegian-passport-in-norway",
+"lang": "en",
+"h1": "Norwegian passport and ID card appointment in {city}",
+"place": "Police passport and ID card office in {city}",
+"service": "Norwegian passport or ID card",
+"release": "Appointments for a Norwegian passport or national ID card are booked online on the police website. New times are added continuously and can be booked up to 180 days ahead.",
+"portal_url": "https://www.politiet.no/tjenester/pass-og-id-kort",
+"ru_office": "Полиция Норвегии, пункт выдачи паспортов и ID-карт",
+"ru_service": "Норвежский паспорт и национальная ID-карта внутри Норвегии",
+"ru_client": "Граждане Норвегии, живущие в стране: истёкший паспорт, семьи перед поездкой",
+"ru_scarcity": "Altinget, 16.04.2026: в части пунктов ждать больше двух месяцев, в Бергене и Ставангере свободно только с конца июля. На странице Лиллестрёма (просмотр в декабре 2026) все записи заняты. Малые пункты по одному не проверены.",
+"ru_blockers": "Форма не открывалась: проверить, нужен ли BankID. Номер телефона, по сводке поиска, только ЕЭЗ, ЕАСТ и Великобритании. Запрета на запись другим человеком не найдено. У малых (мобильных) пунктов проверить дни приёма.",
+"profit": 3,
+"cities": [
+{
+"name": "Lillestrøm",
+"slug": "lillestrom",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/ost/politiets-publikumssenter---lillestrom/",
+"fact": "In December 2026 the police page for the Lillestrøm office said that all passport appointments were fully booked."
+},
+{
+"name": "Sandvika",
+"slug": "sandvika",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/oslo/barum-politistasjon/"
+},
+{
+"name": "Ski",
+"slug": "ski",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/ost/politiets-publikumssenter---ski/"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/oslo/gronland-politistasjon/"
+},
+{
+"name": "Stord",
+"slug": "stord",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/stord-politistasjon/"
+},
+{
+"name": "Nordfjordeid",
+"slug": "nordfjordeid",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/stad-politistasjon/"
+},
+{
+"name": "Florø",
+"slug": "floro",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/floro-politistasjon/"
+},
+{
+"name": "Førde",
+"slug": "forde",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/forde-politistasjon/"
+},
+{
+"name": "Sogndal",
+"slug": "sogndal",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/sogndal-politistasjon/"
+},
+{
+"name": "Lærdal",
+"slug": "laerdal",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/lardal-politistasjon/"
+},
+{
+"name": "Isdalstø",
+"slug": "isdalsto",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/nordhordland-politistasjon/"
+},
+{
+"name": "Straume",
+"slug": "straume",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/oygarden-politistasjon/"
+},
+{
+"name": "Husnes",
+"slug": "husnes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/kvinnherad-politistasjon/"
+},
+{
+"name": "Os",
+"slug": "os",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/bjornafjorden-politistasjon/"
+},
+{
+"name": "Voss",
+"slug": "voss",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/voss-politistasjon/"
+},
+{
+"name": "Odda",
+"slug": "odda",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/hardanger-politistasjon/"
+},
+{
+"name": "Bergen",
+"slug": "bergen",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/vest-politidistrikt-si-eining-for-utlending-pass-og-loyver/",
+"fact": "In April 2026 the news site Altinget reported that the first free passport times in Bergen were only at the end of July."
+},
+{
+"name": "Høyanger",
+"slug": "hoyanger",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/hoyanger-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Vik",
+"slug": "vik",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/vik-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Norheimsund",
+"slug": "norheimsund",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/norheimsund-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Storebø",
+"slug": "storebo",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/austevoll-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Askvoll",
+"slug": "askvoll",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/askvoll-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Hyllestad",
+"slug": "hyllestad",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/hyllestad-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Tysnes",
+"slug": "tysnes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/tysnes-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Hardbakke",
+"slug": "hardbakke",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/solund-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Hosteland",
+"slug": "hosteland",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/masfjord-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Eivindvik",
+"slug": "eivindvik",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/gulen-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Fedje",
+"slug": "fedje",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/vest/fedje-mobilt-pass--og-id-kontor/"
+},
+{
+"name": "Ølen",
+"slug": "olen",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/etne-og-vindafjord-politistasjon/"
+},
+{
+"name": "Sauda",
+"slug": "sauda",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/sauda-politistasjon/"
+},
+{
+"name": "Randaberg",
+"slug": "randaberg",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/randaberg-politistasjon/"
+},
+{
+"name": "Sandnes",
+"slug": "sandnes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/sandnes-politistasjon/"
+},
+{
+"name": "Egersund",
+"slug": "egersund",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/egersund-politistasjon/"
+},
+{
+"name": "Stavanger",
+"slug": "stavanger",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/stavanger-lufthavn-politistasjon/",
+"fact": "In April 2026 the news site Altinget reported that the first free passport times in Stavanger were only at the end of July."
+},
+{
+"name": "Haugesund",
+"slug": "haugesund",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/politiets-forvaltningssenter---haugesund/"
+},
+{
+"name": "Utsira",
+"slug": "utsira",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/utsira-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Hjelmeland",
+"slug": "hjelmeland",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/hjelmeland-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Namsos",
+"slug": "namsos",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/namsos-politistasjon/"
+},
+{
+"name": "Kolvereid",
+"slug": "kolvereid",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/naroy-politistasjon/"
+},
+{
+"name": "Brekstad",
+"slug": "brekstad",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/orland-politistasjon/"
+},
+{
+"name": "Steinkjer",
+"slug": "steinkjer",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/steinkjer-politistasjon/"
+},
+{
+"name": "Stjørdal",
+"slug": "stjordal",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/stjordal-politistasjon/"
+},
+{
+"name": "Trondheim",
+"slug": "trondheim",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/trondheim-sentrum-politistasjon/"
+},
+{
+"name": "Heimdal",
+"slug": "heimdal",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/heimdal-politistasjon/"
+},
+{
+"name": "Røros",
+"slug": "roros",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/roros-politistasjon/"
+},
+{
+"name": "Oppdal",
+"slug": "oppdal",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/oppdal-politistasjon/"
+},
+{
+"name": "Orkanger",
+"slug": "orkanger",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/orkland-politistasjon/"
+},
+{
+"name": "Grong",
+"slug": "grong",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/grong-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Hitra",
+"slug": "hitra",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/hitra-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Tydal",
+"slug": "tydal",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/trondelag/tydal-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Lillehammer",
+"slug": "lillehammer",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/lillehammer-politistasjon/"
+},
+{
+"name": "Otta",
+"slug": "otta",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/otta-politistasjon/"
+},
+{
+"name": "Gjøvik",
+"slug": "gjovik",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/gjovik-politistasjon/"
+},
+{
+"name": "Gran",
+"slug": "gran",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/gran-politistasjon/"
+},
+{
+"name": "Kongsvinger",
+"slug": "kongsvinger",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/kongsvinger-politistasjon/"
+},
+{
+"name": "Flisa",
+"slug": "flisa",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/flisa-politistasjon/"
+},
+{
+"name": "Elverum",
+"slug": "elverum",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/elverum-politistasjon/"
+},
+{
+"name": "Tynset",
+"slug": "tynset",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/tynset-politistasjon/"
+},
+{
+"name": "Hamar",
+"slug": "hamar",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/hamar-politistasjon/"
+},
+{
+"name": "Fagernes",
+"slug": "fagernes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/fagernes-politistasjon/"
+},
+{
+"name": "Lom",
+"slug": "lom",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/lom-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Koppang",
+"slug": "koppang",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/koppang-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Lesja",
+"slug": "lesja",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/lesja-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Trysil",
+"slug": "trysil",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/innlandet/trysil-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Arendal",
+"slug": "arendal",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/agder/arendal-og-froland-politistasjon/"
+},
+{
+"name": "Farsund",
+"slug": "farsund",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/agder/farsund-og-lyngdal-politistasjon/"
+},
+{
+"name": "Kristiansand",
+"slug": "kristiansand",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/agder/kristiansand-politistasjon-politihuset-i-kristiansand/"
+},
+{
+"name": "Evje",
+"slug": "evje",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/agder/evje-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Tonstad",
+"slug": "tonstad",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-vest/sirdal-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Grålum",
+"slug": "gralum",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/ost/politiets-publikumssenter---gralum/"
+},
+{
+"name": "Kristiansund",
+"slug": "kristiansund",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/kristiansund-politistasjon/"
+},
+{
+"name": "Sunndalsøra",
+"slug": "sunndalsora",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/sunndal-politistasjon/"
+},
+{
+"name": "Surnadal",
+"slug": "surnadal",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/surnadal-politistasjon/"
+},
+{
+"name": "Molde",
+"slug": "molde",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/molde-politistasjon/"
+},
+{
+"name": "Sykkylven",
+"slug": "sykkylven",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/sykkylven-politistasjon/"
+},
+{
+"name": "Hovdebygda",
+"slug": "hovdebygda",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/volda-og-orsta-politistasjon/"
+},
+{
+"name": "Vestnes",
+"slug": "vestnes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/vestnes-politistasjon/"
+},
+{
+"name": "Ålesund",
+"slug": "alesund",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/alesund-politistasjon/"
+},
+{
+"name": "Ulsteinvik",
+"slug": "ulsteinvik",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/ulstein-og-hareid-politistasjon/"
+},
+{
+"name": "Smøla",
+"slug": "smola",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/smola-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Fiskå",
+"slug": "fiska",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/vanylven-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Valldal",
+"slug": "valldal",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/valldal-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Steinsham",
+"slug": "steinsham",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/more-og-romsdal/haroya-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Drammen",
+"slug": "drammen",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/drammen-politistasjon/"
+},
+{
+"name": "Kongsberg",
+"slug": "kongsberg",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/kongsberg-politistasjon/"
+},
+{
+"name": "Hønefoss",
+"slug": "honefoss",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/honefoss-politistasjon/"
+},
+{
+"name": "Gol",
+"slug": "gol",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/midtre-hallingdal-politistasjon/"
+},
+{
+"name": "Rødberg",
+"slug": "rodberg",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/nore-og-uvdal-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Prestfoss",
+"slug": "prestfoss",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/sigdal-politistasjon/"
+},
+{
+"name": "Sandefjord",
+"slug": "sandefjord",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/torp-politistasjon/"
+},
+{
+"name": "Svolvær",
+"slug": "svolvaer",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/svolvar-politistasjon/"
+},
+{
+"name": "Sortland",
+"slug": "sortland",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/sortland-politistasjon/"
+},
+{
+"name": "Narvik",
+"slug": "narvik",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/narvik-politistasjon/"
+},
+{
+"name": "Fauske",
+"slug": "fauske",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/fauske-politistasjon/"
+},
+{
+"name": "Bodø",
+"slug": "bodo",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/bodo-politistasjon/"
+},
+{
+"name": "Mo i Rana",
+"slug": "mo-i-rana",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/mo-i-rana-politistasjon/"
+},
+{
+"name": "Mosjøen",
+"slug": "mosjoen",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/mosjoen-politistasjon/"
+},
+{
+"name": "Sandnessjøen",
+"slug": "sandnessjoen",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/alstahaug-og-leirfjord-politistasjon/"
+},
+{
+"name": "Brønnøysund",
+"slug": "bronnoysund",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/bronnoysund-politistasjon/"
+},
+{
+"name": "Andenes",
+"slug": "andenes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/andenes-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Leknes",
+"slug": "leknes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/leknes-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Innhavet",
+"slug": "innhavet",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/innhavet-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Ørnes",
+"slug": "ornes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/ornes-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Leinesfjord",
+"slug": "leinesfjord",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/nordland/leinesfjorden-i-steigen-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Skien",
+"slug": "skien",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/grenland-politistasjon/"
+},
+{
+"name": "Kragerø",
+"slug": "kragero",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/kragero-politistasjon/"
+},
+{
+"name": "Vinje",
+"slug": "vinje",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/vinje-politistasjon/"
+},
+{
+"name": "Notodden",
+"slug": "notodden",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/notodden-politistasjon/"
+},
+{
+"name": "Rjukan",
+"slug": "rjukan",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/rjukan-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Valle",
+"slug": "valle",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/agder/valle-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Treungen",
+"slug": "treungen",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/sor-ost/nissedal-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Tromsø",
+"slug": "tromso",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/tromso-politistasjon/"
+},
+{
+"name": "Storslett",
+"slug": "storslett",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/nordreisa-og-kvanangen-politistasjon/"
+},
+{
+"name": "Skibotn",
+"slug": "skibotn",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/lyngen-politistasjon/"
+},
+{
+"name": "Harstad",
+"slug": "harstad",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/harstad-politistasjon/"
+},
+{
+"name": "Finnsnes",
+"slug": "finnsnes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/finnsnes-politistasjon/"
+},
+{
+"name": "Bardu",
+"slug": "bardu",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/bardu-politistasjon/"
+},
+{
+"name": "Hansnes",
+"slug": "hansnes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/hansnes-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Nordkjosbotn",
+"slug": "nordkjosbotn",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/nordkjosbotn-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Lyngseidet",
+"slug": "lyngseidet",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/lyngseidet-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Burfjord",
+"slug": "burfjord",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/burfjord-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Skjervøy",
+"slug": "skjervoy",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/skjervoy-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Meistervik",
+"slug": "meistervik",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/malangen-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Hamnvik",
+"slug": "hamnvik",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/troms/ibestad-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Alta",
+"slug": "alta",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/alta-politistasjon/"
+},
+{
+"name": "Kautokeino",
+"slug": "kautokeino",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/kautokeino-politistasjon/"
+},
+{
+"name": "Hammerfest",
+"slug": "hammerfest",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/hammerfest-politistasjon/"
+},
+{
+"name": "Lakselv",
+"slug": "lakselv",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/porsanger-politistasjon/"
+},
+{
+"name": "Kirkenes",
+"slug": "kirkenes",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/kirkenes-politistasjon/"
+},
+{
+"name": "Vadsø",
+"slug": "vadso",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/vadso-politistasjon/"
+},
+{
+"name": "Tana",
+"slug": "tana",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/tana-politistasjon/"
+},
+{
+"name": "Øksfjord",
+"slug": "oksfjord",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/oksfjord-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Honningsvåg",
+"slug": "honningsvag",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/honningsvag-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Kjøllefjord",
+"slug": "kjollefjord",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/kjollefjord-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Båtsfjord",
+"slug": "batsfjord",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/batsfjord-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Havøysund",
+"slug": "havoysund",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/havoysund-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Mehamn",
+"slug": "mehamn",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/mehamn-mobilt-pass-og-id-kontor/"
+},
+{
+"name": "Karasjok",
+"slug": "karasjok",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/karasjogakarasjok-mobilt-pass--og-id-kontor/"
+},
+{
+"name": "Berlevåg",
+"slug": "berlevag",
+"country": "Норвегия",
+"url": "https://www.politiet.no/om-politiet/organisasjonen/politidistrikter/finnmark/berlevag-mobilt-pass-og-id-kontor/"
+}
+]
+},
+{
+"part": "norwegian-passport",
+"lang": "en",
+"h1": "Norwegian passport appointment in {city}",
+"place": "Norwegian embassy or consulate in {city}",
+"service": "Norwegian passport",
+"release": "Passport appointments are booked online in the calendar of the Norwegian embassy or consulate. Each mission decides how often and how far ahead it opens new times.",
+"portal_url": "https://www.norway.no/en/",
+"ru_office": "Посольство или генеральное консульство Норвегии",
+"ru_service": "Норвежский паспорт за границей (в Копенгагене, Стокгольме и Берлине ещё и личный номер)",
+"ru_client": "Граждане Норвегии, живущие за границей, и родители детей с норвежским гражданством",
+"ru_scarcity": "Подтверждён в Копенгагене (04.11.2026: мощности на всех не хватает) и Гааге (23.06.2026: в пик мест мало или нет). Канберра, Стокгольм, Берлин: высокий спрос или долгое ожидание, страницы без даты (просмотр 26.12.2026). Сан-Франциско: дефицит не доказан.",
+"ru_blockers": "Гаага и Берлин: нужна учётная запись SuperSaaS, в Берлине запись на имя заявителя. Стокгольм: одна запись на дело (до 4 человек), двойные удаляют без предупреждения. Запрета на запись другим человеком не найдено. Ссылки на календари у каждого города свои; календарь Сан-Франциско не отрисовался, проверить.",
+"profit": 3,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://supersaas.com/schedule/norsk-ambassade-berlin/timebestilling",
+"fact": "The embassy in Berlin opens new times on the last working day of the month, two months ahead: times for March open on the last working day of January.",
+"source": "https://www.norway.no/no/germany/for-nordmenn/pass/"
+}
+]
+},
+{
+"part": "norway-tax-office-id-check",
+"lang": "en",
+"h1": "Norway tax office ID check appointment in {city}",
+"place": "Norwegian Tax Administration office in {city}",
+"service": "ID check for newcomers",
+"release": "The ID check for a move to Norway, a D-number or a tax card is done in person at the tax office, and the time must be booked beforehand. Appointments are booked online on the website of the Norwegian Tax Administration.",
+"portal_url": "https://www.skatteetaten.no/kontakt/kontor/bestill-tid/",
+"ru_office": "Налоговая служба Норвегии (Skatteetaten)",
+"ru_service": "Проверка личности: переезд в Норвегию, D-номер, налоговая карта",
+"ru_client": "Иностранные работники и переехавшие в Норвегию, их работодатели",
+"ru_scarcity": "Дефицит не проверен: свидетельств нехватки мест за 2026 год не найдено.",
+"ru_blockers": "Форма открывается без входа, дальние шаги не смотрели. Правил о записи другим человеком не найдено. Малые офисы проверяют личность только в отдельные дни (Саннешёэн по средам, Отта около восьми дат в 2026 году). До заказа посмотреть календарь города.",
+"profit": 2,
+"cities": [
+{
+"name": "Alta",
+"slug": "alta",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/alta/"
+},
+{
+"name": "Bergen",
+"slug": "bergen",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/vest-norge/bergen-sua2/"
+},
+{
+"name": "Bodø",
+"slug": "bodo",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/bodo/"
+},
+{
+"name": "Drammen",
+"slug": "drammen",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/sor-norge/drammen/"
+},
+{
+"name": "Egersund",
+"slug": "egersund",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/vest-norge/egersund/"
+},
+{
+"name": "Førde",
+"slug": "forde",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/vest-norge/forde/"
+},
+{
+"name": "Gjøvik",
+"slug": "gjovik",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/ost-norge/gjovik/"
+},
+{
+"name": "Grimstad",
+"slug": "grimstad",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/sor-norge/grimstad/"
+},
+{
+"name": "Grålum",
+"slug": "gralum",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/ost-norge/gralum/"
+},
+{
+"name": "Hamar",
+"slug": "hamar",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/ost-norge/hamar/"
+},
+{
+"name": "Hammerfest",
+"slug": "hammerfest",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/hammerfest/"
+},
+{
+"name": "Harstad",
+"slug": "harstad",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/harstad/"
+},
+{
+"name": "Haugesund",
+"slug": "haugesund",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/vest-norge/haugaland/"
+},
+{
+"name": "Kirkenes",
+"slug": "kirkenes",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/kirkenes-sua2/"
+},
+{
+"name": "Kristiansand",
+"slug": "kristiansand",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/sor-norge/kristiansand/"
+},
+{
+"name": "Kristiansund",
+"slug": "kristiansund",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/midt-norge/kristiansund/"
+},
+{
+"name": "Leikanger",
+"slug": "leikanger",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/vest-norge/leikanger/"
+},
+{
+"name": "Leira i Valdres",
+"slug": "leira-i-valdres",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/ost-norge/leira/"
+},
+{
+"name": "Leknes",
+"slug": "leknes",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/leknes/"
+},
+{
+"name": "Lillestrøm",
+"slug": "lillestrom",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/ost-norge/lillestrom/"
+},
+{
+"name": "Lyngdal",
+"slug": "lyngdal",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/sor-norge/lyngdal/"
+},
+{
+"name": "Molde",
+"slug": "molde",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/midt-norge/molde/"
+},
+{
+"name": "Namsos",
+"slug": "namsos",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/midt-norge/namsos/"
+},
+{
+"name": "Narvik",
+"slug": "narvik",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/narvik/"
+},
+{
+"name": "Nordfjordeid",
+"slug": "nordfjordeid",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/vest-norge/nordfjordeid/"
+},
+{
+"name": "Norheimsund",
+"slug": "norheimsund",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/vest-norge/norheimsund/"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/ost-norge/oslo-sua2/"
+},
+{
+"name": "Otta",
+"slug": "otta",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/ost-norge/otta/"
+},
+{
+"name": "Mo i Rana",
+"slug": "mo-i-rana",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/rana/"
+},
+{
+"name": "Sandnessjøen",
+"slug": "sandnessjoen",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/sandnessjoen/"
+},
+{
+"name": "Sandvika",
+"slug": "sandvika",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/ost-norge/sandvika/"
+},
+{
+"name": "Skien",
+"slug": "skien",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/sor-norge/skien/"
+},
+{
+"name": "Sortland",
+"slug": "sortland",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/sortland/"
+},
+{
+"name": "Stavanger",
+"slug": "stavanger",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/vest-norge/stavanger-sua2/"
+},
+{
+"name": "Steinkjer",
+"slug": "steinkjer",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/midt-norge/steinkjer/"
+},
+{
+"name": "Longyearbyen",
+"slug": "longyearbyen",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/svalbard/"
+},
+{
+"name": "Tromsø",
+"slug": "tromso",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/tromso/"
+},
+{
+"name": "Trondheim",
+"slug": "trondheim",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/midt-norge/trondheim-sua/"
+},
+{
+"name": "Tynset",
+"slug": "tynset",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/ost-norge/tynset/"
+},
+{
+"name": "Tønsberg",
+"slug": "tonsberg",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/sor-norge/tonsberg/"
+},
+{
+"name": "Ulsteinvik",
+"slug": "ulsteinvik",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/midt-norge/ulstein/"
+},
+{
+"name": "Vadsø",
+"slug": "vadso",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/nord-norge/vadso/"
+},
+{
+"name": "Ålesund",
+"slug": "alesund",
+"country": "Норвегия",
+"url": "https://www.skatteetaten.no/kontakt/kontor/finn-ditt-skattekontor/midt-norge/alesund/"
+}
+]
+},
+{
+"part": "oci-card",
+"lang": "en",
+"h1": "OCI card appointment in {city}",
+"place": "Embassy of India in {city}",
+"service": "OCI card",
+"release": "The embassy opens appointments for the next month on the 25th of each month at 09:00. Extra times for the following week open every Friday at 09:00, and cancelled ones return to the calendar automatically. The embassy says that applicants must book for themselves and that it does not accept bookings made through agencies or other third parties.",
+"portal_url": "https://appointment.eoiparis.gov.in/",
+"ru_office": "Посольство Индии",
+"ru_service": "Карта OCI (зарубежный гражданин Индии)",
+"ru_client": "Люди индийского происхождения с французским и другим иностранным гражданством, их супруги и дети",
+"ru_scarcity": "Подтверждён: страница посольства (обновлена 02.04.2026) пишет, что места разбирают быстро, и советует заходить рано в дни выкладки.",
+"ru_blockers": "ЗАПРЕТ: записи через агентства и третьих лиц посольство не принимает, записываться должен сам заявитель. Заявление OCI требует учётной записи на ociservices.gov.in. До первого заказа решить, берём ли вообще.",
+"profit": 3,
+"cities": [
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://appointment.eoiparis.gov.in/",
+"fact": "In April 2026 the Embassy of India in Paris said that appointments fill up quickly and advised checking early on release days. The embassy also says that applicants must book for themselves and that it does not accept bookings made through agencies or other third parties.",
+"source": "https://www.eoiparis.gov.in/page/OCI_Services_Guidelines/"
+}
+]
+},
+{
+"part": "nadra-nicop-appointment",
+"lang": "en",
+"h1": "NADRA card and NICOP appointment in {city}",
+"place": "Consulate General of Pakistan in {city}",
+"service": "NADRA card or NICOP",
+"release": "NADRA card services, including the NICOP, are available by appointment at the consulate. Appointments are booked online on the consulate's own website.",
+"portal_url": "https://www.mofa.gov.pk/",
+"ru_office": "Генеральное консульство Пакистана",
+"ru_service": "Карты NADRA (NICOP, CNIC, POC)",
+"ru_client": "Пакистанцы за границей и люди пакистанского происхождения с иностранным гражданством",
+"ru_scarcity": "Дефицит не проверен: свидетельств нехватки мест за 2026 год не найдено.",
+"ru_blockers": "У каждого консульства свой сайт: Манчестер appointments.pakistanconsulatemanchester.org, Брадфорд appointments.pakistanconsulatebradford.com, Торонто appointments.pakconsulate.ca, Дубай pakistanconsulatedubai.ae. В Великобритании одна запись на заявителя, нужны местный мобильный и номер NICOP или паспорта. В Дубае на паспорт запись не нужна, только NADRA. Правил о записи другим человеком не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://pakistanconsulatebradford.com/manchester",
+"fact": "The consulate in Manchester opens appointments every Saturday at 10:00 for the coming week."
+},
+{
+"name": "Bradford",
+"slug": "bradford",
+"country": "Великобритания",
+"url": "https://pakistanconsulatebradford.com"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://appointments.pakconsulate.ca"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://pakistanconsulatedubai.ae/pages/appointments"
+}
+]
+},
+{
+"part": "pakistani-passport-nicop-appointment",
+"lang": "en",
+"h1": "Pakistani passport and NICOP appointment in {city}",
+"place": "Consulate General of Pakistan in {city}",
+"service": "Pakistani passport and NADRA cards",
+"release": "Since 1 October 2026 the consulate has provided passport and NADRA card services only by appointment. Appointments are booked online on the consulate's website and are for Pakistani nationals only.",
+"portal_url": "https://appointment.parepjeddah.org/",
+"ru_office": "Генеральное консульство Пакистана",
+"ru_service": "Пакистанский паспорт и карты NADRA (CNIC, NICOP)",
+"ru_client": "Пакистанцы, работающие и живущие на западе Саудовской Аравии",
+"ru_scarcity": "Дефицит не проверен. С 01.10.2026 приём только по записи (пресса, 24.09.2026) из-за толп и очередей; о заполненном календаре никто не пишет.",
+"ru_blockers": "Учётная запись не нужна, вводят номер CNIC, контакты и членов семьи. Только для граждан Пакистана; о записи другим человеком не сказано. До заказа посмотреть, есть ли свободные дни.",
+"profit": 2,
+"cities": [
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://appointment.parepjeddah.org/",
+"source": "https://bloompakistan.com/pakistan-consulate-jeddah-nadra-passport-online-appointment-oct-2026/"
+}
+]
+},
+{
+"part": "pakistani-consular-appointment",
+"lang": "en",
+"h1": "Pakistani consular appointment in {city}",
+"place": "Pakistani embassy or consulate in {city}",
+"service": "Pakistani consular services",
+"release": "Appointments are booked online in the appointment system of Pakistan's Ministry of Foreign Affairs. The applicant first selects the region and the mission.",
+"portal_url": "https://www.mofa.gov.pk/appointments/booking",
+"ru_office": "Посольство или консульство Пакистана",
+"ru_service": "Консульский приём граждан Пакистана (услуги в форме не видны)",
+"ru_client": "Пакистанцы, живущие за границей",
+"ru_scarcity": "Дефицит не проверен: свидетельств нехватки мест по этим восьми городам не найдено.",
+"ru_blockers": "До заказа пройти форму и узнать, какие услуги там есть (паспорт и NADRA не доказаны) и нужен ли вход. Правил о записи другим человеком не найдено. В Манчестере у карт NADRA отдельный сайт записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://www.mofa.gov.pk/appointments/booking?mission=kuwait&region_id=1&mission_id=30"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://www.mofa.gov.pk/appointments/booking?region_id=1&mission_id=60"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://www.mofa.gov.pk/appointments/booking?region_id=1&mission_id=99"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.mofa.gov.pk/appointments/booking?region_id=1&mission_id=75"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://www.mofa.gov.pk/appointments/booking?region_id=2&mission_id=71"
+},
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://www.mofa.gov.pk/appointments/booking?region_id=2&mission_id=95"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://www.mofa.gov.pk/appointments/booking?region_id=2&mission_id=73"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://www.mofa.gov.pk/appointments/booking?mission=montreal&region_id=3&mission_id=38"
+}
+]
+},
+{
+"part": "turno-cedula-paraguaya",
+"lang": "es",
+"h1": "Turno para la cédula paraguaya en {city}",
+"place": "Consulado de Paraguay en {city}",
+"service": "Renovación de cédula paraguaya",
+"release": "Los turnos se piden en línea en el sistema oficial del Ministerio de Relaciones Exteriores de Paraguay. En el mismo sitio se puede consultar una cita con el número de documento.",
+"portal_url": "https://www.mre.gov.py/turnos/",
+"ru_office": "Консульство Парагвая",
+"ru_service": "Продление парагвайской cédula (удостоверения личности) и другие консульские услуги",
+"ru_client": "Парагвайцы, живущие в Аргентине",
+"ru_scarcity": "В июле 2025 пресса писала, что места на июль и август уже разобраны. За 2026 год свидетельств нет.",
+"ru_blockers": "Форма дальше первой страницы не открывалась: проверить вход, список услуг и свободные дни. Правил о записи другим человеком не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://www.mre.gov.py/turnos/inicio/buenosaires",
+"fact": "En julio de 2025 la prensa paraguaya informó de que los turnos del consulado en Buenos Aires para julio y agosto ya estaban agotados."
+}
+]
+},
+{
+"part": "poland-national-visa",
+"lang": "en",
+"h1": "Poland national visa (type D) appointment in {city}",
+"place": "Polish embassy or consulate in {city}",
+"service": "Poland national visa (type D)",
+"release": "Registration for a Polish national visa appointment is online in the official e-Konsulat system. Each embassy or consulate decides when it opens new dates and how it allocates them.",
+"portal_url": "https://secure.e-konsulat.gov.pl",
+"ru_office": "Посольство или консульство Польши",
+"ru_service": "Национальная виза в Польшу, тип D (учёба, работа, семья)",
+"ru_client": "Студенты, работники и члены семей, едущие в Польшу надолго",
+"ru_scarcity": "Подтверждён для Найроби: места обычно разбирают очень быстро, выкладки 2026 года 3 августа и 1 сентября. Лондон и Аддис-Абеба пишут лишь, что нет дат значит всё занято. По остальным городам дефицит не проверен.",
+"ru_blockers": "gov.pl не открылся, всё по выдержкам поиска: перечитать страницу города. Каир и Найроби не сотрудничают с посредниками, Аддис-Абеба пишет, что агентства не могут обеспечить запись; прямого запрета и отмены нет. Проверка по картинке при регистрации. В Каире упомянут розыгрыш, в Нью-Дели рабочие визы розыгрышем, учебные по порядку регистрации. Часы Лондона (вс 11:00) и Аддис-Абебы (пн 09:00) не подтверждены.",
+"profit": 3,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.gov.pl/web/unitedkingdom/d-type-national-visa"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://www.gov.pl/web/ethiopia/d-type-national-visa",
+"fact": "Registration for a Polish national visa appointment in Addis Ababa is online in the official e-Konsulat system. The Polish embassy there says that agencies cannot secure an appointment."
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://www.gov.pl/web/kenya/d-type-national-visa",
+"fact": "In 2026 the Polish embassy in Nairobi said that visa appointments are usually booked very quickly, and it named 3 August and 1 September 2026 as release dates. The embassy says that it does not work with intermediaries."
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://www.gov.pl/web/egypt/visas---general-information",
+"fact": "The Polish embassy in Cairo opens new visa appointments on Mondays at 09:00. The embassy says that it does not work with intermediaries."
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://www.gov.pl/web/thailand/d-type-national-visa",
+"fact": "The Polish embassy in Bangkok opens new visa appointments on Mondays between 10:00 and 10:30."
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://www.gov.pl/web/malaysia-en/d-type-national-visa",
+"fact": "The Polish embassy in Kuala Lumpur opens new visa appointments at the end of the month."
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://www.gov.pl/web/iran-en/d-type-national-visa",
+"fact": "The Polish embassy in Tehran opens new visa appointments on Sundays."
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://www.gov.pl/web/india/d-type-national-visa---study2",
+"fact": "Registration for a Polish national visa appointment in New Delhi is online in the official e-Konsulat system. Study visa appointments are given in order of registration, while work visa appointments are drawn by lot."
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://www.gov.pl/web/india/d-type-national-visa---study2"
+}
+]
+},
+{
+"part": "viza-polsha-tip-d",
+"lang": "ru",
+"h1": "Запись на национальную визу в Польшу (тип D) — {city}",
+"place": "Консульство Польши — {city}",
+"service": "Национальная виза в Польшу",
+"release": "Запись на польскую национальную визу обычно идёт онлайн в официальной системе e-Konsulat. Когда открывать новые даты и как их распределять, каждое консульство решает само.",
+"portal_url": "https://secure.e-konsulat.gov.pl",
+"ru_office": "Посольство или консульство Польши",
+"ru_service": "Национальная виза в Польшу, тип D (учёба, работа, семья)",
+"ru_client": "Студенты, работники и члены семей из Казахстана, Армении и России, едущие в Польшу надолго",
+"ru_scarcity": "Дефицит по этим городам не проверен. Известны часы выкладки: Астана ср 15:00–16:00, Алматы пн 09:00–10:00, Москва пт 17:00, Ереван (учёба) пт 12:00 до исчерпания лимита.",
+"ru_blockers": "gov.pl не открылся, часы взяты из выдержек поиска: перечитать страницы. Ереван: с 22.04.2026 новый порядок регистрации, упомянуто случайное распределение, рабочие визы розыгрышем, есть видеопроверка личности с участием заявителя; до заказа проверить, не розыгрыш ли и учёба. Проверка по картинке при регистрации. Запрета на запись другим человеком не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Астана",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://www.gov.pl/web/kazachstan/wiza-typu-d",
+"fact": "В Астане новые даты на национальную визу открывают по средам с 15:00 до 16:00."
+},
+{
+"name": "Алматы",
+"slug": "almaty",
+"country": "Казахстан",
+"url": "https://www.gov.pl/web/kazachstan/wiza-typu-d",
+"fact": "В Алматы новые даты на национальную визу открывают по понедельникам с 09:00 до 10:00."
+},
+{
+"name": "Ереван",
+"slug": "erevan",
+"country": "Армения",
+"url": "https://www.gov.pl/web/armenia-en/d-type-visa--how-to-book-an-appointment",
+"fact": "В Ереване новые даты на национальную визу для учёбы открывают по пятницам в 12:00. Для рабочих и других национальных виз с 22 апреля 2026 года действует отдельный порядок регистрации."
+},
+{
+"name": "Москва",
+"slug": "moskva",
+"country": "Россия",
+"url": "https://www.gov.pl/web/rossija/visa-type-d",
+"fact": "В Москве новые даты на национальную визу открывают по пятницам в 17:00."
+}
+]
+},
+{
+"part": "troca-carta-de-conducao-estrangeira",
+"lang": "pt",
+"h1": "Marcação no IMT para troca de carta estrangeira – {city}",
+"place": "Atendimento do IMT – {city}",
+"service": "Troca de carta de condução estrangeira",
+"release": "A entrega de documentos para a troca de uma carta de condução estrangeira exige marcação prévia. A marcação faz-se online no portal SIGA ou na aplicação SigaApp.",
+"portal_url": "https://siga.marcacaodeatendimento.pt/",
+"ru_office": "Институт мобильности и транспорта Португалии (IMT)",
+"ru_service": "Обмен иностранных водительских прав: запись на подачу документов",
+"ru_client": "Иностранцы, живущие в Португалии и меняющие права своей страны",
+"ru_scarcity": "Дефицит не проверен: жалобы 2026 года о долгом рассмотрении и практическом экзамене, а не о нехватке мест.",
+"ru_blockers": "Обмен можно начать и онлайн в IMTonline (нужны Chave Móvel Digital, Cartão de Cidadão или налоговый вход), это снижает спрос. SIGA не открывали: проверить вход и свободные дни. Правил о записи другим человеком не найдено. В Лиссабоне два места: Saldanha и Marvila.",
+"profit": 2,
+"cities": [
+{
+"name": "Lisboa",
+"slug": "lisboa",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/"
+},
+{
+"name": "Porto",
+"slug": "porto",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/"
+},
+{
+"name": "Setúbal",
+"slug": "setubal",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/"
+},
+{
+"name": "Faro",
+"slug": "faro",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/"
+}
+]
+},
+{
+"part": "ciple-exam",
+"lang": "en",
+"h1": "CIPLE and CAPLE Portuguese exam registration in {city}",
+"place": "CAPLE exam centre in {city}",
+"service": "CIPLE and CAPLE Portuguese exams",
+"release": "Registration for CAPLE exams is online on the CAPLE website of the University of Lisbon. Each centre decides which sessions it holds and how many seats it offers at each level. Payment is due within 24 hours of registering.",
+"portal_url": "https://caple.letras.ulisboa.pt/inscricao",
+"ru_office": "Экзаменационный центр CAPLE (Лиссабонский университет)",
+"ru_service": "Экзамены по португальскому CIPLE A2 и другие CAPLE",
+"ru_client": "Заявители на гражданство и вид на жительство Португалии, изучающие португальский",
+"ru_scarcity": "Дефицит не проверен: число мест ограничивает каждый центр, но сообщений о распроданных местах за 2026 год не найдено.",
+"ru_blockers": "Сеансы в мае, июле и ноябре; регистрация 2026 года закрывалась 27 апреля, 30 июня и 22 октября, открытых сеансов 2027 года ещё не видно. Проверить, проводит ли центр именно CIPLE A2 и нужна ли учётная запись. Оплата картой с 3D Secure за 24 часа: нужен клиент на связи. Правил о записи другим человеком не найдено. Nuevo León это штат, центр при университете UANL.",
+"profit": 2,
+"cities": [
+{
+"name": "Braga",
+"slug": "braga",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4003"
+},
+{
+"name": "Funchal",
+"slug": "funchal",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4007"
+},
+{
+"name": "Setúbal",
+"slug": "setubal",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4008"
+},
+{
+"name": "Bragança",
+"slug": "braganca",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4012"
+},
+{
+"name": "Leiria",
+"slug": "leiria",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4022"
+},
+{
+"name": "Vilamoura",
+"slug": "vilamoura",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4049"
+},
+{
+"name": "Viseu",
+"slug": "viseu",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4052"
+},
+{
+"name": "Guimarães",
+"slug": "guimaraes",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4062"
+},
+{
+"name": "Sintra",
+"slug": "sintra",
+"country": "Португалия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4067"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1001"
+},
+{
+"name": "Cologne",
+"slug": "cologne",
+"country": "Германия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3019"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1004"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1008"
+},
+{
+"name": "Praia",
+"slug": "praia",
+"country": "Кабо-Верде",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1009"
+},
+{
+"name": "Bissau",
+"slug": "bissau",
+"country": "Гвинея-Бисау",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1018"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1019"
+},
+{
+"name": "Goa",
+"slug": "goa",
+"country": "Индия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1021"
+},
+{
+"name": "Kraków",
+"slug": "krakow",
+"country": "Польша",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1028"
+},
+{
+"name": "Lublin",
+"slug": "lublin",
+"country": "Польша",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3038"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4066"
+},
+{
+"name": "Caracas",
+"slug": "caracas",
+"country": "Венесуэла",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1034"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1036"
+},
+{
+"name": "Toulouse",
+"slug": "toulouse",
+"country": "Франция",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4030"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://caple.letras.ulisboa.pt/centers/view/2001"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/2007"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://caple.letras.ulisboa.pt/centers/view/2008"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3033"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург",
+"url": "https://caple.letras.ulisboa.pt/centers/view/2017"
+},
+{
+"name": "Windhoek",
+"slug": "windhoek",
+"country": "Намибия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/2018"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/2019"
+},
+{
+"name": "Geneva",
+"slug": "geneva",
+"country": "Швейцария",
+"url": "https://caple.letras.ulisboa.pt/centers/view/2022"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://caple.letras.ulisboa.pt/centers/view/2023"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3000"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3006"
+},
+{
+"name": "Xi'an",
+"slug": "xian",
+"country": "Китай",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4070"
+},
+{
+"name": "Macau",
+"slug": "macau",
+"country": "Макао",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3002",
+"fact": "For 2026 the university centre in Macau announced that registration would open on 30 January for the May session and on 10 July for the November session."
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3009"
+},
+{
+"name": "Kyoto",
+"slug": "kyoto",
+"country": "Япония",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3004"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4060"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4028"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3010"
+},
+{
+"name": "Thessaloniki",
+"slug": "thessaloniki",
+"country": "Греция",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3035"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3017"
+},
+{
+"name": "Morelia",
+"slug": "morelia",
+"country": "Мексика",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4026"
+},
+{
+"name": "Monterrey",
+"slug": "nuevo-leon",
+"country": "Мексика",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4047"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Мексика",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4069"
+},
+{
+"name": "Padua",
+"slug": "padua",
+"country": "Италия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3026"
+},
+{
+"name": "Turin",
+"slug": "turin",
+"country": "Италия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3052"
+},
+{
+"name": "Pisa",
+"slug": "pisa",
+"country": "Италия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4032"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4045"
+},
+{
+"name": "Siena",
+"slug": "siena",
+"country": "Италия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4050"
+},
+{
+"name": "Perugia",
+"slug": "perugia",
+"country": "Италия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4065"
+},
+{
+"name": "Maputo",
+"slug": "maputo",
+"country": "Мозамбик",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3028"
+},
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4034"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3039"
+},
+{
+"name": "Berkeley",
+"slug": "berkeley",
+"country": "США",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3046"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3048"
+},
+{
+"name": "Newark",
+"slug": "newark",
+"country": "США",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3049"
+},
+{
+"name": "Asunción",
+"slug": "asuncion",
+"country": "Парагвай",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3045"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3061"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4029"
+},
+{
+"name": "Montevideo",
+"slug": "montevideo",
+"country": "Уругвай",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4056"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4071"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/2009"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1013"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1012"
+},
+{
+"name": "Vigo",
+"slug": "vigo",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1011"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/1035"
+},
+{
+"name": "Granada",
+"slug": "granada",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3022"
+},
+{
+"name": "Zamora",
+"slug": "zamora",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3032"
+},
+{
+"name": "Palma de Mallorca",
+"slug": "palma",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3040"
+},
+{
+"name": "Seville",
+"slug": "seville",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3041"
+},
+{
+"name": "Badajoz",
+"slug": "badajoz",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/3064"
+},
+{
+"name": "Cádiz",
+"slug": "cadiz",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4021"
+},
+{
+"name": "San Cristóbal de La Laguna",
+"slug": "san-cristobal-de-la-laguna",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4023"
+},
+{
+"name": "León",
+"slug": "leon",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4024"
+},
+{
+"name": "Santiago de Compostela",
+"slug": "santiago-de-compostela",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4038"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4054"
+},
+{
+"name": "Salamanca",
+"slug": "salamanca",
+"country": "Испания",
+"url": "https://caple.letras.ulisboa.pt/centers/view/4063"
+}
+]
+},
+{
+"part": "cartao-de-cidadao",
+"lang": "pt",
+"h1": "Marcação do Cartão de Cidadão – {city}",
+"place": "Conservatória do Registo (IRN) – {city}",
+"service": "pedido ou renovação do Cartão de Cidadão",
+"release": "O atendimento para pedir ou renovar o Cartão de Cidadão marca-se online no portal SIGA, na entidade IRN Registo. O serviço, o balcão e os horários podem ser consultados sem iniciar sessão. A marcação tem de ser feita pelo titular do cartão, com uma pessoa e um assunto por marcação.",
+"portal_url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades",
+"ru_office": "Отделение регистрации IRN (Португалия), портал SIGA",
+"ru_service": "Карта гражданина Португалии (Cartão de Cidadão): получение или продление",
+"ru_client": "Граждане Португалии, которым нужно получить или продлить карту гражданина",
+"ru_scarcity": "Дефицит по сети не подтверждён. 26.12.2026 в отделении 2ª CRP Sintra времени не было (повторно не проверяли), в Порту (Palacete Pestanas) первое время — с 17.02.2027, около 7 недель. Поиск по целому округу на портале ненадёжен: пустой ответ ничего не доказывает.",
+"ru_blockers": "gov.pt: запись делает сам владелец карты, один человек и один вопрос на запись; об отмене чужих записей не сказано. Вход для выбора времени не нужен; последний шаг (тип и номер документа) не открывали. Перед первым заказом проверить последний шаг и время в нужном отделении. Паспорт здесь же, но не во всех городах, список отделений не перепроверен.",
+"profit": 2,
+"cities": [
+{
+"name": "Águeda",
+"slug": "agueda",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Albergaria-a-Velha",
+"slug": "albergaria-a-velha",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Arouca",
+"slug": "arouca",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Castelo de Paiva",
+"slug": "castelo-de-paiva",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Estarreja",
+"slug": "estarreja",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Oliveira do Bairro",
+"slug": "oliveira-do-bairro",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Ovar",
+"slug": "ovar",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Santa Maria da Feira",
+"slug": "santa-maria-da-feira",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Sever do Vouga",
+"slug": "sever-do-vouga",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vale de Cambra",
+"slug": "vale-de-cambra",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Alvito",
+"slug": "alvito",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Barrancos",
+"slug": "barrancos",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Beja",
+"slug": "beja",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Cuba do Alentejo",
+"slug": "cuba-do-alentejo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Ferreira do Alentejo",
+"slug": "ferreira-do-alentejo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Amares",
+"slug": "amares",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Barcelos",
+"slug": "barcelos",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Celorico de Basto",
+"slug": "celorico-de-basto",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Guimarães",
+"slug": "guimaraes",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Póvoa de Lanhoso",
+"slug": "povoa-de-lanhoso",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Terras de Bouro",
+"slug": "terras-de-bouro",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vieira do Minho",
+"slug": "vieira-do-minho",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Verde",
+"slug": "vila-verde",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Bragança",
+"slug": "braganca",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Carrazeda de Ansiães",
+"slug": "carrazeda-de-ansiaes",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Mirandela",
+"slug": "mirandela",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Flor",
+"slug": "vila-flor",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Belmonte",
+"slug": "belmonte",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Castelo Branco",
+"slug": "castelo-branco",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Covilhã",
+"slug": "covilha",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Fundão",
+"slug": "fundao",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Oleiros",
+"slug": "oleiros",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Proença-a-Nova",
+"slug": "proenca-a-nova",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Sertã",
+"slug": "serta",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Arganil",
+"slug": "arganil",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Lousã",
+"slug": "lousa",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Mira",
+"slug": "mira",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Oliveira do Hospital",
+"slug": "oliveira-do-hospital",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Penela",
+"slug": "penela",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Soure",
+"slug": "soure",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Tábua",
+"slug": "tabua",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Nova de Poiares",
+"slug": "vila-nova-de-poiares",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Arraiolos",
+"slug": "arraiolos",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Montemor-o-Novo",
+"slug": "montemor-o-novo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vendas Novas",
+"slug": "vendas-novas",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Albufeira",
+"slug": "albufeira",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Alcoutim",
+"slug": "alcoutim",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Aljezur",
+"slug": "aljezur",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Castro Marim",
+"slug": "castro-marim",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Lagoa, Algarve",
+"slug": "lagoa-algarve",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Lagos",
+"slug": "lagos",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Loulé",
+"slug": "loule",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Monchique",
+"slug": "monchique",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Portimão",
+"slug": "portimao",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "São Brás de Alportel",
+"slug": "sao-bras-de-alportel",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Silves",
+"slug": "silves",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila do Bispo",
+"slug": "vila-do-bispo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Real de Santo António",
+"slug": "vila-real-de-santo-antonio",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Aguiar da Beira",
+"slug": "aguiar-da-beira",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Figueira de Castelo Rodrigo",
+"slug": "figueira-de-castelo-rodrigo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Guarda",
+"slug": "guarda",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Manteigas",
+"slug": "manteigas",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Pinhel",
+"slug": "pinhel",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Sabugal",
+"slug": "sabugal",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Seia",
+"slug": "seia",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Santa Cruz da Graciosa",
+"slug": "santa-cruz-da-graciosa",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Lajes das Flores",
+"slug": "lajes-das-flores",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Santa Cruz das Flores",
+"slug": "santa-cruz-das-flores",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila do Porto",
+"slug": "vila-do-porto",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Lagoa, São Miguel",
+"slug": "lagoa-sao-miguel",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Nordeste",
+"slug": "nordeste",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Ponta Delgada",
+"slug": "ponta-delgada",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Ribeira Grande",
+"slug": "ribeira-grande",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Franca do Campo",
+"slug": "vila-franca-do-campo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila do Corvo",
+"slug": "vila-do-corvo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Horta",
+"slug": "horta",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Madalena do Pico",
+"slug": "madalena-do-pico",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Angra do Heroísmo",
+"slug": "angra-do-heroismo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Alcobaça",
+"slug": "alcobaca",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Alvaiázere",
+"slug": "alvaiazere",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Ansião",
+"slug": "ansiao",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Bombarral",
+"slug": "bombarral",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Caldas da Rainha",
+"slug": "caldas-da-rainha",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Leiria",
+"slug": "leiria",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Pombal",
+"slug": "pombal",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Amadora",
+"slug": "amadora",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Arruda dos Vinhos",
+"slug": "arruda-dos-vinhos",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Cadaval",
+"slug": "cadaval",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Loures",
+"slug": "loures",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Mafra",
+"slug": "mafra",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Sintra",
+"slug": "sintra",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades",
+"fact": "Em 26 de dezembro de 2026, o portal SIGA não mostrava horários disponíveis para o Cartão de Cidadão na 2.ª Conservatória do Registo Predial de Sintra. A marcação tem de ser feita pelo titular do cartão, com uma pessoa e um assunto por marcação."
+},
+{
+"name": "Torres Vedras",
+"slug": "torres-vedras",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Franca de Xira",
+"slug": "vila-franca-de-xira",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Portalegre",
+"slug": "portalegre",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Amarante",
+"slug": "amarante",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Baião",
+"slug": "baiao",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Maia",
+"slug": "maia",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Marco de Canaveses",
+"slug": "marco-de-canaveses",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Matosinhos",
+"slug": "matosinhos",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Paredes",
+"slug": "paredes",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Penafiel",
+"slug": "penafiel",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Porto",
+"slug": "porto",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades",
+"fact": "No fim de dezembro de 2026, o portal SIGA mostrava os primeiros horários para o Cartão de Cidadão no Registo do Porto, Palacete Pestanas, a partir de 17 de fevereiro de 2027. A marcação tem de ser feita pelo titular do cartão, com uma pessoa e um assunto por marcação."
+},
+{
+"name": "Santo Tirso",
+"slug": "santo-tirso",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Valongo",
+"slug": "valongo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Nova de Gaia",
+"slug": "vila-nova-de-gaia",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Alpiarça",
+"slug": "alpiarca",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Benavente",
+"slug": "benavente",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Cartaxo",
+"slug": "cartaxo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Constância",
+"slug": "constancia",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Entroncamento",
+"slug": "entroncamento",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Ferreira do Zêzere",
+"slug": "ferreira-do-zezere",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Golegã",
+"slug": "golega",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Ourém",
+"slug": "ourem",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Salvaterra de Magos",
+"slug": "salvaterra-de-magos",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Santarém",
+"slug": "santarem",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Alcácer do Sal",
+"slug": "alcacer-do-sal",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Alcochete",
+"slug": "alcochete",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Almada",
+"slug": "almada",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Moita",
+"slug": "moita",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Montijo",
+"slug": "montijo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Palmela",
+"slug": "palmela",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Seixal",
+"slug": "seixal",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Sesimbra",
+"slug": "sesimbra",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Setúbal",
+"slug": "setubal",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Melgaço",
+"slug": "melgaco",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Monção",
+"slug": "moncao",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Paredes de Coura",
+"slug": "paredes-de-coura",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Nova de Cerveira",
+"slug": "vila-nova-de-cerveira",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Alijó",
+"slug": "alijo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Chaves",
+"slug": "chaves",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Mesão Frio",
+"slug": "mesao-frio",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Mondim de Basto",
+"slug": "mondim-de-basto",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Peso da Régua",
+"slug": "peso-da-regua",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Ribeira de Pena",
+"slug": "ribeira-de-pena",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Sabrosa",
+"slug": "sabrosa",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Pouca de Aguiar",
+"slug": "vila-pouca-de-aguiar",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Real",
+"slug": "vila-real",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Armamar",
+"slug": "armamar",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Carregal do Sal",
+"slug": "carregal-do-sal",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Lamego",
+"slug": "lamego",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Mangualde",
+"slug": "mangualde",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Mortágua",
+"slug": "mortagua",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Nelas",
+"slug": "nelas",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Penalva do Castelo",
+"slug": "penalva-do-castelo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Penedono",
+"slug": "penedono",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "São João da Pesqueira",
+"slug": "sao-joao-da-pesqueira",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "São Pedro do Sul",
+"slug": "sao-pedro-do-sul",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Sernancelhe",
+"slug": "sernancelhe",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Tondela",
+"slug": "tondela",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Nova de Paiva",
+"slug": "vila-nova-de-paiva",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Viseu",
+"slug": "viseu",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+}
+]
+},
+{
+"part": "pedido-nacionalidade-portuguesa",
+"lang": "pt",
+"h1": "Marcação do pedido de nacionalidade portuguesa – {city}",
+"place": "Conservatória do Registo Civil (IRN) – {city}",
+"service": "pedido de nacionalidade portuguesa",
+"release": "O atendimento presencial para o pedido de nacionalidade marca-se online no portal SIGA, na entidade IRN Registo. O serviço, o balcão e os horários podem ser consultados sem iniciar sessão. O pedido também pode ser apresentado online ou por correio.",
+"portal_url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades",
+"ru_office": "Отделение записи актов гражданского состояния IRN (Португалия), портал SIGA",
+"ru_service": "Подача на гражданство Португалии лично",
+"ru_client": "Иностранцы и потомки португальцев, которые подают на гражданство Португалии лично",
+"ru_scarcity": "Дефицит не подтверждён. 26.12.2026 в CRC Lisboa портал времени не показал, при перепроверке это не повторяли; другие отделения отдельно не проверяли. Услугу дают всего около 8 мест в стране.",
+"ru_blockers": "Правил о третьих лицах на портале не видно, последний шаг не открывали. Спрос слабее: подать можно онлайн или почтой, в Лиссабоне с 01.09.2025 есть стойка с приёмом без записи (Alameda dos Oceanos). Для адвокатов онлайн-подача, по выдаче поиска, обязательна. Проверить время в отделении перед первым заказом.",
+"profit": 2,
+"cities": [
+{
+"name": "Beja",
+"slug": "beja",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Guimarães",
+"slug": "guimaraes",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Bragança",
+"slug": "braganca",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Porto",
+"slug": "porto",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Valongo",
+"slug": "valongo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Nova de Gaia",
+"slug": "vila-nova-de-gaia",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Setúbal",
+"slug": "setubal",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Lisboa",
+"slug": "lisboa",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades",
+"fact": "Em 26 de dezembro de 2026, o portal SIGA não mostrava horários disponíveis para o pedido de nacionalidade na Conservatória do Registo Civil de Lisboa.",
+"source": "https://siga.marcacaodeatendimento.pt/Marcacao/HorarioLocal"
+}
+]
+},
+{
+"part": "processo-de-casamento",
+"lang": "pt",
+"h1": "Marcação do processo de casamento civil – {city}",
+"place": "Conservatória do Registo Civil – {city}",
+"service": "abertura do processo de casamento",
+"release": "O atendimento para iniciar o processo de casamento marca-se online no portal SIGA, na entidade IRN Registo, em Registo Civil. O serviço e o balcão podem ser escolhidos sem iniciar sessão.",
+"portal_url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades",
+"ru_office": "Отделение записи актов гражданского состояния IRN (Португалия), портал SIGA",
+"ru_service": "Открытие дела о браке (iniciar processo de casamento)",
+"ru_client": "Пары, которые собираются зарегистрировать брак в Португалии, в том числе иностранцы",
+"ru_scarcity": "Дефицит не проверен. Поиск по округу Лиссабон 26.12.2026 времени не показал, но такой поиск ненадёжен, отдельные отделения не проверяли.",
+"ru_blockers": "Вход для выбора услуги и отделения не нужен; последний шаг не открывали. Правил о третьих лицах не видно. Перед первым заказом проверить наличие времени в конкретном отделении.",
+"profit": 2,
+"cities": [
+{
+"name": "Aveiro",
+"slug": "aveiro",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Beja",
+"slug": "beja",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Amares",
+"slug": "amares",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Guimarães",
+"slug": "guimaraes",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Póvoa de Lanhoso",
+"slug": "povoa-de-lanhoso",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Verde",
+"slug": "vila-verde",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Bragança",
+"slug": "braganca",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Flor",
+"slug": "vila-flor",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Lajes das Flores",
+"slug": "lajes-das-flores",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Santa Cruz das Flores",
+"slug": "santa-cruz-das-flores",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila do Porto",
+"slug": "vila-do-porto",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Lagoa, São Miguel",
+"slug": "lagoa-sao-miguel",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Nordeste",
+"slug": "nordeste",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Ponta Delgada",
+"slug": "ponta-delgada",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Franca do Campo",
+"slug": "vila-franca-do-campo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila do Corvo",
+"slug": "vila-do-corvo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Horta",
+"slug": "horta",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Praia da Vitória",
+"slug": "praia-da-vitoria",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Alenquer",
+"slug": "alenquer",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Amadora",
+"slug": "amadora",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Lisboa",
+"slug": "lisboa",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Loures",
+"slug": "loures",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Paredes",
+"slug": "paredes",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Porto",
+"slug": "porto",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Valongo",
+"slug": "valongo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Nova de Gaia",
+"slug": "vila-nova-de-gaia",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Sesimbra",
+"slug": "sesimbra",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Setúbal",
+"slug": "setubal",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Monção",
+"slug": "moncao",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+}
+]
+},
+{
+"part": "carta-de-conducao-irn",
+"lang": "pt",
+"h1": "Marcação da carta de condução no IRN – {city}",
+"place": "Conservatória do Registo (IRN) – {city}",
+"service": "pedido ou renovação da carta de condução",
+"release": "O atendimento para pedir ou renovar a carta de condução num balcão do IRN marca-se online no portal SIGA, na entidade IRN Registo, em Veículos. O serviço e o balcão podem ser escolhidos sem iniciar sessão.",
+"portal_url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades",
+"ru_office": "Отделение регистрации IRN (Португалия), портал SIGA",
+"ru_service": "Водительские права Португалии: выдача или продление в IRN (не в IMT)",
+"ru_client": "Водители в Португалии, которым нужно получить или продлить права",
+"ru_scarcity": "Дефицит не проверен: был только ненадёжный поиск по округу.",
+"ru_blockers": "Вход для выбора услуги и отделения не нужен; последний шаг не открывали. Правил о третьих лицах не видно. Перед первым заказом проверить наличие времени в отделении.",
+"profit": 2,
+"cities": [
+{
+"name": "Celorico de Basto",
+"slug": "celorico-de-basto",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Guimarães",
+"slug": "guimaraes",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Terras de Bouro",
+"slug": "terras-de-bouro",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Santa Cruz das Flores",
+"slug": "santa-cruz-das-flores",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Vila Franca do Campo",
+"slug": "vila-franca-do-campo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Amadora",
+"slug": "amadora",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Sintra",
+"slug": "sintra",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Baião",
+"slug": "baiao",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Montijo",
+"slug": "montijo",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Carregal do Sal",
+"slug": "carregal-do-sal",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "São João da Pesqueira",
+"slug": "sao-joao-da-pesqueira",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+},
+{
+"name": "Viseu",
+"slug": "viseu",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+}
+]
+},
+{
+"part": "visto-nacional-portugal",
+"lang": "pt",
+"h1": "Agendamento de visto nacional para Portugal – {city}",
+"place": "Centro de Pedidos de Visto de Portugal (VFS Global) – {city}",
+"service": "visto nacional para Portugal",
+"release": "O atendimento para o visto nacional agenda-se online, com uma conta no site da VFS Global. Na marcação, os adultos passam por verificação facial, por isso o próprio requerente tem de estar presente.",
+"portal_url": "https://www.vfsglobal.com/",
+"ru_office": "Визовый центр Португалии (VFS Global)",
+"ru_service": "Национальная виза Португалии: учёба, работа, поиск работы, семья, проживание",
+"ru_client": "Жители Анголы и Кабо-Верде, которые едут в Португалию учиться, работать или к семье",
+"ru_scarcity": "Дефицит не подтверждён. Луанда: DN 18.05.2026 пишет о растущем спросе и мошенничестве, прямых слов о нехватке мест в 2026 нет. Прая: свидетельств 2026 года нет, сообщения о перепродаже — 2023 год.",
+"ru_blockers": "Нужна учётная запись VFS и проверка лица самого заявителя (Луанда — с марта 2025, Прая — с 23.09.2024; дети освобождены): без клиента на связи записать нельзя. Рабочие визы в Луанде с 01.06.2026 — только с предварительным разрешением по просьбе работодателя, запросы посредников консульство не принимает. Для Праи страница записи нам не открылась (403). Проверить проверку лица до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://www.vfsglobal.com/one-pager/portugal/angola/portuguese/",
+"fact": "Em maio de 2026, o Diário de Notícias noticiou uma procura crescente de agendamentos em Luanda. Desde 1 de junho de 2026, os vistos de trabalho exigem autorização prévia pedida pelo empregador, e o consulado não aceita pedidos de intermediários. Na marcação, os adultos passam por verificação facial, por isso o próprio requerente tem de estar presente.",
+"source": "https://www.dn.pt/sociedade/consulado-de-portugal-em-luanda-passa-a-exigir-autorizao-prvia-para-vistos-de-trabalho"
+},
+{
+"name": "Praia",
+"slug": "praia",
+"country": "Кабо-Верде",
+"url": "https://visa.vfsglobal.com/cpv/en/prt/login",
+"source": "not stated"
+}
+]
+},
+{
+"part": "p1-driving-assessment-tasmania",
+"lang": "en",
+"h1": "Book a P1 driving assessment in {city}",
+"place": "Service Tasmania, {city}",
+"service": "P1 practical driving assessment",
+"release": "Government P1 driving assessments are booked online through Service Tasmania. The hazard perception test must be passed before booking.",
+"portal_url": "https://service.tas.gov.au/services/transport/driver-and-rider-licences/book-a-provisional-driving-assessment",
+"ru_office": "Транспортная служба Тасмании / Service Tasmania",
+"ru_service": "Практический экзамен по вождению (права P1)",
+"ru_client": "Ученики-водители на юге Тасмании; для обмена иностранных прав экзамен отдельный",
+"ru_scarcity": "Официальное сообщение о высоком спросе и долгом ожидании на юге Тасмании есть, но без даты и видно только в выдаче поиска; 2026 год не доказан.",
+"ru_blockers": "Оба официальных сайта нашему чтецу отказали (403): вход и правила о третьих лицах неизвестны. До записи нужен сданный тест на восприятие опасности. Перед первым заказом открыть форму и проверить вход.",
+"profit": 2,
+"cities": [
+{
+"name": "Hobart",
+"slug": "hobart",
+"country": "Австралия",
+"url": "https://service.tas.gov.au/services/transport/driver-and-rider-licences/book-a-provisional-driving-assessment",
+"source": "https://www.transport.tas.gov.au/licensing/driving_assessments"
+}
+]
+},
+{
+"part": "examen-pratique-de-conduite",
+"lang": "fr",
+"h1": "Rendez-vous pour l'examen pratique de conduite à {city}",
+"place": "Office de la circulation et de la navigation (OCN) à {city}",
+"service": "examen pratique de conduite",
+"release": "Les candidats qui se présentent sans moniteur fixent eux-mêmes la date de l'examen pratique en ligne sur le site de l'OCN, avec leur numéro de candidat à 7 chiffres. Si aucun rendez-vous n'est affiché, l'OCN demande de lui écrire ou de l'appeler.",
+"portal_url": "https://www.ocn.ch/fr/conduire/apprendre-conduire/examens-de-conduite-pour-particuliers",
+"ru_office": "Дорожное ведомство кантона Фрибур (OCN)",
+"ru_service": "Практический экзамен по вождению для сдающих без инструктора",
+"ru_client": "Кандидаты в водители кантона Фрибур, которые сдают без инструктора",
+"ru_scarcity": "Дефицит не проверен: страница только советует писать или звонить, если времени не видно.",
+"ru_blockers": "Нужен 7-значный номер кандидата; обязательна ли учётная запись OCN — неизвестно. Правил о третьих лицах не видно, инструктор может записать ученика. Форму записи до конца не проходили.",
+"profit": 2,
+"cities": [
+{
+"name": "Fribourg",
+"slug": "fribourg",
+"country": "Швейцария",
+"url": "https://www.ocn.ch/fr/conduire/apprendre-conduire/examens-de-conduite-pour-particuliers",
+"source": "https://www.ocn.ch/fr/conduire/apprendre-conduire/examens-de-conduite-pour-particuliers"
+}
+]
+},
+{
+"part": "praktijkexamen-rijbewijs",
+"lang": "nl",
+"h1": "Afspraak praktijkexamen rijbewijs B in {city}",
+"place": "AIBV-examencentrum {city}",
+"service": "praktijkexamen rijbewijs B",
+"release": "Afspraken voor het praktijkexamen maak je online met een account bij AIBV. Geannuleerde afspraken komen meteen weer online. De afspraak is persoonlijk: de contactgegevens moeten die van de kandidaat zelf zijn, je mag maar één afspraak tegelijk hebben en meervoudige afspraken worden geannuleerd.",
+"portal_url": "https://www.aibv.be/nl/afspraak-maken-rijbewijs",
+"ru_office": "Экзаменационный центр AIBV (Бельгия)",
+"ru_service": "Практический экзамен по вождению, категория B",
+"ru_client": "Кандидаты в водители во Фландрии, которые не могут поймать дату экзамена",
+"ru_scarcity": "Подтверждён для фламандских центров в целом: VRT, январь 2026 — новые места открывают каждый день, их сразу разбирают; VRT 29.05.2026 — в некоторых центрах полгода и больше. Именно по Ассе-Моллем данных нет.",
+"ru_blockers": "Запись личная: контактные данные только кандидата, одна запись за раз, несколько записей отменяют. Прямого запрета записывать другого с его же данными нет. Нужна учётная запись на candidate.aibv.be (пароль, саморегистрация). До первого заказа проверить вход и работу с данными клиента.",
+"profit": 4,
+"cities": [
+{
+"name": "Asse-Mollem",
+"slug": "asse-mollem",
+"country": "Бельгия",
+"url": "https://www.aibv.be/nl/afspraak-maken-rijbewijs",
+"fact": "In januari 2026 meldde VRT NWS dat de examencentra in Vlaanderen elke dag nieuwe afspraken openzetten en dat die meteen bezet zijn. De afspraak is persoonlijk: de contactgegevens moeten die van de kandidaat zelf zijn, je mag maar één afspraak tegelijk hebben en meervoudige afspraken worden geannuleerd.",
+"source": "https://www.vrt.be/vrtnws/nl/2026/01/09/clandestiene-handel-in-rijexamen-afspraken-via-snapchat-100-eur/"
+}
+]
+},
+{
+"part": "practical-driving-test-nz",
+"lang": "en",
+"h1": "Practical driving test booking in {city}",
+"place": "Practical driving test site in {city}",
+"service": "practical driving test",
+"release": "Practical driving tests are booked online on the NZTA website, three to four months ahead at most. A current driver licence and a payment card are needed to book.",
+"portal_url": "https://www.nzta.govt.nz/driver-licences/getting-a-licence/take-your-test/practical-tests",
+"ru_office": "Экзаменационная площадка VTNZ / NZTA (Новая Зеландия)",
+"ru_service": "Практический экзамен по вождению (ограниченные и полные права)",
+"ru_client": "Ученики-водители в Новой Зеландии, которым дата нужна раньше",
+"ru_scarcity": "Долгое ожидание, а не ноль мест. ODT 26.11.2026: Нельсон — более 60 дней, Кентербери — более 46 (ограниченные) и 38 (полные). 1News 03.12.2026: в Уэстпорте самое долгое ожидание в стране. По Веллингтону цифр нет, дефицит не подтверждён.",
+"ru_blockers": "Нужны действующие права и банковская карта; точные поля входа неизвестны. NZTA: записываться только на её сайте; прямого запрета помощникам не нашли. NZTA добавляла около 200 экзаменационных дней — очередь может сократиться. Уэстпорт — маленький город, площадку не проверили.",
+"profit": 3,
+"cities": [
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/getting-a-licence/take-your-test/practical-tests",
+"source": "https://1news.co.nz/2026/12/03/long-drivers-licence-test-wait-costs-man-plumbing-apprenticeship/"
+}
+]
+},
+{
+"part": "practical-driving-test-sweden",
+"lang": "en",
+"h1": "Practical driving test (uppkörning) in {city}",
+"place": "Trafikverket Förarprov, {city}",
+"service": "practical driving test (uppkörning)",
+"release": "Practical driving tests are booked online in Trafikverket's booking system, and a login is required. Trafikverket does not allow automated booking services in its system.",
+"portal_url": "https://fp.trafikverket.se",
+"ru_office": "Trafikverket Förarprov (Швеция)",
+"ru_service": "Практический экзамен по вождению (uppkörning)",
+"ru_client": "Кандидаты в водители в Швеции, которым нужна дата раньше",
+"ru_scarcity": "Долгое ожидание летом 2026: преподаватель автошколы в Евле (Vi Bilägare, 12.06.2026) — время только на сентябрь и октябрь. Не официальные данные, сейчас не проверено.",
+"ru_blockers": "Trafikverket запрещает автоматические службы записи (боты) в своей системе по всей Швеции: только ручная работа. Нужен вход, способ (BankID?) неизвестен. Опекуны могут записывать детей, про других взрослых не сказано. Проверить вход до первого заказа.",
+"profit": 3,
+"cities": [
+{
+"name": "Gävle",
+"slug": "gavle",
+"country": "Швеция",
+"url": "https://fp.trafikverket.se",
+"fact": "In June 2026 the car magazine Vi Bilägare quoted a driving school teacher in Gävle who said the next test times were in September and October. Trafikverket does not allow automated booking services in its booking system.",
+"source": "https://www.vibilagare.se/sparrtid-efter-tredje-uppkorningen%7C%7Ctrafiklarare-vill-begransa-antalet-uppkorningar"
+}
+]
+},
+{
+"part": "reserver-parloir-prison",
+"lang": "fr",
+"h1": "Réserver un parloir à la prison de {city}",
+"place": "Centre pénitentiaire de {city}",
+"service": "réservation de parloir",
+"release": "Les parloirs se réservent en ligne, une fois le permis de visite accordé. L'administration de l'établissement conseille de consulter les créneaux régulièrement et à des heures différentes.",
+"portal_url": "https://www.justice.gouv.fr/",
+"ru_office": "Тюрьма (centre pénitentiaire), Франция",
+"ru_service": "Запись на свидание с заключённым (parloir)",
+"ru_client": "Родные и близкие заключённых с разрешением на свидания",
+"ru_scarcity": "Одна жалоба на государственном сайте отзывов 03.02.2026: три недели каждую ночь время уже занято; тюрьма 04.02.2026 трудности признала. Возможен и сбой сайта.",
+"ru_blockers": "Сначала нужно разрешение на свидания. Адрес площадки записи не найден, вход и правила о третьих лицах неизвестны; ссылка пока ведёт на сайт министерства юстиции. До первого заказа взять адрес у клиента и проверить вход.",
+"profit": 3,
+"cities": [
+{
+"name": "Metz",
+"slug": "metz",
+"country": "Франция",
+"fact": "En février 2026, un avis publié sur le site public Services Publics + signalait que les créneaux de parloir à Metz étaient toujours déjà pris, et l'établissement a reconnu ces difficultés. Les parloirs se réservent une fois le permis de visite accordé.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7082530_creneau-selectionne-nest-plus-disponible",
+"url": "https://www.justice.gouv.fr/annuaire/fiche/centre-penitentiaire-de-metz"
+}
+]
+},
+{
+"part": "pet-quarantine-space",
+"lang": "en",
+"h1": "Quarantine space for a dog or cat in {city}",
+"place": "Animal Quarantine Centre, {city}",
+"service": "dog or cat quarantine space",
+"release": "Quarantine space is reserved online in the Quarantine Management System, which is open around the clock, by choosing the intended arrival date. The booking needs the pet's microchip number, rabies vaccination records and rabies antibody test report, and a non-refundable deposit is charged.",
+"portal_url": "https://qms.avs.gov.sg/Public/Login.aspx",
+"ru_office": "Карантинный центр для животных (AQC, NParks / AVS)",
+"ru_service": "Место в карантине для ввозимой собаки или кошки",
+"ru_client": "Люди, которые переезжают в Сингапур с собакой или кошкой",
+"ru_scarcity": "Дефицит не подтверждён: о заполнении перед пиками пишет только коммерческий перевозчик, без даты.",
+"ru_blockers": "Своя учётная запись в QMS (Singpass не упомянут). Запись через представителя владельца разрешена. Невозвратный залог — плата за 10 дней плюс перевозка: кто платит, решить заранее. С 01.04.2026 оформление ввоза в Чанги — только через признанных AVS агентов.",
+"profit": 2,
+"cities": [
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://qms.avs.gov.sg/Public/Login.aspx",
+"source": "https://www.petrelocation.com/blog/post/singapore-sembawang-animal-quarantine-station"
+}
+]
+},
+{
+"part": "niederlassungsbewilligung-ohne-erwerbstaetigkeit",
+"lang": "de",
+"h1": "Termin Niederlassungsbewilligung ohne Erwerbstätigkeit in {city}",
+"place": "Einwanderungsbehörde (MA 35) in {city}",
+"service": "Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit",
+"release": "Termine für den Quotenantrag gibt es einmal im Jahr für einen einzigen Einreichtag, und sie müssen online gebucht werden. Die Anträge werden in der Reihenfolge der Terminbuchung bearbeitet. Der Antrag selbst muss persönlich abgegeben werden.",
+"portal_url": "https://www.wien.gv.at/zusammenleben/niederlassungsbewilligung-ausgenommen-erwerbstaetigkeit-2027",
+"ru_office": "Миграционная служба Вены (MA 35)",
+"ru_service": "Квотный ВНЖ Австрии без права работы (подача раз в год)",
+"ru_client": "Обеспеченные иностранцы, которые хотят жить в Австрии без работы",
+"ru_scarcity": "Подтверждён: 26.12.2026 на странице города все места на единственный день подачи 04.01.2027 уже заняты. Как быстро их разобрали, неизвестно.",
+"ru_blockers": "Этот круг закончен, заказы — только на следующий год; дата открытия записи не названа. Для записи нужны имя, дата рождения, гражданство, число заявлений и почта. Подаёт заявитель лично; запись не гарантирует место в квоте. Правил о третьих лицах для записи не видно.",
+"profit": 3,
+"cities": [
+{
+"name": "Wien",
+"slug": "wien",
+"country": "Австрия",
+"url": "https://www.wien.gv.at/zusammenleben/niederlassungsbewilligung-ausgenommen-erwerbstaetigkeit-2027",
+"fact": "Termine für den Quotenantrag gibt es nur einmal im Jahr für einen einzigen Einreichtag. Im Dezember 2026 meldete die Stadt Wien, dass die Termine für den Einreichtag am 4. Jänner 2027 bereits ausgebucht waren.",
+"source": "https://www.wien.gv.at/zusammenleben/niederlassungsbewilligung-ausgenommen-erwerbstaetigkeit-2027"
+}
+]
+},
+{
+"part": "inm-residence-card-appointment",
+"lang": "en",
+"h1": "INM appointment for a residence card in {city}",
+"place": "National Migration Institute (INM), {city}",
+"service": "Mexican residence card appointment",
+"release": "Appointments for exchanging a visa for a residence card, renewing the card or changing status are booked online on the website of the National Migration Institute.",
+"portal_url": "https://citas.inm.gob.mx/",
+"ru_office": "Национальный институт миграции Мексики (INM)",
+"ru_service": "Карта резидента Мексики: обмен визы, продление, смена статуса",
+"ru_client": "Иностранцы, которые живут в Мексике или переезжают туда",
+"ru_scarcity": "Подтверждён для крупных городов, для Мехико отдельно не измерен: Fragomen 08.05.2026 — запись на подачу ограничена, особенно в крупных городах. Deloitte 24.11.2026 ждал открытия мест на 14–18 декабря в ту же неделю (данные неофициальные).",
+"ru_blockers": "citas.inm.gob.mx нам не ответил: вход и правила не проверены. По стороннему руководству — учётная запись с почтой и паролем, номер паспорта; там же сказано, что запись бесплатна, и предупреждают о тех, кто берёт за неё деньги. Официального правила о третьих лицах не нашли.",
+"profit": 3,
+"cities": [
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://citas.inm.gob.mx/",
+"fact": "In May 2026 the immigration law firm Fragomen reported that filing appointments at the National Migration Institute were limited, especially in major cities.",
+"source": "https://www.fragomen.com/insights/mexico-processing-delays-impacting-immigration-timelines.html"
+}
+]
+},
+{
+"part": "migri-appointment",
+"lang": "en",
+"h1": "Migri appointment in {city}",
+"place": "Finnish Immigration Service (Migri) in {city}",
+"service": "residence permit appointment",
+"release": "Appointments for residence permits, EU registration and proof of identity are booked online in Migri's booking system. New appointments are added regularly. Migri tells customers not to buy appointments and says that appointments booked for sale are deleted.",
+"portal_url": "https://migri.vihta.com/public/migri/#/home",
+"ru_office": "Иммиграционная служба Финляндии (Migri), пункт в Малми",
+"ru_service": "Запись на ВНЖ, регистрацию гражданина ЕС и подтверждение личности",
+"ru_client": "Иностранцы в Хельсинки, которым нужен ВНЖ или его продление",
+"ru_scarcity": "Дефицит не подтверждён: Migri в январе и 18.08.2026 писала о перегрузке, особенно в Хельсинки (видно только в выдаче поиска), о нехватке мест прямо не сказано.",
+"ru_blockers": "Migri просит не покупать запись и удаляет записи, сделанные на продажу: платная запись рискует отменой. Неиспользованная запись — 50 евро. Нужен ли вход, неизвестно; migri.fi нам не открылся (403). Многие при продлении подтверждают личность онлайн, без визита.",
+"profit": 2,
+"cities": [
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/home",
+"source": "https://migri.fi/-/asiakaspalvelumme-on-ruuhkautunut-nain-teet-hakemuksesi-kasittelysta-sujuvampaa"
+}
+]
+},
+{
+"part": "wi-dmv-road-test",
+"lang": "en",
+"h1": "DMV road test appointment in {city}",
+"place": "{city} DMV customer service center",
+"service": "DMV road test",
+"release": "Road tests are scheduled online, and most service centers open appointments 8 to 11 weeks ahead. New appointments are added through the week. In December 2026 the Wisconsin DMV website said that road test appointments fill up quickly.",
+"portal_url": "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/roadtestgeneral.aspx",
+"ru_office": "Центр обслуживания DMV штата Висконсин",
+"ru_service": "Экзамен по вождению (road test), автомобиль; местами мотоцикл",
+"ru_client": "Кандидаты в водители в штате Висконсин",
+"ru_scarcity": "Подтверждён официальной страницей без даты (прочитана 26.12.2026): места быстро заканчиваются, есть сообщение «мест нет». По отдельным центрам данных нет.",
+"ru_blockers": "Учётная запись не упомянута; нужны номер прав или удостоверения (или SSN), дата рождения, индекс, почта или телефон. О записи другим человеком не сказано. Какие центры принимают экзамен, не проверено; 26.12.2026 онлайн-служба была временно недоступна. DMV само предлагает уведомления о более ранних местах. Запись — wisdotapp.cxmflow.com.",
+"profit": 3,
+"cities": [
+{
+"name": "Wisconsin",
+"slug": "wisconsin",
+"country": "США",
+"url": "https://wisdotapp.cxmflow.com/",
+"source": "https://wisconsindot.gov/Pages/dmv/license-drvs/how-to-apply/roadtestgeneral.aspx"
+}
+]
+},
+{
+"part": "romanian-passport-in-romania",
+"lang": "en",
+"h1": "Romanian passport appointment in {city}",
+"place": "Passport office in {city}",
+"service": "Romanian passport appointment",
+"release": "Passport appointments are booked online on the ePașapoarte page of the Romanian Interior Ministry's HUB MAI portal, and one booking form covers one to four people. According to Romanian press, dates open up to 90 days ahead and cancelled places return to the calendar. A 2026 guide by the news site Știrile ProTV says that places at passport offices fill up very quickly.",
+"portal_url": "https://hub.mai.gov.ro/epasapoarte",
+"ru_office": "Паспортная служба Румынии (HUB MAI, ePașapoarte)",
+"ru_service": "Запись на румынский паспорт внутри Румынии",
+"ru_client": "Граждане Румынии, в том числе приехавшие из-за границы ненадолго",
+"ru_scarcity": "Умеренно подтверждён по стране: руководство Știrile ProTV 2026 года — места разбирают очень быстро. Официальных данных и данных по городам нет.",
+"ru_blockers": "Вход, судя по форме и прессе, не нужен; условия портала не читали, правил о третьих лицах не видно. Открывали только формы Клужа и Тимиша. До первого заказа пройти форму до конца. В Клуже есть ещё отделения в Турде и Кымпия-Турзий, в Галаце — в Текуче, в Деве — в Петрошани; отделение Илфова находится в Бухаресте (ParkLake).",
+"profit": 3,
+"cities": [
+{
+"name": "Alba Iulia",
+"slug": "alba-iulia",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=AB"
+},
+{
+"name": "Arad",
+"slug": "arad",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=AR"
+},
+{
+"name": "Pitești",
+"slug": "pitesti",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=AG"
+},
+{
+"name": "Bacău",
+"slug": "bacau",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=BC"
+},
+{
+"name": "Oradea",
+"slug": "oradea",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=BH"
+},
+{
+"name": "Bistrița",
+"slug": "bistrita",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=BN"
+},
+{
+"name": "Botoșani",
+"slug": "botosani",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=BT"
+},
+{
+"name": "Brăila",
+"slug": "braila",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=BR"
+},
+{
+"name": "Brașov",
+"slug": "brasov",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=BV"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=B"
+},
+{
+"name": "Ilfov",
+"slug": "ilfov",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=IF",
+"fact": "The passport office for Ilfov County is located in Bucharest, at ParkLake."
+},
+{
+"name": "Buzău",
+"slug": "buzau",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=BZ"
+},
+{
+"name": "Călărași",
+"slug": "calarasi",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=CL"
+},
+{
+"name": "Reșița",
+"slug": "resita",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=CS"
+},
+{
+"name": "Cluj-Napoca",
+"slug": "cluj-napoca",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=CJ"
+},
+{
+"name": "Constanța",
+"slug": "constanta",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=CT"
+},
+{
+"name": "Sfântu Gheorghe",
+"slug": "sfantu-gheorghe",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=CV"
+},
+{
+"name": "Târgoviște",
+"slug": "targoviste",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=DB"
+},
+{
+"name": "Craiova",
+"slug": "craiova",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=DJ"
+},
+{
+"name": "Galați",
+"slug": "galati",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=GL"
+},
+{
+"name": "Giurgiu",
+"slug": "giurgiu",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=GR"
+},
+{
+"name": "Târgu Jiu",
+"slug": "targu-jiu",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=GJ"
+},
+{
+"name": "Miercurea Ciuc",
+"slug": "miercurea-ciuc",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=HR"
+},
+{
+"name": "Deva",
+"slug": "deva",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=HD"
+},
+{
+"name": "Slobozia",
+"slug": "slobozia",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=IL"
+},
+{
+"name": "Baia Mare",
+"slug": "baia-mare",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=MM"
+},
+{
+"name": "Drobeta-Turnu Severin",
+"slug": "drobeta-turnu-severin",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=MH"
+},
+{
+"name": "Târgu Mureș",
+"slug": "targu-mures",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=MS"
+},
+{
+"name": "Piatra Neamț",
+"slug": "piatra-neamt",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=NT"
+},
+{
+"name": "Slatina",
+"slug": "slatina",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=OT"
+},
+{
+"name": "Ploiești",
+"slug": "ploiesti",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=PH"
+},
+{
+"name": "Zalău",
+"slug": "zalau",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=SJ"
+},
+{
+"name": "Satu Mare",
+"slug": "satu-mare",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=SM"
+},
+{
+"name": "Sibiu",
+"slug": "sibiu",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=SB"
+},
+{
+"name": "Suceava",
+"slug": "suceava",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=SV"
+},
+{
+"name": "Alexandria",
+"slug": "alexandria",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=TR"
+},
+{
+"name": "Timișoara",
+"slug": "timisoara",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=TM"
+},
+{
+"name": "Tulcea",
+"slug": "tulcea",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=TL"
+},
+{
+"name": "Râmnicu Vâlcea",
+"slug": "ramnicu-valcea",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=VL"
+},
+{
+"name": "Vaslui",
+"slug": "vaslui",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=VS"
+},
+{
+"name": "Focșani",
+"slug": "focsani",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/epasapoarte/programari/create?judet=VN"
+}
+]
+},
+{
+"part": "romanian-id-card",
+"lang": "en",
+"h1": "Romanian electronic ID card appointment in {city}",
+"place": "Population records offices in {city}",
+"service": "Romanian electronic identity card",
+"release": "Appointments are booked online on the Ministry of Internal Affairs portal, and the local authorities set how far ahead the calendar opens. Cancelled slots return to the calendar. A booking has to be confirmed through an emailed link within 30 minutes.",
+"portal_url": "https://hub.mai.gov.ro/cei/programari",
+"ru_office": "Службы учёта населения Румынии (портал HUB MAI)",
+"ru_service": "Электронное удостоверение личности Румынии (CEI)",
+"ru_client": "Граждане Румынии, в том числе живущие за границей и приезжающие ненадолго",
+"ru_scarcity": "Бухарест, 24.04.2025: апрель занят целиком, май почти весь. Декабрь 2026: на страницах Тимиша и Яссы часть отделений без свободных мест. Пресса, июнь 2026 (только выдержки поиска): в ряде городов ждать несколько недель. По остальным уездам дефицит не проверен.",
+"ru_blockers": "Вход для открытия формы не нужен; бронь подтверждают по ссылке из письма за 30 минут. Правила о записи третьими лицами не указаны. Записаться можно в любое отделение независимо от адреса. Перед первым заказом пройти форму до конца. Страницы — по уездам, не по городам.",
+"profit": 3,
+"cities": [
+{
+"name": "Alba",
+"slug": "alba",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=AB"
+},
+{
+"name": "Arad",
+"slug": "arad",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=AR"
+},
+{
+"name": "Argeș",
+"slug": "arges",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=AG"
+},
+{
+"name": "Bacău",
+"slug": "bacau",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=BC"
+},
+{
+"name": "Bihor",
+"slug": "bihor",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=BH"
+},
+{
+"name": "Bistrița-Năsăud",
+"slug": "bistrita-nasaud",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=BN"
+},
+{
+"name": "Botoșani",
+"slug": "botosani",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=BT"
+},
+{
+"name": "Brăila",
+"slug": "braila",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=BR"
+},
+{
+"name": "Brașov",
+"slug": "brasov",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=BV"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=B",
+"fact": "In April 2025 the Romanian news site Spotmedia reported that all April slots and most May slots in Bucharest were already taken."
+},
+{
+"name": "Buzău",
+"slug": "buzau",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=BZ"
+},
+{
+"name": "Călărași",
+"slug": "calarasi",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=CL"
+},
+{
+"name": "Caraș-Severin",
+"slug": "caras-severin",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=CS"
+},
+{
+"name": "Cluj",
+"slug": "cluj",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=CJ"
+},
+{
+"name": "Constanța",
+"slug": "constanta",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=CT"
+},
+{
+"name": "Covasna",
+"slug": "covasna",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=CV"
+},
+{
+"name": "Dâmbovița",
+"slug": "dambovita",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=DB"
+},
+{
+"name": "Dolj",
+"slug": "dolj",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=DJ"
+},
+{
+"name": "Galați",
+"slug": "galati",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=GL"
+},
+{
+"name": "Giurgiu",
+"slug": "giurgiu",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=GR"
+},
+{
+"name": "Gorj",
+"slug": "gorj",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=GJ"
+},
+{
+"name": "Harghita",
+"slug": "harghita",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=HR"
+},
+{
+"name": "Hunedoara",
+"slug": "hunedoara",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=HD"
+},
+{
+"name": "Ialomița",
+"slug": "ialomita",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=IL"
+},
+{
+"name": "Iași",
+"slug": "iasi",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=IS",
+"fact": "In December 2026 the ministry's booking page for Iași showed that some locations had no free slots."
+},
+{
+"name": "Ilfov",
+"slug": "ilfov",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=IF"
+},
+{
+"name": "Maramureș",
+"slug": "maramures",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=MM"
+},
+{
+"name": "Mehedinți",
+"slug": "mehedinti",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=MH"
+},
+{
+"name": "Mureș",
+"slug": "mures",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=MS"
+},
+{
+"name": "Neamț",
+"slug": "neamt",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=NT"
+},
+{
+"name": "Olt",
+"slug": "olt",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=OT"
+},
+{
+"name": "Prahova",
+"slug": "prahova",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=PH"
+},
+{
+"name": "Sălaj",
+"slug": "salaj",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=SJ"
+},
+{
+"name": "Satu Mare",
+"slug": "satu-mare",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=SM"
+},
+{
+"name": "Sibiu",
+"slug": "sibiu",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=SB"
+},
+{
+"name": "Suceava",
+"slug": "suceava",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=SV"
+},
+{
+"name": "Teleorman",
+"slug": "teleorman",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=TR"
+},
+{
+"name": "Timiș",
+"slug": "timis",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=TM",
+"fact": "In December 2026 the ministry's booking page for Timiș showed that some locations had no free slots."
+},
+{
+"name": "Tulcea",
+"slug": "tulcea",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=TL"
+},
+{
+"name": "Vâlcea",
+"slug": "valcea",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=VL"
+},
+{
+"name": "Vaslui",
+"slug": "vaslui",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=VS"
+},
+{
+"name": "Vrancea",
+"slug": "vrancea",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/cei/programari/create?judet=VN"
+}
+]
+},
+{
+"part": "romanian-driving-licence",
+"lang": "en",
+"h1": "Driving licence appointment in {city}, Romania",
+"place": "Driving licence and vehicle registration office, {city}",
+"service": "Driving licence and vehicle registration",
+"release": "Appointments are booked online on the Ministry of Internal Affairs portal, where you choose the office, the service and the day. A booking has to be confirmed through an emailed link within 30 minutes, or it is cancelled automatically. Once made, a booking can no longer be cancelled by the applicant.",
+"portal_url": "https://hub.mai.gov.ro/dgpci/programari/harta",
+"ru_office": "Уездная служба водительских прав и регистрации машин Румынии (SPCRPCIV)",
+"ru_service": "Продление и обмен водительских прав, регистрация, перерегистрация и снятие машины с учёта",
+"ru_client": "Водители и владельцы машин в Румынии, иностранцы, меняющие права",
+"ru_scarcity": "Календари пяти отделений смотрели 26.12.2026: Тимиш — снятие машины с учёта занято до 23.02.2027; продление прав: Пипера с 8 февраля, Бузэу с 21 января, Питешти с 15 января, Кымпулунг с 14 января. Повторно не сверено, статей 2026 года нет; по остальным городам дефицит не проверен.",
+"ru_blockers": "Вход не нужен, в форме капча и личные данные, подтверждение по ссылке из письма за 30 минут. Отменить бронь нельзя — дату согласовать с клиентом заранее. Правила о третьих лицах на странице записи не указаны, условия портала не читали. Список услуг полностью прочитан только для Тимиша — проверить услугу в нужном отделении.",
+"profit": 3,
+"cities": [
+{
+"name": "Timișoara",
+"slug": "timisoara",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=TM",
+"fact": "In late December 2026 the official calendar for vehicle deregistration showed every day taken until 23 February 2027."
+},
+{
+"name": "Pipera",
+"slug": "pipera",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=IF",
+"fact": "In late December 2026 the official calendar for driving licence renewal showed no free day before 8 February 2027."
+},
+{
+"name": "Pitești",
+"slug": "pitesti",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=AG",
+"fact": "In late December 2026 the official calendar for driving licence renewal showed no free day before 15 January 2027."
+},
+{
+"name": "Câmpulung",
+"slug": "campulung",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=AG",
+"fact": "In late December 2026 the official calendar for driving licence renewal showed no free day before 14 January 2027."
+},
+{
+"name": "Bacău",
+"slug": "bacau",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=BC"
+},
+{
+"name": "Onești",
+"slug": "onesti",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=BC"
+},
+{
+"name": "Beclean",
+"slug": "beclean",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=BN"
+},
+{
+"name": "Năsăud",
+"slug": "nasaud",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=BN"
+},
+{
+"name": "Buzău",
+"slug": "buzau",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=BZ",
+"fact": "In late December 2026 the official calendar for driving licence renewal showed no free day before 21 January 2027."
+},
+{
+"name": "Câmpia Turzii",
+"slug": "campia-turzii",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=CJ"
+},
+{
+"name": "Dej",
+"slug": "dej",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=CJ"
+},
+{
+"name": "Covasna",
+"slug": "covasna",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=CV"
+},
+{
+"name": "Dâmbovița County",
+"slug": "dambovita",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=DB"
+},
+{
+"name": "Tecuci",
+"slug": "tecuci",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=GL"
+},
+{
+"name": "Mihăilești",
+"slug": "mihailesti",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=GR"
+},
+{
+"name": "Harghita County",
+"slug": "harghita",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=HR"
+},
+{
+"name": "Petroșani",
+"slug": "petrosani",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=HD"
+},
+{
+"name": "Slobozia",
+"slug": "slobozia",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=IL"
+},
+{
+"name": "Pașcani",
+"slug": "pascani",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=IS"
+},
+{
+"name": "Sighetu Marmației",
+"slug": "sighetu-marmatiei",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=MM"
+},
+{
+"name": "Reghin",
+"slug": "reghin",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=MS"
+},
+{
+"name": "Sighișoara",
+"slug": "sighisoara",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=MS"
+},
+{
+"name": "Piatra Neamț",
+"slug": "piatra-neamt",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=NT"
+},
+{
+"name": "Roman",
+"slug": "roman",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=NT"
+},
+{
+"name": "Mediaș",
+"slug": "medias",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=SB"
+},
+{
+"name": "Turnu Măgurele",
+"slug": "turnu-magurele",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=TR"
+},
+{
+"name": "Drăgășani",
+"slug": "dragasani",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=VL"
+},
+{
+"name": "Bârlad",
+"slug": "barlad",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=VS"
+},
+{
+"name": "Vaslui",
+"slug": "vaslui",
+"country": "Румыния",
+"url": "https://hub.mai.gov.ro/dgpci/programari/create?judet=VS"
+}
+]
+}
+]

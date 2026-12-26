@@ -6,7 +6,7 @@
 <title>{{ full_title | escape }}</title>
 <meta name="description" content="{{ page.description | escape }}">
 <link rel="canonical" href="{{ address }}">
-{%- if page.mass %}{% unless site.data.google_open contains page.group %}
+{%- if page.mass %}{% unless site.data.google_open contains page.group or site.data.google_open contains "all" %}
 <meta name="googlebot" content="noindex">
 {%- endunless %}{% endif %}
 {%- assign versions = site.data.versions[page.group] %}

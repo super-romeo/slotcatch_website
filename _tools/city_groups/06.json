@@ -1,0 +1,5306 @@
+[
+{
+"part": "examen-goethe-peru",
+"lang": "es",
+"h1": "Examen Goethe B1 y B2 en {city}",
+"place": "Goethe-Institut en {city}",
+"service": "Examen Goethe-Zertifikat B1 y B2",
+"release": "El Goethe-Institut publica en su página oficial las fechas de examen del año y señala las que ya están completas.",
+"portal_url": "https://www.goethe.de/ins/pe/de/m/spr/prf/inf.html",
+"ru_office": "Гёте-институт, Перу",
+"ru_service": "Экзамен Goethe-Zertifikat B1 и B2",
+"ru_client": "Перуанцы, которым нужен немецкий для визы, учёбы или работы",
+"ru_scarcity": "Подтверждён для B1: в списке дат 2026 года 6 февраля и 10 апреля отмечены как занятые (выдержка поиска; в другом снимке отметок нет). Даты августа и сентября были открыты. По B2 не проверен.",
+"ru_blockers": "Страница не открылась: способ записи онлайн, нужен ли вход и правила о третьих лицах проверить до первого заказа (в Ливане институт запись за другого запрещает).",
+"profit": 3,
+"cities": [
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://www.goethe.de/ins/pe/de/m/spr/prf/inf.html",
+"fact": "El calendario de exámenes de 2026 del Goethe-Institut señalaba como completas las fechas de B1 del 6 de febrero y del 10 de abril de 2026.",
+"source": "https://www.goethe.de/ins/pe/de/m/spr/prf/inf.html"
+}
+]
+},
+{
+"part": "greek-passport",
+"lang": "en",
+"h1": "Greek passport appointment in {city}",
+"place": "Greek consular office in {city}",
+"service": "Greek passport",
+"release": "Passport appointments are booked online. Depending on the office, this is done on the Greek Foreign Ministry's e-Proxeneio platform or in the consulate's own booking calendar, linked from the ministry's website.",
+"portal_url": "https://e-proxeneio.mfa.gr/",
+"ru_office": "Консульство Греции",
+"ru_service": "Паспорт Греции",
+"ru_client": "Граждане Греции, живущие за границей",
+"ru_scarcity": "По этим городам дефицит не проверен. Парламентские запросы июня и августа 2026 говорят о задержках в консульствах вообще и о Дюссельдорфе.",
+"ru_blockers": "Нужна запись SuperSaaS (по почте) либо вход в e-Proxeneio: Taxisnet или гостем с кодом из почты. Прежний портал называл бронь строго личной, а учётную запись — для владельца и семьи; на открытых календарях такого нет, сверить до заказа. Лос-Анджелес и Сан-Франциско: одно место на человека. Страницы Штутгарта, Франкфурта, Мюнхена и Дублина не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://www.supersaas.com/schedule/Greek_Consulate_New_York/Greek_Passport_Department"
+},
+{
+"name": "Atlanta",
+"slug": "atlanta",
+"country": "США",
+"url": "https://www.supersaas.com/schedule/Consulate_Atlanta/Greek_Passports",
+"fact": "In December 2026 the consulate's calendar stated that new appointments open on the first working day of February, April, June, August, October and December."
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://www.supersaas.com/schedule/Consulate_General_LA/GREEK_PASSPORTS"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://www.supersaas.com/schedule/grgenconSF/GREEK_PASSPORT_APPOINTMENTS"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://app.acuityscheduling.com/schedule.php?owner=20723629&calendarID=4486646"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://www.supersaas.com/schedule/Greece_in_Toronto/Passport_Department"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/110"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/74"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://www.mfa.gr/germany/de/services/vereinbarung-eines-termins/"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://www.supersaas.fr/schedule/PASSPORT_SERVICE_PARIS/"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://www.mfa.gr/ireland/en/services/citizen-services/schedule-an-appointment/"
+}
+]
+},
+{
+"part": "greek-passport",
+"lang": "en",
+"h1": "Greek passport appointment in {city}",
+"place": "Greek Embassy or Consulate in {city}",
+"service": "Greek passport for citizens abroad",
+"release": "Greek citizens abroad submit the passport request and documents online on e-Proxeneio, the portal of the Greek Ministry of Foreign Affairs. The date and time of the visit are then chosen online for services that need one.",
+"portal_url": "https://e-proxeneio.mfa.gr",
+"ru_office": "Посольство или консульство Греции",
+"ru_service": "Греческий паспорт для граждан за рубежом",
+"ru_client": "Граждане Греции, живущие за рубежом",
+"ru_scarcity": "Дефицит не проверен. По Дюссельдорфу есть парламентский запрос от 19.06.2026 о проблемах обслуживания, в том числе о доступности записи; прочитан только в поисковой выдаче.",
+"ru_blockers": "Вход: греческие налоговые коды taxisnet, разовый код на почту (гость) или коды консульства. Условия портала о записи третьими лицами не прочитаны. До первого заказа открыть календарь нужного города и проверить, что паспорт записывается именно там; по Дюссельдорфу проверить, что запись идёт через e-Proxeneio.",
+"profit": 2,
+"cities": [
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/90"
+},
+{
+"name": "Alexandria",
+"slug": "alexandria",
+"country": "Египет",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/94"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/93"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/95"
+},
+{
+"name": "Korçë",
+"slug": "korce",
+"country": "Албания",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/100"
+},
+{
+"name": "Tirana",
+"slug": "tirana",
+"country": "Албания",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/97"
+},
+{
+"name": "Gjirokastër",
+"slug": "gjirokaster",
+"country": "Албания",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/98"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/55"
+},
+{
+"name": "Yerevan",
+"slug": "yerevan",
+"country": "Армения",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/56"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/67"
+},
+{
+"name": "Adelaide",
+"slug": "adelaide",
+"country": "Австралия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/64"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/65"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/66"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/57"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/58"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/59"
+},
+{
+"name": "Caracas",
+"slug": "caracas",
+"country": "Венесуэла",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/193"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/104"
+},
+{
+"name": "Sarajevo",
+"slug": "sarajevo",
+"country": "Босния и Герцеговина",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/60"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/61"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/62"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/68"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/112"
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/116"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/118"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/121"
+},
+{
+"name": "Geneva",
+"slug": "geneva",
+"country": "Швейцария",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/124"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/122"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/126"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/127"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/129"
+},
+{
+"name": "Tampa",
+"slug": "tampa",
+"country": "США",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/24"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/26"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/20"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/18"
+},
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/189"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/132"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/134"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/136"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/137"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/54"
+},
+{
+"name": "Jerusalem",
+"slug": "jerusalem",
+"country": "Израиль",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/185"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/75"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/149"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/91"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/85"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/96"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/76"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/99"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/89"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/102"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/105"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/103"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/111"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/114"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/117"
+},
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/120"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/130"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/131"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau",
+"country": "Молдавия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/191"
+},
+{
+"name": "Valletta",
+"slug": "valletta",
+"country": "Мальта",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/133"
+},
+{
+"name": "Podgorica",
+"slug": "podgorica",
+"country": "Черногория",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/138"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/140"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/144"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/146"
+},
+{
+"name": "Johannesburg",
+"slug": "johannesburg",
+"country": "ЮАР",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/151"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/150"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/152"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/142"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/153"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/73"
+},
+{
+"name": "Montevideo",
+"slug": "montevideo",
+"country": "Уругвай",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/157"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/158"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/106"
+},
+{
+"name": "Bitola",
+"slug": "bitola",
+"country": "Северная Македония",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/107"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/161"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/164"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/86"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/167"
+},
+{
+"name": "Novorossiysk",
+"slug": "novorossiysk",
+"country": "Россия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/178"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/173"
+},
+{
+"name": "Saint Petersburg",
+"slug": "saint-petersburg",
+"country": "Россия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/177"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/179"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/180"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/156"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/159"
+},
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/160"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/77"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/162"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/165"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/170"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/171"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/172"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/174"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/176"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/108"
+},
+{
+"name": "Panama City",
+"slug": "panama-city",
+"country": "Панама",
+"url": "https://e-proxeneio.mfa.gr/ypex/consulate-request-categories/190"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://www.mfa.gr/germany/eservices/consulates/dusseldorf.html",
+"fact": "In June 2026 a question in the Greek parliament raised long-standing service problems at the consulate in Düsseldorf, including the availability of appointments.",
+"source": "https://www.hellenicparliament.gr/UserFiles/c0d5184d-7550-4265-8e0b-078e1bc7375a/13335613.pdf"
+}
+]
+},
+{
+"part": "cita-pasaporte-guatemalteco",
+"lang": "es",
+"h1": "Cita para pasaporte guatemalteco en {city}",
+"place": "Centro de emisión de pasaportes del IGM en {city}",
+"service": "Pasaporte guatemalteco",
+"release": "La cita para el pasaporte se reserva en línea en el portal del Instituto Guatemalteco de Migración. Antes de reservar se paga el pasaporte en Banrural. El Instituto recomienda hacer el trámite sin intermediarios.",
+"portal_url": "https://servicios.igm.gob.gt/citasenlinea/",
+"ru_office": "Центр выдачи паспортов Института миграции Гватемалы (IGM)",
+"ru_service": "Паспорт Гватемалы: выдача и замена",
+"ru_client": "Граждане Гватемалы внутри страны",
+"ru_scarcity": "Дефицит не проверен. В августе 2024 государственное агентство AGN сообщало о свободной записи во всех офисах, спрос сомнителен.",
+"ru_blockers": "Сначала оплата в Banrural. Прямого запрета записи за другого не найдено, но институт советует не пользоваться посредниками и проводит против них проверки. Портал отвечает 403: адрес, вход и свободные даты проверить до первого заказа; список офисов от марта 2024.",
+"profit": 1,
+"cities": [
+{
+"name": "Ciudad de Guatemala",
+"slug": "ciudad-de-guatemala",
+"country": "Гватемала",
+"url": "https://servicios.igm.gob.gt/citasenlinea/"
+},
+{
+"name": "Santa Elena",
+"slug": "santa-elena",
+"country": "Гватемала",
+"url": "https://servicios.igm.gob.gt/citasenlinea/"
+},
+{
+"name": "Quetzaltenango",
+"slug": "quetzaltenango",
+"country": "Гватемала",
+"url": "https://servicios.igm.gob.gt/citasenlinea/"
+},
+{
+"name": "Chiquimula",
+"slug": "chiquimula",
+"country": "Гватемала",
+"url": "https://servicios.igm.gob.gt/citasenlinea/"
+},
+{
+"name": "Zacapa",
+"slug": "zacapa",
+"country": "Гватемала",
+"url": "https://servicios.igm.gob.gt/citasenlinea/"
+},
+{
+"name": "Escuintla",
+"slug": "escuintla",
+"country": "Гватемала",
+"url": "https://servicios.igm.gob.gt/citasenlinea/"
+}
+]
+},
+{
+"part": "honduras-pasaporte-cita",
+"lang": "es",
+"h1": "Cita para pasaporte hondureño en {city}",
+"place": "Consulado de Honduras en {city}",
+"service": "Pasaporte hondureño",
+"release": "Las citas para el pasaporte y otros trámites consulares se reservan en línea en el portal oficial de citas consulares de Honduras. La Cancillería hondureña advierte que no se debe pagar a intermediarios por las citas.",
+"portal_url": "https://citaconsular.sreci.gob.hn/",
+"ru_office": "Консульство Гондураса",
+"ru_service": "Паспорт Гондураса и консульские услуги",
+"ru_client": "Граждане Гондураса в США и Испании",
+"ru_scarcity": "По сети дефицит не проверен. Косвенно: в ноябре 2026 бывшему консулу в Атланте предъявлено обвинение во взятках за запись (El Heraldo, 08.12.2026). Неофициальный гид по Лос-Анджелесу (декабрь 2026) пишет о сообщении «нет записи» и о возврате отменённых мест утром.",
+"ru_blockers": "Учётная запись, похоже, не нужна: анкета с гондурасским номером удостоверения, почтой и адресом (по гиду 2023). Министерство предостерегает от платы посредникам; формального запрета не найдено, после дела в Атланте правила могут ужесточить. Проверить портал и наличие в нём Мадрида и Барселоны.",
+"profit": 2,
+"cities": [
+{
+"name": "Charlotte",
+"slug": "charlotte",
+"country": "США",
+"url": "https://citaconsular.sreci.gob.hn/"
+},
+{
+"name": "Nueva York",
+"slug": "nueva-york",
+"country": "США",
+"url": "https://citaconsular.sreci.gob.hn/"
+},
+{
+"name": "Dallas",
+"slug": "dallas",
+"country": "США",
+"url": "https://citaconsular.sreci.gob.hn/"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://citaconsular.sreci.gob.hn/"
+},
+{
+"name": "Nueva Orleans",
+"slug": "nueva-orleans",
+"country": "США",
+"url": "https://citaconsular.sreci.gob.hn/"
+},
+{
+"name": "Los Ángeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://citaconsular.sreci.gob.hn/citaconsular/pages/layout/CitaConsular.php",
+"fact": "Una guía no oficial del consulado en Los Ángeles, actualizada en diciembre de 2026, indica que las citas canceladas suelen reaparecer entre las 5:30 y las 8:00 de la mañana. La Cancillería hondureña advierte que no se debe pagar a intermediarios por las citas."
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://citaconsular.sreci.gob.hn/"
+},
+{
+"name": "Seattle",
+"slug": "seattle",
+"country": "США",
+"url": "https://citaconsular.sreci.gob.hn/"
+},
+{
+"name": "McAllen",
+"slug": "mcallen",
+"country": "США",
+"url": "https://citaconsular.sreci.gob.hn/"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://citaconsular.sreci.gob.hn/"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://citaconsular.sreci.gob.hn/"
+}
+]
+},
+{
+"part": "shenfenzheng-yuyue",
+"lang": "zh",
+"h1": "{city}身份證預約",
+"place": "{city}入境事務處人事登記辦事處",
+"service": "申請或換領身份證",
+"release": "申請或換領身份證可在政府網站網上預約，可選日期為未來96個工作天內，視乎各辦事處的名額而定。每次預約最多可包括四名申請人。",
+"portal_url": "https://www.gov.hk/tc/residents/immigration/idcard/hkic/bookregidcard.htm",
+"ru_office": "Отдел регистрации лиц Иммиграционного департамента Гонконга",
+"ru_service": "Удостоверение личности Гонконга: получение и замена",
+"ru_client": "Новоприбывшие, дети 11 и 18 лет, люди со сменой статуса или старой картой",
+"ru_scarcity": "Дефицит не проверен. Страница говорит об ограниченных квотах (без даты, прочитана 26.12.2026), но не о том, что места кончаются.",
+"ru_blockers": "Учётной записи нет: номер документа, дата рождения и свой код из 4 цифр. Запись программами и автоматическими средствами названа злоупотреблением, доступ могут закрыть: записывать только руками. Запрета на помощь человека не видно.",
+"profit": 2,
+"cities": [
+{
+"name": "香港",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://www.gov.hk/tc/residents/immigration/idcard/hkic/bookregidcard.htm"
+}
+]
+},
+{
+"part": "tequ-huzhao-yuyue",
+"lang": "zh",
+"h1": "{city}特區護照申請預約",
+"place": "{city}入境事務處",
+"service": "申請特區護照及旅行證件",
+"release": "申請特區護照、回港證或簽證身份書可在政府網站網上預約，可選日期為未來24個工作天內，視乎各辦事處的名額而定。每人在此期間只可預約一次。",
+"portal_url": "https://www.gov.hk/tc/residents/immigration/traveldoc/hksarpassport/booktraveldoc.htm",
+"ru_office": "Иммиграционный департамент Гонконга",
+"ru_service": "Паспорт САР Гонконг и проездные документы",
+"ru_client": "Жители Гонконга",
+"ru_scarcity": "Дефицит не проверен. Страница говорит об ограниченных квотах (без даты, прочитана 26.12.2026), но не о том, что места кончаются.",
+"ru_blockers": "Учётной записи нет: номер удостоверения, дата рождения и свой код из 4 цифр. Одна запись на человека в окне 24 рабочих дня. Запись программами названа злоупотреблением, доступ могут закрыть: записывать только руками.",
+"profit": 2,
+"cities": [
+{
+"name": "香港",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://www.gov.hk/tc/residents/immigration/traveldoc/hksarpassport/booktraveldoc.htm"
+}
+]
+},
+{
+"part": "extension-of-stay",
+"lang": "en",
+"h1": "Extension of stay appointment in {city}",
+"place": "Immigration Department in {city}",
+"service": "Extension of stay for foreigners",
+"release": "Appointments for an extension of stay are booked online on the government website within the next 24 working days, subject to each office's quota. Students can apply from 4 weeks before their stay expires, and domestic helpers with the same employer from 8 weeks before.",
+"portal_url": "https://www.gov.hk/en/residents/immigration/nonpermanent/bookextensionstay.htm",
+"ru_office": "Иммиграционный департамент Гонконга",
+"ru_service": "Продление срока пребывания",
+"ru_client": "Иностранные студенты, домашние работники, приезжие рабочие в Гонконге",
+"ru_scarcity": "Дефицит не проверен: известно только, что запись зависит от квоты офиса.",
+"ru_blockers": "Учётной записи нет: номер последней визы или продления, дата рождения, срок пребывания. Одна запись в окне. Правило о третьих лицах не найдено; на соседних услугах того же ведомства запись программами запрещена, поэтому записывать только руками.",
+"profit": 2,
+"cities": [
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://www.gov.hk/en/residents/immigration/nonpermanent/bookextensionstay.htm"
+}
+]
+},
+{
+"part": "hungary-long-stay-visa",
+"lang": "en",
+"h1": "Hungary long-stay visa appointment in {city}",
+"place": "Hungarian mission in {city}",
+"service": "Hungarian D visa, residence permit",
+"release": "The mission requires an appointment booked online for long-stay visa and residence permit matters. Appointments are made through the booking system of the Hungarian Ministry of Foreign Affairs.",
+"portal_url": "https://konzinfobooking.mfa.gov.hu/home",
+"ru_office": "Посольство или консульство Венгрии",
+"ru_service": "Долгосрочная виза D и вид на жительство в Венгрии",
+"ru_client": "Студенты, работники и члены семей, едущие в Венгрию",
+"ru_scarcity": "Дефицит не проверен. Страница в Тбилиси без даты упоминает ограниченное число мест.",
+"ru_blockers": "Портал с нашей стороны не открылся: проверить вход и список городов. Абуджа: запись только на имя самого заявителя, не представителя и не агента, одна на человека, неправильные могут удалить. Приштина: почта самого заявителя. Эрбиль: стипендиаты пишут на почту, воссоединение семьи идёт через VFS. Ханой: подтверждение после письма за 11 дней до визита.",
+"profit": 2,
+"cities": [
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://abuja.mfa.gov.hu/en/general-information-on-type-d-visa-and-residence-permit-applications",
+"fact": "Appointments are booked online in the Hungarian Foreign Ministry's system. The embassy in Abuja accepts one booking per person, made in the applicant's own name and not in the name of a representative or agent, and incorrect bookings may be deleted."
+},
+{
+"name": "Pristina",
+"slug": "pristina",
+"country": "Косово",
+"url": "https://pristina.mfa.gov.hu/en/long-stay-visa"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://tbiliszi.mfa.gov.hu/en/general-information-on-long-term-type-d-visa-applications"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://hanoi.mfa.gov.hu/en/working-hours-and-appointment"
+}
+]
+},
+{
+"part": "hungary-residence-permit",
+"lang": "en",
+"h1": "Hungarian residence permit appointment in {city}",
+"place": "Hungarian immigration office (OIF) in {city}",
+"service": "Residence permit and EEA registration",
+"release": "Visits to the immigration office are booked online through the official OIF booking form, without an account. The form covers residence permits, Enter Hungary cases, temporary residence certificates and EEA citizen registration, and the office is chosen after entering a postcode.",
+"portal_url": "https://oif.gov.hu/teruleti-szervek-listaja",
+"ru_office": "Иммиграционная служба Венгрии (OIF)",
+"ru_service": "Вид на жительство, временное удостоверение, регистрация граждан ЕЭЗ",
+"ru_client": "Иностранцы, живущие в Венгрии",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Вход не нужен; в форме число и имена заявителей, по желанию номер Enter Hungary. Правило о третьих лицах не указано. До первого заказа проверить свободные даты и доступные виды дел в нужном офисе.",
+"profit": 2,
+"cities": [
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/ugyfelszolgalat-ii-1135-budapest-szegedi-ut-35-37"
+},
+{
+"name": "Debrecen",
+"slug": "debrecen",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/debrecen"
+},
+{
+"name": "Nyíregyháza",
+"slug": "nyiregyhaza",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/nyiregyhaza"
+},
+{
+"name": "Szolnok",
+"slug": "szolnok",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/szolnok"
+},
+{
+"name": "Miskolc",
+"slug": "miskolc",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/miskolc"
+},
+{
+"name": "Eger",
+"slug": "eger",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/eger"
+},
+{
+"name": "Balassagyarmat",
+"slug": "balassagyarmat",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/balassagyarmat"
+},
+{
+"name": "Pécs",
+"slug": "pecs",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/pecs"
+},
+{
+"name": "Kaposvár",
+"slug": "kaposvar",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/kaposvar"
+},
+{
+"name": "Szekszárd",
+"slug": "szekszard",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/szekszard"
+},
+{
+"name": "Szeged",
+"slug": "szeged",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/szeged"
+},
+{
+"name": "Kecskemét",
+"slug": "kecskemet",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/kecskemet"
+},
+{
+"name": "Békéscsaba",
+"slug": "bekescsaba",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/bekescsaba"
+},
+{
+"name": "Székesfehérvár",
+"slug": "szekesfehervar",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/szekesfehervar"
+},
+{
+"name": "Tatabánya",
+"slug": "tatabanya",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/tatabanya"
+},
+{
+"name": "Veszprém",
+"slug": "veszprem",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/veszprem"
+},
+{
+"name": "Győr",
+"slug": "gyor",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/gyor"
+},
+{
+"name": "Szombathely",
+"slug": "szombathely",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/szombathely"
+},
+{
+"name": "Zalaegerszeg",
+"slug": "zalaegerszeg",
+"country": "Венгрия",
+"url": "https://oif.gov.hu/teruleti-szervek/zalaegerszeg"
+}
+]
+},
+{
+"part": "icelandic-passport",
+"lang": "en",
+"h1": "Icelandic passport appointment in {city}",
+"place": "Embassy of Iceland in {city}",
+"service": "Icelandic passport for citizens abroad",
+"release": "Passport appointments are booked on the embassy's online booking page, linked from the Icelandic government website. The applicant must appear in person.",
+"portal_url": "https://www.government.is/ministries/diplomatic-missions/",
+"ru_office": "Посольство Исландии",
+"ru_service": "Исландский паспорт за рубежом",
+"ru_client": "Граждане Исландии за рубежом",
+"ru_scarcity": "Дефицит не проверен. Приёмные часы короткие (Брюссель — только среда днём), посольство в Осло просит записываться сильно заранее (без даты).",
+"ru_blockers": "Страницы Microsoft Bookings, вход не нужен (проверено для Лондона, Брюсселя и Вашингтона): имя, почта, адрес, телефон. Правило о записи третьими лицами не указано, явка личная. Календари остальных городов не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://outlook.office365.com/owa/calendar/VegabrfPassports@governmentis.onmicrosoft.com/bookings/"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://bookings.cloud.microsoft/book/SendirslandsKaupmannahfn1@governmentis.onmicrosoft.com/?ismsaljsauthenabled=true"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://outlook.office.com/book/SendirslandsOsl@governmentis.onmicrosoft.com/?ismsaljsauthenabled=true"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://outlook.office365.com/owa/calendar/SendirslandsStokkhlmi1@governmentis.onmicrosoft.com/bookings/"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://bookings.cloud.microsoft/book/SendirslandsHelsinki@governmentis.onmicrosoft.com/?ismsaljsauthenabled"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://outlook.office365.com/book/SendirslandsBrussel@governmentis.onmicrosoft.com/"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://outlook.office365.com/owa/calendar/SendirslandsPars@governmentis.onmicrosoft.com/bookings/"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://outlook.office.com/book/SendirslandsWashington@governmentis.onmicrosoft.com/"
+}
+]
+},
+{
+"part": "cita-idnyc",
+"lang": "es",
+"h1": "Cita para IDNYC en {city}",
+"place": "Centro de inscripción de IDNYC en {city}",
+"service": "Tarjeta de identidad IDNYC",
+"release": "Las citas se publican cada viernes y solo para la semana siguiente, de lunes a viernes. Se reservan en el portal de la ciudad o llamando al 311, con un máximo de una cita por persona. Cinco centros también atienden sin cita, cada uno un día a la semana.",
+"portal_url": "https://a069-idnyconlineportal.nyc.gov/IOPWeb/#/appointment/",
+"ru_office": "Центр оформления IDNYC (город Нью-Йорк)",
+"ru_service": "Муниципальное удостоверение личности IDNYC",
+"ru_client": "Жители Нью-Йорка, часто испаноязычные иммигранты",
+"ru_scarcity": "На 2026 год дефицит не проверен. Сообщения о местах, уходящих за минуты, относятся к 2023–2025 годам; потом появился приём без записи.",
+"ru_blockers": "Запрета записи за другого не найдено; одна запись на человека. Сам портал не открывали: проверить вход и календарь в пятницу. Приём без записи в пяти центрах снижает спрос.",
+"profit": 2,
+"cities": [
+{
+"name": "Nueva York",
+"slug": "nueva-york",
+"country": "США",
+"url": "https://a069-idnyconlineportal.nyc.gov/IOPWeb/#/appointment/",
+"fact": "En diciembre de 2026 la página oficial de IDNYC indicaba que las citas nuevas se publican los viernes para la semana siguiente.",
+"source": "https://www.nyc.gov/site/idnyc/card/locations.page"
+}
+]
+},
+{
+"part": "auslaenderbehoerde",
+"lang": "de",
+"h1": "Termin bei der Ausländerbehörde der Region {city}",
+"place": "Ausländerbehörde der Region {city}",
+"service": "Aufenthaltstitel und Fiktionsbescheinigung",
+"release": "Neue Termine werden montags, dienstags, donnerstags und freitags um 8 Uhr online freigegeben. Buchbar sind kurze Anliegen wie die Übertragung des Aufenthaltstitels in einen neuen Pass, die Verlängerung einer bald ablaufenden Fiktionsbescheinigung und die Abholung der Karte. Zuständig ist die Behörde für das Umland, die Stadt hat eine eigene Ausländerbehörde.",
+"portal_url": "https://www.hannover.de/Leben-in-der-Region-Hannover/B%C3%BCrger-Service/Ausl%C3%A4nder%C2%ADangelegen%C2%ADheiten/Ausl%C3%A4nderbeh%C3%B6rden/Ausl%C3%A4nderbeh%C3%B6rde-der-Region-Hannover/Termine-Kontaktformular",
+"ru_office": "Ведомство по делам иностранцев региона Ганновер (без самого города)",
+"ru_service": "Перенос вида на жительство в новый паспорт, продление Fiktionsbescheinigung, получение карты",
+"ru_client": "Иностранцы, живущие в пригородах Ганновера",
+"ru_scarcity": "Дефицит не проверен. Известны часы выкладки: понедельник, вторник, четверг, пятница в 8:00 (страница обновлена 15.12.2026).",
+"ru_blockers": "Вход и правило о третьих лицах не указаны, календарь не открывали. До заказа убедиться, что клиент живёт в регионе, а не в самом городе: у города своё ведомство. Продление Fiktionsbescheinigung — если осталось меньше недели.",
+"profit": 2,
+"cities": [
+{
+"name": "Hannover",
+"slug": "hannover",
+"country": "Германия",
+"url": "https://www.hannover.de/Leben-in-der-Region-Hannover/B%C3%BCrger-Service/Ausl%C3%A4nder%C2%ADangelegen%C2%ADheiten/Ausl%C3%A4nderbeh%C3%B6rden/Ausl%C3%A4nderbeh%C3%B6rde-der-Region-Hannover/Termine-Kontaktformular",
+"fact": "Im Dezember 2026 gab die Region Hannover auf ihrer Website an, dass neue Termine montags, dienstags, donnerstags und freitags um 8 Uhr freigegeben werden. Zuständig ist die Behörde nur für das Umland, die Stadt Hannover hat eine eigene Ausländerbehörde.",
+"source": "https://www.hannover.de/Leben-in-der-Region-Hannover/B%C3%BCrger-Service/Ausl%C3%A4nder%C2%ADangelegen%C2%ADheiten/Ausl%C3%A4nderbeh%C3%B6rden/Ausl%C3%A4nderbeh%C3%B6rde-der-Region-Hannover/Termine-Kontaktformular"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian passport and consular centre (BLS International) in {city}",
+"service": "Indian passport and OCI",
+"release": "Appointments at the centre are booked online in the BLS International system after signing in. BLS says that additional slots may open during the day or week depending on demand and capacity.",
+"portal_url": "https://indiavisa.blsinternational.com/canada/appointment/bls_appmnt/login",
+"ru_office": "Центр BLS для консульских услуг Индии в Канаде",
+"ru_service": "Индийский паспорт, OCI и консульские заявления",
+"ru_client": "Граждане Индии и выходцы из Индии в Канаде",
+"ru_scarcity": "Дефицит не проверен. BLS лишь советует чаще смотреть, не открылись ли дополнительные места.",
+"ru_blockers": "Нужна учётная запись BLS (почта, пароль, капча). По объявлениям BLS портал индийских паспортов не работает с 05.12.2026, визовый — с 26.10.2026: проверить, что заработали. Часть центров может принимать без записи (скрытый текст страницы Ванкувера): уточнить по городу. Между записями 7 дней. Правило о третьих лицах не указано.",
+"profit": 2,
+"cities": [
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://www.blsindia-canada.com/vancouver-jurisdiction"
+},
+{
+"name": "Surrey",
+"slug": "surrey",
+"country": "Канада",
+"url": "https://www.blsindia-canada.com/vancouver-jurisdiction"
+},
+{
+"name": "Calgary",
+"slug": "calgary",
+"country": "Канада",
+"url": "https://indiavisa.blsinternational.com/canada/appointment/bls_appmnt/login"
+},
+{
+"name": "Edmonton",
+"slug": "edmonton",
+"country": "Канада",
+"url": "https://indiavisa.blsinternational.com/canada/appointment/bls_appmnt/login"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://www.blsindia-canada.com/ottawa-jurisdiction"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://indiavisa.blsinternational.com/canada/appointment/bls_appmnt/login"
+},
+{
+"name": "Regina",
+"slug": "regina",
+"country": "Канада",
+"url": "https://indiavisa.blsinternational.com/canada/appointment/bls_appmnt/login"
+}
+]
+},
+{
+"part": "passport-appointment-psk",
+"lang": "en",
+"h1": "Passport Seva Kendra appointment in {city}",
+"place": "Passport Seva Kendra in {city}",
+"service": "Indian passport, normal and Tatkaal",
+"release": "Normal and urgent (Tatkaal) appointments are booked and paid for online on the national Passport Seva portal.",
+"portal_url": "https://www.passportindia.gov.in/",
+"ru_office": "Паспортный центр Passport Seva Kendra (МИД Индии)",
+"ru_service": "Индийский паспорт внутри страны, обычный и срочный (Tatkaal)",
+"ru_client": "Граждане Индии внутри страны",
+"ru_scarcity": "Подтверждён в целом по Индии неофициальным гидом от 20.06.2026: спрос выше числа мест, Tatkaal расходится за минуты. По отдельным городам данных нет, в малых центрах спрос не доказан.",
+"ru_blockers": "Запись и оплата на национальном портале; требования к учётной записи не проверены. Официального запрета не найдено, но в октябре 2026 власти предупреждали о поддельных агентах. Список центров от 2021 года: проверить, что центр работает, и часы выкладки Tatkaal для его паспортного управления.",
+"profit": 3,
+"cities": [
+{
+"name": "Amritsar",
+"slug": "amritsar",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Bareilly",
+"slug": "bareilly",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Bengaluru",
+"slug": "bengaluru",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Mangaluru",
+"slug": "mangaluru",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Hubli-Dharwad",
+"slug": "hubli-dharwad",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Kalaburagi",
+"slug": "kalaburagi",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Bhopal",
+"slug": "bhopal",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Indore",
+"slug": "indore",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Bhubaneswar",
+"slug": "bhubaneswar",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Ambala",
+"slug": "ambala",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Chandigarh",
+"slug": "chandigarh",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Ludhiana",
+"slug": "ludhiana",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Chennai",
+"slug": "chennai",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Puducherry",
+"slug": "puducherry",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Alappuzha",
+"slug": "alappuzha",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Kottayam",
+"slug": "kottayam",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Thrissur",
+"slug": "thrissur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Kochi",
+"slug": "kochi",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Aluva",
+"slug": "aluva",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Coimbatore",
+"slug": "coimbatore",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Dehradun",
+"slug": "dehradun",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Gurgaon",
+"slug": "gurgaon",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Ghaziabad",
+"slug": "ghaziabad",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Panaji",
+"slug": "panaji",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Guwahati",
+"slug": "guwahati",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Aizawl",
+"slug": "aizawl",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Dimapur",
+"slug": "dimapur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Imphal",
+"slug": "imphal",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Itanagar",
+"slug": "itanagar",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Shillong",
+"slug": "shillong",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Hyderabad",
+"slug": "hyderabad",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Nizamabad",
+"slug": "nizamabad",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Karimnagar",
+"slug": "karimnagar",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Jaipur",
+"slug": "jaipur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Jodhpur",
+"slug": "jodhpur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Sikar",
+"slug": "sikar",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Udaipur",
+"slug": "udaipur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Hoshiarpur",
+"slug": "hoshiarpur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Jalandhar",
+"slug": "jalandhar",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Jammu",
+"slug": "jammu",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Berhampore",
+"slug": "berhampore",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Kolkata",
+"slug": "kolkata",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Agartala",
+"slug": "agartala",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Gangtok",
+"slug": "gangtok",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Siliguri",
+"slug": "siliguri",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Kannur",
+"slug": "kannur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Payyanur",
+"slug": "payyanur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Kozhikode",
+"slug": "kozhikode",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Vadakara",
+"slug": "vadakara",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Malappuram",
+"slug": "malappuram",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Gorakhpur",
+"slug": "gorakhpur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Kanpur",
+"slug": "kanpur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Lucknow",
+"slug": "lucknow",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Varanasi",
+"slug": "varanasi",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Madurai",
+"slug": "madurai",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Tirunelveli",
+"slug": "tirunelveli",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Nashik",
+"slug": "nashik",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Thane",
+"slug": "thane",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Nagpur",
+"slug": "nagpur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Patna",
+"slug": "patna",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Darbhanga",
+"slug": "darbhanga",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Solapur",
+"slug": "solapur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Raipur",
+"slug": "raipur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Ranchi",
+"slug": "ranchi",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Shimla",
+"slug": "shimla",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Srinagar",
+"slug": "srinagar",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Surat",
+"slug": "surat",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Thanjavur",
+"slug": "thanjavur",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Tiruchirappalli",
+"slug": "tiruchirappalli",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Kollam",
+"slug": "kollam",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Thiruvananthapuram",
+"slug": "thiruvananthapuram",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Neyyattinkara",
+"slug": "neyyattinkara",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Tirupati",
+"slug": "tirupati",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Vijayawada",
+"slug": "vijayawada",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Visakhapatnam",
+"slug": "visakhapatnam",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+},
+{
+"name": "Bhimavaram",
+"slug": "bhimavaram",
+"country": "Индия",
+"url": "https://www.passportindia.gov.in/"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport and OCI appointment in {city}",
+"place": "Indian embassy or consulate in {city}",
+"service": "Indian passport and OCI",
+"release": "Appointments are booked online directly with the Indian mission, on its own website. The services that can be chosen depend on the mission.",
+"portal_url": "https://www.mea.gov.in/",
+"ru_office": "Посольство или консульство Индии",
+"ru_service": "Индийский паспорт, OCI, справки и другие консульские услуги",
+"ru_client": "Граждане Индии и выходцы из Индии за рубежом",
+"ru_scarcity": "Дефицит не проверен. Брюссель пишет (без даты) о злоупотреблениях системой записи: признак спроса, а не нехватки мест.",
+"ru_blockers": "У каждой миссии свой сайт записи, общий адрес условный: брать адрес города. Брюссель блокирует несколько записей от одного человека, Шанхай допускает одну действующую запись и может отказать при злоупотреблении. Лиссабон: для паспорта нужна учётная запись Passport Seva. Милан: в видимом списке OCI, сдача паспорта, визы, но не выдача паспорта. Куала-Лумпур: только OCI, срочный паспорт и доверенности, обычные паспорта у BLS. Страницы Мюнхена (ошибка 500) и Гуанчжоу (403) не открылись. Окно: Шанхай — месяц, Брюссель — два.",
+"profit": 2,
+"cities": [
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://www.indianembassybrussels.gov.in/schedule-appointment.php"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://www.cgimilan.gov.in/apt/appointment/",
+"fact": "The consulate's own online calendar in Milan covers OCI, passport surrender and visas. Passport appointments for dates from 1 January 2027 are made on the Passport Seva portal."
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://cgimunich.gov.in/Appointment/index"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://www.indianembassywarsaw.gov.in/apt/appointment.php"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://eoilisbon.gov.in/pages/Mw,,"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://cgishanghai.gov.in/appointment"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://cgiguangzhou.gov.in/schedule-appointment.php"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://appointment.cgihk.gov.in/"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://hcikl.gov.in/AppointmentHome",
+"fact": "The High Commission's own online calendar in Kuala Lumpur covers OCI, urgent passports and powers of attorney. Ordinary Indian passports are handled by the BLS International centre."
+}
+]
+},
+{
+"part": "oci-card",
+"lang": "en",
+"h1": "OCI card appointment in {city}",
+"place": "Indian Consular Application Centre (VFS Global) in {city}",
+"service": "OCI card and Indian passport",
+"release": "Appointments at the Indian Consular Application Centres in the United States are booked online with VFS Global. According to the Indian consulate in Atlanta, from 1 January 2027 first-time OCI applicants give biometrics and show their originals in person at a centre, by prior appointment only. VFS emails the booking instructions after it receives the application.",
+"portal_url": "https://visa.vfsglobal.com/usa/en/ind/",
+"ru_office": "Индийский консульский центр VFS Global в США",
+"ru_service": "Карта OCI, индийский паспорт, отказ от гражданства, справки",
+"ru_client": "Выходцы из Индии и граждане Индии в США",
+"ru_scarcity": "Дефицит не проверен. Новый спрос вероятен: с 01.01.2027 первая подача на OCI только лично по записи.",
+"ru_blockers": "Вероятно, нужна учётная запись VFS (сайт отвечает 403). Приглашение записаться приходит после приёма заявления. Правило о третьих лицах не указано. Проверить объявление консульства в Атланте о личной явке и список центров; Лос-Анджелес в релизе 2025 года назван как планируемый. Многие другие услуги идут курьером.",
+"profit": 2,
+"cities": [
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Atlanta",
+"slug": "atlanta",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Columbus",
+"slug": "columbus",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Dallas",
+"slug": "dallas",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Detroit",
+"slug": "detroit",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Edison",
+"slug": "edison",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Orlando",
+"slug": "orlando",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Raleigh",
+"slug": "raleigh",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "San Jose",
+"slug": "san-jose",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://visa.vfsglobal.com/usa/en/ind/"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian Consular Application Centre (VFS Global) in {city}",
+"service": "Indian passport and OCI card",
+"release": "A prior appointment, booked online with VFS Global, is needed at every Indian Consular Application Centre in Australia. OCI applications are accepted only in person.",
+"portal_url": "https://services.vfsglobal.com/aus/en/ind/",
+"ru_office": "Индийский консульский центр VFS Global в Австралии",
+"ru_service": "Индийский паспорт, OCI и консульские услуги",
+"ru_client": "Граждане Индии и выходцы из Индии в Австралии",
+"ru_scarcity": "Дефицит не проверен. В июле 2026 услуги стояли около 23 дней и накопилась очередь в тысячи заявителей (SBS, 23.07.2026); о местах после августа сведений нет.",
+"ru_blockers": "Вероятно, нужна учётная запись VFS, сайт отвечает 403. VFS называет себя единственным уполномоченным исполнителем; правило о записи третьими лицами не указано. Проверить свободные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Adelaide",
+"slug": "adelaide",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/ind/book-an-appointment"
+},
+{
+"name": "Brisbane",
+"slug": "brisbane",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/ind/book-an-appointment"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/ind/book-an-appointment"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/ind/book-an-appointment"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/ind/attend-centre/Perth"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/ind/book-an-appointment"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian passport centre (VFS Global) or Indian Embassy tour point in {city}",
+"service": "Indian passport and attestation",
+"release": "Appointments are booked online on the VFS Global website. Where the Indian Embassy serves applicants on a tour, booking opens 10 days before the tour and only confirmed appointments are accepted.",
+"portal_url": "https://visa.vfsglobal.com/sau/en/ind/",
+"ru_office": "Индийский паспортный центр VFS Global в Саудовской Аравии (и выездные приёмы посольства)",
+"ru_service": "Индийский паспорт и заверение документов",
+"ru_client": "Граждане Индии, работающие в Саудовской Аравии",
+"ru_scarcity": "Дефицит не подтверждён. Страница посольства (обновлена 25.12.2026) помечает запись «ограниченное число мест» в Эр-Рияде, Эль-Хубаре, Бурайде, Джубайле и Сакаке; это постоянная пометка.",
+"ru_blockers": "Нужна учётная запись VFS. В центр приходит только сам заявитель (объявление 2021 года), о записи другими ничего не сказано. Джидда, Табук и Хамис-Мушайт: правило записи из 2021 года, перепроверить. Хуфуф, Арар, Эль-Хафджи и Вади-эд-Давасир — выездные приёмы: нужна дата выезда. Даммам: подтвердить, что центр работает.",
+"profit": 2,
+"cities": [
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/",
+"fact": "In December 2026 the Indian Embassy's website marked appointments at the centre in Riyadh as having limited slots."
+},
+{
+"name": "Al Khobar",
+"slug": "al-khobar",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/",
+"fact": "In December 2026 the Indian Embassy's website marked appointments at the centre in Al Khobar as having limited slots."
+},
+{
+"name": "Dammam",
+"slug": "dammam",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/"
+},
+{
+"name": "Buraidah",
+"slug": "buraidah",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/",
+"fact": "In December 2026 the Indian Embassy's website marked appointments at the centre in Buraidah as having limited slots."
+},
+{
+"name": "Jubail",
+"slug": "jubail",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/",
+"fact": "In December 2026 the Indian Embassy's website marked appointments at the centre in Jubail as having limited slots."
+},
+{
+"name": "Sakaka",
+"slug": "sakaka",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/",
+"fact": "In December 2026 the Indian Embassy's website marked appointments at the centre in Sakaka as having limited slots."
+},
+{
+"name": "Hofuf",
+"slug": "hofuf",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/"
+},
+{
+"name": "Arar",
+"slug": "arar",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/"
+},
+{
+"name": "Al Khafji",
+"slug": "al-khafji",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/"
+},
+{
+"name": "Wadi Al Dawasir",
+"slug": "wadi-al-dawasir",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/"
+},
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/"
+},
+{
+"name": "Tabuk",
+"slug": "tabuk",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/"
+},
+{
+"name": "Khamis Mushait",
+"slug": "khamis-mushait",
+"country": "Саудовская Аравия",
+"url": "https://visa.vfsglobal.com/sau/en/ind/"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian Consular Application Centre (SGIVS Global) in {city}",
+"service": "Indian passport, OCI and attestation",
+"release": "Appointments at the Indian Consular Application Centres in Oman are booked online on the SGIVS Global website, after signing in with an email address and password.",
+"portal_url": "https://www.sgivsglobal-oman.com/application/appointment-list",
+"ru_office": "Индийский консульский центр SGIVS в Омане",
+"ru_service": "Индийский паспорт, OCI, заверение документов",
+"ru_client": "Граждане Индии, работающие в Омане",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись (почта и пароль). Правило о третьих лицах не указано. Доверенности оформляют только в Маскате. Проверить свободные даты по центрам.",
+"profit": 2,
+"cities": [
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+},
+{
+"name": "Salalah",
+"slug": "salalah",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+},
+{
+"name": "Sohar",
+"slug": "sohar",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+},
+{
+"name": "Nizwa",
+"slug": "nizwa",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+},
+{
+"name": "Sur",
+"slug": "sur",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+},
+{
+"name": "Buraimi",
+"slug": "buraimi",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+},
+{
+"name": "Duqm",
+"slug": "duqm",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+},
+{
+"name": "Ibri",
+"slug": "ibri",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+},
+{
+"name": "Ibra",
+"slug": "ibra",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+},
+{
+"name": "Khasab",
+"slug": "khasab",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+},
+{
+"name": "Barka",
+"slug": "barka",
+"country": "Оман",
+"url": "https://www.sgivsglobal-oman.com/application/appointment-list"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian Consular Application Centre in {city}",
+"service": "Indian passport, OCI and attestation",
+"release": "Appointments are booked online on the website of the Indian Consular Application Centre. The calendar shows the available slots in real time.",
+"portal_url": "https://icacbh.com/",
+"ru_office": "Индийский консульский центр в Бахрейне (ICAC)",
+"ru_service": "Индийский паспорт, OCI, заверение документов",
+"ru_client": "Граждане Индии, работающие в Бахрейне",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Вход и правило о третьих лицах не указаны: проверить форму записи и свободные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Manama",
+"slug": "manama",
+"country": "Бахрейн",
+"url": "https://icacbh.com/"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian Consular Application Centre (VFS Global) in {city}",
+"service": "Indian passport and OCI card",
+"release": "Appointments are booked online on the VFS Global portal, and there is no walk-in service. The appointment must be made for the exact service needed. OCI applications cannot be submitted through an agent, and adults must attend in person.",
+"portal_url": "https://visa.vfsglobal.com/gbr/en/ind/login",
+"ru_office": "Индийский центр VFS Global в Великобритании (вне Лондона)",
+"ru_service": "Индийский паспорт, OCI и консульские услуги",
+"ru_client": "Граждане Индии и выходцы из Индии в Великобритании",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись VFS. По странице VFS заявление на OCI нельзя подать через агента, взрослые приходят лично; о записи другими не сказано. Центры в Бирмингеме, Белфасте, Глазго и Ньюкасле подтвердить на сайте VFS.",
+"profit": 2,
+"cities": [
+{
+"name": "Birmingham",
+"slug": "birmingham",
+"country": "Великобритания",
+"url": "https://services.vfsglobal.com/gbr/en/ind/attend-centre/Birmingham"
+},
+{
+"name": "Belfast",
+"slug": "belfast",
+"country": "Великобритания",
+"url": "https://services.vfsglobal.com/gbr/en/ind/attend-centre/Belfast"
+},
+{
+"name": "Glasgow",
+"slug": "glasgow",
+"country": "Великобритания",
+"url": "https://services.vfsglobal.com/gbr/en/ind/attend-centre/Glasgow"
+},
+{
+"name": "Newcastle",
+"slug": "newcastle",
+"country": "Великобритания",
+"url": "https://services.vfsglobal.com/gbr/en/ind/attend-centre/new-castle"
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://visa.vfsglobal.com/gbr/en/ind/login"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian Consular Application Centre (VFS Global) in {city}",
+"service": "Indian passport and OCI card",
+"release": "An appointment with VFS Global is mandatory before any application is submitted. The applicant must be present in person.",
+"portal_url": "https://www.vfsglobal.com/one-pager/India/SouthAfrica/passport-services/",
+"ru_office": "Индийский центр VFS Global в ЮАР",
+"ru_service": "Индийский паспорт, OCI и консульские услуги",
+"ru_client": "Граждане Индии и выходцы из Индии в ЮАР",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись VFS; сама страница записи не найдена — найти до первого заказа. Явка личная, о записи другими не сказано.",
+"profit": 2,
+"cities": [
+{
+"name": "Johannesburg",
+"slug": "johannesburg",
+"country": "ЮАР",
+"url": "https://services.vfsglobal.com/zaf/en/ind/contact-us"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://services.vfsglobal.com/zaf/en/ind/contact-us"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian passport centre (BLS International) in {city}",
+"service": "Indian passport and OCI",
+"release": "Appointments at the two BLS centres, Anson Road and Little India, are booked online in the BLS International system after signing in. Urgent Tatkaal passport applications are taken without an appointment.",
+"portal_url": "https://indiavisa.blsinternational.com/singapore/appointment/bls_appmnt/login",
+"ru_office": "Центр BLS для индийских паспортов в Сингапуре",
+"ru_service": "Индийский паспорт и OCI",
+"ru_client": "Граждане Индии и выходцы из Индии в Сингапуре",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись BLS (почта, пароль, капча). Срочные паспорта принимают без записи. Правило о третьих лицах не указано.",
+"profit": 2,
+"cities": [
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://indiavisa.blsinternational.com/singapore/appointment/bls_appmnt/login"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "Indian embassy or consulate in {city}",
+"service": "Indian passport and consular services",
+"release": "Appointments are booked online, either on the mission's own calendar or on the Passport Seva portal for Indian missions abroad. Each mission sets its own dates.",
+"portal_url": "https://mportal.passportindia.gov.in/mission/",
+"ru_office": "Посольство или консульство Индии",
+"ru_service": "Паспорт Индии, OCI, справки и заверение (набор услуг у каждой миссии свой)",
+"ru_client": "Граждане Индии и люди индийского происхождения, живущие за границей",
+"ru_scarcity": "Дефицит не проверен: сообщений о заполненных календарях нет. Известны порядок и сроки выдачи: Гаага — по четвергам в 09:00 и помесячно (2026), Берлин — до шести недель вперёд и только онлайн с 20.01.2026, Куала-Лумпур — до месяца вперёд.",
+"ru_blockers": "Милан и Париж переводят паспорта на портал Passport Seva (Милан — с 24.12.2026 на даты с 01.01.2027), правила учётной записи не проверены. Лиссабон: календарь посольства открывается только с адресов Португалии. Гуанчжоу: страница записи ответила 403. Берлин и Куала-Лумпур предупреждают об отказе в обслуживании за злоупотребление записью, вторая запись — только после первой. Брюссель проверяет повторные записи одним человеком. Гонконг требует номер заявления на паспорт. Куала-Лумпур: в календаре только срочный паспорт. OCI в Гааге и Париже уже есть в нашем списке. Перед первым заказом проверить, какие услуги открыты в календаре миссии.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://appointment.indianembassyberlin.gov.in/",
+"fact": "Since January 2026 the Indian embassy in Berlin has taken applications by online appointment only, and it says its calendar opens up to six weeks ahead."
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://www.indembassysweden.gov.in/apt/appointment.php"
+},
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"url": "https://www.cgiauckland.gov.in/apt/"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://appointment.eoiparis.gov.in/"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://cgihamburg.gov.in/get-appointment"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://appointment.indianembassynetherland.com/",
+"fact": "In spring 2026 the Indian embassy in The Hague announced that weekly appointments are released every Thursday at 09:00 for the following week, and it opened the April 2026 monthly places on 3 March.",
+"source": "https://www.indianembassynetherlands.gov.in/"
+}
+]
+},
+{
+"part": "indian-passport",
+"lang": "en",
+"h1": "Indian passport appointment in {city}",
+"place": "High Commission of India in {city}",
+"service": "Indian passport and consular services",
+"release": "Appointments are booked online on the High Commission's own calendar, up to four weeks ahead. The High Commission tells applicants to book for themselves.",
+"portal_url": "https://hcinairobi.gov.in/getappointment",
+"ru_office": "Высокая комиссия Индии",
+"ru_service": "Паспорт Индии, OCI, справки и заверение",
+"ru_client": "Граждане Индии и люди индийского происхождения в Кении",
+"ru_scarcity": "Дефицит не проверен. Календарь открыт до четырёх недель вперёд.",
+"ru_blockers": "Миссия официально просит не обращаться к посредникам и записываться самим. До первого заказа решить, берём ли этот город вообще. Прочие услуги (заверение и справки) идут через портал e-SEWA.",
+"profit": 1,
+"cities": [
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://hcinairobi.gov.in/getappointment"
+}
+]
+},
+{
+"part": "indian-consular-services",
+"lang": "en",
+"h1": "Indian consular services appointment in {city}",
+"place": "Indian mission in {city}",
+"service": "attestation, affidavits and certificates",
+"release": "You register on the Indian foreign ministry's e-SEWA portal, apply and upload your papers. The mission checks them, and only then can you choose an appointment date.",
+"portal_url": "https://indianconsularservices.mea.gov.in/consularServices/",
+"ru_office": "Посольство или консульство Индии",
+"ru_service": "Заверение документов, аффидевиты и справки через портал e-SEWA (не паспорта)",
+"ru_client": "Граждане Индии и люди индийского происхождения за границей",
+"ru_scarcity": "Дефицит не проверен: свидетельств нехватки мест не найдено.",
+"ru_blockers": "Нужна регистрация и вход на портале. Дата выбирается только после проверки бумаг миссией. Список услуг каждой миссии виден лишь после её выбора и не проверен; большая часть городов поимённо не сверена. На стартовой странице правила о посредниках нет. До первого заказа проверить, есть ли миссия и нужная услуга в портале.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Birmingham",
+"slug": "birmingham",
+"country": "Великобритания",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Belfast",
+"slug": "belfast",
+"country": "Великобритания",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Marseille",
+"slug": "marseille",
+"country": "Франция",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Geneva",
+"slug": "geneva",
+"country": "Швейцария",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Tirana",
+"slug": "tirana",
+"country": "Албания",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Reykjavik",
+"slug": "reykjavik",
+"country": "Исландия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Minsk",
+"slug": "minsk",
+"country": "Белоруссия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Vladivostok",
+"slug": "vladivostok",
+"country": "Россия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Seattle",
+"slug": "seattle",
+"country": "США",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Atlanta",
+"slug": "atlanta",
+"country": "США",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Brisbane",
+"slug": "brisbane",
+"country": "Австралия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Suva",
+"slug": "suva",
+"country": "Фиджи",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Osaka",
+"slug": "osaka",
+"country": "Япония",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Ulaanbaatar",
+"slug": "ulaanbaatar",
+"country": "Монголия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Phnom Penh",
+"slug": "phnom-penh",
+"country": "Камбоджа",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Vientiane",
+"slug": "vientiane",
+"country": "Лаос",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Yangon",
+"slug": "yangon",
+"country": "Мьянма",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Medan",
+"slug": "medan",
+"country": "Индонезия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Denpasar (Bali)",
+"slug": "bali",
+"country": "Индонезия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Bandar Seri Begawan",
+"slug": "bandar-seri-begawan",
+"country": "Бруней",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Chittagong",
+"slug": "chittagong",
+"country": "Бангладеш",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Kathmandu",
+"slug": "kathmandu",
+"country": "Непал",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Birgunj",
+"slug": "birgunj",
+"country": "Непал",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Thimphu",
+"slug": "thimphu",
+"country": "Бутан",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Phuentsholing",
+"slug": "phuentsholing",
+"country": "Бутан",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Kandy",
+"slug": "kandy",
+"country": "Шри-Ланка",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Jaffna",
+"slug": "jaffna",
+"country": "Шри-Ланка",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Hambantota",
+"slug": "hambantota",
+"country": "Шри-Ланка",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Malé",
+"slug": "male",
+"country": "Мальдивы",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Kabul",
+"slug": "kabul",
+"country": "Афганистан",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Almaty",
+"slug": "almaty",
+"country": "Казахстан",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Bishkek",
+"slug": "bishkek",
+"country": "Киргизия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Tashkent",
+"slug": "tashkent",
+"country": "Узбекистан",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Dushanbe",
+"slug": "dushanbe",
+"country": "Таджикистан",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Yerevan",
+"slug": "yerevan",
+"country": "Армения",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Manama",
+"slug": "manama",
+"country": "Бахрейн",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Baghdad",
+"slug": "baghdad",
+"country": "Ирак",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Erbil",
+"slug": "erbil",
+"country": "Ирак",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Damascus",
+"slug": "damascus",
+"country": "Сирия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Tripoli",
+"slug": "tripoli",
+"country": "Ливия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Mombasa",
+"slug": "mombasa",
+"country": "Кения",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Djibouti",
+"slug": "djibouti",
+"country": "Джибути",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Asmara",
+"slug": "asmara",
+"country": "Эритрея",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Abidjan",
+"slug": "abidjan",
+"country": "Кот-д'Ивуар",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Bamako",
+"slug": "bamako",
+"country": "Мали",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Niamey",
+"slug": "niamey",
+"country": "Нигер",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Ouagadougou",
+"slug": "ouagadougou",
+"country": "Буркина-Фасо",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Nouakchott",
+"slug": "nouakchott",
+"country": "Мавритания",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Freetown",
+"slug": "freetown",
+"country": "Сьерра-Леоне",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Monrovia",
+"slug": "monrovia",
+"country": "Либерия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Lomé",
+"slug": "lome",
+"country": "Того",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Libreville",
+"slug": "libreville",
+"country": "Габон",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Malabo",
+"slug": "malabo",
+"country": "Экваториальная Гвинея",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "São Tomé",
+"slug": "sao-tome",
+"country": "Сан-Томе и Принсипи",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Brazzaville",
+"slug": "brazzaville",
+"country": "Республика Конго",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Lusaka",
+"slug": "lusaka",
+"country": "Замбия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Lilongwe",
+"slug": "lilongwe",
+"country": "Малави",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Maputo",
+"slug": "maputo",
+"country": "Мозамбик",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Gaborone",
+"slug": "gaborone",
+"country": "Ботсвана",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Windhoek",
+"slug": "windhoek",
+"country": "Намибия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Mbabane",
+"slug": "mbabane",
+"country": "Эсватини",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Johannesburg",
+"slug": "johannesburg",
+"country": "ЮАР",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Durban",
+"slug": "durban",
+"country": "ЮАР",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Antananarivo",
+"slug": "antananarivo",
+"country": "Мадагаскар",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Port Louis",
+"slug": "port-louis",
+"country": "Маврикий",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Saint-Denis",
+"slug": "saint-denis",
+"country": "Франция",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Victoria (Mahé)",
+"slug": "mahe",
+"country": "Сейшелы",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Guatemala City",
+"slug": "guatemala-city",
+"country": "Гватемала",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Panama City",
+"slug": "panama-city",
+"country": "Панама",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Port of Spain",
+"slug": "port-of-spain",
+"country": "Тринидад и Тобаго",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Paramaribo",
+"slug": "paramaribo",
+"country": "Суринам",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Caracas",
+"slug": "caracas",
+"country": "Венесуэла",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "La Paz",
+"slug": "la-paz",
+"country": "Боливия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Asunción",
+"slug": "asuncion",
+"country": "Парагвай",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "Brasilia",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://indianconsularservices.mea.gov.in/consularServices/"
+}
+]
+},
+{
+"part": "yellow-fever-vaccination",
+"lang": "en",
+"h1": "Yellow fever vaccination appointment in {city}",
+"place": "Yellow fever vaccination centre in {city}",
+"service": "yellow fever vaccination for travel",
+"release": "An online appointment is made in advance, on the centre's own site or on India's national hospital appointment portal, depending on the centre. India's health ministry says appointments depend on the vaccination slots available.",
+"portal_url": "https://ihpoe.mohfw.gov.in/vaccination_centres.php",
+"ru_office": "Центр вакцинации от жёлтой лихорадки, уполномоченный государством (Индия)",
+"ru_service": "Прививка от жёлтой лихорадки для поездки",
+"ru_client": "Выезжающие из Индии в страны, где нужен сертификат о прививке",
+"ru_scarcity": "Дефицит не проверен: жалоб за 2026 год нет; в декабре 2024 министерство отвечало, что нехватки вакцины нет.",
+"ru_blockers": "Сайты ORS, NDMC и Вадодары нам не ответили: форма и вход не проверены, может понадобиться индийский номер телефона. Правил о посредниках не видели.",
+"profit": 2,
+"cities": [
+{
+"name": "New Delhi (RML Hospital)",
+"slug": "new-delhi-rml-hospital",
+"country": "Индия",
+"url": "https://ors.gov.in/"
+},
+{
+"name": "New Delhi (NDMC)",
+"slug": "new-delhi-ndmc",
+"country": "Индия",
+"url": "https://www.ndmc.gov.in"
+},
+{
+"name": "Vadodara",
+"slug": "vadodara",
+"country": "Индия",
+"url": "https://vmc.gov.in/rcho/Default.aspx"
+}
+]
+},
+{
+"part": "indonesian-passport",
+"lang": "en",
+"h1": "Indonesian passport appointment in {city}",
+"place": "Indonesian embassy or consulate in {city}",
+"service": "Indonesian passport",
+"release": "Visits for an Indonesian passport are booked online in the mission's own system. Each embassy and consulate sets its own calendar and opening dates.",
+"portal_url": "https://kemlu.go.id/",
+"ru_office": "Посольство или консульство Индонезии",
+"ru_service": "Паспорт Индонезии (замена, первый паспорт ребёнка) и другие консульские услуги",
+"ru_client": "Граждане Индонезии, живущие и работающие за границей",
+"ru_scarcity": "Доказан для двух городов: Осака — квота на январь 2027 заполнена (консульство, 10.12.2026); Гамбург — в январе мест нет, первый свободный день 11.02.2027 (календарь, 26.12.2026). Гонконг — 150 мест в день при высоком спросе (апрель 2026). По остальным городам не измерено.",
+"ru_blockers": "У каждой миссии своя система. Токио и Сингапур — своя учётная запись; Куала-Лумпур — код на почту, одна почта на одно заявление; Перт — номер регистрации Lapor Diri. Гонконг: адрес системы e-layanan не найден. Осака: система закрыта примерно до 09.01.2027, вход не проверен. Хьюстон: ссылка на запись не открылась. Гамбург: одно место — один заявитель. Запрета на запись другим лицом не видели; Кота-Кинабалу прямо спрашивает, ведёт ли заявку агентство. Явка лично.",
+"profit": 3,
+"cities": [
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://antrean.kbrikl.id/",
+"fact": "In December 2026 the news agency Antara reported that the Indonesian embassy in Kuala Lumpur spoke of long queues for its services."
+},
+{
+"name": "Kota Kinabalu",
+"slug": "kota-kinabalu",
+"country": "Малайзия",
+"url": "https://kjrikk.com/"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://imigrasi.kbritokyo.jp/"
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://tidycal.com/terminkjriffm",
+"fact": "In December 2026 the Indonesian consulate's booking page in Frankfurt could be used only on working days from 09:30 to 12:30."
+},
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://janjitemu.kjrijeddah.id/imigration"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://kjridubai.id/"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://services.kjrimelbourne.au/"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://kjri-perth.org.au/v2/"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://kbridc.simplybook.me/v2/"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://form.jotform.com/263224889809068"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://kemlu.go.id/houston/pelayanan-perwakilan/layanan-wni/paspor-ri"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://indonesiavancouver.org/"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://register.indonesianembassy.sg/",
+"source": "https://batamnewsasia.com/2026/01/06/indonesian-embassy-in-singapore-launches-online-queue-system"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://koalendar.com/e/layanan-konsuler-kjri-hamburg",
+"fact": "In late December 2026 the Indonesian consulate's booking calendar in Hamburg showed no free day in January 2027, and the first open day was 11 February.",
+"source": "https://koalendar.com/e/layanan-konsuler-kjri-hamburg?month=2027-01&duration=30"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"fact": "In April 2026 Metro TV reported that the Indonesian consulate in Hong Kong offered 150 passport places a day to meet high demand, with online registration required before coming.",
+"source": "https://www.metrotvnews.com/read/k8oCQ5DX-layanan-imigrasi-kjri-hong-kong-hadirkan-kemudahan-pengurusan-paspor",
+"url": "https://kemlu.go.id/hongkong"
+},
+{
+"name": "Osaka",
+"slug": "osaka",
+"country": "Япония",
+"url": "https://app.indonesia-osaka.org/paspor/reservasi.aspx",
+"fact": "In December 2026 the Indonesian consulate in Osaka announced that its passport quota for January 2027 was completely full.",
+"source": "https://kemlu.go.id/id/osaka/publikasi/masa-pemeliharaan"
+}
+]
+},
+{
+"part": "m-paspor-passport-appointment",
+"lang": "en",
+"h1": "M-Paspor passport appointment in {city}",
+"place": "Immigration office in {city}",
+"service": "Indonesian passport, new or renewal",
+"release": "Arrival slots are booked in the official M-Paspor app. Each immigration office sets its own opening day, and the next month's quota generally opens near the end of the month.",
+"portal_url": "https://jogja.imigrasi.go.id/",
+"ru_office": "Иммиграционная служба Индонезии (Kantor Imigrasi)",
+"ru_service": "Паспорт Индонезии, новый или замена, место в приложении M-Paspor",
+"ru_client": "Жители Индонезии, которым нужен загранпаспорт",
+"ru_scarcity": "Доказан: издание Suara, 21.12.2026 — квоты M-Paspor заполняются; Джокьякарта открывает следующий месяц примерно 25–28 числа.",
+"ru_blockers": "Запись только в мобильном приложении, страницы в браузере нет; требования к учётной записи не проверены. Правил о третьих лицах не найдено. До первого заказа проверить, можно ли войти в приложение от имени клиента. Запасные точки города: ULP Lippo Plaza, MPP Kota Yogyakarta, MPP Kulon Progo.",
+"profit": 3,
+"cities": [
+{
+"name": "Yogyakarta",
+"slug": "yogyakarta",
+"country": "Индонезия",
+"url": "https://jogja.imigrasi.go.id/",
+"fact": "In December 2026 the news site Suara reported that M-Paspor quotas fill up because office capacity is limited, and that Yogyakarta usually opens the next month's quota around the 25th to 28th.",
+"source": "https://www.suara.com/lifestyle/2026/12/21/102233/cara-mengatasi-kuota-antrean-paspor-penuh-di-m-paspor"
+}
+]
+},
+{
+"part": "iom-visa-medical",
+"lang": "en",
+"h1": "IOM visa medical and TB test in {city}",
+"place": "IOM health assessment centre in {city}",
+"service": "visa medical or TB test",
+"release": "The International Organization for Migration takes online bookings for visa medical examinations or tuberculosis tests at its health assessment centres. The destination countries that can be booked online differ by centre.",
+"portal_url": "https://healthcentres.iom.int",
+"ru_office": "Центр медицинских осмотров МОМ (IOM)",
+"ru_service": "Медосмотр и проверка на туберкулёз для визы (Великобритания, Канада, Австралия, Новая Зеландия — по центру)",
+"ru_client": "Заявители на долгосрочную визу или переезд",
+"ru_scarcity": "Дефицит не проверен: ни одна страница центров не говорит о заполненных календарях.",
+"ru_blockers": "Похоже, нужна регистрация в MyMedical. Бангкок предупреждает о мошенниках, предлагающих его запись; МОМ в Кении говорит, что посредников не использует, — до первого заказа спросить МОМ. Онлайн только для Великобритании: Дакка, Силхет, Банджул, Кассала, Кигали; Коломбо — только туберкулёз для Великобритании; Претория — Канада, Новая Зеландия, Великобритания; Каир и Бейрут Великобританию не указывают. Кишинёв — отдельный сайт, не ответил.",
+"profit": 2,
+"cities": [
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://healthcentres.iom.int/bangladesh"
+},
+{
+"name": "Sylhet",
+"slug": "sylhet",
+"country": "Бангладеш",
+"url": "https://healthcentres.iom.int/bangladesh"
+},
+{
+"name": "Kathmandu",
+"slug": "kathmandu",
+"country": "Непал",
+"url": "https://healthcentres.iom.int/nepal"
+},
+{
+"name": "Damak",
+"slug": "damak",
+"country": "Непал",
+"url": "https://healthcentres.iom.int/nepal"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://healthcentres.iom.int/sri-lanka"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://healthcentres.iom.int/thailand",
+"fact": "The International Organization for Migration takes online bookings for visa medical examinations or tuberculosis tests at its centre in Bangkok. It warns of fraudsters who offer to make its appointments."
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://healthcentres.iom.int/ethiopia"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://healthcentres.iom.int/south-africa"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве",
+"url": "https://healthcentres.iom.int/zimbabwe"
+},
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://healthcentres.iom.int/rwanda"
+},
+{
+"name": "Bujumbura",
+"slug": "bujumbura",
+"country": "Бурунди",
+"url": "https://healthcentres.iom.int/burundi"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://healthcentres.iom.int/democratic-republic-congo"
+},
+{
+"name": "Yaoundé",
+"slug": "yaounde",
+"country": "Камерун",
+"url": "https://healthcentres.iom.int/cameroon"
+},
+{
+"name": "Douala",
+"slug": "douala",
+"country": "Камерун",
+"url": "https://healthcentres.iom.int/cameroon"
+},
+{
+"name": "Banjul",
+"slug": "banjul",
+"country": "Гамбия",
+"url": "https://healthcentres.iom.int/gambia"
+},
+{
+"name": "Kassala",
+"slug": "kassala",
+"country": "Судан",
+"url": "https://healthcentres.iom.int/sudan"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://healthcentres.iom.int/egypt"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://healthcentres.iom.int/lebanon"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://healthcentres.iom.int/russian-federation"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau",
+"country": "Молдавия",
+"url": "https://healthcentres.iom.int/moldova"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://vietnam.iom.int/en/migration-health-assessments"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://vietnam.iom.int/en/migration-health-assessments"
+}
+]
+},
+{
+"part": "uk-visa-tb-test",
+"lang": "en",
+"h1": "TB test for a UK visa in {city}",
+"place": "IOM health assessment centre in {city}",
+"service": "TB test for a UK visa",
+"release": "Tuberculosis tests for a UK visa are booked online with the International Organization for Migration through its MyMedical system.",
+"portal_url": "https://mymedical.iom.int/apps/omas/#_frmHome",
+"ru_office": "Центр медицинских осмотров МОМ (IOM)",
+"ru_service": "Проверка на туберкулёз для визы в Великобританию",
+"ru_client": "Заявители на долгосрочную визу Великобритании из Ганы",
+"ru_scarcity": "Дефицит не проверен: страница gov.uk по Гане срока ожидания не называет.",
+"ru_blockers": "Вход в MyMedical не проверен, правило о третьих лицах не указано. В Аккре и Кумаси есть и другие одобренные клиники.",
+"profit": 2,
+"cities": [
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://mymedical.iom.int/apps/omas/#_frmHome"
+},
+{
+"name": "Kumasi",
+"slug": "kumasi",
+"country": "Гана",
+"url": "https://mymedical.iom.int/apps/omas/#_frmHome"
+}
+]
+},
+{
+"part": "iranian-consular-services",
+"lang": "en",
+"h1": "Iranian consulate appointment in {city}",
+"place": "Iranian consular office in {city}",
+"service": "Iranian consular services",
+"release": "Appointments are booked online on the Iranian foreign ministry's appointment system. The file itself is opened first on the ministry's Mikhak portal, and the booking form asks for the applicant's Iranian national ID number.",
+"portal_url": "https://appointment.mfa.gov.ir/portal/InternalServiceView",
+"ru_office": "Консульский отдел Ирана",
+"ru_service": "Консульские услуги гражданам Ирана: доверенности, регистрация брака, развода, смерти и другое",
+"ru_client": "Граждане Ирана, живущие за границей",
+"ru_scarcity": "Дефицит не проверен: сообщений за 2026 год нет. Частный путеводитель пишет, что новые места открываются постепенно.",
+"ru_blockers": "Нужны иранский национальный номер, код отслеживания Mikhak и картинка-код; вход в Mikhak — по одноразовому коду на почту. Набор услуг у каждой миссии свой и не проверен (в Берлине паспорта, по частному путеводителю, идут почтой). Правило о третьих лицах не указано. Проверить санкционные ограничения на приём оплаты.",
+"profit": 2,
+"cities": [
+{
+"name": "Washington DC",
+"slug": "washington-dc",
+"country": "США",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Kabul",
+"slug": "kabul",
+"country": "Афганистан",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://appointment.mfa.gov.ir/portal/InternalServiceView"
+}
+]
+},
+{
+"part": "mawid-qunsuliya-iraqiya",
+"lang": "ar",
+"h1": "حجز موعد القنصلية العراقية في {city}",
+"place": "البعثة العراقية في {city}",
+"service": "المعاملات القنصلية العراقية",
+"release": "تُحجز المواعيد عبر الإنترنت في البوابة القنصلية الإلكترونية ICASS التابعة لوزارة الخارجية العراقية. يختار صاحب المعاملة البعثة التي سيراجعها من القائمة في نموذج الحجز.",
+"portal_url": "https://icass.mofa.gov.iq/#/booking",
+"ru_office": "Посольство или консульство Ирака",
+"ru_service": "Консульские услуги Ирака: доверенности, легализация, справки, пропуск на возвращение",
+"ru_client": "Граждане Ирака, живущие за границей",
+"ru_scarcity": "По этим городам дефицит не проверен. О Франкфурте (уже в нашем списке) Rudaw 12.12.2026 писал, что система записи часто падает из-за спроса.",
+"ru_blockers": "Без учётной записи: почта, дата рождения и код на почту. Посольство в Вашингтоне может отменить запись с чужими контактными данными; действует ли это в других миссиях, не указано — проверять каждую и записывать только на почту клиента. Свободные места и запись на паспорт по миссиям не проверены.",
+"profit": 2,
+"cities": [
+{
+"name": "لندن",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "مانشستر",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "غلاسكو",
+"slug": "glasgow",
+"country": "Великобритания",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "دبلن",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "ميونخ",
+"slug": "munich",
+"country": "Германия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "لاهاي",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "بروكسل",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "باريس",
+"slug": "paris",
+"country": "Франция",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "كان",
+"slug": "cannes",
+"country": "Франция",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "فيينا",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "برن",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "روما",
+"slug": "rome",
+"country": "Италия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "ميلانو",
+"slug": "milan",
+"country": "Италия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "مدريد",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "لشبونة",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "أثينا",
+"slug": "athens",
+"country": "Греция",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "كوبنهاغن",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "ستوكهولم",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "أوسلو",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "هلسنكي",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "وارسو",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "براغ",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "بودابست",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "بوخارست",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "صوفيا",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "زغرب",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "بلغراد",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "كييف",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "موسكو",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "تبليسي",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "يريفان",
+"slug": "yerevan",
+"country": "Армения",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "باكو",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "أستانا",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "لوس أنجلوس",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "ديترويت",
+"slug": "detroit",
+"country": "США",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "هيوستن",
+"slug": "houston",
+"country": "США",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "أوتاوا",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "مونتريال",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "تورونتو",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "سيدني",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "كانبرا",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "ملبورن",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "ويلينغتون",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "أبوظبي",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "دبي",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "الرياض",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "جدة",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "الدوحة",
+"slug": "doha",
+"country": "Катар",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "مدينة الكويت",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "المنامة",
+"slug": "manama",
+"country": "Бахрейн",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "مسقط",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "صنعاء",
+"slug": "sanaa",
+"country": "Йемен",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "عمّان",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "بيروت",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "دمشق",
+"slug": "damascus",
+"country": "Сирия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "طهران",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "مشهد",
+"slug": "mashhad",
+"country": "Иран",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "كرمانشاه",
+"slug": "kermanshah",
+"country": "Иран",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "الأهواز",
+"slug": "ahvaz",
+"country": "Иран",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "أصفهان",
+"slug": "isfahan",
+"country": "Иран",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "القاهرة",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "الإسكندرية",
+"slug": "alexandria",
+"country": "Египет",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "الخرطوم",
+"slug": "khartoum",
+"country": "Судан",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "تونس العاصمة",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "طرابلس",
+"slug": "tripoli",
+"country": "Ливия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "نواكشوط",
+"slug": "nouakchott",
+"country": "Мавритания",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "داكار",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "أبوجا",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "نيروبي",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "أديس أبابا",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "بريتوريا",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "إسلام آباد",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "كراتشي",
+"slug": "karachi",
+"country": "Пакистан",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "نيودلهي",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "مومباي",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "دكا",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "كولومبو",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "بكين",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "غوانزو",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "سيول",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "طوكيو",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "جاكرتا",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "كوالالمبور",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "مانيلا",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "بانكوك",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "هانوي",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "برازيليا",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "مكسيكو سيتي",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://icass.mofa.gov.iq/#/booking"
+},
+{
+"name": "كاراكاس",
+"slug": "caracas",
+"country": "Венесуэла",
+"url": "https://icass.mofa.gov.iq/#/booking"
+}
+]
+},
+{
+"part": "mawid-qunsuliya-iraqiya",
+"lang": "ar",
+"h1": "حجز موعد السفارة العراقية في {city}",
+"place": "القسم القنصلي في السفارة العراقية في {city}",
+"service": "المعاملات القنصلية العراقية",
+"release": "الحجز المسبق إلزامي ويتم عبر الإنترنت في بوابة ICASS التابعة لوزارة الخارجية العراقية، ولا يمكن تغيير الموعد أو إلغاؤه بعد تثبيته. يجب أن يكون الحجز باسم صاحب المعاملة وببريده الإلكتروني وبيانات اتصاله، وقد يُلغى الموعد إذا استُخدمت بيانات شخص آخر.",
+"portal_url": "https://icass.mofa.gov.iq/#/booking",
+"ru_office": "Посольство Ирака, консульский отдел",
+"ru_service": "Консульские услуги Ирака: доверенности, легализация, справки, пропуск на возвращение",
+"ru_client": "Граждане Ирака в США",
+"ru_scarcity": "Дефицит не проверен: страница посольства о нехватке мест не говорит.",
+"ru_blockers": "Запись только на имя самого заявителя, с его почтой и контактами; чужие данные — риск отмены. Код приходит на почту клиента, перенести или отменить запись нельзя. До первого заказа решить, берём ли город.",
+"profit": 1,
+"cities": [
+{
+"name": "واشنطن",
+"slug": "washington",
+"country": "США",
+"url": "https://icass.mofa.gov.iq/#/booking",
+"source": "https://iraqiembassy.us/electronic-reservation-system/"
+}
+]
+},
+{
+"part": "nct-test",
+"lang": "en",
+"h1": "NCT test appointment in {city}",
+"place": "NCT centre in {city}",
+"service": "NCT car inspection",
+"release": "NCT slots are chosen online on the official NCTS site. If a centre is full, drivers can join a priority list for an earlier date.",
+"portal_url": "https://www.ncts.ie/",
+"ru_office": "Центр техосмотра NCT (NCTS)",
+"ru_service": "Обязательный техосмотр автомобиля в Ирландии",
+"ru_client": "Владельцы автомобилей в Ирландии",
+"ru_scarcity": "Доказан только для Кавана: советник сообщил о жалобах на задержки в 4–5 месяцев (Anglo-Celt, 29.03.2026). По другим центрам цифр за 2026 год нет.",
+"ru_blockers": "Нужны номер автомобиля и, по выдержке из справки NCTS, платёжная карта клиента. Сайт ответил нам 403 (защита от ботов), форму не видели. Правило о третьих лицах не указано. Бесплатный лист ожидания NCTS — наш соперник.",
+"profit": 3,
+"cities": [
+{
+"name": "Carlow",
+"slug": "carlow",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Cavan",
+"slug": "cavan",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/",
+"fact": "In March 2026 the Anglo-Celt newspaper reported that a Cavan councillor had received complaints of NCT delays of four to five months."
+},
+{
+"name": "Ennis",
+"slug": "ennis",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Charleville",
+"slug": "charleville",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Cork",
+"slug": "cork",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Macroom",
+"slug": "macroom",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Skibbereen",
+"slug": "skibbereen",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Youghal",
+"slug": "youghal",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Carndonagh",
+"slug": "carndonagh",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Derrybeg",
+"slug": "derrybeg",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Donegal Town",
+"slug": "donegal-town",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Letterkenny",
+"slug": "letterkenny",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Ballinasloe",
+"slug": "ballinasloe",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Clifden",
+"slug": "clifden",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Galway",
+"slug": "galway",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Tuam",
+"slug": "tuam",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Cahirciveen",
+"slug": "cahirciveen",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Castleisland",
+"slug": "castleisland",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Killarney",
+"slug": "killarney",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Tralee",
+"slug": "tralee",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Naas",
+"slug": "naas",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Kilkenny",
+"slug": "kilkenny",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Portlaoise",
+"slug": "portlaoise",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Carrick-on-Shannon",
+"slug": "carrick-on-shannon",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Abbeyfeale",
+"slug": "abbeyfeale",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Limerick",
+"slug": "limerick",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Longford",
+"slug": "longford",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Drogheda",
+"slug": "drogheda",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Dundalk",
+"slug": "dundalk",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Ballina",
+"slug": "ballina",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Westport",
+"slug": "westport",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Kells",
+"slug": "kells",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Navan",
+"slug": "navan",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Monaghan",
+"slug": "monaghan",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Tullamore",
+"slug": "tullamore",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Castlerea",
+"slug": "castlerea",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Sligo",
+"slug": "sligo",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Cahir",
+"slug": "cahir",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Nenagh",
+"slug": "nenagh",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Waterford",
+"slug": "waterford",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Athlone",
+"slug": "athlone",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Mullingar",
+"slug": "mullingar",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Enniscorthy",
+"slug": "enniscorthy",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+},
+{
+"name": "Arklow",
+"slug": "arklow",
+"country": "Ирландия",
+"url": "https://www.ncts.ie/"
+}
+]
+},
+{
+"part": "notice-of-marriage",
+"lang": "en",
+"h1": "Marriage notification appointment in {city}",
+"place": "HSE civil registration office in {city}",
+"service": "marriage notification",
+"release": "The appointment to give the compulsory three months' notice of marriage can be booked online with the civil registration service or by phone. Both partners must attend in person.",
+"portal_url": "https://www.crsappointments.ie/CeremonyPlanner.Ireland/",
+"ru_office": "Отдел записи актов гражданского состояния HSE (Ирландия)",
+"ru_service": "Подача уведомления о браке за три месяца до свадьбы",
+"ru_client": "Пары, которые женятся в Ирландии",
+"ru_scarcity": "Дефицит не проверен для Роскоммона. HSE на странице без даты пишет, что места в ближайшие три месяца может не быть.",
+"ru_blockers": "Вход гостем, учётной записи не надо. Правил о третьих лицах не видели; оба партнёра приходят лично. По gov.ie онлайн-запись есть ещё в Каване, Корке, Голуэе, Керри, Лауте, Мейо, Мите, Монахане и Уэксфорде — их можно добавить после проверки. В Корке и Керри, по письму HSE от 23.01.2026, часть новых записей приостановлена.",
+"profit": 2,
+"cities": [
+{
+"name": "Roscommon",
+"slug": "roscommon",
+"country": "Ирландия",
+"url": "https://www2.hse.ie/services/civil-registration-services/civil-registration-service-roscommon-3/"
+}
+]
+},
+{
+"part": "israeli-passport",
+"lang": "en",
+"h1": "Israeli passport appointment in {city}",
+"place": "Population and Immigration Authority bureau in {city}",
+"service": "Israeli passport and identity card",
+"release": "Appointments for biometric documents are booked online through the Israeli government's appointment system. From 1 January 2027 all bureaus of the Population and Immigration Authority receive visitors by appointment only.",
+"portal_url": "https://www.gov.il/he/Departments/news/schedule_appointment_for_biometric_docs",
+"ru_office": "Бюро Управления населения и иммиграции Израиля",
+"ru_service": "Биометрический паспорт и удостоверение личности Израиля",
+"ru_client": "Граждане Израиля, живущие в стране",
+"ru_scarcity": "Дефицит за 2026 год не проверен; ожидания в полгода из прессы относятся к 2022–2023 годам. Приём только по записи: Нетания и Петах-Тиква с 01.11.2026, все 55 бюро с 01.01.2027 — спрос может вырасти.",
+"ru_blockers": "Вход по номеру телефона с кодом из СМС и номеру удостоверения. В 2022–2023 министерство блокировало частных ботов, искавших места. Правила о записи за другого не найдено. Иерусалим, Хайфа и Беэр-Шева по официальному списку бюро не сверены.",
+"profit": 2,
+"cities": [
+{
+"name": "Netanya",
+"slug": "netanya",
+"country": "Израиль",
+"url": "https://www.gov.il/he/service/application_for_biometric_passport2"
+},
+{
+"name": "Petah Tikva",
+"slug": "petah-tikva",
+"country": "Израиль",
+"url": "https://www.gov.il/he/service/application_for_biometric_passport2"
+},
+{
+"name": "Jerusalem",
+"slug": "jerusalem",
+"country": "Израиль",
+"url": "https://www.gov.il/he/service/application_for_biometric_passport2"
+},
+{
+"name": "Haifa",
+"slug": "haifa",
+"country": "Израиль",
+"url": "https://www.gov.il/he/service/application_for_biometric_passport2"
+},
+{
+"name": "Be'er Sheva",
+"slug": "beer-sheva",
+"country": "Израиль",
+"url": "https://www.gov.il/he/service/application_for_biometric_passport2"
+}
+]
+},
+{
+"part": "israeli-passport",
+"lang": "en",
+"h1": "Israeli passport appointment in {city}",
+"place": "Israeli embassy or consulate in {city}",
+"service": "Israeli passport and consular services",
+"release": "Appointments at Israeli missions abroad are booked online through GoVisit, the Israeli government's appointment system.",
+"portal_url": "https://govisit.gov.il/",
+"ru_office": "Посольство или консульство Израиля",
+"ru_service": "Паспорт Израиля (выдача, продление) и другие консульские услуги",
+"ru_client": "Граждане Израиля, живущие за границей",
+"ru_scarcity": "Дефицит не проверен: жалоб и сроков ожидания за 2026 год не найдено.",
+"ru_blockers": "Анкета GoVisit не загрузилась, вход неизвестен (в Израиле — код из СМС). Правило о третьих лицах не указано. Простое продление Торонто и Майами принимают почтой: запись нужна в основном для первых документов, детей, утраченных документов и нотариальных действий. Сингапур: прямой ссылки на запись на странице нет — проверить до заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://embassies.gov.il/newyork/he/services"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://govisit.gov.il/he/app/appointment/512/512049/v2/questionnaire?unitid=1045"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://embassies.gov.il/miami/he/services/israeli-citizens/hrkt-msmk-nsyh-ysrly"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://govisit.gov.il/he/app/appointment/512/512049/v2/questionnaire?unitid=1009"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://govisit.gov.il/he/app/appointment/512/512049/v2/questionnaire?unitid=1040"
+},
+{
+"name": "Atlanta",
+"slug": "atlanta",
+"country": "США",
+"url": "https://govisit.gov.il/he/app/appointment/512/512049/v2/questionnaire?unitid=1035"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://govisit.gov.il/he/app/appointment/512/512049/v2/questionnaire?unitid=1003"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://embassies.gov.il/houston/he/services"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://embassies.gov.il/usa/he/services"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://embassies.gov.il/toronto/he/services/israeli-citizens/hrkt-msmk-nsyh-ysrly"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://govisit.gov.il/he/app/appointment/512/512049/v2/questionnaire?unitid=1022"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://govisit.gov.il/he/app/appointment/512/512049/v2/questionnaire?unitid=1039"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://govisit.gov.il/he/app/appointment/512/512049/v2/questionnaire?unitid=3"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://govisit.gov.il/he/app/appointment/512/512049/v2/questionnaire?unitid=1043"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://govisit.gov.il/he/app/appointment/512/512049/v2/questionnaire?unitid=1013"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://embassies.gov.il/austria/he/services/israeli-citizens/hrkt-msmk-nsyh-ysrly"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://embassies.gov.il/cyprus/he/services/israeli-citizens/hrkt-msmk-nsyh-ysrly"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://embassies.gov.il/russia/he/services/israeli-citizens/hrkt-msmk-nsyh-ysrly"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://embassies.gov.il/singapore/en/services"
+}
+]
+},
+{
+"part": "asseverazione-traduzioni-perizie",
+"lang": "it",
+"h1": "Asseverazione di traduzioni e perizie a {city}",
+"place": "Ufficio asseverazioni di {city}",
+"service": "Giuramento di traduzioni e perizie",
+"release": "L'appuntamento per giurare traduzioni e perizie si prenota online, nel calendario indicato dal tribunale. Il giuramento è reso di persona dal traduttore o dal perito, non dalla parte interessata.",
+"portal_url": "https://www.fallcoweb.it/prenotazioni/roma/asseveramento",
+"ru_office": "Суд, отдел присяжных переводов и экспертиз",
+"ru_service": "Присяга переводчика или эксперта (asseverazione)",
+"ru_client": "Переводчики, эксперты и люди, которым нужен присяжный перевод документов",
+"ru_scarcity": "Дефицит не проверен: свидетельств 2026 года нет. В Риме до 60 записей в день, каждые 5 минут с 9 до 14.",
+"ru_blockers": "Рим — Fallcoweb, вход не замечен, не больше 15 актов на человека. Пезаро и Фано — Astalegale, адрес ведёт на страницу входа, до 5 актов на запись и 2 записи в день. Присягает лично переводчик, не заинтересованное лицо. Запрета записывать за другого не нашли. До заказа открыть форму Astalegale и проверить свободные дни.",
+"profit": 2,
+"cities": [
+{
+"name": "Roma",
+"slug": "roma",
+"country": "Италия",
+"url": "https://www.fallcoweb.it/prenotazioni/roma/asseveramento"
+},
+{
+"name": "Pesaro",
+"slug": "pesaro",
+"country": "Италия",
+"url": "https://gestionale.astalegale.net/webapp/login.aspx"
+},
+{
+"name": "Fano",
+"slug": "fano",
+"country": "Италия",
+"url": "https://gestionale.astalegale.net/webapp/login.aspx"
+}
+]
+},
+{
+"part": "passeport-ivoirien",
+"lang": "fr",
+"h1": "Rendez-vous passeport ivoirien – {city}",
+"place": "Ambassade ou consulat de Côte d'Ivoire – {city}",
+"service": "Passeport biométrique ivoirien",
+"release": "Le rendez-vous d'enrôlement se prend en ligne sur monpasseport.ci, rubrique Ambassade. Le demandeur choisit la date et le créneau, règle les frais en ligne, puis reçoit une confirmation par e-mail.",
+"portal_url": "https://www.monpasseport.ci",
+"ru_office": "Посольство или консульство Кот-д'Ивуара",
+"ru_service": "Биометрический паспорт Кот-д'Ивуара: запись на сдачу биометрии",
+"ru_client": "Граждане Кот-д'Ивуара за границей",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись на monpasseport.ci (почта); сбор 115,50 евро платится при записи. Календари по городам за входом, их не открывали: до заказа проверить, что город есть в списке и даёт время. Правило о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Londres",
+"slug": "londres",
+"country": "Великобритания",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Riyad",
+"slug": "riyad",
+"country": "Саудовская Аравия",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Vienne",
+"slug": "vienne",
+"country": "Австрия",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Bruxelles",
+"slug": "bruxelles",
+"country": "Бельгия",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Brasilia",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Ouagadougou",
+"slug": "ouagadougou",
+"country": "Буркина-Фасо",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Pékin",
+"slug": "pekin",
+"country": "Китай",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Séoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Le Caire",
+"slug": "le-caire",
+"country": "Египет",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Libreville",
+"slug": "libreville",
+"country": "Габон",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Conakry",
+"slug": "conakry",
+"country": "Гвинея",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "New Delhi",
+"slug": "new-delhi",
+"country": "Индия",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Tel-Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Bamako",
+"slug": "bamako",
+"country": "Мали",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Mexico",
+"slug": "mexico",
+"country": "Мексика",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "La Haye",
+"slug": "la-haye",
+"country": "Нидерланды",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Moscou",
+"slug": "moscou",
+"country": "Россия",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Berne",
+"slug": "berne",
+"country": "Швейцария",
+"url": "https://www.monpasseport.ci"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://www.monpasseport.ci"
+}
+]
+},
+{
+"part": "jamaican-passport",
+"lang": "en",
+"h1": "Jamaican passport appointment in {city}",
+"place": "Jamaican diplomatic mission in {city}",
+"service": "Jamaican passport",
+"release": "Passport appointments are booked online on the mission's own booking page. The appointment is made in the applicant's name.",
+"portal_url": "https://jhcukconsular.youcanbook.me/",
+"ru_office": "Посольство, генконсульство или высокая комиссия Ямайки",
+"ru_service": "Паспорт Ямайки, гражданство и другие консульские записи",
+"ru_client": "Граждане Ямайки за границей",
+"ru_scarcity": "Доказан только в Лондоне: в декабре 2026 страницы записи показывали август — декабрь 2026 полностью занятыми, места на январь — июль 2027 открываются 30–31 декабря 2026. По Нью-Йорку и Вашингтону дефицит не проверен.",
+"ru_blockers": "Вход не замечен. Нью-Йорк: записать может другой человек, если в записи имя заявителя. Вашингтон: одна запись на заявителя. Лондон: один заявитель на запись; гражданство — отдельная страница jhcukconsular-3.youcanbook.me. Часть взрослых продлений делается онлайн через PICA без визита.",
+"profit": 3,
+"cities": [
+{
+"name": "Washington DC",
+"slug": "washington-dc",
+"country": "США",
+"url": "https://jaembassydcconsularservices.youcanbook.me/"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://congenjamaica-ny.org/appointments/"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"fact": "In December 2026 the Jamaican High Commission's booking page showed August to December 2026 as fully booked and said that slots for January to July 2027 would become available between 30 and 31 December. The page advises checking daily for cancellations.",
+"url": "https://jhcukconsular.youcanbook.me/"
+}
+]
+}
+]

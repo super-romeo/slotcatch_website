@@ -1,0 +1,4817 @@
+[
+{
+"part": "pica-appointment",
+"lang": "en",
+"h1": "PICA appointment in {city}, Jamaica",
+"place": "PICA office in {city}",
+"service": "Passport, immigration and citizenship",
+"release": "Visits to PICA are booked through its Online Appointment System, where the customer chooses a service and a branch. The email address is confirmed with a code before the booking is made.",
+"portal_url": "https://www.pica.gov.jm/appointments/new-appointment.html",
+"ru_office": "PICA — паспортное, иммиграционное и гражданское ведомство Ямайки",
+"ru_service": "Визит за паспортом, по иммиграции и гражданству",
+"ru_client": "Жители Ямайки и иностранцы на Ямайке",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Учётной записи нет, но почта подтверждается кодом; в форме есть поле номера паспорта. Список услуг по филиалам не виден, условия не прочитаны. Мей-Пен и Порт-Антонио — только одиночные записи. До заказа прочитать условия и проверить услугу филиала.",
+"profit": 2,
+"cities": [
+{
+"name": "Kingston",
+"slug": "kingston",
+"country": "Ямайка",
+"url": "https://www.pica.gov.jm/appointments/new-appointment.html"
+},
+{
+"name": "Montego Bay",
+"slug": "montego-bay",
+"country": "Ямайка",
+"url": "https://www.pica.gov.jm/appointments/new-appointment.html"
+},
+{
+"name": "Mandeville",
+"slug": "mandeville",
+"country": "Ямайка",
+"url": "https://www.pica.gov.jm/appointments/new-appointment.html"
+},
+{
+"name": "May Pen",
+"slug": "may-pen",
+"country": "Ямайка",
+"url": "https://www.pica.gov.jm/appointments/new-appointment.html"
+},
+{
+"name": "Saint Ann",
+"slug": "saint-ann",
+"country": "Ямайка",
+"url": "https://www.pica.gov.jm/appointments/new-appointment.html"
+},
+{
+"name": "Port Antonio",
+"slug": "port-antonio",
+"country": "Ямайка",
+"url": "https://www.pica.gov.jm/appointments/new-appointment.html"
+}
+]
+},
+{
+"part": "japan-visa",
+"lang": "en",
+"h1": "Japan visa appointment in {city}",
+"place": "Japan Visa Application Centre (VFS Global) in {city}",
+"service": "Japan visa",
+"release": "Appointments at the Japan visa application centre are booked online through VFS Global.",
+"portal_url": "https://visa.vfsglobal.com/ind/en/jpn/",
+"ru_office": "Визовый центр Японии (VFS Global)",
+"ru_service": "Виза в Японию",
+"ru_client": "Жители Индии, Бангладеш и Бали: туристы, студенты, работники",
+"ru_scarcity": "На 2026 год не доказан. Дакка: посольство пишет об ожидании больше месяца в сезон (страница от 24.10.2024, в декабре 2026 ещё висела). Бангалор: жалобы в сентябре 2025, VFS их оспорил. По остальным дефицит не проверен.",
+"ru_blockers": "Формы записи не открывали, нужен ли вход — неизвестно. Правила о третьих лицах не найдены. В Ченнаи, Хайдарабаде, Кочи и Пудучерри запись обязательна со 2 марта 2026. Дакка: места, снятые в тот же день, отдают ожидающим в центре. Бали: онлайн-запись известна из выдачи поиска, проверить до заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Bali",
+"slug": "bali",
+"country": "Индонезия",
+"url": "https://visa.vfsglobal.com/idn/ja/jpn/book-an-appointment"
+},
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://visa.vfsglobal.com/bgd/en/jpn",
+"fact": "In December 2026 the website of the Embassy of Japan in Bangladesh stated that slots for the month after next generally open on the 15th of each month and that the wait can exceed one month in busy seasons.",
+"source": "https://www.bd.emb-japan.go.jp/itpr_en/visa.html"
+}
+]
+},
+{
+"part": "viza-yaponiya",
+"lang": "ru",
+"h1": "Запись на визу в Японию — {city}",
+"place": "Визовый центр Японии (VFS Global) — {city}",
+"service": "Виза в Японию",
+"release": "Документы на визу принимают по предварительной записи через сайт VFS Global. В феврале 2026 года VFS Global сообщал, что места открываются или обновляются ежедневно и достаются в порядке очереди, а их число определяет дипломатическое представительство Японии.",
+"portal_url": "https://visa.vfsglobal.com/rus/ru/jpn/attend-centre",
+"ru_office": "Визовый центр Японии (VFS Global)",
+"ru_service": "Виза в Японию",
+"ru_client": "Жители России, едущие в Японию",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке мест не нашли. Центры работают с 12 февраля 2026.",
+"ru_blockers": "Форму записи не открывали: проверить вход, оплату и правила о третьих лицах. На странице есть также Иркутск и Хабаровск.",
+"profit": 2,
+"cities": [
+{
+"name": "Москва",
+"slug": "moskva",
+"country": "Россия",
+"url": "https://visa.vfsglobal.com/rus/ru/jpn/attend-centre"
+},
+{
+"name": "Санкт-Петербург",
+"slug": "sankt-peterburg",
+"country": "Россия",
+"url": "https://visa.vfsglobal.com/rus/ru/jpn/attend-centre"
+}
+]
+},
+{
+"part": "japanese-passport",
+"lang": "en",
+"h1": "Japanese passport appointment in {city}",
+"place": "Japanese embassy or consulate in {city}",
+"service": "Japanese passport and consular services",
+"release": "Visits to the consular counter are booked online through the page of the Japanese mission.",
+"portal_url": "https://www.ny.us.emb-japan.go.jp/itpr_en/appointment.html",
+"ru_office": "Посольство или генконсульство Японии",
+"ru_service": "Японский паспорт, справки и другие визиты к консулу",
+"ru_client": "Граждане Японии за границей; частью те же календари — для визы",
+"ru_scarcity": "Доказан только в Нью-Йорке: консульство 25.05.2026 писало, что записаться очень трудно. Лондон 05.03.2026 объявлял об ограниченном числе мест (по выдаче поиска). По остальным дефицит не проверен.",
+"ru_blockers": "На rsvsys.jp учётная запись не нужна, номер записи приходит на почту. Куала-Лумпур снимает двойные записи. Правил о третьих лицах не нашли. Страница записи Лондона отдала 404. Эдинбург, Перт, Окленд и Янгон не открывали; в Осло и Окленде до заказа проверить, что календарь принимает на паспорт.",
+"profit": 3,
+"cities": [
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://malaysia.rsvsys.jp/reservations/calendar",
+"fact": "Since July 2026 the Embassy of Japan in Kuala Lumpur has used a new online calendar that opens one month ahead."
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://nor-emb.rsvsys.jp/"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://cgjvancouver.rsvsys.jp/reservations/calendar"
+},
+{
+"name": "Calgary",
+"slug": "calgary",
+"country": "Канада",
+"url": "https://cgjcalgary.rsvsys.jp"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.uk.emb-japan.go.jp/itpr_ja/madoguchi_yoyaku.html",
+"fact": "In March 2026 the Embassy of Japan in London announced that appointment availability was limited; a new booking system took over for visits from 30 March 2026."
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://www.edinburgh.uk.emb-japan.go.jp/itpr_ja/11_000001_00333.html"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://www.ny.us.emb-japan.go.jp/itpr_en/appointment.html",
+"fact": "In May 2026 the Consulate General of Japan in New York reported that appointments were very hard to get because of high demand and limited availability."
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://www.sg.emb-japan.go.jp/itpr_ja/11_000001_00505.html"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://www.sydney.au.emb-japan.go.jp/itpr_ja/online_appointment_booking_en.html"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://www.perth.au.emb-japan.go.jp/files/100834458.pdf"
+},
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"url": "https://www.auckland.nz.emb-japan.go.jp/itpr_en/visa_yoyaku.html"
+},
+{
+"name": "Yangon",
+"slug": "yangon",
+"country": "Мьянма",
+"url": "https://www.mm.emb-japan.go.jp/itpr_en/onlinebooking_en.html"
+}
+]
+},
+{
+"part": "foreign-licence-conversion-japan",
+"lang": "en",
+"h1": "Foreign licence conversion in {city}, Japan",
+"place": "Driver licence centre in {city}",
+"service": "Foreign driving licence conversion",
+"release": "First-time applicants for licence conversion (gaimen kirikae) book the document review online with the prefectural police. The applicant attends the review in person.",
+"portal_url": "https://www.npa.go.jp/policies/application/license_renewal/index.html",
+"ru_office": "Центр водительских прав полиции префектуры",
+"ru_service": "Обмен иностранных прав на японские (гаймен кирикаэ), проверка документов",
+"ru_client": "Иностранцы, живущие в Японии",
+"ru_scarcity": "Дефицит не проверен. Косвенно: соседняя Гифу в апреле 2026 писала о двух месяцах ожидания проверки документов. Гумма открывает запись раундами, ближайший — 19 января 2027 в 09:00.",
+"ru_blockers": "Подавать документы через представителя в Айти нельзя, заявитель приходит сам; без японского нужен переводчик. В Гумме нужен адрес в префектуре, двойные записи недействительны. Мацуэ: запись на несколько дней сразу не принимают. Саму форму Айти не видели — открыть до заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Matsue",
+"slug": "matsue",
+"country": "Япония",
+"url": "https://ttzk.graffer.jp/pref-shimane/booth-reserve/pages/6115670438095767945/reservation-time",
+"fact": "As of December 2026 the Shimane police release document review slots in Matsue at irregular times, one month at a time."
+}
+]
+},
+{
+"part": "jft-basic-test",
+"lang": "en",
+"h1": "JFT-Basic test booking in {city}",
+"place": "Prometric test centre in {city}",
+"service": "JFT-Basic Japanese test",
+"release": "Seats are booked online on the Prometric reservation site with the candidate's own Prometric ID, and reservations open in rounds. A booking cannot be cancelled, only changed while seats remain. Candidates may not give their Prometric ID and password to third parties.",
+"portal_url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1",
+"ru_office": "Центр тестирования Prometric (экзамен Японского фонда)",
+"ru_service": "Экзамен JFT-Basic для визы работника (SSW)",
+"ru_client": "Кандидаты на работу в Японии по визе «особые навыки»",
+"ru_scarcity": "Нехватка подтверждена уведомлениями Prometric по Непалу (13.02.2026) и Мьянме (15.06.2026): мест мало, долгое ожидание места не гарантирует. По остальным городам дефицит не проверен.",
+"ru_blockers": "Серьёзно: номер и пароль Prometric нельзя давать третьим лицам; в июле 2024 кандидатов в Индонезии просили не пользоваться посредниками. Одна запись Prometric на человека, отмены и возврата нет. Не доказано, что JFT-Basic сдают в каждом зарубежном центре, — сверить город до заказа.",
+"profit": 3,
+"cities": [
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Phnom Penh",
+"slug": "phnom-penh",
+"country": "Камбоджа",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Gurgaon",
+"slug": "gurgaon",
+"country": "Индия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Bengaluru",
+"slug": "bengaluru",
+"country": "Индия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Guwahati",
+"slug": "guwahati",
+"country": "Индия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Surabaya",
+"slug": "surabaya",
+"country": "Индонезия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Bandung",
+"slug": "bandung",
+"country": "Индонезия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Yogyakarta",
+"slug": "yogyakarta",
+"country": "Индонезия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Medan",
+"slug": "medan",
+"country": "Индонезия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Semarang",
+"slug": "semarang",
+"country": "Индонезия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Denpasar",
+"slug": "denpasar",
+"country": "Индонезия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Manado",
+"slug": "manado",
+"country": "Индонезия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Makassar",
+"slug": "makassar",
+"country": "Индонезия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Padang",
+"slug": "padang",
+"country": "Индонезия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Ulaanbaatar",
+"slug": "ulaanbaatar",
+"country": "Монголия",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Yangon",
+"slug": "yangon",
+"country": "Мьянма",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1",
+"fact": "For Myanmar, Prometric opened rounds on 27 May and 28 July 2026 at about 13:30 and warned in June 2026 that seats were limited and a long wait might not end in a booking. Candidates may not give their Prometric ID and password to third parties, and a booking cannot be cancelled."
+},
+{
+"name": "Mandalay",
+"slug": "mandalay",
+"country": "Мьянма",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1",
+"fact": "For Myanmar, Prometric opened rounds on 27 May and 28 July 2026 at about 13:30 and warned in June 2026 that seats were limited and a long wait might not end in a booking. Candidates may not give their Prometric ID and password to third parties, and a booking cannot be cancelled."
+},
+{
+"name": "Kathmandu",
+"slug": "kathmandu",
+"country": "Непал",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1",
+"fact": "For Nepal, Prometric opened a reservation round on 7 April 2026 at about 12:45 and warned in February 2026 that seats were limited. Candidates may not give their Prometric ID and password to third parties, and a booking cannot be cancelled."
+},
+{
+"name": "Lalitpur",
+"slug": "lalitpur",
+"country": "Непал",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1",
+"fact": "For Nepal, Prometric opened a reservation round on 7 April 2026 at about 12:45 and warned in February 2026 that seats were limited. Candidates may not give their Prometric ID and password to third parties, and a booking cannot be cancelled."
+},
+{
+"name": "Pokhara",
+"slug": "pokhara",
+"country": "Непал",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1",
+"fact": "For Nepal, Prometric opened a reservation round on 7 April 2026 at about 12:45 and warned in February 2026 that seats were limited. Candidates may not give their Prometric ID and password to third parties, and a booking cannot be cancelled."
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Cebu",
+"slug": "cebu",
+"country": "Филиппины",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Davao",
+"slug": "davao",
+"country": "Филиппины",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Tashkent",
+"slug": "tashkent",
+"country": "Узбекистан",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Da Nang",
+"slug": "da-nang",
+"country": "Вьетнам",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Sapporo",
+"slug": "sapporo",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Sendai",
+"slug": "sendai",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Kanazawa",
+"slug": "kanazawa",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Nagoya",
+"slug": "nagoya",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Osaka",
+"slug": "osaka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Matsue",
+"slug": "matsue",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Hiroshima",
+"slug": "hiroshima",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Takamatsu",
+"slug": "takamatsu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Saga",
+"slug": "saga",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+},
+{
+"name": "Naha",
+"slug": "naha",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/en/ssw/test_list/archives/1"
+}
+]
+},
+{
+"part": "practical-driving-test",
+"lang": "en",
+"h1": "Practical driving test booking in {city}",
+"place": "Driver and Vehicle Standards, {city}",
+"service": "Practical driving test",
+"release": "Driving tests are booked online on the government website: the candidate enters a surname, driver number and postcode, picks a free date and time in the calendar and pays by card.",
+"portal_url": "https://www.gov.je/dvs/Pages/Bookyourtestonline.aspx",
+"ru_office": "Служба водителей и транспорта Джерси (DVS)",
+"ru_service": "Практический экзамен на права (также теория)",
+"ru_client": "Ученики-водители на острове Джерси",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Учётной записи нет; нужны фамилия, номер водителя, индекс, номер свидетельства о теории и оплата картой при записи. Запрета записывать за другого в прочитанной части условий нет. Перенос и отмена бесплатны за 3 рабочих дня. Island Knowledge и PSV онлайн не записывают.",
+"profit": 2,
+"cities": [
+{
+"name": "Jersey",
+"slug": "jersey",
+"country": "Великобритания",
+"url": "https://www.gov.je/dvs/Pages/Bookyourtestonline.aspx"
+}
+]
+},
+{
+"part": "jlpt-exam",
+"lang": "en",
+"h1": "JLPT registration in {city}",
+"place": "Copenhagen Business School, {city}",
+"service": "JLPT Japanese exam",
+"release": "Registration opens once a year through an online form on the Copenhagen Business School website. For the December 2026 exam it ran from 19 August to 5 October 2026, and the school reports that every place was taken.",
+"portal_url": "https://www.cbs.dk/jlpt",
+"ru_office": "Копенгагенская школа бизнеса (CBS)",
+"ru_service": "Экзамен по японскому JLPT",
+"ru_client": "Изучающие японский в Дании",
+"ru_scarcity": "Доказан: на декабрь 2026 заняты все места (страница прочитана 26.12.2026). Как быстро — не сказано.",
+"ru_blockers": "Вход не замечен, ссылка на форму появляется при открытии набора. Правил о третьих лицах не нашли. Дата набора 2027 года не названа.",
+"profit": 3,
+"cities": [
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://www.cbs.dk/jlpt",
+"source": "https://www.cbs.dk/jlpt"
+}
+]
+},
+{
+"part": "jlpt-exam",
+"lang": "en",
+"h1": "JLPT registration in {city}",
+"place": "Vancouver Japanese Language School, {city}",
+"service": "JLPT Japanese exam",
+"release": "Registration is online only and closes once capacity is reached; there is no waiting list. For the July 2027 test it opens in late March 2027 for BC residents and in early April 2027 for everyone else.",
+"portal_url": "https://vjls-jh.com/jlpt-exam/",
+"ru_office": "Ванкуверская школа японского языка (VJLS-JH)",
+"ru_service": "Экзамен по японскому JLPT",
+"ru_client": "Изучающие японский в Британской Колумбии и других провинциях",
+"ru_scarcity": "Доказан: на июль 2026 заполнились все уровни (по выдаче поиска сайта школы и списку Японского фонда).",
+"ru_blockers": "Учётная запись не упомянута. Имя должно совпасть с удостоверением и потом не меняется. Правил о третьих лицах не нашли. Жителям провинции набор открывается раньше — спросить адрес клиента.",
+"profit": 4,
+"cities": [
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://vjls-jh.com/jlpt-exam/",
+"fact": "For the July 2026 test the Vancouver Japanese Language School reported that registration had reached capacity at all levels.",
+"source": "https://vjls-jh.com/jlpt-exam/"
+}
+]
+},
+{
+"part": "jlpt-registration-japan",
+"lang": "en",
+"h1": "JLPT registration in {city}, Japan",
+"place": "JLPT test area {city}",
+"service": "JLPT Japanese exam",
+"release": "Applications are made online with a MyJLPT ID, twice a year, for the July and December exams. For December 2026 they opened on 24 August; N3 to N5 closed on 27 August and N1 and N2 on 31 August, ahead of the planned 7 September deadline. The candidate chooses a test area, not a specific site.",
+"portal_url": "https://info.jees-jlpt.jp/",
+"ru_office": "Центр приёма заявок JLPT (JEES)",
+"ru_service": "Экзамен по японскому JLPT в Японии",
+"ru_client": "Иностранцы, живущие в Японии",
+"ru_scarcity": "Доказан: на декабрь 2026 N3–N5 закрылись через три дня, N1–N2 — через неделю, раньше срока 7 сентября. N3 в Токио и Осаке ненадолго открывали 2 сентября.",
+"ru_blockers": "Нужна запись MyJLPT; чужую почту указывать запрещено — брать почту самого клиента. В 2026 году в Японии сдают в основном постоянные и долгосрочные жители. Условия за входом не прочитаны. Районов несколько, страница заведена на Токио.",
+"profit": 4,
+"cities": [
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://info.jees-jlpt.jp/",
+"fact": "On 2 September 2026 the JLPT application center briefly reopened N3 applications in Tokyo and Osaka and closed them again the same day.",
+"source": "https://unseen-japan.com/jlpt-seats-japan-visas/"
+}
+]
+},
+{
+"part": "mawid-sifara-urduniya",
+"lang": "ar",
+"h1": "حجز موعد السفارة الأردنية في {city}",
+"place": "السفارة الأردنية في {city}",
+"service": "الخدمات القنصلية الأردنية",
+"release": "تُحجز مواعيد مراجعة السفارة عبر البوابة الإلكترونية لوزارة الخارجية الأردنية، ومنها مواعيد معاملات الأحوال المدنية واستلام الوثائق. بدأ العمل بالبوابة الجديدة في 8 ديسمبر 2025.",
+"portal_url": "https://mofaeportalonline.mfa.gov.jo",
+"ru_office": "Посольство Иордании",
+"ru_service": "Консульские визиты: гражданское состояние, паспорт, доверенности",
+"ru_client": "Граждане Иордании в США",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись на портале министерства (или приложение Sanad). Портал от нас не открылся — проверить до заказа. Правил о третьих лицах не нашли.",
+"profit": 2,
+"cities": [
+{
+"name": "واشنطن",
+"slug": "washington",
+"country": "США",
+"url": "https://mofaeportalonline.mfa.gov.jo"
+}
+]
+},
+{
+"part": "zapis-konsulstvo-kazahstana",
+"lang": "ru",
+"h1": "Запись в консульство Казахстана — {city}",
+"place": "Консульство Казахстана — {city}",
+"service": "Консульские услуги Казахстана",
+"release": "Очередь в консульство бронируют онлайн на странице представительства на портале gov.kz. По сообщению на странице бронирования, новая дата открывается ежедневно в 00:00 по UTC.",
+"portal_url": "https://www.gov.kz/memleket/entities/mfa-berlin/online-booking?lang=ru",
+"ru_office": "Посольство или консульство Казахстана",
+"ru_service": "Паспорт, гражданство, ЗАГС, нотариат и другие консульские услуги",
+"ru_client": "Граждане Казахстана за границей",
+"ru_scarcity": "Подтверждён только в Бонне: просят бронировать за 7–8 месяцев (страница прочитана 26.12.2026). По остальным городам дефицит не проверен.",
+"ru_blockers": "Вход для открытия формы не нужен, подтверждение идёт на почту заявителя. Правил о третьих лицах не нашли. Список услуг виден не везде: до заказа проверить, что город принимает на паспорт. У Пекина на сайте нет ссылки на запись.",
+"profit": 2,
+"cities": [
+{
+"name": "Бонн",
+"slug": "bonn",
+"country": "Германия",
+"url": "https://www.gov.kz/memleket/entities/mfa-berlin/online-booking?lang=ru",
+"fact": "В декабре 2026 года на странице посольства Казахстана в Германии висела просьба к жителям Северного Рейна — Вестфалии бронировать время в Бонне за 7–8 месяцев."
+},
+{
+"name": "Берлин",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.gov.kz/memleket/entities/mfa-berlin/online-booking?lang=ru"
+},
+{
+"name": "Франкфурт",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://www.gov.kz/memleket/entities/mfa-frankfurt/online-booking?lang=ru"
+},
+{
+"name": "Мюнхен",
+"slug": "myunhen",
+"country": "Германия",
+"url": "https://www.gov.kz/memleket/entities/mfa-munich/online-booking?lang=ru"
+},
+{
+"name": "Москва",
+"slug": "moskva",
+"country": "Россия",
+"url": "https://www.gov.kz/memleket/entities/mfa-moscow/online-booking?lang=ru"
+},
+{
+"name": "Казань",
+"slug": "kazan",
+"country": "Россия",
+"url": "https://www.gov.kz/memleket/entities/mfa-kazan/online-booking?lang=ru"
+},
+{
+"name": "Омск",
+"slug": "omsk",
+"country": "Россия",
+"url": "https://www.gov.kz/memleket/entities/mfa-omsk/online-booking?lang=ru"
+},
+{
+"name": "Екатеринбург",
+"slug": "ekaterinburg",
+"country": "Россия",
+"url": "https://www.gov.kz/memleket/entities/mfa-ekaterinburg/online-booking?lang=ru"
+},
+{
+"name": "Астрахань",
+"slug": "astrahan",
+"country": "Россия",
+"url": "https://www.gov.kz/memleket/entities/mfa-astrakhan/online-booking?lang=ru"
+},
+{
+"name": "Лондон",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.gov.kz/memleket/entities/mfa-london/online-booking?lang=ru"
+},
+{
+"name": "Париж",
+"slug": "parizh",
+"country": "Франция",
+"url": "https://www.gov.kz/memleket/entities/mfa-paris/online-booking?lang=ru"
+},
+{
+"name": "Страсбург",
+"slug": "strasburg",
+"country": "Франция",
+"url": "https://www.gov.kz/memleket/entities/mfa-strasbourg/online-booking?lang=ru"
+},
+{
+"name": "Мадрид",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://www.gov.kz/memleket/entities/mfa-madrid/online-booking?lang=ru"
+},
+{
+"name": "Лиссабон",
+"slug": "lissabon",
+"country": "Португалия",
+"url": "https://www.gov.kz/memleket/entities/mfa-lisbon/online-booking?lang=ru"
+},
+{
+"name": "Брюссель",
+"slug": "bryussel",
+"country": "Бельгия",
+"url": "https://www.gov.kz/memleket/entities/mfa-brussels/online-booking?lang=ru"
+},
+{
+"name": "Гаага",
+"slug": "gaaga",
+"country": "Нидерланды",
+"url": "https://www.gov.kz/memleket/entities/mfa-hague/online-booking?lang=ru"
+},
+{
+"name": "Вена",
+"slug": "vena",
+"country": "Австрия",
+"url": "https://www.gov.kz/memleket/entities/mfa-vienna/online-booking?lang=ru"
+},
+{
+"name": "Берн",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://www.gov.kz/memleket/entities/mfa-bern/online-booking?lang=ru"
+},
+{
+"name": "Прага",
+"slug": "praga",
+"country": "Чехия",
+"url": "https://www.gov.kz/memleket/entities/mfa-prague/online-booking?lang=ru"
+},
+{
+"name": "Варшава",
+"slug": "varshava",
+"country": "Польша",
+"url": "https://www.gov.kz/memleket/entities/mfa-warsaw/online-booking?lang=ru"
+},
+{
+"name": "Будапешт",
+"slug": "budapesht",
+"country": "Венгрия",
+"url": "https://www.gov.kz/memleket/entities/mfa-budapest/online-booking?lang=ru"
+},
+{
+"name": "Братислава",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://www.gov.kz/memleket/entities/mfa-bratislava/online-booking?lang=ru"
+},
+{
+"name": "София",
+"slug": "sofiya",
+"country": "Болгария",
+"url": "https://www.gov.kz/memleket/entities/mfa-sofia/online-booking?lang=ru"
+},
+{
+"name": "Бухарест",
+"slug": "buharest",
+"country": "Румыния",
+"url": "https://www.gov.kz/memleket/entities/mfa-bucharest/online-booking?lang=ru"
+},
+{
+"name": "Афины",
+"slug": "afiny",
+"country": "Греция",
+"url": "https://www.gov.kz/memleket/entities/mfa-athens/online-booking?lang=ru"
+},
+{
+"name": "Загреб",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://www.gov.kz/memleket/entities/mfa-zagreb/online-booking?lang=ru"
+},
+{
+"name": "Стокгольм",
+"slug": "stokgolm",
+"country": "Швеция",
+"url": "https://www.gov.kz/memleket/entities/mfa-stockholm/online-booking?lang=ru"
+},
+{
+"name": "Осло",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://www.gov.kz/memleket/entities/mfa-oslo/online-booking?lang=ru"
+},
+{
+"name": "Хельсинки",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://www.gov.kz/memleket/entities/mfa-helsinki/online-booking?lang=ru"
+},
+{
+"name": "Рига",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://www.gov.kz/memleket/entities/mfa-riga/online-booking?lang=ru"
+},
+{
+"name": "Вильнюс",
+"slug": "vilnyus",
+"country": "Литва",
+"url": "https://www.gov.kz/memleket/entities/mfa-vilnius/online-booking?lang=ru"
+},
+{
+"name": "Минск",
+"slug": "minsk",
+"country": "Белоруссия",
+"url": "https://www.gov.kz/memleket/entities/mfa-minsk/online-booking?lang=ru"
+},
+{
+"name": "Нью-Йорк",
+"slug": "nyu-york",
+"country": "США",
+"url": "https://www.gov.kz/memleket/entities/mfa-newyork/online-booking?lang=ru"
+},
+{
+"name": "Вашингтон",
+"slug": "vashington",
+"country": "США",
+"url": "https://www.gov.kz/memleket/entities/mfa-washington/online-booking?lang=ru"
+},
+{
+"name": "Сан-Франциско",
+"slug": "san-francisko",
+"country": "США",
+"url": "https://www.gov.kz/memleket/entities/mfa-san-francisko/online-booking?lang=ru"
+},
+{
+"name": "Торонто",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://www.gov.kz/memleket/entities/mfa-toronto/online-booking?lang=ru"
+},
+{
+"name": "Оттава",
+"slug": "ottava",
+"country": "Канада",
+"url": "https://www.gov.kz/memleket/entities/mfa-ottawa/online-booking?lang=ru"
+},
+{
+"name": "Мехико",
+"slug": "mehiko",
+"country": "Мексика",
+"url": "https://www.gov.kz/memleket/entities/mfa-mexico/online-booking?lang=ru"
+},
+{
+"name": "Дубай",
+"slug": "dubay",
+"country": "ОАЭ",
+"url": "https://www.gov.kz/memleket/entities/mfa-dubai/online-booking?lang=ru"
+},
+{
+"name": "Абу-Даби",
+"slug": "abu-dabi",
+"country": "ОАЭ",
+"url": "https://www.gov.kz/memleket/entities/mfa-abudhabi/online-booking?lang=ru"
+},
+{
+"name": "Доха",
+"slug": "doha",
+"country": "Катар",
+"url": "https://www.gov.kz/memleket/entities/mfa-doha/online-booking?lang=ru"
+},
+{
+"name": "Маскат",
+"slug": "maskat",
+"country": "Оман",
+"url": "https://www.gov.kz/memleket/entities/mfa-muscat/online-booking?lang=ru"
+},
+{
+"name": "Эр-Рияд",
+"slug": "er-riyad",
+"country": "Саудовская Аравия",
+"url": "https://www.gov.kz/memleket/entities/mfa-riyadh/online-booking?lang=ru"
+},
+{
+"name": "Джидда",
+"slug": "dzhidda",
+"country": "Саудовская Аравия",
+"url": "https://www.gov.kz/memleket/entities/mfa-jeddah/online-booking?lang=ru"
+},
+{
+"name": "Амман",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://www.gov.kz/memleket/entities/mfa-amman/online-booking?lang=ru"
+},
+{
+"name": "Бейрут",
+"slug": "beyrut",
+"country": "Ливан",
+"url": "https://www.gov.kz/memleket/entities/mfa-beirut/online-booking?lang=ru"
+},
+{
+"name": "Тель-Авив",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://www.gov.kz/memleket/entities/mfa-tel-aviv/online-booking?lang=ru"
+},
+{
+"name": "Каир",
+"slug": "kair",
+"country": "Египет",
+"url": "https://www.gov.kz/memleket/entities/mfa-cairo/online-booking?lang=ru"
+},
+{
+"name": "Аддис-Абеба",
+"slug": "addis-abeba",
+"country": "Эфиопия",
+"url": "https://www.gov.kz/memleket/entities/mfa-addis-ababa/online-booking?lang=ru"
+},
+{
+"name": "Претория",
+"slug": "pretoriya",
+"country": "ЮАР",
+"url": "https://www.gov.kz/memleket/entities/mfa-pretoria/online-booking?lang=ru"
+},
+{
+"name": "Тегеран",
+"slug": "tegeran",
+"country": "Иран",
+"url": "https://www.gov.kz/memleket/entities/mfa-tehran/online-booking?lang=ru"
+},
+{
+"name": "Горган",
+"slug": "gorgan",
+"country": "Иран",
+"url": "https://www.gov.kz/memleket/entities/mfa-gorgan/online-booking?lang=ru"
+},
+{
+"name": "Кабул",
+"slug": "kabul",
+"country": "Афганистан",
+"url": "https://www.gov.kz/memleket/entities/mfa-kabul/online-booking?lang=ru"
+},
+{
+"name": "Исламабад",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://www.gov.kz/memleket/entities/mfa-islamabad/online-booking?lang=ru"
+},
+{
+"name": "Нью-Дели",
+"slug": "nyu-deli",
+"country": "Индия",
+"url": "https://www.gov.kz/memleket/entities/mfa-delhi/online-booking?lang=ru"
+},
+{
+"name": "Ташкент",
+"slug": "tashkent",
+"country": "Узбекистан",
+"url": "https://www.gov.kz/memleket/entities/mfa-tashkent/online-booking?lang=ru"
+},
+{
+"name": "Самарканд",
+"slug": "samarkand",
+"country": "Узбекистан",
+"url": "https://www.gov.kz/memleket/entities/mfa-samarkand/online-booking?lang=ru"
+},
+{
+"name": "Бишкек",
+"slug": "bishkek",
+"country": "Киргизия",
+"url": "https://www.gov.kz/memleket/entities/mfa-bishkek/online-booking?lang=ru"
+},
+{
+"name": "Ош",
+"slug": "osh",
+"country": "Киргизия",
+"url": "https://www.gov.kz/memleket/entities/mfa-osh/online-booking?lang=ru"
+},
+{
+"name": "Душанбе",
+"slug": "dushanbe",
+"country": "Таджикистан",
+"url": "https://www.gov.kz/memleket/entities/mfa-dushanbe/online-booking?lang=ru"
+},
+{
+"name": "Ашхабад",
+"slug": "ashhabad",
+"country": "Туркмения",
+"url": "https://www.gov.kz/memleket/entities/mfa-ashgabat/online-booking?lang=ru"
+},
+{
+"name": "Баку",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://www.gov.kz/memleket/entities/mfa-baku/online-booking?lang=ru"
+},
+{
+"name": "Тбилиси",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://www.gov.kz/memleket/entities/mfa-tbilisi/online-booking?lang=ru"
+},
+{
+"name": "Улан-Батор",
+"slug": "ulan-bator",
+"country": "Монголия",
+"url": "https://www.gov.kz/memleket/entities/mfa-ulaanbaatar/online-booking?lang=ru"
+},
+{
+"name": "Гонконг",
+"slug": "gonkong",
+"country": "Гонконг",
+"url": "https://www.gov.kz/memleket/entities/mfa-hongkong/online-booking?lang=ru"
+},
+{
+"name": "Сеул",
+"slug": "seul",
+"country": "Южная Корея",
+"url": "https://www.gov.kz/memleket/entities/mfa-seoul/online-booking?lang=ru"
+},
+{
+"name": "Токио",
+"slug": "tokio",
+"country": "Япония",
+"url": "https://www.gov.kz/memleket/entities/mfa-tokyo/online-booking?lang=ru"
+},
+{
+"name": "Сингапур",
+"slug": "singapur",
+"country": "Сингапур",
+"url": "https://www.gov.kz/memleket/entities/mfa-singapore/online-booking?lang=ru"
+},
+{
+"name": "Куала-Лумпур",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://www.gov.kz/memleket/entities/mfa-kuala-lumpur/online-booking?lang=ru"
+},
+{
+"name": "Джакарта",
+"slug": "dzhakarta",
+"country": "Индонезия",
+"url": "https://www.gov.kz/memleket/entities/mfa-jakarta/online-booking?lang=ru"
+},
+{
+"name": "Ханой",
+"slug": "hanoy",
+"country": "Вьетнам",
+"url": "https://www.gov.kz/memleket/entities/mfa-hanoi/online-booking?lang=ru"
+}
+]
+},
+{
+"part": "elektronnaya-ochered-gruzovik-granica-kazakhstan",
+"lang": "ru",
+"h1": "Электронная очередь для грузовиков — {city}",
+"place": "Пункт пропуска «{city}», граница Казахстана",
+"service": "бронь времени проезда границы грузовиком",
+"release": "Пункт пропуска, дату и время проезда выбирают в календаре на официальном портале CarGoRuqsat. Бронь привязана к автомобилю и основному водителю, после подтверждения изменить её нельзя. Передавать и продавать бронь, по сообщению издания Informburo, запрещено.",
+"portal_url": "https://cgr.qoldau.kz/ru/start",
+"ru_office": "Автомобильный пункт пропуска Казахстана, портал CarGoRuqsat (Комитет государственных доходов)",
+"ru_service": "Бронь даты и времени проезда границы грузовиком",
+"ru_client": "Перевозчики и водители грузовиков, в том числе иностранные без казахстанской сим-карты",
+"ru_scarcity": "Дефицит в 2026 году не доказан. Informburo, 20.04.2026, Карасу: без электронного талона не пускают, ждут сутки и дольше, водители платят помощникам 6 000–10 000 тенге при сборе 4 325. На Нур Жолы заторы к марту 2026 ушли. Нехватка на Достыке и Нур Жолы (занято на 2–3 недели) — данные октября 2024.",
+"ru_blockers": "Нужна учётная запись с кодом по SMS на казахстанскую сим-карту. По словам водителя в Informburo, передавать и продавать бронь строго запрещено; официальный текст (приказ № 707) не прочитан — прочесть до первого заказа. Не доказано, что каждый пункт принимает брони (по гиду 2026 года, на границе с Россией — 24 пункта); проверить нужный пункт и горизонт календаря.",
+"profit": 2,
+"cities": [
+{
+"name": "Бахты",
+"slug": "bahty",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Достык",
+"slug": "dostyk",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Калжат",
+"slug": "kalzhat",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Майкапшагай",
+"slug": "maykapshagay",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Нур Жолы",
+"slug": "nur-zholy",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Атамекен",
+"slug": "atameken",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Б. Конысбаева",
+"slug": "b-konysbaeva",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Казыгурт",
+"slug": "kazygurt",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Капланбек",
+"slug": "kaplanbek",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Сырдарья",
+"slug": "syrdarya",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Тажен",
+"slug": "tazhen",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Целинный",
+"slug": "celinnyy",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Темир-Баба",
+"slug": "temir-baba",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Порт Курык",
+"slug": "port-kuryk",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Айша-Биби",
+"slug": "aysha-bibi",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Аухатты",
+"slug": "auhatty",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Карасу",
+"slug": "karasu",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start",
+"fact": "В апреле 2026 года издание Informburo сообщало, что без электронного талона грузовики здесь не пропускали, а ждать проезда приходилось сутки и дольше. По его же сообщению, передавать и продавать бронь запрещено: она привязана к автомобилю и водителю."
+},
+{
+"name": "Кеген",
+"slug": "kegen",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Кордай",
+"slug": "korday",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Сартобе",
+"slug": "sartobe",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Сыпатай батыр",
+"slug": "sypatay-batyr",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Акбалшык",
+"slug": "akbalshyk",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Аксай",
+"slug": "aksay",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Алимбет",
+"slug": "alimbet",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Амангельды",
+"slug": "amangeldy",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Ауыл",
+"slug": "auyl",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Аят",
+"slug": "ayat",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Байтанат",
+"slug": "baytanat",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Бидаик",
+"slug": "bidaik",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Жайсан",
+"slug": "zhaysan",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Жана Жол",
+"slug": "zhana-zhol",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Жаныбек",
+"slug": "zhanybek",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Жезкент",
+"slug": "zhezkent",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Желкуар",
+"slug": "zhelkuar",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Кайрак",
+"slug": "kayrak",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Каракога",
+"slug": "karakoga",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Карашатау",
+"slug": "karashatau",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Кондыбай",
+"slug": "kondybay",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Косак",
+"slug": "kosak",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Коянбай",
+"slug": "koyanbay",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Курмангазы",
+"slug": "kurmangazy",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Кызыл Жар",
+"slug": "kyzyl-zhar",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Найза",
+"slug": "nayza",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Орда",
+"slug": "orda",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Сырым",
+"slug": "syrym",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Таскала",
+"slug": "taskala",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Убаган",
+"slug": "ubagan",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Убе",
+"slug": "ube",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Урлютобе",
+"slug": "urlyutobe",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Шаган",
+"slug": "shagan",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+},
+{
+"name": "Шарбакты",
+"slug": "sharbakty",
+"country": "Казахстан",
+"url": "https://cgr.qoldau.kz/ru/start"
+}
+]
+},
+{
+"part": "kenyan-passport",
+"lang": "en",
+"h1": "Kenyan passport appointment in {city}",
+"place": "Kenyan mission in {city}",
+"service": "Kenyan e-passport biometrics",
+"release": "The passport application is first completed and paid for in the applicant's eCitizen account. The visit to the mission is then booked online on its official booking page, where the day and time are chosen.",
+"portal_url": "https://mfa.go.ke/find-a-mission",
+"ru_office": "Посольство или консульство Кении",
+"ru_service": "Биометрия на электронный паспорт Кении",
+"ru_client": "Граждане Кении за рубежом",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке мест нет.",
+"ru_blockers": "На странице записи входа нет, но заявление подают и оплачивают в eCitizen заявителя. Правил о третьих лицах не найдено, можно записать одного или группу. На mfa.go.ke время держится 10 минут. Паспорт как услуга прочитан в Париже и Дохе; для Гааги и Кигали перепроверить. У Вашингтона свой сайт.",
+"profit": 2,
+"cities": [
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://mfa.go.ke/missions/paris/book"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://mfa.go.ke/missions/the-hague/book"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://mfa.go.ke/missions/stockholm/book"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://mfa.go.ke/missions/doha/book"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://mfa.go.ke/missions/riyadh/book"
+},
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://mfa.go.ke/missions/jeddah/book"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://mfa.go.ke/missions/tel-aviv/book"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://mfa.go.ke/missions/new-delhi/book"
+},
+{
+"name": "Juba",
+"slug": "juba",
+"country": "Южный Судан",
+"url": "https://mfa.go.ke/missions/juba/book"
+},
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://mfa.go.ke/missions/kigali/book"
+},
+{
+"name": "Djibouti",
+"slug": "djibouti",
+"country": "Джибути",
+"url": "https://mfa.go.ke/missions/djibouti-city/book"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://kenyaembassydc.org/appointment/"
+}
+]
+},
+{
+"part": "kenyan-passport-in-kenya",
+"lang": "en",
+"h1": "Kenyan passport biometrics appointment in {city}",
+"place": "Passport processing centre in {city}",
+"service": "Kenyan passport biometrics",
+"release": "The passport application is completed and paid for on eCitizen, and the appointment for biometrics is then chosen there. The immigration service requires applicants to book through eCitizen.",
+"portal_url": "https://immigration.go.ke/passport-section/",
+"ru_office": "Паспортный центр иммиграционной службы Кении",
+"ru_service": "Биометрия на паспорт Кении внутри страны",
+"ru_client": "Граждане Кении, живущие в стране",
+"ru_scarcity": "Дефицит не проверен: сообщений 2026 года о нехватке мест в этих восьми центрах нет.",
+"ru_blockers": "Нужен личный eCitizen заявителя: там подают, платят и записываются. Правил о третьих лицах не найдено. eCitizen нам ответил 403, календарь не видели.",
+"profit": 2,
+"cities": [
+{
+"name": "Kisumu",
+"slug": "kisumu",
+"country": "Кения",
+"url": "https://dis.ecitizen.go.ke/"
+},
+{
+"name": "Mombasa",
+"slug": "mombasa",
+"country": "Кения",
+"url": "https://dis.ecitizen.go.ke/"
+},
+{
+"name": "Eldoret",
+"slug": "eldoret",
+"country": "Кения",
+"url": "https://dis.ecitizen.go.ke/"
+},
+{
+"name": "Nakuru",
+"slug": "nakuru",
+"country": "Кения",
+"url": "https://dis.ecitizen.go.ke/"
+},
+{
+"name": "Embu",
+"slug": "embu",
+"country": "Кения",
+"url": "https://dis.ecitizen.go.ke/"
+},
+{
+"name": "Kisii",
+"slug": "kisii",
+"country": "Кения",
+"url": "https://dis.ecitizen.go.ke/"
+},
+{
+"name": "Kericho",
+"slug": "kericho",
+"country": "Кения",
+"url": "https://dis.ecitizen.go.ke/"
+},
+{
+"name": "Bungoma",
+"slug": "bungoma",
+"country": "Кения",
+"url": "https://dis.ecitizen.go.ke/"
+}
+]
+},
+{
+"part": "kenyan-consular-services",
+"lang": "en",
+"h1": "Kenyan consular appointment in {city}",
+"place": "Kenyan mission in {city}",
+"service": "Kenyan consular services",
+"release": "Visits are booked online on the mission's official booking page, where the service, day and time are chosen. The list of services differs from one mission to another.",
+"portal_url": "https://mfa.go.ke/find-a-mission",
+"ru_office": "Посольство или консульство Кении",
+"ru_service": "Консульские услуги Кении (справка на возвращение, легализация, нотариат)",
+"ru_client": "Граждане Кении за рубежом и те, кому нужно заверить документы для Кении",
+"ru_scarcity": "Дефицит не проверен, признаков нехватки нет; спрос, вероятно, слабый.",
+"ru_blockers": "Входа нет, выбранное время держится 10 минут; правил о третьих лицах не найдено. Страницы открыты только у Абуджи, Рима, Дубая, Оттавы и Вашингтона; в Вашингтоне только заверение документов. До заказа проверить, есть ли нужная услуга и принимает ли миссия.",
+"profit": 2,
+"cities": [
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://mfa.go.ke/missions/abuja/book"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://mfa.go.ke/missions/accra/book"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://mfa.go.ke/missions/addis-ababa/book"
+},
+{
+"name": "Bujumbura",
+"slug": "bujumbura",
+"country": "Бурунди",
+"url": "https://mfa.go.ke/missions/bujumbura/book"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://mfa.go.ke/missions/cairo/book"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://mfa.go.ke/missions/dakar/book"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://mfa.go.ke/missions/dar-es-salaam/book"
+},
+{
+"name": "Arusha",
+"slug": "arusha",
+"country": "Танзания",
+"url": "https://mfa.go.ke/missions/arusha/book"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве",
+"url": "https://mfa.go.ke/missions/harare/book"
+},
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://mfa.go.ke/missions/kampala/book"
+},
+{
+"name": "Khartoum",
+"slug": "khartoum",
+"country": "Судан",
+"url": "https://mfa.go.ke/missions/khartoum/book",
+"fact": "In December 2026 the embassy's official booking page offered appointments for one service only: the emergency travel document for returning to Kenya."
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://mfa.go.ke/missions/kinshasa/book"
+},
+{
+"name": "Goma",
+"slug": "goma",
+"country": "ДР Конго",
+"url": "https://mfa.go.ke/missions/goma/book"
+},
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://mfa.go.ke/missions/luanda/book"
+},
+{
+"name": "Lusaka",
+"slug": "lusaka",
+"country": "Замбия",
+"url": "https://mfa.go.ke/missions/lusaka/book"
+},
+{
+"name": "Maputo",
+"slug": "maputo",
+"country": "Мозамбик",
+"url": "https://mfa.go.ke/missions/maputo/book"
+},
+{
+"name": "Mogadishu",
+"slug": "mogadishu",
+"country": "Сомали",
+"url": "https://mfa.go.ke/missions/mogadishu/book"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://mfa.go.ke/missions/pretoria/book"
+},
+{
+"name": "Windhoek",
+"slug": "windhoek",
+"country": "Намибия",
+"url": "https://mfa.go.ke/missions/windhoek/book"
+},
+{
+"name": "Abidjan",
+"slug": "abidjan",
+"country": "Кот-д'Ивуар",
+"url": "https://mfa.go.ke/missions/abidjan/book"
+},
+{
+"name": "Gaborone",
+"slug": "gaborone",
+"country": "Ботсвана",
+"url": "https://mfa.go.ke/missions/gaborone/book"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://mfa.go.ke/missions/abu-dhabi/book"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://mfa.go.ke/missions/dubai/book"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://mfa.go.ke/missions/muscat/book"
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://mfa.go.ke/missions/tehran/book"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://mfa.go.ke/missions/brussels/book"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://mfa.go.ke/missions/dublin/book"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://mfa.go.ke/missions/madrid/book"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://mfa.go.ke/missions/moscow/book"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://mfa.go.ke/missions/rome/book"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://mfa.go.ke/missions/vienna/book"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://mfa.go.ke/missions/los-angeles/book"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://mfa.go.ke/missions/ottawa/book"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://mfa.go.ke/missions/washington-d-c/book",
+"fact": "In December 2026 the embassy's page on the Kenyan foreign ministry's booking site offered appointments for one service only: attestation and legalisation of documents."
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://mfa.go.ke/missions/mexico-city/book"
+},
+{
+"name": "Kingston",
+"slug": "kingston",
+"country": "Ямайка",
+"url": "https://mfa.go.ke/missions/kingston/book"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://mfa.go.ke/missions/bangkok/book"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://mfa.go.ke/missions/beijing/book"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://mfa.go.ke/missions/guangzhou/book"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://mfa.go.ke/missions/canberra/book"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан",
+"url": "https://mfa.go.ke/missions/islamabad/book"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://mfa.go.ke/missions/jakarta/book"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://mfa.go.ke/missions/kuala-lumpur/book"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://mfa.go.ke/missions/seoul/book"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://mfa.go.ke/missions/tokyo/book"
+}
+]
+},
+{
+"part": "korean-consulate-visiting-day",
+"lang": "en",
+"h1": "Korean consulate visiting day appointment in {city}",
+"place": "Korean Consulate General visiting day in {city}",
+"service": "Korean passport and consular services",
+"release": "The Korean Consulate General in San Francisco holds a monthly visiting day that needs an advance booking on the official consular site. Booking opens at 10:00 two weeks before each visiting day. Same-day and phone bookings are not accepted.",
+"portal_url": "https://www.g4k.go.kr/ciph/0800/selectCIPH0801D.do",
+"ru_office": "Выездной приём Генконсульства Кореи в Сан-Франциско",
+"ru_service": "Паспорт Кореи, нотариат и другие консульские услуги на выездном приёме",
+"ru_client": "Граждане Кореи и корейцы с паспортом США в Кремниевой долине",
+"ru_scarcity": "Дефицит подтверждён: консульство 11.12.2026 пишет, что в день открытия система перегружена и записаться часто не удаётся никому. Даты из объявления: 5 января, 2 февраля, 2 марта, 6 апреля, 4 мая, 1 июня 2027, 10:00.",
+"ru_blockers": "Вход без регистрации, по коду из SMS или почты; нужны номер паспорта Кореи или США и капча. Запрета на запись другим лицом не видели; член семьи может записать остальных, одна запись на человека и услугу. Проверить по объявлению, даты в списке — открытие записи или сам приём.",
+"profit": 4,
+"cities": [
+{
+"name": "San Jose",
+"slug": "san-jose",
+"country": "США",
+"url": "https://www.g4k.go.kr/ciph/0800/selectCIPH0801D.do",
+"fact": "In December 2026 the Korean Consulate General in San Francisco warned that heavy traffic overloads the booking system on opening day and that often nobody manages to book.",
+"source": "https://overseas.mofa.go.kr/us-sanfrancisco-ko/brd/m_4675/view.do?seq=1341080"
+}
+]
+},
+{
+"part": "kosovo-passport",
+"lang": "en",
+"h1": "Kosovo passport and ID card appointment in {city}",
+"place": "Kosovo diplomatic or consular mission in {city}",
+"service": "Kosovo passport and ID card",
+"release": "Appointments at Kosovo's diplomatic and consular missions are requested online through the official eKosova form. The form asks for the applicant's name, email and phone number.",
+"portal_url": "https://ekosova.rks-gov.net/Public/497",
+"ru_office": "Посольство или консульство Косова",
+"ru_service": "Паспорт и удостоверение личности Косова",
+"ru_client": "Граждане Косова в Европе",
+"ru_scarcity": "Дефицит не проверен: двумя поисками ничего не найдено.",
+"ru_blockers": "Входа не видели; правил о третьих лицах не найдено. Поля даты в форме не видно — как назначают время, неизвестно, проверить до первого заказа. Берлин на своём сайте всё ещё называет запись по телефону, почте или лично.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://ekosova.rks-gov.net/Public/497"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://ekosova.rks-gov.net/Public/497"
+}
+]
+},
+{
+"part": "latvian-passport",
+"lang": "en",
+"h1": "Latvian passport appointment in {city}",
+"place": "Embassy of Latvia in {city}",
+"service": "Latvian passport and eID card",
+"release": "Appointments are booked online on the official booking site of the Latvian Ministry of Foreign Affairs. No account is needed: the form asks for a name, email and phone number, and further visitors can be added. Each embassy has its own calendar.",
+"portal_url": "https://pieraksts.mfa.gov.lv/",
+"ru_office": "Посольство Латвии",
+"ru_service": "Паспорт и eID Латвии",
+"ru_client": "Граждане Латвии за рубежом",
+"ru_scarcity": "Доказан только для Берлина: 26.12.2026 все места заняты, запись открывается по понедельникам в 9:30 на две недели вперёд. Дублин 07.07.2026 пишет о стойком спросе. Копенгаген открывает по пятницам на следующую неделю. По старым страницам: Лондон — понедельник 9:00 на шесть недель вперёд, Осло — на четыре. По остальным дефицит не проверен.",
+"ru_blockers": "Входа нет. Правил о третьих лицах в этих посольствах не найдено; то же посольство в Баку удаляет записи посредников — перепроверить. Лондон и Дублин принимают только тех, у кого там заявлено место жительства. Гаага не принимает российскую почту. Список услуг на портале не открывали.",
+"profit": 3,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://pieraksts.mfa.gov.lv/lielbritanija"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://pieraksts.mfa.gov.lv/lv/irija",
+"fact": "In July 2026 the embassy reported continuing demand for consular services and more urgent requests over the summer."
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://pieraksts.mfa.gov.lv/lv/norvegija"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://pieraksts.mfa.gov.lv/lv/vacija",
+"fact": "In December 2026 the embassy's booking page showed every place as taken and said that booking opens each Monday at 9:30 for dates two weeks ahead."
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://pieraksts.mfa.gov.lv/lv/francija"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://pieraksts.mfa.gov.lv/lv/italija"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://pieraksts.mfa.gov.lv/lv/spanija"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://pieraksts.mfa.gov.lv/lv/austrija"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://pieraksts.mfa.gov.lv/lv/belgija"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://pieraksts.mfa.gov.lv/lv/niderlande"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://pieraksts.mfa.gov.lv/lv/danija",
+"fact": "In December 2026 the embassy's booking page said that times for the following week open each Friday."
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://pieraksts.mfa.gov.lv/lv/zviedrija"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://pieraksts.mfa.gov.lv/lv/somija"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://pieraksts.mfa.gov.lv/lv/igaunija"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://pieraksts.mfa.gov.lv/lv/lietuva"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://pieraksts.mfa.gov.lv/lv/polija"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://pieraksts.mfa.gov.lv/lv/cehija"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://pieraksts.mfa.gov.lv/lv/ungarija"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://pieraksts.mfa.gov.lv/lv/griekija"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://pieraksts.mfa.gov.lv/lv/asv"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://pieraksts.mfa.gov.lv/lv/kanada"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://pieraksts.mfa.gov.lv/lv/australija"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://pieraksts.mfa.gov.lv/lv/izraela"
+}
+]
+},
+{
+"part": "latvian-passport-in-latvia",
+"lang": "en",
+"h1": "Latvian passport and ID card appointment in {city}",
+"place": "Citizenship and Migration Office (PMLP) in {city}",
+"service": "Latvian passport and ID card",
+"release": "Appointments at the Office of Citizenship and Migration Affairs are booked online on its official site.",
+"portal_url": "https://www.pmlp.gov.lv/en/pieraksts",
+"ru_office": "Управление по делам гражданства и миграции Латвии (PMLP)",
+"ru_service": "Паспорт, eID и карта ВНЖ внутри Латвии",
+"ru_client": "Жители Латвии и иностранцы с ВНЖ",
+"ru_scarcity": "Дефицит не проверен. Оставлена только Сигулда: прочие отделения с онлайн-записью принимают и без неё.",
+"ru_blockers": "Календарь Qticket; нужен ли вход и можно ли записывать другого, не указано. До заказа посмотреть свободные даты в Сигулде.",
+"profit": 2,
+"cities": [
+{
+"name": "Sigulda",
+"slug": "sigulda",
+"country": "Латвия",
+"url": "https://www.pmlp.gov.lv/en/branch/sigulda-branch-riga-1st-division"
+}
+]
+},
+{
+"part": "vnzh-latviya-posolstvo",
+"lang": "ru",
+"h1": "Запись на ВНЖ Латвии в посольство — {city}",
+"place": "Посольство Латвии, {city}",
+"service": "вид на жительство в Латвии",
+"release": "Запись в посольство ведётся онлайн на официальном сайте Министерства иностранных дел Латвии: указывают имя, личную почту и мобильный телефон. Посольство предупреждает: записи, сделанные через посредников или автоматические системы, удаляются автоматически. Визовые заявления посольство направляет в визовый центр VFS.",
+"portal_url": "https://pieraksts.mfa.gov.lv/en/azerbaijan",
+"ru_office": "Посольство Латвии в Азербайджане",
+"ru_service": "Подача на ВНЖ Латвии",
+"ru_client": "Жители Азербайджана, оформляющие ВНЖ Латвии",
+"ru_scarcity": "Дефицит подтверждён самим посольством: спрос на визы и ВНЖ больше, чем мест; объявление без даты, висело 26.12.2026.",
+"ru_blockers": "Записи через посредников и автоматические системы удаляются автоматически — главный риск, решить до первого заказа. Учётная запись не нужна. Визы принимает VFS в Баку. День выкладки мест неизвестен.",
+"profit": 3,
+"cities": [
+{
+"name": "Баку",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://pieraksts.mfa.gov.lv/en/azerbaijan",
+"fact": "В декабре 2026 года посольство сообщало на странице записи, что спрос на визы и виды на жительство превышает число доступных мест. Там же оно предупреждает: записи, сделанные через посредников или автоматические системы, удаляются автоматически.",
+"source": "https://pieraksts.mfa.gov.lv/en/azerbaijan"
+}
+]
+},
+{
+"part": "lebanese-passport",
+"lang": "en",
+"h1": "Lebanese passport appointment in {city}",
+"place": "Lebanese embassy or consulate in {city}",
+"service": "Lebanese passport",
+"release": "Appointments for consular services are booked online, starting from the website of the embassy or consulate. The booking procedure differs from one mission to another, and some ask for the appointment to be confirmed.",
+"portal_url": "https://libanesische-botschaft.de/en/consular-services/appointments",
+"ru_office": "Посольство или консульство Ливана",
+"ru_service": "Биометрический паспорт Ливана",
+"ru_client": "Граждане Ливана за рубежом",
+"ru_scarcity": "Дефицит не проверен: сообщений о полном календаре нет. Спрос, вероятно, вырос: с 01.10.2026 паспорта образца 2003 года не годятся для выезда из Ливана.",
+"ru_blockers": "Запрета на запись другим лицом не найдено. Берлин: только граждане Ливана, одна действующая запись на человека, подтверждение по ссылке из письма за 30 минут, до 3 месяцев вперёд. Биометрия подтверждена только в Берлине. Лос-Анджелес: паспорт в форме не проверен. Мельбурн: ссылка на запись не найдена, сайт просит подтвердить звонком.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://libanesische-botschaft.de/en/consular-services/biometrics/book"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://lebconsyd.org.au/book"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://lebanonconsulatela.org/book-appointment/"
+}
+]
+},
+{
+"part": "cita-legalizacion-consulado-espana",
+"lang": "es",
+"h1": "Cita de legalización en el Consulado de España en {city}",
+"place": "Consulado General de España en {city}",
+"service": "legalización de documentos cubanos",
+"release": "La cita se reserva en línea en el sistema oficial del consulado. Antes, el solicitante debe registrarse personalmente por correo electrónico, con una foto en la que sostiene su documento de identidad; el consulado no acepta registros hechos por terceros.",
+"portal_url": "https://www.exteriores.gob.es/Consulados/lahabana/es/ServiciosConsulares/Paginas/index.aspx?scca=Legalizaci%C3%B3n+o+Apostilla.+Compulsa+y+Registro&scco=Cuba&scd=166&scs=Legalizaci%C3%B3n+y+apostilla+de+la+Haya",
+"ru_office": "Генконсульство Испании на Кубе",
+"ru_service": "Легализация кубинских документов",
+"ru_client": "Кубинцы, которым документы нужны в Испании (гражданство, визы, учёба)",
+"ru_scarcity": "Высокий спрос подтверждён (Directorio Cubano, 14.07.2026: 1 500 мест в неделю с 1 июля), но что места кончаются — не доказано.",
+"ru_blockers": "Регистрация через третьих лиц не принимается: заявитель регистрируется сам, письмом с фото и документом в руках; нужен испанский или кубинский номер документа. Проверить, можно ли помогать с выбором времени после личной регистрации. День выкладки неизвестен.",
+"profit": 2,
+"cities": [
+{
+"name": "La Habana",
+"slug": "la-habana",
+"country": "Куба",
+"url": "https://www.exteriores.gob.es/Consulados/lahabana/es/ServiciosConsulares/Paginas/index.aspx?scca=Legalizaci%C3%B3n+o+Apostilla.+Compulsa+y+Registro&scco=Cuba&scd=166&scs=Legalizaci%C3%B3n+y+apostilla+de+la+Haya",
+"fact": "En julio de 2026 el medio Directorio Cubano informó de una alta demanda de servicios consulares y de que el consulado había pasado a ofrecer 1500 citas semanales para legalizar documentos. Antes de reservar, el solicitante debe registrarse personalmente por correo electrónico, con una foto en la que sostiene su documento de identidad; el consulado no acepta registros hechos por terceros.",
+"source": "https://www.directoriocubano.info/acontecer/consulado-espana-habana-1500-citas-semanales-legalizacion-documentos/"
+}
+]
+},
+{
+"part": "lithuanian-passport",
+"lang": "en",
+"h1": "Lithuanian passport appointment in {city}",
+"place": "Lithuanian embassy or consulate in {city}",
+"service": "Lithuanian passport and ID card",
+"release": "Visits for a Lithuanian passport or ID card are registered in advance online, through the official consular registration system of the Lithuanian Ministry of Foreign Affairs.",
+"portal_url": "https://keliauk.urm.lt/en/consult-registration",
+"ru_office": "Посольство или консульство Литвы",
+"ru_service": "Паспорт и удостоверение личности Литвы",
+"ru_client": "Граждане Литвы за рубежом",
+"ru_scarcity": "Дефицит не проверен: датированных сообщений 2026 года нет. По выдержкам из поиска: Лондон объявляет места обычно в пятницу утром на месяц вперёд; Вашингтон — на две недели, продлевает по средам; Нью-Йорк — по пятницам (не подтверждено).",
+"ru_blockers": "Нужна учётная запись keliauk.urm.lt с подтверждением по почте; в Лондоне бронь подтверждают письмом за 15 минут. На портале проверка Cloudflare. Правил о третьих лицах не найдено. Страницы посольств нам не открылись (403) — прочесть до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://uk.mfa.lt/en/travel-and-residence/consular-issues/lithuanian-passport-and-id-card/140",
+"fact": "According to the embassy's website, passport times are usually announced on Friday mornings, up to one month ahead."
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://ie.mfa.lt/en/travel-and-residence/consular-issues/lithuanian-passport-and-id/95"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://il.mfa.lt/en/the-embassy/working-hours/e-registration/67"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://za.mfa.lt/en/travel-and-residence/general-information/register-for-appointment/66"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://usa.mfa.lt/en/travel-and-residence/general-information/counsular-reception-hours-and-appointments/113",
+"fact": "According to the embassy's website, registration opens two weeks ahead and is extended every Wednesday."
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://ny.mfa.lt/en/news/63/important-information-regarding-registration-for-consular-services:703"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://chicago.mfa.lt/en/news/71/registration-for-consular-services:516"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://la.mfa.lt/en/news/94/important-information-regarding-registration-for-consular-services:259"
+}
+]
+},
+{
+"part": "lithuanian-passport-in-lithuania",
+"lang": "en",
+"h1": "Lithuanian passport and ID card appointment in {city}",
+"place": "Migration Department office in {city}",
+"service": "Lithuanian passport and ID card",
+"release": "Visits to the Migration Department are booked online in the official MIGRIS system. No account is needed: the form asks for a name, date of birth, phone number and email. Service without an appointment is limited to pensioners, people with disabilities and the fastest paid service.",
+"portal_url": "https://www.migracija.lt/visits/reserve",
+"ru_office": "Департамент миграции Литвы",
+"ru_service": "Паспорт и удостоверение личности Литвы внутри страны",
+"ru_client": "Граждане Литвы, живущие в стране или приехавшие ради документа",
+"ru_scarcity": "Дефицит не проверен. Без записи принимают только пенсионеров, людей с инвалидностью и по самой срочной платной услуге.",
+"ru_blockers": "Входа нет, правил о третьих лицах не найдено. Календарь открывается после личных данных, его не видели; есть ли время в каждом малом отделении, не проверено.",
+"profit": 2,
+"cities": [
+{
+"name": "Alytus",
+"slug": "alytus",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Anykščiai",
+"slug": "anyksciai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Biržai",
+"slug": "birzai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Druskininkai",
+"slug": "druskininkai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Elektrėnai",
+"slug": "elektrenai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Gargždai",
+"slug": "gargzdai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Ignalina",
+"slug": "ignalina",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Jonava",
+"slug": "jonava",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Joniškis",
+"slug": "joniskis",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Jurbarkas",
+"slug": "jurbarkas",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Kaišiadorys",
+"slug": "kaisiadorys",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Kalvarija",
+"slug": "kalvarija",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Kaunas",
+"slug": "kaunas",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Kazlų Rūda",
+"slug": "kazlu-ruda",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Kėdainiai",
+"slug": "kedainiai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Kelmė",
+"slug": "kelme",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Klaipėda",
+"slug": "klaipeda",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Kretinga",
+"slug": "kretinga",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Kupiškis",
+"slug": "kupiskis",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Lazdijai",
+"slug": "lazdijai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Marijampolė",
+"slug": "marijampole",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Mažeikiai",
+"slug": "mazeikiai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Molėtai",
+"slug": "moletai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Naujoji Akmenė",
+"slug": "naujoji-akmene",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Neringa",
+"slug": "neringa",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Pagėgiai",
+"slug": "pagegiai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Pakruojis",
+"slug": "pakruojis",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Palanga",
+"slug": "palanga",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Panevėžys",
+"slug": "panevezys",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Plungė",
+"slug": "plunge",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Prienai",
+"slug": "prienai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Radviliškis",
+"slug": "radviliskis",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Raseiniai",
+"slug": "raseiniai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Rietavas",
+"slug": "rietavas",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Rokiškis",
+"slug": "rokiskis",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Skuodas",
+"slug": "skuodas",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Šakiai",
+"slug": "sakiai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Šalčininkai",
+"slug": "salcininkai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Šiauliai",
+"slug": "siauliai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Šilalė",
+"slug": "silale",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Šilutė",
+"slug": "silute",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Širvintos",
+"slug": "sirvintos",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Švenčionys",
+"slug": "svencionys",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Tauragė",
+"slug": "taurage",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Telšiai",
+"slug": "telsiai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Trakai",
+"slug": "trakai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Ukmergė",
+"slug": "ukmerge",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Utena",
+"slug": "utena",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Varėna",
+"slug": "varena",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Vilkaviškis",
+"slug": "vilkaviskis",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Visaginas",
+"slug": "visaginas",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Zarasai",
+"slug": "zarasai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+}
+]
+},
+{
+"part": "lithuania-migration-department-foreigners",
+"lang": "en",
+"h1": "Lithuanian Migration Department appointment in {city}",
+"place": "Migration Department office in {city}",
+"service": "migration services for foreigners",
+"release": "Visits for foreigners are booked online in the official MIGRIS system. The services listed there include collecting an issued document, getting an ILTU code, and consultations on foreigners' and citizenship matters.",
+"portal_url": "https://www.migracija.lt/visits/reserve",
+"ru_office": "Департамент миграции Литвы",
+"ru_service": "Приём иностранцев: получение документа, код ILTU, консультация",
+"ru_client": "Иностранцы, живущие в Литве",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "На шаге выбора услуги входа нет, дальше не открывали. Подача на ВНЖ записывается из личного кабинета MIGRIS — это другая услуга. Какое отделение что оказывает, не проверено. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Alytus",
+"slug": "alytus",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Kaunas",
+"slug": "kaunas",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Klaipėda",
+"slug": "klaipeda",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Marijampolė",
+"slug": "marijampole",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Panevėžys",
+"slug": "panevezys",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Šalčininkai",
+"slug": "salcininkai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Šiauliai",
+"slug": "siauliai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Tauragė",
+"slug": "taurage",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Telšiai",
+"slug": "telsiai",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Utena",
+"slug": "utena",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+},
+{
+"name": "Visaginas",
+"slug": "visaginas",
+"country": "Литва",
+"url": "https://www.migracija.lt/visits/reserve"
+}
+]
+},
+{
+"part": "lithuanian-residence-permit",
+"lang": "en",
+"h1": "Lithuanian residence permit appointment in {city}",
+"place": "VFS Global centre for Lithuania in {city}",
+"service": "Lithuanian temporary residence permit",
+"release": "The application is first completed in the official MIGRIS system. The centre and the time of the visit for documents and biometrics are then chosen in the applicant's personal MIGRIS account.",
+"portal_url": "https://www.migracija.lt/",
+"ru_office": "Визовый центр VFS, приём документов для Литвы",
+"ru_service": "Временный ВНЖ и национальная виза Литвы: подача и биометрия",
+"ru_client": "Иностранцы в Великобритании и США, переезжающие в Литву",
+"ru_scarcity": "Дефицит не проверен. Заголовок официальной новости: запись на март открывают в конце февраля (год не виден).",
+"ru_blockers": "Нужен личный кабинет MIGRIS и поданное заявление. По данным Envoy Global, с 22.10.2025 VFS сам не записывает, только MIGRIS. Официальные страницы нам не открылись (403). Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://migracija.lrv.lt/en/structure-and-contacts/information-for-visitors/services-for-persons-abroad/temporary-residence-permit-and-national-visa-services/united-kingdom-of-great-britain-and-northern-ireland-2/"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://migracija.lrv.lt/en/structure-and-contacts/information-for-visitors/services-for-persons-abroad/temporary-residence-permit-and-national-visa-services/united-states-of-america-1/"
+}
+]
+},
+{
+"part": "controle-technique-snct",
+"lang": "fr",
+"h1": "Rendez-vous contrôle technique à {city}",
+"place": "Station SNCT à {city}",
+"service": "contrôle technique du véhicule",
+"release": "Les rendez-vous pour le contrôle technique se prennent en ligne sur le site officiel de la SNCT. Les particuliers et les professionnels ont des accès séparés.",
+"portal_url": "https://rdv.snct.lu",
+"ru_office": "Станция техосмотра SNCT (Люксембург)",
+"ru_service": "Техосмотр автомобиля",
+"ru_client": "Владельцы машин в Люксембурге",
+"ru_scarcity": "Дефицит не проверен: сообщений о долгом ожидании нет.",
+"ru_blockers": "Форма записи не открывалась; нужна ли учётная запись, неизвестно. Правил о третьих лицах не найдено. Типы машин по станциям разные: мотоциклы — Сандвайлер, Эш, Марнах, Клерво; тяжёлые — Ливанж, Биссен, Рост, Лёделанж.",
+"profit": 2,
+"cities": [
+{
+"name": "Sandweiler",
+"slug": "sandweiler",
+"country": "Люксембург",
+"url": "https://rdv.snct.lu"
+},
+{
+"name": "Esch-sur-Alzette",
+"slug": "esch-sur-alzette",
+"country": "Люксембург",
+"url": "https://rdv.snct.lu"
+},
+{
+"name": "Livange",
+"slug": "livange",
+"country": "Люксембург",
+"url": "https://rdv.snct.lu"
+},
+{
+"name": "Bissen",
+"slug": "bissen",
+"country": "Люксембург",
+"url": "https://rdv.snct.lu"
+},
+{
+"name": "Marnach",
+"slug": "marnach",
+"country": "Люксембург",
+"url": "https://rdv.snct.lu"
+},
+{
+"name": "Roost",
+"slug": "roost",
+"country": "Люксембург",
+"url": "https://rdv.snct.lu"
+},
+{
+"name": "Clervaux",
+"slug": "clervaux",
+"country": "Люксембург",
+"url": "https://rdv.snct.lu"
+},
+{
+"name": "Leudelange",
+"slug": "leudelange",
+"country": "Люксембург",
+"url": "https://rdv.snct.lu"
+}
+]
+},
+{
+"part": "immatriculation-vehicule-snca",
+"lang": "fr",
+"h1": "Rendez-vous immatriculation de véhicule à {city}",
+"place": "SNCA à {city}",
+"service": "immatriculation et agréation de véhicules",
+"release": "L'immatriculation et l'agréation des véhicules se font uniquement sur rendez-vous, pris en ligne depuis le site officiel de la SNCA. Le calendrier est réservé aux particuliers et aux représentants d'une société ou d'une association ; les professionnels de l'automobile passent par le dépôt en lot.",
+"portal_url": "https://snca.public.lu/fr/rendez-vous.html",
+"ru_office": "SNCA, регистрация транспорта (Люксембург)",
+"ru_service": "Регистрация и допуск автомобиля",
+"ru_client": "Частные владельцы машин и компании в Люксембурге",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Профессионалам авторынка, включая службы регистрации, календарь закрыт — им пакетная подача; прямого запрета записывать другого нет. Одно дело на запись. Адрес самой формы отвечал 404 — открыть в браузере до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Sandweiler",
+"slug": "sandweiler",
+"country": "Люксембург",
+"url": "https://snca.public.lu/fr/rendez-vous.html"
+},
+{
+"name": "Fridhaff",
+"slug": "fridhaff",
+"country": "Люксембург",
+"url": "https://snca.public.lu/fr/rendez-vous.html"
+},
+{
+"name": "Esch-sur-Alzette",
+"slug": "esch-sur-alzette",
+"country": "Люксембург",
+"url": "https://snca.public.lu/fr/rendez-vous.html"
+}
+]
+},
+{
+"part": "malaysian-passport",
+"lang": "en",
+"h1": "Malaysian passport appointment in {city}",
+"place": "Malaysian mission in {city}",
+"service": "Malaysian passport",
+"release": "Passport appointments are requested online through the mission's official booking page or form. The booking system differs from one mission to another. The Malaysian immigration service states that booking is free, that it has not appointed any third party to make bookings, and that misuse of the system leads to blocking.",
+"portal_url": "https://sto.imi.gov.my/atase/singapura/",
+"ru_office": "Посольство или консульство Малайзии, иммиграционный атташе",
+"ru_service": "Паспорт Малайзии за рубежом",
+"ru_client": "Граждане Малайзии за рубежом",
+"ru_scarcity": "Дефицит не проверен: страницы записи пишут, что места ограничены и достаются первым, но без даты; сообщений 2026 года нет.",
+"ru_blockers": "В Сингапуре, Джакарте, Канберре и Мельбурне — система STO без входа. Ведомство пишет, что третьих лиц для записи не назначало, запись бесплатна, за злоупотребление блокирует; прямого запрета нет, но риск есть. Горизонт: Сингапур — от 3 дней до 3 месяцев, Канберра и Мельбурн — до 6 месяцев. Брюссель — Calendly, Манила — своя форма, даёт ли она дату, не проверено.",
+"profit": 2,
+"cities": [
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://sto.imi.gov.my/atase/singapura/"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://sto.imi.gov.my/atase/jakarta/"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://sto.imi.gov.my/atase/canberra/"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://sto.imi.gov.my/atase/melbourne/"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://www.kln.gov.my/web/bel_brussels/passport_renewal"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://www.kln.gov.my/web/phl_manila/passport_renewal"
+}
+]
+},
+{
+"part": "maltese-passport",
+"lang": "en",
+"h1": "Maltese passport appointment in {city}",
+"place": "Passport Office in {city}",
+"service": "Maltese passport",
+"release": "Appointments are booked online on the official Identità passport booking site, where the office, service and time are chosen.",
+"portal_url": "https://passportbooking.identita.gov.mt/v2/",
+"ru_office": "Паспортный отдел Identità (Мальта)",
+"ru_service": "Паспорт Мальты",
+"ru_client": "Граждане Мальты",
+"ru_scarcity": "Дефицит не проверен: даты не смотрели.",
+"ru_blockers": "До выбора отделения входа нет, последний шаг не открывали. Правил о третьих лицах не найдено, условия записи не прочитаны. До заказа посмотреть свободные даты: у соседнего календаря ВНЖ мест много.",
+"profit": 2,
+"cities": [
+{
+"name": "Marsa",
+"slug": "marsa",
+"country": "Мальта",
+"url": "https://passportbooking.identita.gov.mt/v2/"
+},
+{
+"name": "Victoria",
+"slug": "victoria",
+"country": "Мальта",
+"url": "https://passportbooking.identita.gov.mt/v2/"
+}
+]
+},
+{
+"part": "marriage-registry-appointment",
+"lang": "en",
+"h1": "Marriage Registry appointment in {city}",
+"place": "Public Registry in {city}",
+"service": "Marriage Registry appointment",
+"release": "Appointments with the Marriage Registry and for registering local and foreign civil status acts are booked online on the Public Registry booking site of Identità.",
+"portal_url": "https://pubregbooking.identita.gov.mt/v2/",
+"ru_office": "Публичный реестр Мальты (Identità), отдел браков",
+"ru_service": "Запись в реестр браков и на регистрацию актов гражданского состояния",
+"ru_client": "Пары, которые женятся на Мальте, в том числе иностранцы; те, кто регистрирует иностранные акты",
+"ru_scarcity": "Дефицит не проверен, даты в календаре не смотрели",
+"ru_blockers": "Вход на первом шаге не нужен, последний шаг не открывали. Проверить адрес приёма: на портале Марса, на сайте Identità — Мсида. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Malta",
+"slug": "malta",
+"country": "Мальта",
+"url": "https://pubregbooking.identita.gov.mt/v2/"
+}
+]
+},
+{
+"part": "mexico-visa",
+"lang": "en",
+"h1": "Mexican visa appointment in {city}",
+"place": "Consular office of Mexico in {city}",
+"service": "Mexican visa",
+"release": "Visa appointments are booked online through MiConsulado, the appointment system of Mexico's Foreign Ministry. Each consular office opens its calendar on its own schedule.",
+"portal_url": "https://citas.sre.gob.mx",
+"ru_office": "Консульство или посольство Мексики",
+"ru_service": "Мексиканская виза (гость, временный и постоянный резидент, студент)",
+"ru_client": "Иностранцы, которым нужна виза в Мексику: туристы, студенты, будущие резиденты",
+"ru_scarcity": "Порт-о-Пренс: места кончаются вскоре после открытия (объявления 2026 года). Сан-Бернардино сообщает о высоком спросе, без даты. По остальным городам дефицит не проверен",
+"ru_blockers": "Нужна учётная запись MiConsulado (почта). Правила о третьих лицах у офисов разные: Атланта называет запись непередаваемой, посольство в Китае просит избегать посредников; у городов списка запрета не нашли, но страницы целиком не читали. В Рио с 16.03.2026 консульство сначала само одобряет запись. Перед заказом прочесть страницу офиса; проверить, ведёт ли приём Мумбаи и работает ли Тегеран.",
+"profit": 3,
+"cities": [
+{
+"name": "Port-au-Prince",
+"slug": "port-au-prince",
+"country": "Гаити",
+"url": "https://embamex.sre.gob.mx/haiti/index.php/es/avisos/172-aviso-sobre-reapertura",
+"fact": "In 2026 the embassy announced openings for 30 July, 13 August and 15 October and said that places run out shortly after each opening."
+},
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия",
+"url": "https://consulmex.sre.gob.mx/riodejaneiro/index.php/es/visas",
+"fact": "Since 16 March 2026 the consulate in Rio de Janeiro has to validate each visa appointment in advance."
+},
+{
+"name": "Castries",
+"slug": "castries",
+"country": "Сент-Люсия",
+"url": "https://embamex.sre.gob.mx/santalucia/index.php/visas/visas-for-foreigners"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://embamex.sre.gob.mx/nigeria/index.php/en/visas2/visa-appointments",
+"fact": "According to the embassy, visa appointments open on the last business day of the month."
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://embamex.sre.gob.mx/india/index.php/es/consulares/visas"
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://embamex.sre.gob.mx/india/index.php/es/consulares/visas"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://embamex.sre.gob.mx/vietnam/index.php/es/?option=com_content&view=article&id=153",
+"fact": "In February 2025 the embassy's page said that appointments open weekly for the following week."
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://embamex.sre.gob.mx/iran/index.php/en/cultural-section/10-seccion-consular/74-appointments-en"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://consulmex.sre.gob.mx/reinounido/images/Users_Guide_MiConsulado_Updated.pdf"
+},
+{
+"name": "Washington DC",
+"slug": "washington-dc",
+"country": "США",
+"url": "https://consulmex.sre.gob.mx/washington/index.php/a-citas",
+"fact": "According to the consular section, new visa appointments usually open on the third Monday of the month."
+},
+{
+"name": "Philadelphia",
+"slug": "philadelphia",
+"country": "США",
+"url": "https://consulmex.sre.gob.mx/filadelfia/visas"
+},
+{
+"name": "San Bernardino",
+"slug": "san-bernardino",
+"country": "США",
+"url": "https://consulmex.sre.gob.mx/sanbernardino/visas",
+"fact": "According to the consulate, visa appointments open on Thursdays."
+},
+{
+"name": "Portland",
+"slug": "portland",
+"country": "США",
+"url": "https://consulmex.sre.gob.mx/portland/index.php/infovisas",
+"fact": "According to the consulate, visa appointments open on Wednesdays after 17:30."
+},
+{
+"name": "Seattle",
+"slug": "seattle",
+"country": "США",
+"url": "https://consulmex.sre.gob.mx/seattle/index.php/en/visas-for-foreigners"
+},
+{
+"name": "San Antonio",
+"slug": "san-antonio",
+"country": "США",
+"url": "https://consulmex.sre.gob.mx/sanantonio/servicios-para-extranjeros/visas",
+"fact": "According to the consulate, visa appointments open on Mondays."
+},
+{
+"name": "Raleigh",
+"slug": "raleigh",
+"country": "США",
+"url": "https://consulmex.sre.gob.mx/raleigh/index.php/visas-para-personas-extranjeras"
+}
+]
+},
+{
+"part": "visa-mexico",
+"lang": "es",
+"h1": "Cita para visa de México en {city}",
+"place": "Sección consular de México en {city}",
+"service": "Visa de México",
+"release": "Las citas para visa se reservan en línea en MiConsulado, el sistema de citas de la Secretaría de Relaciones Exteriores de México. Cada oficina consular abre su calendario según su propio horario.",
+"portal_url": "https://citas.sre.gob.mx",
+"ru_office": "Консульская служба Мексики",
+"ru_service": "Мексиканская виза (гость, временный и постоянный резидент, студент)",
+"ru_client": "Иностранцы в испаноязычных странах, которым нужна виза в Мексику",
+"ru_scarcity": "Богота: места кончаются в день открытия (страница посольства без даты, прочитана через поиск). Лима, Сантьяго, Мадрид — дефицит не проверен",
+"ru_blockers": "Нужна учётная запись MiConsulado (почта). Одна из страниц посольств называет запись личной и непередаваемой — перед заказом прочесть правила нужного офиса: сайты закрыты проверкой на робота, целиком их не читали.",
+"profit": 3,
+"cities": [
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://embamex.sre.gob.mx/colombia/index.php/servicios-consulares/citas"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://embamex.sre.gob.mx/peru/sconsulares/visas",
+"fact": "Según la embajada, las citas para visa se abren dos veces al mes y la apertura se anuncia en sus redes sociales."
+},
+{
+"name": "Santiago de Chile",
+"slug": "santiago-de-chile",
+"country": "Чили",
+"url": "https://embamex.sre.gob.mx/chile/index.php/component/content/article/90",
+"fact": "Según la embajada, las citas para visa se abren el último día hábil del mes, sin hora fija."
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://embamex.sre.gob.mx/espana/seccion-consular/viajarmx/visas"
+}
+]
+},
+{
+"part": "cita-pasaporte-mexicano",
+"lang": "es",
+"h1": "Cita para pasaporte mexicano en {city}",
+"place": "Oficina de pasaportes de la SRE en {city}",
+"service": "Pasaporte mexicano",
+"release": "Las citas para el pasaporte se reservan en línea en el portal oficial de citas de la Secretaría de Relaciones Exteriores.",
+"portal_url": "https://citas.sre.gob.mx",
+"ru_office": "Паспортный офис МИД Мексики (SRE)",
+"ru_service": "Мексиканский паспорт внутри страны",
+"ru_client": "Граждане Мексики, которым нужен новый или продлённый паспорт",
+"ru_scarcity": "Дефицит не проверен: только общие слова неофициального справочника 2026 года о быстро кончающихся местах",
+"ru_blockers": "В январе 2026 SRE советовала не платить посредникам за запись; запрета или отмены чужих записей не нашли. Портал показывает проверку на робота, список офисов не сверен. С одного номера WhatsApp — до пяти записей в месяц.",
+"profit": 2,
+"cities": [
+{
+"name": "Ciudad de México",
+"slug": "ciudad-de-mexico",
+"country": "Мексика",
+"url": "https://citas.sre.gob.mx"
+},
+{
+"name": "Naucalpan",
+"slug": "naucalpan",
+"country": "Мексика",
+"url": "https://citas.sre.gob.mx"
+},
+{
+"name": "Atizapán de Zaragoza",
+"slug": "atizapan-de-zaragoza",
+"country": "Мексика",
+"url": "https://citas.sre.gob.mx"
+},
+{
+"name": "Mexicali",
+"slug": "mexicali",
+"country": "Мексика",
+"url": "https://citas.sre.gob.mx"
+},
+{
+"name": "Tapachula",
+"slug": "tapachula",
+"country": "Мексика",
+"url": "https://citas.sre.gob.mx"
+},
+{
+"name": "Delicias",
+"slug": "delicias",
+"country": "Мексика",
+"url": "https://citas.sre.gob.mx"
+}
+]
+},
+{
+"part": "zapis-asp-moldova",
+"lang": "ru",
+"h1": "Запись в ASP, Агентство госуслуг — {city}",
+"place": "Отделение Агентства публичных услуг (ASP), {city}",
+"service": "Запись в отделение ASP",
+"release": "Запись на приём идёт онлайн на сайте Агентства публичных услуг. У каждого отделения свой календарь, система обновляет его автоматически в 00:00. Запись именная: если имя в ней не совпадает с именем посетителя, её отменяют. Записать другого человека можно по доверенности, а массовые и автоматические записи агентство блокирует.",
+"portal_url": "https://re.asp.gov.md/",
+"ru_office": "Агентство публичных услуг Молдовы (ASP)",
+"ru_service": "Приём в ASP: удостоверения личности, акты гражданского состояния, авто и права",
+"ru_client": "Жители Молдовы и граждане, приехавшие из-за границы оформить документы",
+"ru_scarcity": "Дефицит не проверен, источников о нехватке нет",
+"ru_blockers": "Вход не обязателен (MPass по желанию), нужны IDNP из 13 цифр и почта. Представитель записывать может, за другого — по доверенности. Записывать только на имя клиента. Массовые и автоматические записи считаются злоупотреблением, их блокируют; не больше 1 записи на услугу и 5 всего. Проверить, что нужное отделение есть в форме.",
+"profit": 2,
+"cities": [
+{
+"name": "Кишинёв",
+"slug": "kishinev",
+"country": "Молдавия"
+},
+{
+"name": "Бельцы",
+"slug": "belcy",
+"country": "Молдавия"
+},
+{
+"name": "Новые Анены",
+"slug": "novye-aneny",
+"country": "Молдавия"
+},
+{
+"name": "Бессарабка",
+"slug": "bessarabka",
+"country": "Молдавия"
+},
+{
+"name": "Бричаны",
+"slug": "brichany",
+"country": "Молдавия"
+},
+{
+"name": "Кагул",
+"slug": "kagul",
+"country": "Молдавия"
+},
+{
+"name": "Кантемир",
+"slug": "kantemir",
+"country": "Молдавия"
+},
+{
+"name": "Каинары",
+"slug": "kainary",
+"country": "Молдавия"
+},
+{
+"name": "Калараш",
+"slug": "kalarash",
+"country": "Молдавия"
+},
+{
+"name": "Каушаны",
+"slug": "kaushany",
+"country": "Молдавия"
+},
+{
+"name": "Чадыр-Лунга",
+"slug": "chadyr-lunga",
+"country": "Молдавия"
+},
+{
+"name": "Чимишлия",
+"slug": "chimishliya",
+"country": "Молдавия"
+},
+{
+"name": "Криуляны",
+"slug": "kriulyany",
+"country": "Молдавия"
+},
+{
+"name": "Комрат",
+"slug": "komrat",
+"country": "Молдавия"
+},
+{
+"name": "Дондюшаны",
+"slug": "dondyushany",
+"country": "Молдавия"
+},
+{
+"name": "Дрокия",
+"slug": "drokiya",
+"country": "Молдавия"
+},
+{
+"name": "Кошница",
+"slug": "koshnica",
+"country": "Молдавия"
+},
+{
+"name": "Единцы",
+"slug": "edincy",
+"country": "Молдавия"
+},
+{
+"name": "Фалешты",
+"slug": "faleshty",
+"country": "Молдавия"
+},
+{
+"name": "Флорешты",
+"slug": "floreshty",
+"country": "Молдавия"
+},
+{
+"name": "Глодяны",
+"slug": "glodyany",
+"country": "Молдавия"
+},
+{
+"name": "Хынчешты",
+"slug": "hyncheshty",
+"country": "Молдавия"
+},
+{
+"name": "Яловены",
+"slug": "yaloveny",
+"country": "Молдавия"
+},
+{
+"name": "Леова",
+"slug": "leova",
+"country": "Молдавия"
+},
+{
+"name": "Ниспорены",
+"slug": "nisporeny",
+"country": "Молдавия"
+},
+{
+"name": "Окница",
+"slug": "oknica",
+"country": "Молдавия"
+},
+{
+"name": "Оргеев",
+"slug": "orgeev",
+"country": "Молдавия"
+},
+{
+"name": "Атаки",
+"slug": "ataki",
+"country": "Молдавия"
+},
+{
+"name": "Резина",
+"slug": "rezina",
+"country": "Молдавия"
+},
+{
+"name": "Рышканы",
+"slug": "ryshkany",
+"country": "Молдавия"
+},
+{
+"name": "Сэнэтэука",
+"slug": "seneteuka",
+"country": "Молдавия"
+},
+{
+"name": "Сынжерея",
+"slug": "synzhereya",
+"country": "Молдавия"
+},
+{
+"name": "Сороки",
+"slug": "soroki",
+"country": "Молдавия"
+},
+{
+"name": "Страшены",
+"slug": "strasheny",
+"country": "Молдавия"
+},
+{
+"name": "Шолданешты",
+"slug": "sholdaneshty",
+"country": "Молдавия"
+},
+{
+"name": "Штефан-Водэ",
+"slug": "shtefan-vode",
+"country": "Молдавия"
+},
+{
+"name": "Тараклия",
+"slug": "tarakliya",
+"country": "Молдавия"
+},
+{
+"name": "Теленешты",
+"slug": "teleneshty",
+"country": "Молдавия"
+},
+{
+"name": "Унгены",
+"slug": "ungeny",
+"country": "Молдавия"
+},
+{
+"name": "Вулканешты",
+"slug": "vulkaneshty",
+"country": "Молдавия"
+}
+]
+},
+{
+"part": "nepali-passport",
+"lang": "en",
+"h1": "Nepali passport appointment in {city}",
+"place": "Embassy of Nepal in {city}",
+"service": "Nepali e-passport",
+"release": "Applicants complete the e-passport pre-enrolment online and choose a date for biometrics at the embassy.",
+"portal_url": "https://nepalpassport.gov.np/en",
+"ru_office": "Посольство Непала",
+"ru_service": "Непальский электронный паспорт: предварительная анкета и запись на биометрию",
+"ru_client": "Граждане Непала за границей: работники, студенты, семьи",
+"ru_scarcity": "Канберра: места на день расходятся за 2–3 часа, биометрия через 4–5 недель (страница без даты, прочитана через поиск в декабре 2026). Лондон: нет мест — ждать следующего открытия. По остальным городам дефицит не проверен",
+"ru_blockers": "Вход и правила о третьих лицах не указаны. Сайты посольств часто отвечают ошибкой; Берлин, Дакка, Куала-Лумпур и Вашингтон не проверены. В Вашингтоне запись не дальше 45 дней. Канберра называет разное время открытия (10:00 и 16:45–17:00), в одном объявлении есть приём без записи 14:00–15:00.",
+"profit": 3,
+"cities": [
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://au.nepalembassy.gov.np/pages/apply-for-pre-enrollment-of-passport-appointment/",
+"fact": "According to the embassy, new dates open on office days, about a month ahead, and one of its pages gives 10:00 Canberra time as the opening hour."
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://uk.nepalembassy.gov.np/pages/passport/",
+"fact": "According to the embassy, new appointments open in the morning on every office day, and when none are left applicants wait for the next opening."
+},
+{
+"name": "Washington DC",
+"slug": "washington-dc",
+"country": "США",
+"url": "https://us.nepalembassy.gov.np/pages/e-passport-1"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://de.nepalembassy.gov.np/pages/passport-2/"
+},
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://bd.nepalembassy.gov.np/pages/e-passport-2/"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://my.nepalembassy.gov.np/pages/passport-3/"
+}
+]
+},
+{
+"part": "nepali-passport-in-nepal",
+"lang": "en",
+"h1": "Nepali passport appointment in {city}",
+"place": "Department of Passports in {city}",
+"service": "Nepali e-passport",
+"release": "Applicants complete the e-passport pre-enrolment online and choose an appointment on the site of the Department of Passports. A limited number of places is released daily.",
+"portal_url": "https://nepalpassport.gov.np/en",
+"ru_office": "Департамент паспортов Непала, Трипурешвар",
+"ru_service": "Непальский электронный паспорт внутри страны",
+"ru_client": "Граждане Непала, прежде всего уезжающие на работу и учёбу",
+"ru_scarcity": "Доказан: Kathmandu Post, 30.07.2026 — мест в день мало, тысячи ждут или пробуют снова. В ноябре 2025 выкладывали 1 000 мест в день",
+"ru_blockers": "Час выкладки неясен: 17:00 в объявлении, 15:30 в справке — проверить. Возможно, нужен национальный номер (NIN). Правил о третьих лицах не найдено.",
+"profit": 4,
+"cities": [
+{
+"name": "Kathmandu",
+"slug": "kathmandu",
+"country": "Непал",
+"url": "https://nepalpassport.gov.np/en",
+"fact": "In November 2025 the department released 1,000 places a day at 17:00, except on the eves of public holidays, and in July 2026 the Kathmandu Post reported that applicants found few places online and had to wait or try again.",
+"source": "https://kathmandupost.com/national/2026/07/30/department-to-operate-in-two-shifts-to-ease-passport-delivery"
+}
+]
+},
+{
+"part": "dutch-mvv-visa",
+"lang": "en",
+"h1": "Dutch MVV visa appointment in {city}",
+"place": "Dutch embassy or consulate in {city}",
+"service": "MVV long-stay visa",
+"release": "MVV appointments are booked online after a positive decision from the Dutch immigration service IND. The applicant usually has three months from the IND letter to apply; for refugee family reunification some country pages give six months. In 2026 the Dutch government's country pages said that appointments fill up quickly because of the high number of applicants. Places also come back when others cancel or reschedule.",
+"portal_url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay",
+"ru_office": "Посольство или генконсульство Нидерландов",
+"ru_service": "Виза MVV для долгого пребывания (учёба, работа, семья) после решения IND",
+"ru_client": "Студенты, работники и семьи с положительным решением IND",
+"ru_scarcity": "Официальные страницы стран за 2026 год: места быстро заполняются из-за числа заявителей. Текст одинаков для всех стран, где хуже — неизвестно",
+"ru_blockers": "Нужно письмо IND с положительным решением; срок 3 месяца (для воссоединения семей беженцев местами 6). Портал VFS показывает проверку на робота, форму не видели. В Каире семьи беженцев записываются по почте. Проверить, принимает ли посольство в Тегеране. Правил о третьих лицах на страницах нет.",
+"profit": 3,
+"cities": [
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-angola"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-argentina"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-australia"
+},
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-bangladesh"
+},
+{
+"name": "Cotonou",
+"slug": "cotonou",
+"country": "Бенин",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-benin"
+},
+{
+"name": "Sarajevo",
+"slug": "sarajevo",
+"country": "Босния и Герцеговина",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-bosnia-and-herzegovina"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-brazil"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-bulgaria"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-canada"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-canada"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-chile"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-china"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-china"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-china"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-hongkong"
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-taiwan"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-colombia"
+},
+{
+"name": "San José",
+"slug": "san-jose",
+"country": "Коста-Рика",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-costa-rica"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-croatia"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-cuba"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-cyprus"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-czech-republic"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-republic-congo"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-denmark"
+},
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-dominican-republic"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-egypt",
+"fact": "According to the Dutch government's page for Egypt, appointments for refugee family reunification in Cairo are booked by email, and other MVV appointments are booked online."
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-ethiopia"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-finland"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-france"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-georgia"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-germany"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-ghana"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-hungary"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-india"
+},
+{
+"name": "Bangalore",
+"slug": "bangalore",
+"country": "Индия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-india"
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-india"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-indonesia"
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-iran"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-italy"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-japan"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-jordan",
+"fact": "According to the Dutch government's page for Jordan, appointments for refugee family reunification in Amman are made by email, and other MVV appointments are booked online."
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-kazakhstan"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-kenya"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-kuwait"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-luxembourg"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-malaysia"
+},
+{
+"name": "Bamako",
+"slug": "bamako",
+"country": "Мали",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-mali"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-mexico"
+},
+{
+"name": "Maputo",
+"slug": "maputo",
+"country": "Мозамбик",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-mozambique"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-new-zealand"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-north-macedonia"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-oman"
+},
+{
+"name": "Panama City",
+"slug": "panama-city",
+"country": "Панама",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-panama"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-peru"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-poland"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-portugal"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-qatar"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-romania"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-russian-federation"
+},
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-rwanda"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-saudi-arabia"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-senegal"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-serbia"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-singapore"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-slovenia"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-south-africa"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-south-africa"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-south-korea"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-spain"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-sri-lanka"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-sweden"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-switzerland"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-thailand"
+},
+{
+"name": "Port of Spain",
+"slug": "port-of-spain",
+"country": "Тринидад и Тобаго",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-trinidad-and-tobago"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-tunisia"
+},
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-uganda"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-united-arab-emirates"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-united-kingdom"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-united-states"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-united-states"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-united-states"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-united-states"
+},
+{
+"name": "Caracas",
+"slug": "caracas",
+"country": "Венесуэла",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-venezuela"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-vietnam"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-vietnam"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве",
+"url": "https://www.netherlandsworldwide.nl/visa-the-netherlands/mvv-long-stay/apply-zimbabwe"
+}
+]
+},
+{
+"part": "rni-registration-bsn",
+"lang": "en",
+"h1": "RNI registration appointment for a BSN in {city}",
+"place": "RNI desk of the municipality in {city}",
+"service": "RNI registration (BSN)",
+"release": "Each municipality with an RNI desk arranges appointments through its own website, and everyone who registers must attend in person. Since 1 January 2026 people without EU, EEA or Swiss nationality can register only in Breda or Venlo.",
+"portal_url": "https://www.nederlandwereldwijd.nl/rni/contact-rni-gemeente",
+"ru_office": "Муниципалитет Нидерландов, стойка RNI",
+"ru_service": "Регистрация нерезидента (RNI) и получение номера BSN",
+"ru_client": "Приезжие работники и другие люди, которые живут в Нидерландах меньше 4 месяцев или за границей",
+"ru_scarcity": "Доказан для Бреды: страница 26.12.2026 сообщает об ограниченной записи из-за наплыва. Лейден пишет, что запись не всегда возможна. По остальным городам дефицит не проверен",
+"ru_blockers": "Вход не упомянут. Бреда прямо разрешает записывать другого: отдать ему письмо с подтверждением, имя и дату рождения. Не граждане ЕС/ЕЭЗ/Швейцарии — только Бреда и Венло: спросить гражданство до заказа. Неймеген — не дальше месяца. В Гронингене первый шаг — форма.",
+"profit": 3,
+"cities": [
+{
+"name": "Breda",
+"slug": "breda",
+"country": "Нидерланды",
+"url": "https://breda.mijnafspraakmaken.nl/?lang=en&link=6adf&product=45",
+"fact": "In December 2026 the municipality reported that only a limited number of appointments was available because of crowding and advised trying again after a few days."
+},
+{
+"name": "Venlo",
+"slug": "venlo",
+"country": "Нидерланды",
+"url": "https://venlo.mijnafspraakmaken.nl/client/?link=9818&product=27"
+},
+{
+"name": "Leiden",
+"slug": "leiden",
+"country": "Нидерланды",
+"url": "https://gemeente.leiden.nl/afspraak/rni/inschrijven/",
+"fact": "In December 2026 the municipality's page said that, because of crowding, it was not always possible to make an appointment."
+},
+{
+"name": "Almelo",
+"slug": "almelo",
+"country": "Нидерланды",
+"url": "https://almelo.mijnafspraakmaken.nl/?product=597"
+},
+{
+"name": "Eindhoven",
+"slug": "eindhoven",
+"country": "Нидерланды",
+"url": "https://eindhoven.mijnafspraakmaken.nl/client/#?product=38"
+},
+{
+"name": "Groningen",
+"slug": "groningen",
+"country": "Нидерланды",
+"url": "https://gemeente.groningen.nl/registratie-niet-ingezetenen-rni"
+},
+{
+"name": "Heerlen",
+"slug": "heerlen",
+"country": "Нидерланды",
+"url": "https://heerlen.mijnafspraakmaken.nl/?Product=28"
+},
+{
+"name": "Leeuwarden",
+"slug": "leeuwarden",
+"country": "Нидерланды",
+"url": "https://leeuwarden.mijnafspraakmaken.nl/Client/#?product=38"
+},
+{
+"name": "Nijmegen",
+"slug": "nijmegen",
+"country": "Нидерланды",
+"url": "https://nijmegen.mijnafspraakmaken.nl/?product=5"
+},
+{
+"name": "Terneuzen",
+"slug": "terneuzen",
+"country": "Нидерланды",
+"url": "https://www.terneuzen.nl/direct-regelen/reisdocumenten-rijbewijs-en-uittreksels/burgerservicenummer-aanvragen-niet-ingezetenen/"
+},
+{
+"name": "Utrecht",
+"slug": "utrecht",
+"country": "Нидерланды",
+"url": "https://loket.digitaal.utrecht.nl/nl/products/registratie-niet-ingezetenen-rni-inschrijven"
+},
+{
+"name": "Zwolle",
+"slug": "zwolle",
+"country": "Нидерланды",
+"url": "https://www.zwolle.nl/registratie-niet-ingezetenen-rni"
+}
+]
+},
+{
+"part": "dutch-passport",
+"lang": "en",
+"h1": "Dutch passport appointment in {city}",
+"place": "Dutch embassy, consulate or VFS centre in {city}",
+"service": "Dutch passport or ID card",
+"release": "Appointments are booked online through the links on the Dutch government's country pages, and each application needs its own appointment. New appointments are added regularly, and cancelled ones become free again. In October 2026 the Dutch government's page said that appointments are quickly fully booked because of the rush.",
+"portal_url": "https://www.netherlandsworldwide.nl/making-appointment",
+"ru_office": "Посольство или консульство Нидерландов либо центр VFS",
+"ru_service": "Нидерландский паспорт и удостоверение личности за границей",
+"ru_client": "Граждане Нидерландов, живущие за границей",
+"ru_scarcity": "Официальная страница от 21.10.2026: запись быстро заполняется. Отдельно сказано о Мадриде (23.12.2026), Дубае, Будапеште и Дублине; по прочим городам — только общее заявление",
+"ru_blockers": "Сам календарь VFS не открывали, вход и поля формы неизвестны. Правил о третьих лицах на страницах нет. Часть городов уже есть в этой серии на сайте.",
+"profit": 3,
+"cities": [
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/angola"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/argentina"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/australia"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://visa.vfsglobal.com/apt/en/nlp/book-an-appointment"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://visa.vfsglobal.com/apt/en/nlp/book-an-appointment"
+},
+{
+"name": "Brisbane",
+"slug": "brisbane",
+"country": "Австралия",
+"url": "https://visa.vfsglobal.com/apt/en/nlp/book-an-appointment"
+},
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/bangladesh"
+},
+{
+"name": "Cotonou",
+"slug": "cotonou",
+"country": "Бенин",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/benin"
+},
+{
+"name": "Sarajevo",
+"slug": "sarajevo",
+"country": "Босния и Герцеговина",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/bosnia-and-herzegovina"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/brazil"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/bulgaria"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/canada"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/canada"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/cpt/en/nlp/attend-centre"
+},
+{
+"name": "Edmonton",
+"slug": "edmonton",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/cpt/en/nlp/attend-centre"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/chile"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/china"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/china"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/china"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/hong-kong"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/colombia"
+},
+{
+"name": "San José",
+"slug": "san-jose",
+"country": "Коста-Рика",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/costa-rica"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/croatia"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/cuba"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/cyprus"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/czech-republic"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/democratic-republic-of-the-congo"
+},
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/dominican-republic"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/egypt"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/ethiopia"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/finland"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/georgia"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/ghana"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/greece"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/india"
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/india"
+},
+{
+"name": "Bangalore",
+"slug": "bangalore",
+"country": "Индия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/india"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/indonesia"
+},
+{
+"name": "Erbil",
+"slug": "erbil",
+"country": "Ирак",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/iraq",
+"fact": "Passport appointments in Erbil are booked online at VFS Global. In December 2026 the Dutch government's page for Iraq warned that the VFS centre there might be closed because of the situation in the Middle East and advised checking its opening hours before the visit."
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/israel"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/japan"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/jordan"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://www.netherlandsworldwide.nl/passport-id-card/abroad/apply-kenya"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/kuwait"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/malaysia"
+},
+{
+"name": "Bamako",
+"slug": "bamako",
+"country": "Мали",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/mali"
+},
+{
+"name": "Valletta",
+"slug": "valletta",
+"country": "Мальта",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/malta"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/mexico"
+},
+{
+"name": "Maputo",
+"slug": "maputo",
+"country": "Мозамбик",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/mozambique"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/new-zealand"
+},
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"url": "https://visa.vfsglobal.com/nzl/en/nlp/apply-passport"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/north-macedonia"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/oman"
+},
+{
+"name": "Panama City",
+"slug": "panama-city",
+"country": "Панама",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/panama"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/peru"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/philippines"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/poland"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/portugal"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/qatar"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/romania"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/russian-federation"
+},
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/rwanda"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/saudi-arabia"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://www.netherlandsworldwide.nl/passport-id-card/abroad/apply-senegal"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/serbia"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/singapore"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/slovenia"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://www.netherlandsworldwide.nl/passport-id-card/abroad/apply-south-africa"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://www.netherlandsworldwide.nl/passport-id-card/abroad/apply-south-africa"
+},
+{
+"name": "Durban",
+"slug": "durban",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/nlp/book-an-appointment"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/south-korea"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://visa.vfsglobal.com/esp/en/nlp/book-an-appointment"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/sri-lanka"
+},
+{
+"name": "Paramaribo",
+"slug": "paramaribo",
+"country": "Суринам",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/suriname"
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/taiwan"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/tanzania"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/thailand"
+},
+{
+"name": "Port of Spain",
+"slug": "port-of-spain",
+"country": "Тринидад и Тобаго",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/trinidad-and-tobago"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/tunisia"
+},
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/uganda"
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://visa.vfsglobal.com/gpt/en/nlp/book-an-appointment"
+},
+{
+"name": "Birmingham",
+"slug": "birmingham",
+"country": "Великобритания",
+"url": "https://visa.vfsglobal.com/gpt/en/nlp/book-an-appointment"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://www.netherlandsworldwide.nl/passport-id-card/abroad/apply-united-states"
+},
+{
+"name": "Atlanta",
+"slug": "atlanta",
+"country": "США",
+"url": "https://www.netherlandsworldwide.nl/passport-id-card/abroad/apply-united-states"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://www.netherlandsworldwide.nl/passport-id-card/abroad/apply-united-states"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://www.netherlandsworldwide.nl/passport-id-card/abroad/apply-united-states"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://www.netherlandsworldwide.nl/passport-id-card/abroad/apply-united-states"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://visa.vfsglobal.com/upt/en/nlp/book-an-appointment"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://visa.vfsglobal.com/upt/en/nlp/book-an-appointment"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://visa.vfsglobal.com/upt/en/nlp/book-an-appointment"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://visa.vfsglobal.com/upt/en/nlp/book-an-appointment"
+},
+{
+"name": "Caracas",
+"slug": "caracas",
+"country": "Венесуэла",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/venezuela"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/vietnam"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/vietnam"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве",
+"url": "https://www.netherlandsworldwide.nl/making-appointment/zimbabwe"
+}
+]
+},
+{
+"part": "staatsexamen-nt2",
+"lang": "nl",
+"h1": "Aanmelden voor het Staatsexamen NT2 in {city}",
+"place": "Examenlocatie Staatsexamen NT2 in {city}",
+"service": "Staatsexamen NT2",
+"release": "Aanmelden gaat online bij DUO en kan vanaf ongeveer 8 weken voor de examendatum. De kandidaat meldt zich aan met de eigen DigiD; voor wie geen DigiD kan aanvragen, heeft DUO een aparte route.",
+"portal_url": "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp",
+"ru_office": "DUO, место проведения Staatsexamen NT2",
+"ru_service": "Государственный экзамен по нидерландскому языку NT2, программы I и II",
+"ru_client": "Иностранцы в Нидерландах, которым экзамен нужен для учёбы, работы или гражданства",
+"ru_scarcity": "Дефицит не проверен: лишь общее замечание стороннего справочника (05.10.2026), что экзамен может заполниться до конца приёма заявок",
+"ru_blockers": "Обычно нужен личный DigiD кандидата — чужим входить нельзя. Нам подходит только отдельная форма без DigiD, её не открывали: проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Amsterdam",
+"slug": "amsterdam",
+"country": "Нидерланды",
+"url": "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp"
+},
+{
+"name": "Eindhoven",
+"slug": "eindhoven",
+"country": "Нидерланды",
+"url": "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp"
+},
+{
+"name": "Rijswijk",
+"slug": "rijswijk",
+"country": "Нидерланды",
+"url": "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp"
+},
+{
+"name": "Rotterdam",
+"slug": "rotterdam",
+"country": "Нидерланды",
+"url": "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp"
+},
+{
+"name": "Utrecht",
+"slug": "utrecht",
+"country": "Нидерланды",
+"url": "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp"
+},
+{
+"name": "Zwolle",
+"slug": "zwolle",
+"country": "Нидерланды",
+"url": "https://duo.nl/particulier/staatsexamen-nt2/aanmelden.jsp"
+}
+]
+},
+{
+"part": "practical-driving-test-nz",
+"lang": "en",
+"h1": "Practical driving test booking in {city}",
+"place": "VTNZ testing site in {city}",
+"service": "Practical driving test",
+"release": "Practical driving tests are booked online with NZTA. NZTA says that places open when other tests are cancelled and as VTNZ staffing is loaded for each site, and advises checking the booking site regularly.",
+"portal_url": "https://www.nzta.govt.nz/licence/getting/where-to-go/",
+"ru_office": "Площадка VTNZ (экзамены NZTA)",
+"ru_service": "Практический экзамен по вождению (restricted и full)",
+"ru_client": "Ученики и водители в Новой Зеландии, которым нужны следующие права",
+"ru_scarcity": "По этим городам дефицит не проверен. ODT 26.11.2026: 60–82 дня в Окленде и Нельсоне, в Кентербери больше 46 дней (Ашбертон и Тимару — только как регион). Autotrader 11.12.2026: ожидание самое короткое за всё время",
+"ru_blockers": "До экзамена клиент сам приходит к агенту AA или VTNZ. Вход и правила о третьих лицах не проверены: сайт NZTA нам не открылся. С конца января 2027 экзамен на полные права должны отменить. Даргавилл и Каикохе подтверждены только объявлениями.",
+"profit": 2,
+"cities": [
+{
+"name": "Tauranga",
+"slug": "tauranga",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/getting-a-licence/driver-licensing-agents-and-course-providers/agents/bay-of-plenty"
+},
+{
+"name": "Taupō",
+"slug": "taupo",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/licence/getting/where-to-go/"
+},
+{
+"name": "Cambridge",
+"slug": "cambridge",
+"country": "Новая Зеландия",
+"url": "https://nzta.govt.nz/driver-licences/getting-a-licence/driver-licensing-agents-and-course-providers/agents/waikato/"
+},
+{
+"name": "Kerikeri",
+"slug": "kerikeri",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/getting-a-licence/driver-licensing-agents-and-course-providers/agents/northland"
+},
+{
+"name": "Dargaville",
+"slug": "dargaville",
+"country": "Новая Зеландия",
+"url": "https://nzta.govt.nz/media-releases/practical-driving-tests-now-available-in-dargaville"
+},
+{
+"name": "Kaikohe",
+"slug": "kaikohe",
+"country": "Новая Зеландия",
+"url": "https://nzta.govt.nz/media-releases/practical-driving-tests-now-available-in-kaikohe"
+},
+{
+"name": "New Plymouth",
+"slug": "new-plymouth",
+"country": "Новая Зеландия",
+"url": "https://nzta.govt.nz/driver-licences/getting-a-licence/driver-licensing-agents-and-course-providers/agents/taranaki"
+},
+{
+"name": "Hāwera",
+"slug": "hawera",
+"country": "Новая Зеландия",
+"url": "https://nzta.govt.nz/driver-licences/getting-a-licence/driver-licensing-agents-and-course-providers/agents/taranaki"
+},
+{
+"name": "Whanganui",
+"slug": "whanganui",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/getting-a-licence/driver-licensing-agents-and-course-providers/agents/manawatu-whanganui"
+},
+{
+"name": "Napier",
+"slug": "napier",
+"country": "Новая Зеландия",
+"url": "https://nzta.govt.nz/driver-licences/getting-a-licence/driver-licensing-agents-and-course-providers/agents/hawkes-bay"
+},
+{
+"name": "Masterton",
+"slug": "masterton",
+"country": "Новая Зеландия",
+"url": "https://nzta.govt.nz/driver-licences/getting-a-licence/driver-licensing-agents-and-course-providers/agents/wellington-and-wairarapa"
+},
+{
+"name": "Blenheim",
+"slug": "blenheim",
+"country": "Новая Зеландия",
+"url": "https://nzta.govt.nz/driver-licences/getting-a-licence/driver-licensing-agents-and-course-providers/agents/nelson-and-marlborough"
+},
+{
+"name": "Timaru",
+"slug": "timaru",
+"country": "Новая Зеландия",
+"url": "https://nzta.govt.nz/driver-licences/getting-a-licence/driver-licensing-agents-and-course-providers/agents/canterbury"
+}
+]
+}
+]

@@ -1,0 +1,5422 @@
+[
+{
+"part": "romanian-passport",
+"lang": "en",
+"h1": "Romanian passport appointment in {city}",
+"place": "Romanian consular office in {city}",
+"service": "Romanian passport",
+"release": "Appointments at Romanian consular offices are booked online on econsulat.ro, through a personal account registered with an email address. The applicant must attend in person, and the requests of people who do not attend are deleted.",
+"portal_url": "https://www.econsulat.ro",
+"ru_office": "Консульские учреждения Румынии (econsulat.ro)",
+"ru_service": "Румынский паспорт; там же удостоверение CEI, акты гражданского состояния, гражданство, нотариат",
+"ru_client": "Граждане Румынии за границей",
+"ru_scarcity": "Доказательство только по Бонну: июль 2025, HotNews — ждать запись 5–6 месяцев, есть платные посредники. По остальным городам дефицит не проверен, жалоб 2026 года не нашли.",
+"ru_blockers": "Нужен личный кабинет на econsulat.ro по почте. Условия портала считают злоупотреблением необоснованно много заявок с одной записи и фиктивные брони — блокируют запись, поэтому на каждого клиента свой кабинет. Посольство в Италии (2021) и консульство в Турине не советуют посредников; Лондон в 2021 отменял массовые брони с чужих записей (в список не взят). Проверить: есть ли паспорт в списке услуг конкретного консульства; у Рио-де-Жанейро и Одессы CEI не отмечено активным.",
+"profit": 3,
+"cities": [
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР"
+},
+{
+"name": "Tirana",
+"slug": "tirana",
+"country": "Албания"
+},
+{
+"name": "Marseille",
+"slug": "marseille",
+"country": "Франция"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция"
+},
+{
+"name": "Strasbourg",
+"slug": "strasbourg",
+"country": "Франция"
+},
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина"
+},
+{
+"name": "Yerevan",
+"slug": "yerevan",
+"country": "Армения"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия"
+},
+{
+"name": "Salzburg",
+"slug": "salzburg",
+"country": "Австрия"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия"
+},
+{
+"name": "Minsk",
+"slug": "minsk",
+"country": "Белоруссия"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика"
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу"
+},
+{
+"name": "Sarajevo",
+"slug": "sarajevo",
+"country": "Босния и Герцеговина"
+},
+{
+"name": "Brasilia",
+"slug": "brasilia",
+"country": "Бразилия"
+},
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://kualalumpur.mae.ro"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://www.econsulat.ro"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://www.econsulat.ro"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция"
+},
+{
+"name": "Thessaloniki",
+"slug": "thessaloniki",
+"country": "Греция"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания"
+},
+{
+"name": "Baghdad",
+"slug": "baghdad",
+"country": "Ирак"
+},
+{
+"name": "Erbil",
+"slug": "erbil",
+"country": "Ирак"
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль"
+},
+{
+"name": "Haifa",
+"slug": "haifa",
+"country": "Израиль"
+},
+{
+"name": "Bologna",
+"slug": "bologna",
+"country": "Италия"
+},
+{
+"name": "Catania",
+"slug": "catania",
+"country": "Италия"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия"
+},
+{
+"name": "Turin",
+"slug": "turin",
+"country": "Италия"
+},
+{
+"name": "Trieste",
+"slug": "trieste",
+"country": "Италия"
+},
+{
+"name": "Bari",
+"slug": "bari",
+"country": "Италия"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://tokyo.mae.ro/"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан"
+},
+{
+"name": "Tripoli",
+"slug": "tripoli",
+"country": "Ливия"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка"
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://edinburgh.mae.ro"
+},
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания"
+},
+{
+"name": "Birmingham",
+"slug": "birmingham",
+"country": "Великобритания"
+},
+{
+"name": "Podgorica",
+"slug": "podgorica",
+"country": "Черногория"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды"
+},
+{
+"name": "Islamabad",
+"slug": "islamabad",
+"country": "Пакистан"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония"
+},
+{
+"name": "Balti",
+"slug": "balti",
+"country": "Молдавия"
+},
+{
+"name": "Cahul",
+"slug": "cahul",
+"country": "Молдавия"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau",
+"country": "Молдавия"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия"
+},
+{
+"name": "Vrsac",
+"slug": "vrsac",
+"country": "Сербия"
+},
+{
+"name": "Zajecar",
+"slug": "zajecar",
+"country": "Сербия",
+"url": "https://www.econsulat.ro"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур"
+},
+{
+"name": "Damascus",
+"slug": "damascus",
+"country": "Сирия"
+},
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения"
+},
+{
+"name": "Almería",
+"slug": "almeria",
+"country": "Испания"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания"
+},
+{
+"name": "Bilbao",
+"slug": "bilbao",
+"country": "Испания"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания"
+},
+{
+"name": "Ciudad Real",
+"slug": "ciudad-real",
+"country": "Испания"
+},
+{
+"name": "Seville",
+"slug": "seville",
+"country": "Испания",
+"url": "https://sevilla.mae.ro/"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"country": "Испания"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман"
+},
+{
+"name": "Ashgabat",
+"slug": "ashgabat",
+"country": "Туркмения"
+},
+{
+"name": "Chernivtsi",
+"slug": "chernivtsi",
+"country": "Украина"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина"
+},
+{
+"name": "Odesa",
+"slug": "odesa",
+"country": "Украина"
+},
+{
+"name": "Solotvyno",
+"slug": "solotvyno",
+"country": "Украина"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия"
+},
+{
+"name": "Gyula",
+"slug": "gyula",
+"country": "Венгрия"
+},
+{
+"name": "Szeged",
+"slug": "szeged",
+"country": "Венгрия"
+},
+{
+"name": "Montevideo",
+"slug": "montevideo",
+"country": "Уругвай"
+},
+{
+"name": "Tashkent",
+"slug": "tashkent",
+"country": "Узбекистан"
+}
+]
+},
+{
+"part": "bron-vremeni-fura-granitsa",
+"lang": "ru",
+"h1": "Электронная очередь для фур на границе — {city}",
+"place": "Автомобильный пункт пропуска {city}",
+"service": "бронь времени для грузовика",
+"release": "Дату и время прибытия грузовика выбирают онлайн из свободных интервалов на портале электронной очереди. До брони карточка машины должна пройти одобрение.",
+"portal_url": "https://public.epd-portal.ru/eopp",
+"ru_office": "Автомобильный пункт пропуска, портал бронирования ГИС ЭПД (Минтранс, Росгранстрой)",
+"ru_service": "Бронь времени прибытия грузовика на границу",
+"ru_client": "Иностранные перевозчики: российские входят только через Госуслуги",
+"ru_scarcity": "Только Забайкальск: 16.11.2026 ассоциация перевозчиков писала, что 2–3 месяца не могла забронировать время; 24.11.2026 The Moscow Times — посредники просили 9–30 тысяч рублей, к 21 ноября стало лучше. По Бугристому, Чернышевскому и Тагиркент-Казмаляру дефицит не проверен.",
+"ru_blockers": "Российским перевозчикам нужен вход через ЕСИА — не наши клиенты. Иностранные регистрируются на портале с подтверждением почты и телефона, карточка машины одобряется заранее. Запрета на посредников не нашли. Проверить, остался ли дефицит в Забайкальске после ноября 2026.",
+"profit": 3,
+"cities": [
+{
+"name": "Забайкальск",
+"slug": "zabaykalsk",
+"country": "Россия",
+"url": "https://public.epd-portal.ru/eopp",
+"fact": "В ноябре 2026 года ассоциация перевозчиков сообщала, что её участники два-три месяца не могли забронировать время в Забайкальске."
+},
+{
+"name": "Бугристое",
+"slug": "bugristoe",
+"country": "Россия",
+"url": "https://public.epd-portal.ru/eopp"
+},
+{
+"name": "Чернышевское",
+"slug": "chernyshevskoe",
+"country": "Россия",
+"url": "https://public.epd-portal.ru/eopp"
+},
+{
+"name": "Тагиркент-Казмаляр",
+"slug": "tagirkent-kazmalyar",
+"country": "Россия",
+"url": "https://public.epd-portal.ru/eopp"
+}
+]
+},
+{
+"part": "sachkundepruefung-34a",
+"lang": "de",
+"h1": "Sachkundeprüfung 34a in {city}",
+"place": "Industrie- und Handelskammer (IHK) in {city}",
+"service": "Sachkundeprüfung § 34a GewO",
+"release": "Die Anmeldung läuft online bei der IHK, jeweils für einen festen Prüfungstermin. Im Dezember 2026 war laut den Seiten der Kammern jeweils ein Prüfungstermin Anfang 2027 bereits ausgebucht.",
+"portal_url": "https://www.ihk.de/",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен для охранников Sachkundeprüfung § 34a GewO",
+"ru_client": "Будущие сотрудники охраны в Германии, в том числе мигранты",
+"ru_scarcity": "Доказан страницами палат 26.12.2026: ближайшие сроки заняты в Берлине (12–15.01.2027), Мангейме (18.02.2027), Карлсруэ (26.01.2027), Аугсбурге (21.01.2027). Более поздние местами открыты: Мангейм — апрель и июнь.",
+"ru_blockers": "Берлин: запись только частным лицом, кабинет с личной почтой и паролем экзаменуемого, кабинетов для фирм нет; прямого запрета на помощь не нашли. Аугсбург: портал ответил нам 403, форма не осмотрена. Карлсруэ: форма не осмотрена, листа ожидания нет. Мангейм (IHK Rhein-Neckar): место экзамена не подтверждено, на занятый срок лист ожидания по почте.",
+"profit": 3,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.ihk.de/berlin/fachkraefte/sachkundepruefung-nach-34-a-der-gewerbeordnung-2265212",
+"fact": "Im Dezember 2026 meldete die IHK Berlin den Prüfungstermin vom 12. bis 15. Januar 2027 als ausgebucht; die Anmeldung für Februar 2027 kündigte sie für Kalenderwoche 1 an, für März für Woche 4 und für April für Woche 10.",
+"source": "https://www.ihk.de/berlin/fachkraefte/sachkundepruefung-nach-34-a-der-gewerbeordnung-2265212"
+},
+{
+"name": "Mannheim",
+"slug": "mannheim",
+"country": "Германия",
+"url": "https://www.ihk.de/rhein-neckar/wirtschaftsstandort/branchen/dienstleistungen/bewach/sachkundepruefung-949594",
+"fact": "Im Dezember 2026 meldete die IHK Rhein-Neckar den Prüfungstermin am 18. Februar 2027 als ausgebucht.",
+"source": "https://www.ihk.de/rhein-neckar/wirtschaftsstandort/branchen/dienstleistungen/bewach/sachkundepruefung-949594"
+},
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия",
+"url": "https://www.ihk.de/karlsruhe/services/pruefung-unterrichtung/sachkundepruefung-2449406",
+"fact": "Im Dezember 2026 meldete die IHK Karlsruhe den Termin am 26. Januar 2027 als ausgebucht; die Anmeldung für die Prüfungen am 21. April, 3. Mai und 17. Juni 2027 kündigte sie jeweils für 9 Uhr am 28. Januar, 15. Februar und 9. März 2027 an.",
+"source": "https://www.ihk.de/karlsruhe/services/pruefung-unterrichtung/sachkundepruefung-2449406"
+},
+{
+"name": "Augsburg",
+"slug": "augsburg",
+"country": "Германия",
+"url": "https://www.ihk.de/schwaben/produktmarken/berufliche-bildung/weiterbildungspruefungen-sach-und-fachkundepruefungen/pruefungen-a-z/bewachungsgewerbe-553448",
+"fact": "Im Dezember 2026 meldete die IHK Schwaben den Termin am 21. Januar 2027 als ausgebucht; den Anmeldestart für die nächsten Prüfungen kündigte sie für den 21. Januar, 18. Februar und 25. März 2027 an.",
+"source": "https://www.ihk.de/schwaben/produktmarken/berufliche-bildung/weiterbildungspruefungen-sach-und-fachkundepruefungen/pruefungen-a-z/bewachungsgewerbe-553448"
+}
+]
+},
+{
+"part": "passeport-senegalais",
+"lang": "fr",
+"h1": "Rendez-vous passeport sénégalais à {city}",
+"place": "Consulat du Sénégal à {city}",
+"service": "Passeport sénégalais",
+"release": "Les rendez-vous se prennent en ligne sur le site officiel du consulat.",
+"portal_url": "https://paris.consulat.sn/",
+"ru_office": "Консульство Сенегала во Франции",
+"ru_service": "Сенегальский паспорт, национальное удостоверение личности",
+"ru_client": "Граждане Сенегала во Франции",
+"ru_scarcity": "Дефицит не проверен: жалоб 2026 года не нашли; на старом сайте консульства есть недатированное объявление о 20 приёмах в день.",
+"ru_blockers": "На первом шаге вход не нужен, правила о третьих лицах не указаны. Списки услуг Лиона и Марселя не осмотрены — проверить паспорт там до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://paris.consulat.sn/"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://lyon.consulat.sn/"
+},
+{
+"name": "Marseille",
+"slug": "marseille",
+"country": "Франция",
+"url": "https://marseille.consulat.sn/"
+}
+]
+},
+{
+"part": "slovak-id-card-passport",
+"lang": "en",
+"h1": "Slovak ID card and passport appointment in {city}",
+"place": "Police document department in {city}, Slovakia",
+"service": "Slovak ID card and passport",
+"release": "Appointments are booked online in the Interior Ministry's booking system, whose calendar for ID cards and passports was extended in April 2026 from 28 to 40 days ahead. People without a booking are also served. A booking is valid for one named person, and the name must match the identity document.",
+"portal_url": "https://pes.minv.sk/wps/portal/domov/rezervacny-system/menu",
+"ru_office": "Отдел документов полиции Словакии (система записи МВД)",
+"ru_service": "Удостоверение личности и паспорт Словакии",
+"ru_client": "Граждане Словакии, в том числе приезжающие из-за границы",
+"ru_scarcity": "Доказан только по Братиславе: Startitup, 24.04.2026 — нет мест на апрель и май. За осень 2026 ничего не нашли, в малых городах ждать, по словам прессы, меньше.",
+"ru_blockers": "На первой странице вход не нужен, после брони выдают PIN. Бронь на имя конкретного человека, имя сверяют с документом; запрета заполнять форму за другого не видели. Список городов внутри системы не осмотрен — проверить нужный город. Регистрация машин (там же) требует владельца или заверенной доверенности, в Штурово отменена; в страницы не взята.",
+"profit": 3,
+"cities": [
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=1",
+"fact": "In April 2026 the Slovak news site Startitup reported that the booking system had no free appointments in Bratislava for April or May."
+},
+{
+"name": "Pezinok",
+"slug": "pezinok",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=3"
+},
+{
+"name": "Senec",
+"slug": "senec",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=4"
+},
+{
+"name": "Trnava",
+"slug": "trnava",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=5"
+},
+{
+"name": "Dunajská Streda",
+"slug": "dunajska-streda",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=6"
+},
+{
+"name": "Senica",
+"slug": "senica",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=9"
+},
+{
+"name": "Skalica",
+"slug": "skalica",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=11"
+},
+{
+"name": "Bánovce nad Bebravou",
+"slug": "banovce-nad-bebravou",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=13"
+},
+{
+"name": "Považská Bystrica",
+"slug": "povazska-bystrica",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=15"
+},
+{
+"name": "Prievidza",
+"slug": "prievidza",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=16"
+},
+{
+"name": "Myjava",
+"slug": "myjava",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=18"
+},
+{
+"name": "Nitra",
+"slug": "nitra",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=21"
+},
+{
+"name": "Komárno",
+"slug": "komarno",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=22"
+},
+{
+"name": "Levice",
+"slug": "levice",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=23"
+},
+{
+"name": "Šaľa",
+"slug": "sala",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=25"
+},
+{
+"name": "Topoľčany",
+"slug": "topolcany",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=26"
+},
+{
+"name": "Zlaté Moravce",
+"slug": "zlate-moravce",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=27"
+},
+{
+"name": "Žilina",
+"slug": "zilina",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=28"
+},
+{
+"name": "Liptovský Mikuláš",
+"slug": "liptovsky-mikulas",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=31"
+},
+{
+"name": "Martin",
+"slug": "martin",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=32"
+},
+{
+"name": "Bytča",
+"slug": "bytca",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=35"
+},
+{
+"name": "Kysucké Nové Mesto",
+"slug": "kysucke-nove-mesto",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=36"
+},
+{
+"name": "Turčianske Teplice",
+"slug": "turcianske-teplice",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=37"
+},
+{
+"name": "Tvrdošín",
+"slug": "tvrdosin",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=38"
+},
+{
+"name": "Rimavská Sobota",
+"slug": "rimavska-sobota",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=42"
+},
+{
+"name": "Veľký Krtíš",
+"slug": "velky-krtis",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=43"
+},
+{
+"name": "Prešov",
+"slug": "presov",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=52"
+},
+{
+"name": "Humenné",
+"slug": "humenne",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=54"
+},
+{
+"name": "Kežmarok",
+"slug": "kezmarok",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=55"
+},
+{
+"name": "Stará Ľubovňa",
+"slug": "stara-lubovna",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=57"
+},
+{
+"name": "Stropkov",
+"slug": "stropkov",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=58"
+},
+{
+"name": "Svidník",
+"slug": "svidnik",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=59"
+},
+{
+"name": "Vranov nad Topľou",
+"slug": "vranov-nad-toplou",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=60"
+},
+{
+"name": "Levoča",
+"slug": "levoca",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=61"
+},
+{
+"name": "Medzilaborce",
+"slug": "medzilaborce",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=62"
+},
+{
+"name": "Sabinov",
+"slug": "sabinov",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=63"
+},
+{
+"name": "Snina",
+"slug": "snina",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=64"
+},
+{
+"name": "Košice",
+"slug": "kosice",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=65"
+},
+{
+"name": "Michalovce",
+"slug": "michalovce",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=67"
+},
+{
+"name": "Rožňava",
+"slug": "roznava",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=68"
+},
+{
+"name": "Spišská Nová Ves",
+"slug": "spisska-nova-ves",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=69"
+},
+{
+"name": "Trebišov",
+"slug": "trebisov",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=70"
+},
+{
+"name": "Gelnica",
+"slug": "gelnica",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=71"
+},
+{
+"name": "Šahy",
+"slug": "sahy",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=75"
+},
+{
+"name": "Želiezovce",
+"slug": "zeliezovce",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=76"
+},
+{
+"name": "Štúrovo",
+"slug": "sturovo",
+"country": "Словакия",
+"url": "https://www.minv.sk/?okresne-urady-klientske-centra&urad=77"
+}
+]
+},
+{
+"part": "slovene-language-exam",
+"lang": "en",
+"h1": "Slovene language exam A2-B1 in {city}",
+"place": "Slovene exam provider in {city}",
+"service": "Slovene exam A2-B1",
+"release": "Exam providers open online registration at 9:00 on set days: for 2027 these are 5 January, 2 March, 11 May, 13 July, 28 September and 4 November. A candidate may register with only one provider per session.",
+"portal_url": "https://centerslo.si/izpiti/roki-izpitov/prijava/roki-izpitov-zunanjih-izvajalcev/",
+"ru_office": "Народные университеты и другие площадки экзамена (расписание — Center za slovenščino)",
+"ru_service": "Экзамен по словенскому языку, базовый уровень A2-B1",
+"ru_client": "Иностранцы в Словении: постоянное проживание и гражданство",
+"ru_scarcity": "Доказан по трём городам (страницы площадок 26.12.2026): Веленье — все сессии 2026 заняты, Крань — обе ноябрьские, Мурска-Собота — 30 ноября. В Мариборе, Жальце, Копере, Любляне число мест ограничено, по остальным дефицит не проверен.",
+"ru_blockers": "Онлайн-форма у каждой площадки своя, кабинет не упомянут; правил о третьих лицах не нашли. В Кране и Мурска-Соботе запись действительна только после оплаты или справки управы — клиент должен заплатить сразу. Одна площадка на сессию. Ближайшее открытие: 5 января 2027, 9:00.",
+"profit": 3,
+"cities": [
+{
+"name": "Murska Sobota",
+"slug": "murska-sobota",
+"country": "Словения",
+"url": "https://lums.si/izobrazevanje/jezikovni-tecaji/izpiti-iz-slovenscine-kot-drugega-in-tujega-jezika/",
+"fact": "In December 2026 the page of the Murska Sobota provider showed the session of 30 November 2026 as full; it announced 70 places for the exam of 1 February 2027.",
+"source": "https://lums.si/izobrazevanje/jezikovni-tecaji/izpiti-iz-slovenscine-kot-drugega-in-tujega-jezika/"
+},
+{
+"name": "Velenje",
+"slug": "velenje",
+"country": "Словения",
+"url": "https://www.lu-velenje.si/tecaji-in-delavnice/izpit-slovenscina-osnovna-raven/",
+"fact": "In December 2026 the page of the Velenje provider showed its 2026 exam sessions as full, including the extra one on 30 November.",
+"source": "https://www.lu-velenje.si/tecaji-in-delavnice/izpit-slovenscina-osnovna-raven/"
+},
+{
+"name": "Kranj",
+"slug": "kranj",
+"country": "Словения",
+"url": "https://www.luniverza.si/jezikovna-sola/izpiti",
+"fact": "In December 2026 the page of the Kranj provider showed both November 2026 sessions, on 9 and 30 November, as full.",
+"source": "https://www.luniverza.si/jezikovna-sola/izpiti"
+},
+{
+"name": "Črnomelj",
+"slug": "crnomelj",
+"country": "Словения",
+"url": "https://www.zik-crnomelj.eu/sl/izobrazevalni-programi/jezikovni-tecaji/izpit-iz-slovenscine-na-osnovni-ravni-a2-b1/"
+},
+{
+"name": "Maribor",
+"slug": "maribor",
+"country": "Словения",
+"url": "https://www.azm-lu.si/izpiti/izpiti-iz-slovenscine-na-osnovni-ravni/"
+},
+{
+"name": "Celje",
+"slug": "celje",
+"country": "Словения",
+"url": "https://www.lu-celje.si/tecaji-in-delavnice/izpit-iz-slovenscine-kot-drugega-in-tujega-jezika-na-osnovni-ravni/"
+},
+{
+"name": "Postojna",
+"slug": "postojna",
+"country": "Словения",
+"url": "https://www.lu-postojna.si/objava/707311"
+},
+{
+"name": "Trbovlje",
+"slug": "trbovlje",
+"country": "Словения",
+"url": "https://www.zlu.si/tecaji-in-usposabljanja/izpit-iz-znanja-slovenscine-na-osnovni-ravni-a2-b1/"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://www.cene-stupar.si/ucenje-slovenscine/izpiti-iz-znanja-slovenscine/osnovna-raven-a2-b1/"
+},
+{
+"name": "Krško",
+"slug": "krsko",
+"country": "Словения",
+"url": "https://www.lukrsko.si/ucenje-slovenskega-jezika/izpiti-iz-znanja-slovenscine/osnovna-raven-a2-b1/"
+},
+{
+"name": "Žalec",
+"slug": "zalec",
+"country": "Словения",
+"url": "https://www.upi.si/page/jezikovna-sola-slovenscina-za-tujce/"
+},
+{
+"name": "Koper",
+"slug": "koper",
+"country": "Словения",
+"url": "https://www.lu-koper.si/izpitni-roki-slo-or27/"
+},
+{
+"name": "Rogaška Slatina",
+"slug": "rogaska-slatina",
+"country": "Словения",
+"url": "https://lu-rogaska.si/izpit-iz-slovenscine-kot-drugega-in-tujega-jezika-na-osnovni-ravni-a2-in-vstopni-ravni-a1/"
+},
+{
+"name": "Ajdovščina",
+"slug": "ajdovscina",
+"country": "Словения",
+"url": "https://www.lu-ajdovscina.si/izpit-na-osnovni-ravni-a2-b2/"
+},
+{
+"name": "Ptuj",
+"slug": "ptuj",
+"country": "Словения",
+"url": "https://lu-ptuj.si/slovenscina-za-tujce/"
+},
+{
+"name": "Ravne na Koroškem",
+"slug": "ravne-na-koroskem",
+"country": "Словения",
+"url": "https://lura.si/programi/izpit-iz-slovenscine-na-osnovni-ravni/"
+},
+{
+"name": "Novo mesto",
+"slug": "novo-mesto",
+"country": "Словения",
+"url": "https://www.ric-nm.si/si/programi/informacije-za-tujce/izpiti-iz-znanja-slovenscine/"
+}
+]
+},
+{
+"part": "slovenian-passport",
+"lang": "en",
+"h1": "Slovenian passport appointment in {city}",
+"place": "Embassy of Slovenia in {city}",
+"service": "Slovenian passport",
+"release": "Appointments for consular services are booked online on the booking site of the Slovenian Foreign Ministry.",
+"portal_url": "https://konz.gov.si/MZZeNarocanje/",
+"ru_office": "Посольство Словении",
+"ru_service": "Словенский паспорт и другие консульские услуги",
+"ru_client": "Граждане Словении в Китае и на Филиппинах",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "На первых экранах вход не нужен, требуется согласие на обработку данных; дальше систему не смотрели. Правила о третьих лицах не указаны. Пекин с 1 сентября 2026 принимает запись только через сайт. Спрос, вероятно, мал.",
+"profit": 2,
+"cities": [
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://konz.gov.si/MZZeNarocanje/"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://konz.gov.si/MZZeNarocanje/"
+}
+]
+},
+{
+"part": "slovenia-residence-permit",
+"lang": "en",
+"h1": "Slovenia residence permit appointment in {city}",
+"place": "Embassy of Slovenia in {city}",
+"service": "Slovenian residence permit",
+"release": "Visits about a residence permit need an appointment, which is booked online on the booking site of the Slovenian Foreign Ministry.",
+"portal_url": "https://konz.gov.si/MZZeNarocanje/",
+"ru_office": "Посольство Словении",
+"ru_service": "Вид на жительство Словении: подача (Пекин), собеседование и виза D (Манила)",
+"ru_client": "Работники, студенты и семьи, едущие в Словению из Китая и с Филиппин",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Система записи не пройдена: вход и правила о третьих лицах неизвестны. Пекин с 1 сентября 2026 принимает запись только через сайт. Перед первым заказом пройти форму и сверить список услуг.",
+"profit": 2,
+"cities": [
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://www.gov.si/en/representations/embassy-beijing/visa-information-of-the-embassy-beijing/"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://www.gov.si/en/representations/embassy-manila/visa-information/"
+}
+]
+},
+{
+"part": "slovenia-administrative-unit",
+"lang": "en",
+"h1": "Administrative unit appointment in {city}, Slovenia",
+"place": "Administrative unit (upravna enota) {city}",
+"service": "ID card, passport, driving licence",
+"release": "Appointments are booked online in the state system eSamonaročanje, which offers the first free time and then other free times. Booking is optional: people without an appointment are served when there is room.",
+"portal_url": "https://esamonarocanje.gov.si/ue/sl",
+"ru_office": "Управа (upravna enota) Словении",
+"ru_service": "Удостоверение личности, паспорт, водительские права, регистрация проживания",
+"ru_client": "Жители Словении",
+"ru_scarcity": "Дефицит не проверен: свидетельств 2026 года нет, запись необязательна.",
+"ru_blockers": "По описанию — гостевой вход с кодом на почту или SI-PASS; нами не подтверждено. Одно время — один человек и одно дело. Запрета на запись за другого не видели. Можно ли записаться по видам на жительство, в каждой управе своё — проверить.",
+"profit": 1,
+"cities": [
+{
+"name": "Ajdovščina",
+"slug": "ajdovscina",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/ajdovscina/"
+},
+{
+"name": "Brežice",
+"slug": "brezice",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/brezice/"
+},
+{
+"name": "Celje",
+"slug": "celje",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/celje/"
+},
+{
+"name": "Domžale",
+"slug": "domzale",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/domzale/"
+},
+{
+"name": "Grosuplje",
+"slug": "grosuplje",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/grosuplje/"
+},
+{
+"name": "Jesenice",
+"slug": "jesenice",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/jesenice/"
+},
+{
+"name": "Kranj",
+"slug": "kranj",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/kranj/"
+},
+{
+"name": "Krško",
+"slug": "krsko",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/krsko/"
+},
+{
+"name": "Laško",
+"slug": "lasko",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/lasko/"
+},
+{
+"name": "Litija",
+"slug": "litija",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/litija/"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/ljubljana/"
+},
+{
+"name": "Ljutomer",
+"slug": "ljutomer",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/ljutomer/"
+},
+{
+"name": "Logatec",
+"slug": "logatec",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/logatec/"
+},
+{
+"name": "Maribor",
+"slug": "maribor",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/maribor/"
+},
+{
+"name": "Murska Sobota",
+"slug": "murska-sobota",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/murska-sobota/"
+},
+{
+"name": "Nova Gorica",
+"slug": "nova-gorica",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/nova-gorica/"
+},
+{
+"name": "Novo mesto",
+"slug": "novo-mesto",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/novo-mesto/"
+},
+{
+"name": "Postojna",
+"slug": "postojna",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/postojna/"
+},
+{
+"name": "Radovljica",
+"slug": "radovljica",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/radovljica/"
+},
+{
+"name": "Ribnica",
+"slug": "ribnica",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/ribnica/"
+},
+{
+"name": "Sevnica",
+"slug": "sevnica",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/sevnica/"
+},
+{
+"name": "Slovenska Bistrica",
+"slug": "slovenska-bistrica",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/slovenska-bistrica/"
+},
+{
+"name": "Slovenske Konjice",
+"slug": "slovenske-konjice",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/slovenske-konjice/"
+},
+{
+"name": "Škofja Loka",
+"slug": "skofja-loka",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/skofja-loka/"
+},
+{
+"name": "Šmarje pri Jelšah",
+"slug": "smarje-pri-jelsah",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/smarje-pri-jelsah/"
+},
+{
+"name": "Trebnje",
+"slug": "trebnje",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/trebnje/"
+},
+{
+"name": "Tržič",
+"slug": "trzic",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/trzic/"
+},
+{
+"name": "Vrhnika",
+"slug": "vrhnika",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/vrhnika/"
+},
+{
+"name": "Žalec",
+"slug": "zalec",
+"country": "Словения",
+"url": "https://www.gov.si/drzavna-uprava/upravne-enote/zalec/"
+}
+]
+},
+{
+"part": "somali-passport",
+"lang": "en",
+"h1": "Somali passport appointment in {city}",
+"place": "Embassy of Somalia in {city}",
+"service": "Somali passport with NIRA ID",
+"release": "The embassy sees passport applicants by online appointment only, without walk-ins. Each person needs a separate slot, including relatives.",
+"portal_url": "https://usa.mfa.gov.so/book-appointment/",
+"ru_office": "Посольство Сомали в США",
+"ru_service": "Сомалийский паспорт и NIRA ID за один визит",
+"ru_client": "Сомалийцы в США и Канаде",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Форма записи заканчивается оплатой — решить, кто платит сбор. Правила о третьих лицах не указаны. В форме есть и второй город, Миннеаполис (в файле его нет) — стоит добавить страницу.",
+"profit": 2,
+"cities": [
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://usa.mfa.gov.so/book-appointment/"
+}
+]
+},
+{
+"part": "south-african-passport",
+"lang": "en",
+"h1": "South African passport appointment in {city}",
+"place": "South African Home Affairs service centre in {city} (VFS Global)",
+"service": "South African passport",
+"release": "South African citizens abroad apply for a passport at service centres run by VFS Global for the Department of Home Affairs. Appointments are booked online on the VFS Global site.",
+"portal_url": "https://services.vfsglobal.com/usa/en/zap/attend-centre",
+"ru_office": "Визовый центр VFS Global для МВД ЮАР (Home Affairs)",
+"ru_service": "Паспорт ЮАР, удостоверение личности, регистрация рождения",
+"ru_client": "Граждане ЮАР за границей",
+"ru_scarcity": "Дефицит не проверен. Косвенно: в апреле 2026 в Канаде открыли шесть центров после петиции о поездках в Торонто.",
+"ru_blockers": "Страницы VFS не открылись проверяющему — списки городов на самом VFS не сверены. Нужен ли кабинет, не проверено. Запрета на запись другим лицом не нашли; в Лондоне паспорт третьим лицам не выдают. Часть центров работает по отдельным дням: в США по субботам, Брисбен по понедельникам, пять городов Канады по графику. На Каймановых островах город не назван.",
+"profit": 2,
+"cities": [
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://visa.vfsglobal.com/ppt/en/zaf/attend-centre"
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://visa.vfsglobal.com/ppt/en/zaf/attend-centre"
+},
+{
+"name": "Adelaide",
+"slug": "adelaide",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/zap/attend-centre"
+},
+{
+"name": "Brisbane",
+"slug": "brisbane",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/zap/attend-centre"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/zap/attend-centre"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/zap/attend-centre"
+},
+{
+"name": "Perth",
+"slug": "perth",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/zap/attend-centre"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://services.vfsglobal.com/aus/en/zap/attend-centre"
+},
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"url": "https://services.vfsglobal.com/nzl/en/zap/attend-centre"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://services.vfsglobal.com/nzl/en/zap/attend-centre"
+},
+{
+"name": "Edmonton",
+"slug": "edmonton",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/zap/attend-centre"
+},
+{
+"name": "Halifax",
+"slug": "halifax",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/zap/attend-centre"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/zap/attend-centre"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/zap/attend-centre"
+},
+{
+"name": "Regina",
+"slug": "regina",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/zap/attend-centre"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/zap/attend-centre"
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/zap/attend-centre"
+},
+{
+"name": "Winnipeg",
+"slug": "winnipeg",
+"country": "Канада",
+"url": "https://visa.vfsglobal.com/can/en/zap/attend-centre"
+},
+{
+"name": "Atlanta",
+"slug": "atlanta",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "San Jose",
+"slug": "san-jose",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Denver",
+"slug": "denver",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Columbus",
+"slug": "columbus",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Portland",
+"slug": "portland",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Salt Lake City",
+"slug": "salt-lake-city",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Seattle",
+"slug": "seattle",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://services.vfsglobal.com/usa/en/zap/attend-centre"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://services.vfsglobal.com/deu/en/zap/attend-centre"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://services.vfsglobal.com/deu/en/zap/attend-centre"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://services.vfsglobal.com/fra/en/zap/attend-centre"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://visa.vfsglobal.com/nld/en/zap/attend-centre"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://services.vfsglobal.com/are/en/zap/attend-centre"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://services.vfsglobal.com/are/en/zap/attend-centre"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://services.vfsglobal.com/chn/en/zap/attend-centre"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://services.vfsglobal.com/chn/en/zap/attend-centre"
+}
+]
+},
+{
+"part": "korea-immigration-office",
+"lang": "en",
+"h1": "Korea immigration office appointment in {city}",
+"place": "Immigration office in {city}, South Korea",
+"service": "Residence card and stay extension",
+"release": "Visits to the immigration office are reserved online on HiKorea, and the earliest date is the day after the request. The office depends on the applicant's registered address. Each person has one booking, made under the applicant's own real name and details.",
+"portal_url": "https://www.hikorea.go.kr",
+"ru_office": "Иммиграционная служба Южной Кореи (HiKorea)",
+"ru_service": "Карта резидента (ARC), продление и смена статуса пребывания",
+"ru_client": "Иностранцы, живущие в Корее: рабочие, студенты, семьи",
+"ru_scarcity": "Только Чхонан: Минюст, май 2026 — ждать 19 дней, годом раньше было 39. Это срок ожидания, а не отсутствие мест. По остальным городам дефицит не проверен.",
+"ru_blockers": "Вход — кабинет HiKorea или проверка личности без него. Официальное объявление допускает запись представителем, но только на настоящее имя и данные заявителя, одна бронь на человека. Блоги пишут, что с января 2026 запись третьими лицами не принимают и за чужие данные грозит наказание; официального текста не нашли — выяснить до продажи. Списки отделений сверены только для Сеула, Инчхона и Кёнгидо.",
+"profit": 2,
+"cities": [
+{
+"name": "Incheon",
+"slug": "incheon",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Suwon",
+"slug": "suwon",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Pyeongtaek",
+"slug": "pyeongtaek",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Ansan",
+"slug": "ansan",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Yangju",
+"slug": "yangju",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Goyang",
+"slug": "goyang",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Busan",
+"slug": "busan",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Gimhae",
+"slug": "gimhae",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Ulsan",
+"slug": "ulsan",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Changwon",
+"slug": "changwon",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Geoje",
+"slug": "geoje",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Jeju",
+"slug": "jeju",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Yeosu",
+"slug": "yeosu",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Gwangju",
+"slug": "gwangju",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Mokpo",
+"slug": "mokpo",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Jeonju",
+"slug": "jeonju",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Gunsan",
+"slug": "gunsan",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Daegu",
+"slug": "daegu",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Pohang",
+"slug": "pohang",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Gumi",
+"slug": "gumi",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Chuncheon",
+"slug": "chuncheon",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Daejeon",
+"slug": "daejeon",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Cheonan",
+"slug": "cheonan",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr",
+"fact": "In May 2026 South Korea's Ministry of Justice said the wait for a reserved visit in Cheonan was 19 days, down from 39 days a year earlier."
+},
+{
+"name": "Seosan",
+"slug": "seosan",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+},
+{
+"name": "Cheongju",
+"slug": "cheongju",
+"country": "Южная Корея",
+"url": "https://www.hikorea.go.kr"
+}
+]
+},
+{
+"part": "korean-passport",
+"lang": "en",
+"h1": "Korean passport appointment in {city}",
+"place": "South Korean embassy or consulate in {city}",
+"service": "Korean passport and consular services",
+"release": "Visits are booked online on the South Korean government portal for Koreans overseas, g4k.go.kr. Both members and non-members can sign in to book.",
+"portal_url": "https://www.g4k.go.kr/ciph/0800/selectCIPH0801D.do",
+"ru_office": "Посольства и консульства Южной Кореи (портал g4k.go.kr)",
+"ru_service": "Корейский паспорт, нотариат, семейный реестр, гражданство",
+"ru_client": "Граждане Кореи и этнические корейцы за границей",
+"ru_scarcity": "Дефицит не проверен: объявлений о занятых календарях нет. Известны выпуски мест: Сан-Франциско — 1 и 16 числа в 10:00, Атланта — примерно на два месяца вперёд. Выездной приём в Сан-Хосе перегружает систему.",
+"ru_blockers": "Вход с кабинетом или без него, по коду из СМС или почты; спрашивают номер паспорта. Запрета на запись другим не видели, но Куала-Лумпур и Окленд хотят бронь на имя самого посетителя. Атланта и Куала-Лумпур принимают и без записи, Милан и Дублин — ещё и по телефону. Торонто не подтверждён (ссылка не открылась), Берлин, Осло и Стокгольм не осмотрены.",
+"profit": 2,
+"cities": [
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://overseas.mofa.go.kr/us-en/brd/m_27803/view.do?seq=1"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://overseas.mofa.go.kr/us-losangeles-en/brd/m_4394/view.do?seq=761563"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://overseas.mofa.go.kr/us-chicago-en/brd/m_4830/view.do?seq=761335"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://mofa.go.kr/us-sanfrancisco-en/brd/m_22272/view.do?seq=14",
+"fact": "According to consulate notices of September 2025 and August 2026, new slots open at 10:00 on the 1st and 16th of each month, up to 30 days ahead."
+},
+{
+"name": "Atlanta",
+"slug": "atlanta",
+"country": "США",
+"url": "https://overseas.mofa.go.kr/us-atlanta-en/brd/m_4850/view.do?seq=1",
+"fact": "According to the consulate's page as updated in November 2026, appointments open month by month, about two months ahead."
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://mofa.go.kr/ca-toronto-en/brd/m_5266/view.do?seq=760608"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://gbr.mofa.go.kr/gb-en/brd/m_8338/view.do?seq=761380"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://overseas.mofa.go.kr/us-newyork-ko/index.do"
+},
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"url": "https://overseas.mofa.go.kr/nz-auckland-ko/brd/m_24426/view.do?seq=1&page=1"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://overseas.mofa.go.kr/be-ko/brd/m_7555/view.do?seq=1345341"
+},
+{
+"name": "Bonn",
+"slug": "bonn",
+"country": "Германия",
+"url": "https://overseas.mofa.go.kr/de-bonn-ko/wpge/m_25567/contents.do"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://overseas.mofa.go.kr/de-ko/index.do"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://overseas.mofa.go.kr/de-hamburg-ko/index.do"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://overseas.mofa.go.kr/it-milano-ko/brd/m_7500/view.do?seq=1345302"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург",
+"url": "https://overseas.mofa.go.kr/lu-ko/index.do"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://overseas.mofa.go.kr/no-ko/brd/m_7109/view.do?seq=1345578"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://overseas.mofa.go.kr/se-ko/brd/m_7977/view.do?seq=1345646"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://overseas.mofa.go.kr/hr-ko/index.do"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://overseas.mofa.go.kr/my-ko/brd/m_1923/view.do?seq=1346305"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://overseas.mofa.go.kr/sa-ko/index.do"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://overseas.mofa.go.kr/vn-hochiminh-ko/brd/m_4024/view.do?seq=1346030&page=1"
+}
+]
+},
+{
+"part": "south-korea-visa",
+"lang": "en",
+"h1": "South Korea visa appointment in {city}",
+"place": "Korea Visa Application Center (KVAC) in {city}",
+"service": "South Korea visa",
+"release": "Visits are booked in the centre's online calendar, which marks each day as available or fully booked. One person cannot hold duplicate bookings, and the details must match the visa documents or the booking is cancelled. Arriving more than 15 minutes late also cancels it.",
+"portal_url": "https://visaforkorea-hc.com/visacenter/booking/insert",
+"ru_office": "Визовый центр Кореи (KVAC)",
+"ru_service": "Виза в Южную Корею",
+"ru_client": "Граждане Вьетнама и жители Хошимина, едущие в Корею",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Кабинет не упомянут, перед календарём капча; сам календарь не видели. Запрета записывать другого не нашли, но данные должны совпадать с документами. Записаться можно не на все типы виз, списка на странице нет — уточнить до заказа. Турфирмы подают на отдельном этаже. Есть отдельный центр в Ханое, не проверен.",
+"profit": 2,
+"cities": [
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://visaforkorea-hc.com/visacenter/booking/insert"
+}
+]
+},
+{
+"part": "korean-passport",
+"lang": "en",
+"h1": "Korean passport appointment in {city}",
+"place": "Consulate General of the Republic of Korea in {city}",
+"service": "Korean passport and consular services",
+"release": "Appointments for passports and other counter services are booked online on the consulate general's own booking site. Only one appointment per person for the same matter is accepted, and repeated no-shows can limit further bookings.",
+"portal_url": "https://overseas.mofa.go.kr/",
+"ru_office": "Генеральное консульство Республики Корея",
+"ru_service": "Паспорт Кореи, нотариальные действия и другие приёмы для граждан",
+"ru_client": "Граждане Южной Кореи, живущие в Канаде",
+"ru_scarcity": "Дефицит не проверен. Торонто: календарь открыт на месяц вперёд, новые места добавляются каждый день автоматически.",
+"ru_blockers": "Ванкувер: регистрация по почте, запись на имя самого заявителя, одно место на человека, после двух неявок ограничение; по вторникам и четвергам приём без записи, если записаться нельзя. Торонто: дубли записи могут снять. Прямого запрета записи другим человеком не найдено. Адреса записи у городов разные: torbooking.com и minwonreservation.com. До первого заказа проверить вход и свободные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://www.minwonreservation.com"
+}
+]
+},
+{
+"part": "korea-visa",
+"lang": "en",
+"h1": "South Korea visa appointment in {city}",
+"place": "Korea Visa Application Center (KVAC) in {city}",
+"service": "South Korea visa",
+"release": "Visa applications are handed in at the Korea Visa Application Center, and appointments are booked online on the center's official site.",
+"portal_url": "https://www.visa.go.kr/",
+"ru_office": "Визовый центр Кореи (KVAC)",
+"ru_service": "Виза в Южную Корею",
+"ru_client": "Жители Бангладеш и Сингапура, которым нужна корейская виза",
+"ru_scarcity": "Дефицит не проверен. Дакка: посольство в августе 2026 лишь предупредило, что спрос может быть высоким. Сингапур: данных о нехватке нет, центр открыт 1 сентября 2026.",
+"ru_blockers": "Дакка: выкладка по понедельникам 9:00–10:00 на следующую неделю и понемногу ежедневно в тот же час; неявка закрывает запись на месяц; каждому заявителю своя запись; часть мест неявившихся отдают без записи 14:00–14:30. Сингапур: на форме капча, подача через визовых агентов прекращена, заявитель приходит сам; о записи другим человеком не сказано. Форма Дакки не открывалась. Адреса записи: visaforkorea-bd.com и visaforkorea-sg.com.",
+"profit": 2,
+"cities": [
+{
+"name": "Dhaka",
+"slug": "dhaka",
+"country": "Бангладеш",
+"url": "https://www.visaforkorea-bd.com/schedule-an-appointment.html",
+"fact": "As of December 2026, the center in Dhaka opens appointments every Monday from 9:00 to 10:00 for the following week and adds extra places daily in the same hour.",
+"source": "https://www.mofa.go.kr/bd-en/brd/m_2124/view.do?seq=760105"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://www.visaforkorea-sg.com/visacenter/booking/insert",
+"source": "https://www.mofa.go.kr/sg-en/brd/m_2435/view.do?seq=761597"
+}
+]
+},
+{
+"part": "spain-national-visa",
+"lang": "en",
+"h1": "Spain national visa appointment in {city}",
+"place": "BLS Spain Visa Application Centre in {city}",
+"service": "Spanish national (long-stay) visa",
+"release": "Student visa applications are handed in at the BLS centre by appointment, and some centres also accept other national visas. Appointments are booked online on the official BLS site with the applicant's own account. BLS warns applicants against buying appointments from third parties.",
+"portal_url": "https://www.exteriores.gob.es/en/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx",
+"ru_office": "Визовый центр Испании BLS",
+"ru_service": "Национальная виза в Испанию (учёба; в части центров ещё работа, семья, удалённая работа, проживание без работы)",
+"ru_client": "Студенты и переезжающие в Испанию жители США и Великобритании",
+"ru_scarcity": "Майами и Вашингтон: по данным коммерческого сервиса (страница проверена 15.12.2026) в 2025 и 2026 неделями не было мест. По остальным городам США и по Великобритании дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись BLS самого заявителя. BLS (страница Вашингтона) называет покупку записи через третьих лиц мошеннической практикой и просит сообщать о продавцах; об отмене таких записей не сказано. Отменённая или пропущенная запись закрывает новую на два дня. Нью-Йорк и Бостон — только студенческая виза. С 01.10.2026 все учебные визы консульства в Вашингтоне идут через BLS. По словам заявителей, новые даты появляются к концу месяца (Майами) или 1-го числа (Хьюстон) — проверить. Список городов взят не из официального источника.",
+"profit": 3,
+"cities": [
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://usa.blsspainvisa.com/washington/"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://usa.blsspainglobal.com/Global/account/login"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://www.exteriores.gob.es/Consulados/boston/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://usa.blsspainvisa.com/miami/"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://exteriores.gob.es/Consulados/chicago/en/ServiciosConsulares/Paginas/Consular/Visado-de-estudios.aspx"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://usa.blsspainvisa.com/houston"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://uk.blsspainglobal.com/Global/account/login"
+},
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://uk.blsspainglobal.com/Global/account/login"
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://uk.blsspainglobal.com/Global/account/login"
+}
+]
+},
+{
+"part": "cita-visado-nacional-espana",
+"lang": "es",
+"h1": "Cita para visado nacional de España en {city}",
+"place": "Centro de visados BLS de España en {city}",
+"service": "visado nacional de España",
+"release": "Las solicitudes de visado nacional (estudios, trabajo, reagrupación familiar) se presentan con cita en el centro BLS. La cita se reserva en línea en el sitio oficial de BLS.",
+"portal_url": "https://www.exteriores.gob.es/es/ServiciosAlCiudadano/Paginas/Servicios-consulares.aspx",
+"ru_office": "Визовый центр Испании BLS",
+"ru_service": "Национальная виза в Испанию (учёба, работа, воссоединение семьи)",
+"ru_client": "Студенты, работники и семьи из Латинской Америки, переезжающие в Испанию",
+"ru_scarcity": "Подтверждён только в Лиме: консульство 29.05.2026 сообщило, что учебные записи с июня по сентябрь ограничены, а у других категорий мест стало меньше. Санто-Доминго: 02.07.2026 объявлены 30 дополнительных учебных мест в день. Богота, Кито, Санта-Крус: дефицит не проверен.",
+"ru_blockers": "BLS в Перу и Боливии требует записываться только через свой сайт и называет покупку записи через третьих лиц мошеннической практикой; консульство в Лиме предостерегает от посредников. Об отмене таких записей не сказано; на сайтах Колумбии, Эквадора и Доминиканы предупреждения не видно. Лима с 01.06.2026 требует распечатанное письмо о записи. Боливия: вход через учётную запись BLS, только жители Санта-Круса, Бени, Пандо и Тарихи. Кито: выкладка по средам с 19:00 известна для шенгена, для национальных виз проверить.",
+"profit": 3,
+"cities": [
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://peru.blsspainvisa.com/english/",
+"fact": "En mayo de 2026 el Consulado de España en Lima avisó de que las citas para visados de estudios son limitadas entre junio y septiembre y de que en esos meses hay menos plazas para otras categorías. BLS pide reservar solo en su sitio oficial y advierte de que no se deben comprar citas a terceros."
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://colombia.blsspainvisa.com/english/national_study_visa.php"
+},
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор",
+"url": "https://ecuador.blsspainvisa.com/quito/english/national_study_visa.php"
+},
+{
+"name": "Santo Domingo",
+"slug": "santo-domingo",
+"country": "Доминиканская Республика",
+"url": "https://do.blsspainvisa.com/"
+},
+{
+"name": "Santa Cruz de la Sierra",
+"slug": "santa-cruz-de-la-sierra",
+"country": "Боливия",
+"url": "https://bolivia.blsspainvisa.com/",
+"fact": "El centro BLS de Santa Cruz atiende solo a residentes de Santa Cruz, Beni, Pando y Tarija. La cita se reserva en línea en el sitio oficial de BLS, que advierte de que no se deben comprar citas a terceros."
+}
+]
+},
+{
+"part": "zapis-natsionalnaya-viza-ispaniya",
+"lang": "ru",
+"h1": "Запись на национальную визу в Испанию — {city}",
+"place": "Визовый центр Испании BLS — {city}",
+"service": "национальная виза в Испанию",
+"release": "С 1 июня 2026 года документы на национальную визу подают через визовые центры BLS. Запись ведётся онлайн на официальном сайте BLS, и BLS просит заявителей записываться самостоятельно.",
+"portal_url": "https://blsspainrussia.ru/moscow/english/index.php",
+"ru_office": "Визовый центр Испании BLS",
+"ru_service": "Национальная виза в Испанию (учёба, работа, семья, проживание без работы)",
+"ru_client": "Россияне, которые едут в Испанию учиться, работать или к семье",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "BLS велит записываться самому и только на своём сайте, не покупать запись через третьих лиц и не принимает заявления от посредников. Вход: appointment.blsspainrussia.ru, учётная запись; страница записи не открывалась. Старая страница BLS ещё отправляет с национальной визой в консульство — перед первым заказом проверить категорию в форме.",
+"profit": 2,
+"cities": [
+{
+"name": "Москва",
+"slug": "moskva",
+"country": "Россия",
+"url": "https://blsspainrussia.ru/moscow/english/index.php"
+}
+]
+},
+{
+"part": "cita-trafico-dgt",
+"lang": "es",
+"h1": "Cita previa en Tráfico (DGT) en {city}",
+"place": "Jefatura de Tráfico de {city}",
+"service": "trámites de Tráfico con cita",
+"release": "Para ser atendido en una Jefatura de Tráfico hace falta cita previa. La cita se pide en línea en la sede electrónica de la DGT.",
+"portal_url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/",
+"ru_office": "Управление дорожного движения DGT (Jefatura de Tráfico)",
+"ru_service": "Обмен иностранных прав, документы водителя и автомобиля",
+"ru_client": "Иностранцы, меняющие права, водители и владельцы машин в Испании",
+"ru_scarcity": "Неровно по провинциям. Подтверждено: Гвадалахара без мест (OCU, 05.02.2026). Мадрид: газета El Debate 15.03.2026 писала, что записаться невозможно, статья не открыта. По остальным дефицит не проверен.",
+"ru_blockers": "Форма записи не открылась при проверке: вход и поля не видели. Запись за другого, похоже, допускается: указывают документы заявителя и доверенного лица. С мая 2025 обмен прав доступен полностью онлайн с Cl@ve или сертификатом, это снижает спрос.",
+"profit": 2,
+"cities": [
+{
+"name": "Álava",
+"slug": "alava",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Asturias",
+"slug": "asturias",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Ávila",
+"slug": "avila",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Illes Balears",
+"slug": "illes-balears",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Bizkaia",
+"slug": "bizkaia",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Cantabria",
+"slug": "cantabria",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Castellón",
+"slug": "castellon",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Gipuzkoa",
+"slug": "gipuzkoa",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Huesca",
+"slug": "huesca",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Navarra",
+"slug": "navarra",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Palencia",
+"slug": "palencia",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Las Palmas",
+"slug": "las-palmas",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "La Rioja",
+"slug": "la-rioja",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Segovia",
+"slug": "segovia",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Soria",
+"slug": "soria",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Teruel",
+"slug": "teruel",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+},
+{
+"name": "Zamora",
+"slug": "zamora",
+"country": "Испания",
+"url": "https://sede.dgt.gob.es/es/otros-tramites/cita-previa-jefaturas/"
+}
+]
+},
+{
+"part": "cita-seguridad-social",
+"lang": "es",
+"h1": "Cita previa en la Seguridad Social en {city}",
+"place": "Oficina de la Seguridad Social (INSS) en {city}",
+"service": "pensiones y otras prestaciones",
+"release": "La cita para pensiones y otras prestaciones se pide en línea en la sede electrónica de la Seguridad Social. Se puede pedir también sin certificado digital ni Cl@ve.",
+"portal_url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"ru_office": "Отделение социального обеспечения INSS / CAISS",
+"ru_service": "Пенсия и другие пособия",
+"ru_client": "Пенсионеры и получатели пособий в Испании",
+"ru_scarcity": "OCU, январь 2025: во всех этих городах записи на пенсию не нашлось. OCU, 16.03.2026: в 26 провинциях больше половины попыток не дали записи в том же городе, но эти города в тексте 2026 не названы. Мадрид: 31.08.2026 сообщали о почти нулевом числе мест.",
+"ru_blockers": "Вход не нужен. Запрета записи за другого на странице не видно; профессиональные представители, по вторичному источнику, должны пользоваться цифровым сертификатом — проверить до первого заказа.",
+"profit": 3,
+"cities": [
+{
+"name": "Las Palmas",
+"slug": "las-palmas",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"fact": "En enero de 2025 la organización de consumidores OCU no encontró cita para pensiones en la ciudad de Las Palmas."
+},
+{
+"name": "Santander",
+"slug": "santander",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"fact": "En enero de 2025 la organización de consumidores OCU no encontró cita para pensiones en la ciudad de Santander."
+},
+{
+"name": "Logroño",
+"slug": "logrono",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"fact": "En enero de 2025 la organización de consumidores OCU no encontró cita para pensiones en la ciudad de Logroño."
+},
+{
+"name": "Lugo",
+"slug": "lugo",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"fact": "En enero de 2025 la organización de consumidores OCU no encontró cita para pensiones en la ciudad de Lugo."
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Испания",
+"url": "https://sede.seg-social.gob.es/wps/portal/sede/sede/Ciudadanos/cita+previa+para+pensiones+y+otras+prestaciones",
+"fact": "En enero de 2025 la organización de consumidores OCU no encontró cita para pensiones en la ciudad de Cáceres."
+}
+]
+},
+{
+"part": "cita-apostilla-justicia",
+"lang": "es",
+"h1": "Cita para la apostilla de La Haya en {city}",
+"place": "Gerencia Territorial de Justicia, oficina de {city}",
+"service": "apostilla y certificados de Justicia",
+"release": "La cita se pide en línea en la web del Ministerio de Justicia, desde el día siguiente y hasta 15 días naturales de antelación. Las personas mayores de 65 años son atendidas sin cita.",
+"portal_url": "https://cita-previa.mjusticia.gob.es/",
+"ru_office": "Территориальное управление Министерства юстиции Испании (Gerencia Territorial de Justicia)",
+"ru_service": "Апостиль, справка о несудимости и другие справки, регистрация Cl@ve",
+"ru_client": "Жители Испании, которым нужны апостиль или справки для другой страны",
+"ru_scarcity": "Дефицит не проверен: за 2026 свидетельств нехватки не найдено.",
+"ru_blockers": "Вход не нужен; форма просит имя, телефон, почту и номер документа. Правил о третьих лицах не видно. Апостиль можно запросить и почтой, это снижает спрос. До первого заказа посмотреть свободные даты. В списке формы есть ещё Леон и Саламанка.",
+"profit": 2,
+"cities": [
+{
+"name": "Granada",
+"slug": "granada",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Málaga",
+"slug": "malaga",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Melilla",
+"slug": "melilla",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Sevilla",
+"slug": "sevilla",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Ceuta",
+"slug": "ceuta",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Oviedo",
+"slug": "oviedo",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Las Palmas de Gran Canaria",
+"slug": "las-palmas-de-gran-canaria",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Santa Cruz de Tenerife",
+"slug": "santa-cruz-de-tenerife",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Santander",
+"slug": "santander",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Burgos",
+"slug": "burgos",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Valladolid",
+"slug": "valladolid",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Albacete",
+"slug": "albacete",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "A Coruña",
+"slug": "a-coruna",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Palma de Mallorca",
+"slug": "palma-de-mallorca",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Logroño",
+"slug": "logrono",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Murcia",
+"slug": "murcia",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Pamplona",
+"slug": "pamplona",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+},
+{
+"name": "Bilbao",
+"slug": "bilbao",
+"country": "Испания",
+"url": "https://cita-previa.mjusticia.gob.es/"
+}
+]
+},
+{
+"part": "cita-registro-civil",
+"lang": "es",
+"h1": "Cita previa Registro Civil en {city}",
+"place": "Registro Civil en {city}",
+"service": "trámites del Registro Civil",
+"release": "La cita se pide en línea en la sede electrónica de las Administraciones Públicas. Según el portal, las citas son gratuitas, personales e intransferibles, y no se permite que terceros las vendan. Debe acudir con su documento de identidad la persona a cuyo nombre está la cita.",
+"portal_url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC",
+"ru_office": "Реестр актов гражданского состояния (Registro Civil)",
+"ru_service": "Приём в реестре актов гражданского состояния",
+"ru_client": "Жители Испании, которым нужны рождение, брак, гражданство и другие записи реестра",
+"ru_scarcity": "Дефицит не проверен: по этим провинциям свидетельств за 2026 нет, жалобы по Мурсии и Гвадалахаре — 2023 и 2024 годов.",
+"ru_blockers": "Портал пишет, что записи личные, бесплатные и непередаваемые и что продажа их третьими лицами не допускается: платная запись под этот запрет попадает. Приходит с документом тот, на чьё имя запись. Об отмене чужих записей не сказано. Какие реестры и услуги есть внутри каждой провинции, не проверено; вход дальше первой страницы не смотрели.",
+"profit": 2,
+"cities": [
+{
+"name": "Albacete",
+"slug": "albacete",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Almería",
+"slug": "almeria",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Asturias",
+"slug": "asturias",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Ávila",
+"slug": "avila",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Badajoz",
+"slug": "badajoz",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Burgos",
+"slug": "burgos",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Cádiz",
+"slug": "cadiz",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Ceuta",
+"slug": "ceuta",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Ciudad Real",
+"slug": "ciudad-real",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Córdoba",
+"slug": "cordoba",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Cuenca",
+"slug": "cuenca",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Granada",
+"slug": "granada",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Huelva",
+"slug": "huelva",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Huesca",
+"slug": "huesca",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Jaén",
+"slug": "jaen",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "La Rioja",
+"slug": "la-rioja",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Las Palmas",
+"slug": "las-palmas",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "León",
+"slug": "leon",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Melilla",
+"slug": "melilla",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Murcia",
+"slug": "murcia",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Navarra",
+"slug": "navarra",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Palencia",
+"slug": "palencia",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Salamanca",
+"slug": "salamanca",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Santa Cruz de Tenerife",
+"slug": "santa-cruz-de-tenerife",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Segovia",
+"slug": "segovia",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Sevilla",
+"slug": "sevilla",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Soria",
+"slug": "soria",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Teruel",
+"slug": "teruel",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Toledo",
+"slug": "toledo",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Valladolid",
+"slug": "valladolid",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Zamora",
+"slug": "zamora",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"country": "Испания",
+"url": "https://sede.administracionespublicas.gob.es/icpplustiej/citar?i=es&org=JUS-RC"
+}
+]
+},
+{
+"part": "examen-ccse",
+"lang": "es",
+"h1": "Inscripción en el examen CCSE en {city}",
+"place": "Centro de examen CCSE en {city}",
+"service": "examen CCSE para la nacionalidad",
+"release": "La inscripción se hace en línea en la web del Instituto Cervantes; la de las convocatorias de 2027 se abrió el 23 de noviembre de 2026. Hay una convocatoria al mes y el plazo se cierra unas tres semanas antes de cada examen.",
+"portal_url": "https://tienda.cervantes.org",
+"ru_office": "Экзаменационный центр CCSE (университет, аккредитованный Институтом Сервантеса)",
+"ru_service": "Экзамен CCSE для гражданства Испании",
+"ru_client": "Иностранцы, подающие на гражданство Испании",
+"ru_scarcity": "Дефицит не проверен: сообщений о заполненных сессиях 2026 года не найдено. Весной 2026 запись на время закрывали.",
+"ru_blockers": "Нужна учётная запись Института Сервантеса, для гражданства — NIE кандидата. Правил о третьих лицах не найдено. Страница Валенсии подтверждает центр, но без сведений о записи. Весь год открывается разом — ловить места, возможно, незачем.",
+"profit": 2,
+"cities": [
+{
+"name": "Sevilla",
+"slug": "sevilla",
+"country": "Испания",
+"url": "https://institutodeidiomas.us.es/node/783"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"country": "Испания",
+"url": "https://csidiomas.ua.es/en/official-exams/spanish/ccse"
+},
+{
+"name": "Jaén",
+"slug": "jaen",
+"country": "Испания",
+"url": "https://cealm.ujaen.es/ccse-espanol"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"url": "https://www.uv.es/uv-languages-center/en/certifications/ccse/faqs.html"
+}
+]
+},
+{
+"part": "dele-exam",
+"lang": "en",
+"h1": "DELE Spanish exam registration in {city}",
+"place": "DELE exam centre in {city}",
+"service": "DELE Spanish language exam",
+"release": "Instituto Cervantes opened registration for all 2027 DELE sessions on 18 November 2026. Registration for each session closes about six to eight weeks before the exam.",
+"portal_url": "https://cervantes.org/es/examenes/dele",
+"ru_office": "Институт Сервантеса, экзаменационный центр DELE",
+"ru_service": "Экзамен DELE по испанскому (A2 нужен для гражданства Испании)",
+"ru_client": "Кандидаты на гражданство Испании, студенты и изучающие испанский",
+"ru_scarcity": "Дефицит не проверен: сообщений о заполненных сессиях 2026 года нет.",
+"ru_blockers": "Нужна учётная запись Института Сервантеса; у Лондона своя площадка cliclondres.cervantes.es, на ней видны были только даты 2026. В Праге и Лондоне можно записаться лично. Правил о третьих лицах не найдено. Из этих городов страницы открыты только у Лондона и Токио.",
+"profit": 2,
+"cities": [
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://praga.cervantes.es/cz/dele_spanelstina/terminy_ceny_mista_konani_zkousky_dele_spanelstina.htm"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://londres.cervantes.es/en/courses_spanish/students_spanish/dele_diplomas_info/dele_information.htm"
+},
+{
+"name": "Leeds",
+"slug": "leeds",
+"country": "Великобритания",
+"url": "https://leeds.cervantes.es/en/dele_spanish/dele_general_information.htm"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://nyork.cervantes.es/en/spanish_exams/spanish_exams_info.htm"
+},
+{
+"name": "Albuquerque",
+"slug": "albuquerque",
+"country": "США",
+"url": "https://albuquerque.cervantes.es/es/diplomas_espanol/precios_diplomas_espanol.htm"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://sidney.cervantes.es/en/dele_diplomas/dele_diplomas.htm"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://sofia.cervantes.es/bg/diplomi_ispanski/informacia_diplomi.htm"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://nicosia.cervantes.es/gr/dele/dele_dates_and_fees.htm"
+},
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://bratislava.cervantes.es/es/diplomas_espanol_dele/fechas_precios_dele.htm"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://liubliana.cervantes.es/es/diplomas_DELE/diplomas_dele.htm"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://atenas.cervantes.es/gr/spanish_exams/diplomas_spanish/registration.htm"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://nuevadelhi.cervantes.es/en/DELE_ingles/Spanish_Exams_General_Information.htm"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://dublin.cervantes.es/en/diplomas_spanish/information_diplomas_spanish.htm"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://telaviv.cervantes.es/il/spanish_diploma_dele/spanish_diploma_dele.htm"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://tokio.cervantes.es/jp/dele_diplomas/registration_diplomas_spanish.htm"
+}
+]
+},
+{
+"part": "examen-dele",
+"lang": "es",
+"h1": "Inscripción en el examen DELE en {city}",
+"place": "Centro de examen DELE en {city}",
+"service": "examen DELE de español",
+"release": "La inscripción se hace en línea; el Instituto Cervantes abrió la de todas las convocatorias DELE de 2027 el 18 de noviembre de 2026. El plazo de cada convocatoria se cierra entre seis y ocho semanas antes del examen.",
+"portal_url": "https://cervantes.org/es/examenes/dele",
+"ru_office": "Экзаменационный центр DELE (университет)",
+"ru_service": "Экзамен DELE по испанскому (A2 нужен для гражданства Испании)",
+"ru_client": "Иностранцы в Испании, подающие на гражданство, и студенты",
+"ru_scarcity": "Дефицит не проверен. Университет Валенсии пишет, что места ограничены; университет Карлоса III — что запись идёт до срока или пока есть места.",
+"ru_blockers": "Нужна учётная запись Института Сервантеса. Правил о третьих лицах не найдено. До первого заказа проверить свободные места.",
+"profit": 2,
+"cities": [
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"url": "https://www.uv.es/uvweb/servicio-politica-linguistica/es/certificacion-idiomas/dele-espanol-1286003215548.html"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://uc3m.es/languages/official-certificates-spanish-language/diploma-espanol-lengua-extranjera-dele"
+}
+]
+},
+{
+"part": "inscription-dele",
+"lang": "fr",
+"h1": "Inscription à l'examen DELE à {city}",
+"place": "Centre d'examen DELE à {city}",
+"service": "examen d'espagnol DELE",
+"release": "L'Institut Cervantes a ouvert les inscriptions à toutes les sessions DELE de 2027 le 18 novembre 2026. Les inscriptions à chaque session se terminent environ six à huit semaines avant l'examen.",
+"portal_url": "https://cervantes.org/es/examenes/dele",
+"ru_office": "Институт Сервантеса, экзаменационный центр DELE",
+"ru_service": "Экзамен DELE по испанскому",
+"ru_client": "Студенты и изучающие испанский во Франции, Бельгии и Сенегале",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись Института Сервантеса. Правил о третьих лицах не найдено. Открыта только страница Дакара, даты 2027 по городам проверить.",
+"profit": 2,
+"cities": [
+{
+"name": "Bruxelles",
+"slug": "bruxelles",
+"country": "Бельгия",
+"url": "https://bruselas.cervantes.es/es/diplomas_espanol/informacion_diplomas.htm"
+},
+{
+"name": "Bordeaux",
+"slug": "bordeaux",
+"country": "Франция",
+"url": "https://burdeos.cervantes.es/fr/examens_espagnol/info_examens_espagnol.htm"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://lyon.cervantes.es/fr/examens_espagnol/diplome_espagnol_langue_etrangere.htm"
+},
+{
+"name": "Toulouse",
+"slug": "toulouse",
+"country": "Франция",
+"url": "https://toulouse.cervantes.es/fr/examens_espagnol/info_examens_espagnol.htm"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://dakar.cervantes.es/es/diplomas_espanol_dele/diplomas_espanol_dele.htm"
+}
+]
+},
+{
+"part": "exame-dele",
+"lang": "pt",
+"h1": "Inscrição no exame DELE — {city}",
+"place": "Centro de exame DELE — {city}",
+"service": "exame de espanhol DELE",
+"release": "O Instituto Cervantes abriu as inscrições para todas as sessões do DELE de 2027 em 18 de novembro de 2026. As inscrições de cada sessão terminam cerca de seis a oito semanas antes do exame.",
+"portal_url": "https://cervantes.org/es/examenes/dele",
+"ru_office": "Институт Сервантеса, экзаменационный центр DELE",
+"ru_service": "Экзамен DELE по испанскому",
+"ru_client": "Студенты и изучающие испанский в Бразилии",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись Института Сервантеса. Правил о третьих лицах не найдено. Страницы этих городов не открывались: даты 2027 проверить.",
+"profit": 2,
+"cities": [
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://brasilia.cervantes.es/br/exames_espanhol/info_exames_espanhol.htm"
+},
+{
+"name": "Curitiba",
+"slug": "curitiba",
+"country": "Бразилия",
+"url": "https://curitiba.cervantes.es/br/diplomas_espanhol/prazos_precos_diplomas_espanhol_dele.htm"
+},
+{
+"name": "Recife",
+"slug": "recife",
+"country": "Бразилия",
+"url": "https://recife.cervantes.es/br/exames_espanhol/info_exames_espanhol.htm"
+},
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия",
+"url": "https://riodejaneiro.cervantes.es/br/diplomas_espanhol/matricula_diplomas_espanhol.htm"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://saopaulo.cervantes.es/br/diplomas_dele/precos_diplomas_espanhol.htm"
+}
+]
+},
+{
+"part": "dele-pruefung",
+"lang": "de",
+"h1": "Anmeldung zur DELE-Prüfung in {city}",
+"place": "DELE-Prüfungszentrum in {city}",
+"service": "Spanischprüfung DELE",
+"release": "Das Instituto Cervantes hat die Anmeldung für alle DELE-Termine 2027 am 18. November 2026 geöffnet. Die Anmeldung für jeden Termin endet etwa sechs bis acht Wochen vor der Prüfung.",
+"portal_url": "https://cervantes.org/es/examenes/dele",
+"ru_office": "Институт Сервантеса, экзаменационный центр DELE",
+"ru_service": "Экзамен DELE по испанскому",
+"ru_client": "Студенты и изучающие испанский в Германии",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись Института Сервантеса. Правил о третьих лицах не найдено. Страница Бремена не открывалась: даты 2027 проверить.",
+"profit": 2,
+"cities": [
+{
+"name": "Bremen",
+"slug": "bremen",
+"country": "Германия",
+"url": "https://bremen.cervantes.es/de/sprachdiplome_dele/default.htm"
+}
+]
+},
+{
+"part": "dele-kaoshi-baoming",
+"lang": "zh",
+"h1": "{city}DELE西班牙语考试报名",
+"place": "{city}DELE考试中心",
+"service": "DELE西班牙语考试",
+"release": "塞万提斯学院已于2026年11月18日开放2027年全部DELE考试场次的报名。每场考试的报名约在考前六至八周截止。",
+"portal_url": "https://cervantes.org/es/examenes/dele",
+"ru_office": "Институт Сервантеса, экзаменационный центр DELE",
+"ru_service": "Экзамен DELE по испанскому",
+"ru_client": "Студенты и изучающие испанский в Китае",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужна учётная запись Института Сервантеса. Правил о третьих лицах не найдено. Страницы Пекина и Шанхая не открывались: даты 2027 и порядок записи проверить.",
+"profit": 2,
+"cities": [
+{
+"name": "北京",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://pekin.cervantes.es/cn/diplomas_spanish/information_diplomas_spanish.htm"
+},
+{
+"name": "上海",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://shanghai.cervantes.es/cn/dele/dele-deadline-prices_spanish.htm"
+}
+]
+},
+{
+"part": "cita-previa-dni-pasaporte",
+"lang": "es",
+"h1": "Cita previa DNI y pasaporte en {city}",
+"place": "Unidad de documentación de la Policía Nacional en {city}",
+"service": "DNI y pasaporte",
+"release": "Para hacer o renovar el DNI y el pasaporte es imprescindible la cita previa. La cita se pide en línea en el portal oficial de la Policía Nacional.",
+"portal_url": "https://www.citapreviadnie.es/",
+"ru_office": "Отделение документов Национальной полиции Испании",
+"ru_service": "Удостоверение личности DNI и паспорт Испании",
+"ru_client": "Граждане Испании, которым нужно получить или продлить DNI и паспорт",
+"ru_scarcity": "Подтверждён только в Памплоне: 13.05.2026 профсоюз полиции SUP сообщил об ожидании до двух месяцев. По остальным городам дефицит не проверен.",
+"ru_blockers": "Шаги после первой страницы портала не открывались: вход, выбор отделения и правила о третьих лицах проверить. Список отделений — из документа полиции (май 2025).",
+"profit": 2,
+"cities": [
+{
+"name": "A Coruña",
+"slug": "a-coruna",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Carballo",
+"slug": "carballo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ferrol",
+"slug": "ferrol",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ribeira",
+"slug": "ribeira",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Santiago de Compostela",
+"slug": "santiago-de-compostela",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Vitoria-Gasteiz",
+"slug": "vitoria-gasteiz",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Albacete",
+"slug": "albacete",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Hellín",
+"slug": "hellin",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alcoy",
+"slug": "alcoy",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Benidorm",
+"slug": "benidorm",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Dénia",
+"slug": "denia",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Elche",
+"slug": "elche",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Elda",
+"slug": "elda",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Orihuela",
+"slug": "orihuela",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Torrevieja",
+"slug": "torrevieja",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Almería",
+"slug": "almeria",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "El Ejido",
+"slug": "el-ejido",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Huércal-Overa",
+"slug": "huercal-overa",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Roquetas de Mar",
+"slug": "roquetas-de-mar",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Avilés",
+"slug": "aviles",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Gijón",
+"slug": "gijon",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Langreo",
+"slug": "langreo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Luarca",
+"slug": "luarca",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Lugones",
+"slug": "lugones",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Mieres",
+"slug": "mieres",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Oviedo",
+"slug": "oviedo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Siero",
+"slug": "siero",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ávila",
+"slug": "avila",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Almendralejo",
+"slug": "almendralejo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Badajoz",
+"slug": "badajoz",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Don Benito",
+"slug": "don-benito",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Mérida",
+"slug": "merida",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Villanueva de la Serena",
+"slug": "villanueva-de-la-serena",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Zafra",
+"slug": "zafra",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Badalona",
+"slug": "badalona",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Castelldefels",
+"slug": "castelldefels",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Cerdanyola del Vallès",
+"slug": "cerdanyola-del-valles",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Cornellà de Llobregat",
+"slug": "cornella-de-llobregat",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "El Prat de Llobregat",
+"slug": "el-prat-de-llobregat",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Granollers",
+"slug": "granollers",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Igualada",
+"slug": "igualada",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "L'Hospitalet de Llobregat",
+"slug": "lhospitalet-de-llobregat",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Manresa",
+"slug": "manresa",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Mataró",
+"slug": "mataro",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Montcada i Reixac",
+"slug": "montcada-i-reixac",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ripollet",
+"slug": "ripollet",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Rubí",
+"slug": "rubi",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Sabadell",
+"slug": "sabadell",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Sant Adrià de Besòs",
+"slug": "sant-adria-de-besos",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Sant Boi de Llobregat",
+"slug": "sant-boi-de-llobregat",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Sant Cugat del Vallès",
+"slug": "sant-cugat-del-valles",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Sant Feliu de Llobregat",
+"slug": "sant-feliu-de-llobregat",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Santa Coloma de Gramenet",
+"slug": "santa-coloma-de-gramenet",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Terrassa",
+"slug": "terrassa",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Vic",
+"slug": "vic",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Viladecans",
+"slug": "viladecans",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Vilafranca del Penedès",
+"slug": "vilafranca-del-penedes",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Vilanova i la Geltrú",
+"slug": "vilanova-i-la-geltru",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Aranda de Duero",
+"slug": "aranda-de-duero",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Burgos",
+"slug": "burgos",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Miranda de Ebro",
+"slug": "miranda-de-ebro",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Plasencia",
+"slug": "plasencia",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Valencia de Alcántara",
+"slug": "valencia-de-alcantara",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Chiclana de la Frontera",
+"slug": "chiclana-de-la-frontera",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Algeciras",
+"slug": "algeciras",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Cádiz",
+"slug": "cadiz",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Jerez de la Frontera",
+"slug": "jerez-de-la-frontera",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "La Línea de la Concepción",
+"slug": "la-linea-de-la-concepcion",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "El Puerto de Santa María",
+"slug": "el-puerto-de-santa-maria",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Puerto Real",
+"slug": "puerto-real",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Rota",
+"slug": "rota",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "San Fernando",
+"slug": "san-fernando",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Sanlúcar de Barrameda",
+"slug": "sanlucar-de-barrameda",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Castro Urdiales",
+"slug": "castro-urdiales",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Santander",
+"slug": "santander",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Torrelavega",
+"slug": "torrelavega",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Castellón",
+"slug": "castellon",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Vila-real",
+"slug": "vila-real",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Vinaròs",
+"slug": "vinaros",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ceuta",
+"slug": "ceuta",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alcázar de San Juan",
+"slug": "alcazar-de-san-juan",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ciudad Real",
+"slug": "ciudad-real",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Puertollano",
+"slug": "puertollano",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Tomelloso",
+"slug": "tomelloso",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Valdepeñas",
+"slug": "valdepenas",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Lucena",
+"slug": "lucena",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Cabra",
+"slug": "cabra",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Córdoba",
+"slug": "cordoba",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Cuenca",
+"slug": "cuenca",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Tarancón",
+"slug": "tarancon",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "San Sebastián",
+"slug": "san-sebastian",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Eibar",
+"slug": "eibar",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Irún",
+"slug": "irun",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Camprodon",
+"slug": "camprodon",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Figueres",
+"slug": "figueres",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Girona",
+"slug": "girona",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "La Jonquera",
+"slug": "la-jonquera",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Lloret de Mar",
+"slug": "lloret-de-mar",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Portbou",
+"slug": "portbou",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Puigcerdà",
+"slug": "puigcerda",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Sant Feliu de Guíxols",
+"slug": "sant-feliu-de-guixols",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Baza",
+"slug": "baza",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Granada",
+"slug": "granada",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Motril",
+"slug": "motril",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ayamonte",
+"slug": "ayamonte",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Huelva",
+"slug": "huelva",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Fraga",
+"slug": "fraga",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Huesca",
+"slug": "huesca",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Jaca",
+"slug": "jaca",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ciutadella de Menorca",
+"slug": "ciutadella-de-menorca",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ibiza",
+"slug": "ibiza",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Manacor",
+"slug": "manacor",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Maó",
+"slug": "mao",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Palma",
+"slug": "palma",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Úbeda",
+"slug": "ubeda",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Andújar",
+"slug": "andujar",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Jaén",
+"slug": "jaen",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Linares",
+"slug": "linares",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Logroño",
+"slug": "logrono",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Arrecife",
+"slug": "arrecife",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Las Palmas de Gran Canaria",
+"slug": "las-palmas-de-gran-canaria",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Maspalomas",
+"slug": "maspalomas",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Puerto del Rosario",
+"slug": "puerto-del-rosario",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Santa Lucía de Tirajana",
+"slug": "santa-lucia-de-tirajana",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Telde",
+"slug": "telde",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Tuineje",
+"slug": "tuineje",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Astorga",
+"slug": "astorga",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "León",
+"slug": "leon",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ponferrada",
+"slug": "ponferrada",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "San Andrés del Rabanedo",
+"slug": "san-andres-del-rabanedo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "La Seu d'Urgell",
+"slug": "la-seu-durgell",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Les",
+"slug": "les",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Lugo",
+"slug": "lugo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Monforte de Lemos",
+"slug": "monforte-de-lemos",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Viveiro",
+"slug": "viveiro",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alcalá de Henares",
+"slug": "alcala-de-henares",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alcobendas",
+"slug": "alcobendas",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alcorcón",
+"slug": "alcorcon",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Aranjuez",
+"slug": "aranjuez",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Arganda del Rey",
+"slug": "arganda-del-rey",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Collado Villalba",
+"slug": "collado-villalba",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Coslada",
+"slug": "coslada",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Fuenlabrada",
+"slug": "fuenlabrada",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Getafe",
+"slug": "getafe",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Leganés",
+"slug": "leganes",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Majadahonda",
+"slug": "majadahonda",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Móstoles",
+"slug": "mostoles",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Parla",
+"slug": "parla",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Pozuelo de Alarcón",
+"slug": "pozuelo-de-alarcon",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Rivas-Vaciamadrid",
+"slug": "rivas-vaciamadrid",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Torrejón de Ardoz",
+"slug": "torrejon-de-ardoz",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Valdemoro",
+"slug": "valdemoro",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Vélez-Málaga",
+"slug": "velez-malaga",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Antequera",
+"slug": "antequera",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Benalmádena",
+"slug": "benalmadena",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Estepona",
+"slug": "estepona",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Fuengirola",
+"slug": "fuengirola",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Málaga",
+"slug": "malaga",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Marbella",
+"slug": "marbella",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ronda",
+"slug": "ronda",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "San Pedro de Alcántara",
+"slug": "san-pedro-de-alcantara",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Torremolinos",
+"slug": "torremolinos",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Melilla",
+"slug": "melilla",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alcantarilla",
+"slug": "alcantarilla",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Cartagena",
+"slug": "cartagena",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Lorca",
+"slug": "lorca",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Molina de Segura",
+"slug": "molina-de-segura",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Murcia",
+"slug": "murcia",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Yecla",
+"slug": "yecla",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Tudela",
+"slug": "tudela",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ourense",
+"slug": "ourense",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Verín",
+"slug": "verin",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Palencia",
+"slug": "palencia",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Lalín",
+"slug": "lalin",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Marín",
+"slug": "marin",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Pontevedra",
+"slug": "pontevedra",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Salvaterra de Miño",
+"slug": "salvaterra-de-mino",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Tui",
+"slug": "tui",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Vigo",
+"slug": "vigo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Vilagarcía de Arousa",
+"slug": "vilagarcia-de-arousa",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Béjar",
+"slug": "bejar",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Fuentes de Oñoro",
+"slug": "fuentes-de-onoro",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Salamanca",
+"slug": "salamanca",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "La Laguna",
+"slug": "la-laguna",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Puerto de la Cruz",
+"slug": "puerto-de-la-cruz",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Santa Cruz de La Palma",
+"slug": "santa-cruz-de-la-palma",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Santa Cruz de Tenerife",
+"slug": "santa-cruz-de-tenerife",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Adeje",
+"slug": "adeje",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Segovia",
+"slug": "segovia",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alcalá de Guadaíra",
+"slug": "alcala-de-guadaira",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Camas",
+"slug": "camas",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Coria del Río",
+"slug": "coria-del-rio",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Dos Hermanas",
+"slug": "dos-hermanas",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Écija",
+"slug": "ecija",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Morón de la Frontera",
+"slug": "moron-de-la-frontera",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "San Juan de Aznalfarache",
+"slug": "san-juan-de-aznalfarache",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Sevilla",
+"slug": "sevilla",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Soria",
+"slug": "soria",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Reus",
+"slug": "reus",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Tarragona",
+"slug": "tarragona",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Tortosa",
+"slug": "tortosa",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alcañiz",
+"slug": "alcaniz",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Teruel",
+"slug": "teruel",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Talavera de la Reina",
+"slug": "talavera-de-la-reina",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Toledo",
+"slug": "toledo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alzira",
+"slug": "alzira",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Burjassot",
+"slug": "burjassot",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Gandia",
+"slug": "gandia",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Mislata",
+"slug": "mislata",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Ontinyent",
+"slug": "ontinyent",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Paterna",
+"slug": "paterna",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Quart de Poblet",
+"slug": "quart-de-poblet",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Sagunto",
+"slug": "sagunto",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Torrent",
+"slug": "torrent",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Xàtiva",
+"slug": "xativa",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Xirivella",
+"slug": "xirivella",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Medina del Campo",
+"slug": "medina-del-campo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Valladolid",
+"slug": "valladolid",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Barakaldo",
+"slug": "barakaldo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Basauri",
+"slug": "basauri",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Bilbao",
+"slug": "bilbao",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Getxo",
+"slug": "getxo",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Sestao",
+"slug": "sestao",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Alcañices",
+"slug": "alcanices",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Zamora",
+"slug": "zamora",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Calatayud",
+"slug": "calatayud",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"country": "Испания",
+"url": "https://www.citapreviadnie.es/"
+}
+]
+},
+{
+"part": "sri-lankan-passport-in-sri-lanka",
+"lang": "en",
+"h1": "Passport office appointment in {city}, Sri Lanka",
+"place": "Department of Immigration and Emigration, {city} regional office",
+"service": "Sri Lankan passport",
+"release": "Since 29 October 2026 a prior online booking has been mandatory at the regional passport offices, for both the one-day and the normal service. Appointments are booked on the site of the Department of Immigration and Emigration.",
+"portal_url": "https://www.immigration.gov.lk/pages_e.php?id=7",
+"ru_office": "Департамент иммиграции и эмиграции Шри-Ланки, региональное отделение",
+"ru_service": "Паспорт гражданина Шри-Ланки (за день и обычный)",
+"ru_client": "Граждане Шри-Ланки внутри страны",
+"ru_scarcity": "Дефицит не проверен для новой записи. Сообщения о скупке почти всех талонов — ноябрь 2024, прежняя система.",
+"ru_blockers": "Страница записи отвечала ошибкой 503: форму и вход не видели. Заявители 16–60 лет сдают отпечатки лично. Правил о третьих лицах не найдено; систему в 2024 меняли против перекупщиков талонов.",
+"profit": 2,
+"cities": [
+{
+"name": "Kandy",
+"slug": "kandy",
+"country": "Шри-Ланка",
+"url": "https://eservices.immigration.gov.lk/MakeAppointments/"
+},
+{
+"name": "Matara",
+"slug": "matara",
+"country": "Шри-Ланка",
+"url": "https://eservices.immigration.gov.lk/MakeAppointments/"
+},
+{
+"name": "Vavuniya",
+"slug": "vavuniya",
+"country": "Шри-Ланка",
+"url": "https://eservices.immigration.gov.lk/MakeAppointments/"
+},
+{
+"name": "Kurunegala",
+"slug": "kurunegala",
+"country": "Шри-Ланка",
+"url": "https://eservices.immigration.gov.lk/MakeAppointments/"
+},
+{
+"name": "Jaffna",
+"slug": "jaffna",
+"country": "Шри-Ланка",
+"url": "https://eservices.immigration.gov.lk/MakeAppointments/"
+}
+]
+},
+{
+"part": "sri-lankan-passport",
+"lang": "en",
+"h1": "Sri Lankan passport appointment in {city}",
+"place": "Sri Lankan diplomatic mission in {city}",
+"service": "Sri Lankan passport and consular services",
+"release": "Passport applications and other consular services are handled by appointment. Appointments are booked online through the mission's official booking page.",
+"portal_url": "https://www.mfa.gov.lk/en/",
+"ru_office": "Посольство, верховный комиссариат или консульство Шри-Ланки",
+"ru_service": "Паспорт Шри-Ланки и консульские услуги для граждан",
+"ru_client": "Граждане Шри-Ланки за границей",
+"ru_scarcity": "Дефицит не проверен. Лондон: в августе 2026 были дополнительные приёмные дни из-за высокого спроса, о нехватке мест не сказано.",
+"ru_blockers": "Лондон и Женева: нужна учётная запись на embassyonline.lk; остальные города — страница записи на сайте миссии (gov.lk), входа не видно, проверка по номеру и коду из почты. Календари не открывались. Берлин: старый сайт посольства пишет о записи только по почте — проверить, что действует. Токио: с 01.01.2027 приём паспортных заявлений почтой прекращается, нужна личная явка. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Geneva",
+"slug": "geneva",
+"country": "Швейцария",
+"url": "https://geneva.embassyonline.lk/"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://www.hc-nairobi.gov.lk/en/appointment"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://www.hc-pretoria.gov.lk/en/appointment"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://www.hc-wellington.gov.lk/en/appointment"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://www.hc-ottawa.gov.lk/en/appointment"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://www.cg-toronto.gov.lk/en/appointment"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://www.hc-newdelhi.gov.lk/en/appointment"
+},
+{
+"name": "Chennai",
+"slug": "chennai",
+"country": "Индия",
+"url": "https://www.hc-chennai.gov.lk/en/appointment"
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://www.cg-mumbai.gov.lk/en/appointment"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://www.hc-kualalumpur.gov.lk/en/appointment"
+},
+{
+"name": "Victoria",
+"slug": "victoria",
+"country": "Сейшелы",
+"url": "https://www.hc-victoria.gov.lk/en/appointment"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.emb-berlin.gov.lk/en/appointment"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.emb-tokyo.gov.lk/en/appointment"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://www.emb-riyadh.gov.lk/en/appointment"
+},
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://www.cg-jeddah.gov.lk/en/appointment"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://www.emb-telaviv.gov.lk/en/appointment"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://www.emb-amman.gov.lk/en/appointment"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://www.emb-stockholm.gov.lk/en/appointment"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://www.emb-seoul.gov.lk/en/appointment"
+},
+{
+"name": "Kathmandu",
+"slug": "kathmandu",
+"country": "Непал",
+"url": "https://www.emb-kathmandu.gov.lk/en/appointment"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://www.emb-vienna.gov.lk/en/appointment"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://www.emb-brussels.gov.lk/en/appointment"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://www.emb-jakarta.gov.lk/en/appointment"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://www.emb-bangkok.gov.lk/en/appointment"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://www.emb-hanoi.gov.lk/en/appointment"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://www.emb-manila.gov.lk/en/appointment"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://www.emb-cairo.gov.lk/en/appointment"
+},
+{
+"name": "Yangon",
+"slug": "yangon",
+"country": "Мьянма",
+"url": "https://www.emb-yangon.gov.lk/en/appointment"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://www.emb-addisababa.gov.lk/en/appointment"
+},
+{
+"name": "Brasilia",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://www.emb-brasilia.gov.lk/en/appointment"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://www.cg-losangeles.gov.lk/en/appointment"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://www.cg-shanghai.gov.lk/en/appointment"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://www.cg-nicosia.gov.lk/en/appointment"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://www.cg-melbourne.gov.lk/en/appointment"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://hclappointments.embassyonline.lk/",
+"fact": "In August 2026 the High Commission of Sri Lanka in London held extra service days because of high demand for consular services.",
+"source": "https://srilankahc.uk/?p=13002"
+}
+]
+},
+{
+"part": "sudanese-passport",
+"lang": "en",
+"h1": "Sudanese passport appointment in {city}",
+"place": "Embassy of Sudan in {city}",
+"service": "Sudanese passport renewal",
+"release": "Passport renewal at the embassy requires an appointment, and the applicant attends in person. The date and time are chosen online in the booking form on the embassy's site.",
+"portal_url": "https://sudanembassy.org/appointment/",
+"ru_office": "Посольство Судана",
+"ru_service": "Продление паспорта Судана",
+"ru_client": "Граждане Судана в США",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Заявитель приходит лично. Вход и правила о третьих лицах не указаны. До первого заказа посмотреть свободные даты в форме.",
+"profit": 2,
+"cities": [
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://sudanembassy.org/appointment/"
+}
+]
+},
+{
+"part": "mawid-jawaz-sudani",
+"lang": "ar",
+"h1": "حجز موعد جواز السفر السوداني في {city}",
+"place": "مكتب الجوازات السوداني في {city}",
+"service": "جواز السفر السوداني",
+"release": "يُحجز موعد جواز السفر عبر الإنترنت على البوابة الرسمية للجوازات السودانية.",
+"portal_url": "https://queue.passports.gov.sd/",
+"ru_office": "Паспортный отдел посольства или консульства Судана",
+"ru_service": "Паспорт гражданина Судана",
+"ru_client": "Граждане Судана в Египте и Саудовской Аравии",
+"ru_scarcity": "Дефицит не проверен. Неофициальная памятка (январь 2026, обновлена в декабре 2026) пишет, что в Саудовской Аравии места открываются в определённые часы из-за перегрузки портала; часы не названы.",
+"ru_blockers": "По памятке, вход по национальному номеру и паролю, при регистрации саудовский номер телефона и код из SMS — проверить. Каир: есть ещё портал посольства portal.sudanembassyeg.gov.sd с учётной записью, внутри не видели. Подтверждены только паспорта, не прочие услуги. Правила использования портала не читали. На том же портале есть Лондон, Доха, Дубай, Кувейт, Маскат, Кампала.",
+"profit": 2,
+"cities": [
+{
+"name": "القاهرة",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://portal.sudanembassyeg.gov.sd/"
+},
+{
+"name": "الرياض",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://queue.passports.gov.sd/",
+"source": "https://www.capsulaa.sa/saudi-arabia-services/طريقة-حجز-موعد-في-السفارة-السودانية-با/"
+},
+{
+"name": "جدة",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://queue.passports.gov.sd/",
+"source": "https://www.capsulaa.sa/saudi-arabia-services/طريقة-حجز-موعد-في-السفارة-السودانية-با/"
+}
+]
+},
+{
+"part": "swedish-passport",
+"lang": "en",
+"h1": "Swedish passport appointment in {city}",
+"place": "Embassy of Sweden in {city}",
+"service": "Swedish passport and ID card",
+"release": "Appointments for a Swedish passport or national ID card are booked online, through the booking page the embassy links to. Each embassy decides for itself when it opens new dates.",
+"portal_url": "https://www.swedenabroad.se/",
+"ru_office": "Посольство Швеции",
+"ru_service": "Шведский паспорт и удостоверение личности",
+"ru_client": "Граждане Швеции, живущие за границей",
+"ru_scarcity": "Подтверждён для Найроби (посольство, 17.11.2026: спрос очень высокий, ожидание долгое). Мадрид, 17.12.2026: нет мест в календаре — всё занято, листа ожидания нет. По остальным городам дефицит не проверен. Посольство в Берне (16.11.2026) ждёт роста спроса: в 2027 истекает около 2,4 млн паспортов.",
+"ru_blockers": "Вход не упомянут, подтверждение с кодом приходит на почту; у консульств США для записи нужен шведский личный или координационный номер — вероятно, и здесь. Правил о записи другим лицом на страницах не найдено. Страницы Каира, Токио, Сеула, Праги, Сантьяго, Ханоя и Абу-Даби старые (2018–2024), Париж, Гаага, Сеул, Ханой, Прага и Сантьяго проверяющим не открывались: сверить порядок выкладки до первого заказа. У Мадрида своя система (ventus.enalog.se).",
+"profit": 3,
+"cities": [
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://www.migrationsverket.se/ansokanbokning/valjtyp?enhet=U0795&sprak=en"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.migrationsverket.se/ansokanbokning/valjtyp?enhet=U1015&sprak=sv"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://www.swedenabroad.se/en/embassies/south-korea-seoul/current/news/tidsbokning-p%C3%A5-ambassaden"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://swedenabroad.se/en/embassies/vietnam-hanoi/current/news/online-booking-for-passport-applications"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://www.swedenabroad.se/sv/om-utlandet-för-svenska-medborgare/chile/hjälp-till-svenskar-utomlands2/pass-utomlands/faq-pass/jag-behöver-boka-tid-för-ett-annat-ärende/"
+}
+]
+},
+{
+"part": "swedish-coordination-number",
+"lang": "en",
+"h1": "Swedish coordination number appointment in {city}",
+"place": "Embassy of Sweden in {city}",
+"service": "Swedish coordination number (samordningsnummer)",
+"release": "Appointments are booked online only. The embassy releases regular appointments every Wednesday at around 10:00.",
+"portal_url": "https://www.swedenabroad.se/en/about-abroad-for-swedish-citizens/united-kingdom/service-to-swedish-citizens/child-in-uk/booking-your-appointment-for-passportid-card/",
+"ru_office": "Посольство Швеции",
+"ru_service": "Координационный номер (нужен для первого шведского паспорта)",
+"ru_client": "Шведские семьи с ребёнком, родившимся в Великобритании",
+"ru_scarcity": "Посольство в декабре 2026 добавило места на 4–8 января 2027 и пишет, что их число ограничено; что места кончаются, не сказано — дефицит не доказан.",
+"ru_blockers": "Вход и правила о записи другим лицом не указаны. Дополнительный приём 4–8 января — в Шведской церкви в Лондоне. Эдинбург — только по письму, страницы не делаем.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://www.swedenabroad.se/en/about-abroad-for-swedish-citizens/united-kingdom/service-to-swedish-citizens/child-in-uk/booking-your-appointment-for-passportid-card/",
+"fact": "In December 2026 the embassy in London announced a limited number of extra appointments for 4-8 January 2027, released on 16 December at 10:00 on a first-come, first-served basis.",
+"source": "https://www.swedenabroad.se/en/embassies/united-kingdom-london/current/news/additional-appointments-for-coordination-numbers-in-london-and-edinburgh-in-january/"
+}
+]
+},
+{
+"part": "tisus-test",
+"lang": "en",
+"h1": "Tisus Swedish test registration in {city}",
+"place": "Tisus test venue in {city}",
+"service": "Tisus Swedish language test",
+"release": "The test is held twice a year, and registration is online with Stockholm University for all cities. For the May 2027 test it opens on 22 February 2027 at 09:00, and for the October 2027 test on 9 August 2027 at 09:00, Swedish time. As of December 2026, the university says places are limited and may run out before the last registration day.",
+"portal_url": "https://www.su.se/enheter/tisus---test-i-svenska-for-universitets--och-hogskolestudier/om-tisus",
+"ru_office": "Стокгольмский университет, экзамен Tisus",
+"ru_service": "Экзамен по шведскому для поступления в вуз",
+"ru_client": "Иностранцы, поступающие в шведские вузы",
+"ru_scarcity": "Стокгольмский университет (прочитано 26.12.2026): места ограничены и могут кончиться до последнего дня записи; Линчёпинг и Умео пишут то же о своих местах. За какое время уходят, неизвестно.",
+"ru_blockers": "Вход и шведский личный номер не нужны; при записи оплата картой 2 380 крон за полный экзамен. Университет может перевести в другой город. Правил о записи другим лицом не найдено. По Лунду место проведения на его странице не подтверждено. Ближайшее открытие — 22.02.2027, до него брать заявки.",
+"profit": 3,
+"cities": [
+{
+"name": "Linköping",
+"slug": "linkoping",
+"country": "Швеция",
+"url": "https://liu.se/artikel/tisus"
+},
+{
+"name": "Lund",
+"slug": "lund",
+"country": "Швеция",
+"url": "https://www.sol.lu.se/nordiska/tisus/"
+},
+{
+"name": "Malmö",
+"slug": "malmo",
+"country": "Швеция",
+"url": "https://mau.se/utbildning/kampanjsidor/ny-i-sverige/#accordion-18460"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://www.su.se/enheter/tisus---test-i-svenska-for-universitets--och-hogskolestudier/om-tisus"
+},
+{
+"name": "Umeå",
+"slug": "umea",
+"country": "Швеция"
+},
+{
+"name": "Uppsala",
+"slug": "uppsala",
+"country": "Швеция",
+"url": "https://www.uu.se/institution/nordiska/utbildning/sprakkurs-svenska"
+}
+]
+},
+{
+"part": "fide-test-anmeldung",
+"lang": "de",
+"h1": "Anmeldung zum fide-Test in {city}",
+"place": "Akkreditiertes fide-Prüfungszentrum in {city}",
+"service": "fide-Test (Sprachenpass)",
+"release": "Jedes akkreditierte Prüfungszentrum veröffentlicht seine eigenen Termine und nimmt die Anmeldungen selbst entgegen. Anmeldeschluss ist spätestens 15 Tage vor dem Test.",
+"portal_url": "https://fide-service.ch/en/proofs/fide-test",
+"ru_office": "Аккредитованный центр экзамена fide",
+"ru_service": "Экзамен fide (языковой паспорт Швейцарии)",
+"ru_client": "Иностранцы в Швейцарии: вид на жительство, постоянное проживание, гражданство",
+"ru_scarcity": "26.12.2026: в Люцерне (ECAP) заняты 13, 18, 20 и 25 января 2027, в Цюрихе (ILS) — 5, 6, 12, 13 и 20 января; позже места есть, то есть нехватка на 3–5 недель. По остальным городам дефицит не проверен.",
+"ru_blockers": "Единого портала нет, у каждого центра своя запись; онлайн-форму видели в Люцерне и Цюрихе, в прочих городах проверить до первого заказа. У многих центров сейчас нет дат. Правил о записи другим лицом не найдено. Полный экзамен 250 франков.",
+"profit": 2,
+"cities": [
+{
+"name": "Aarau",
+"slug": "aarau",
+"country": "Швейцария",
+"url": "https://ils-aarau.ch/sprachkurse/fide-test-aarau/"
+},
+{
+"name": "Baden",
+"slug": "baden",
+"country": "Швейцария",
+"url": "https://www.ecap.ch/Standorte/Aargau/Prüfungen-und-Zertifikate"
+},
+{
+"name": "Wohlen",
+"slug": "wohlen",
+"country": "Швейцария"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://ils-bern.ch/sprachkurse/fide-test-bern/"
+},
+{
+"name": "Burgdorf",
+"slug": "burgdorf",
+"country": "Швейцария",
+"url": "https://www.jobcom.ch/fide-tests-in-burgdorf/"
+},
+{
+"name": "Langenthal",
+"slug": "langenthal",
+"country": "Швейцария",
+"url": "https://www.jobcom.ch/fide-test/"
+},
+{
+"name": "Thun",
+"slug": "thun",
+"country": "Швейцария",
+"url": "https://www.heks.ch/was-wir-tun/nivo#fide-test"
+},
+{
+"name": "Pratteln",
+"slug": "pratteln",
+"country": "Швейцария",
+"url": "https://ald-bl.ch/pruefungen/"
+},
+{
+"name": "Basel",
+"slug": "basel",
+"country": "Швейцария",
+"url": "https://www.ils-basel.ch/sprachkurse/fide-test-a1-a2-b1/"
+},
+{
+"name": "Ziegelbrücke",
+"slug": "ziegelbrucke",
+"country": "Швейцария",
+"url": "https://www.gibgl.ch/integration/fide-test-und-anmeldung.html/7746"
+},
+{
+"name": "Chur",
+"slug": "chur",
+"country": "Швейцария",
+"url": "https://www.klubschule.ch/suche/?q=fide"
+},
+{
+"name": "Luzern",
+"slug": "luzern",
+"country": "Швейцария",
+"url": "https://www.ecap.ch/en/locations/central-switzerland/exams-and-certificates/",
+"fact": "Im Dezember 2026 meldete das Prüfungszentrum ECAP in Luzern die Termine vom 13., 18., 20. und 25. Januar 2027 als ausgebucht."
+},
+{
+"name": "Buchs",
+"slug": "buchs",
+"country": "Швейцария",
+"url": "https://www.klubschule.ch/standorte/buchs/"
+},
+{
+"name": "Heerbrugg",
+"slug": "heerbrugg",
+"country": "Швейцария",
+"url": "https://www.hds.ch/pruefungszentrum/fide/"
+},
+{
+"name": "Jona",
+"slug": "jona",
+"country": "Швейцария"
+},
+{
+"name": "St. Gallen",
+"slug": "st-gallen",
+"country": "Швейцария",
+"url": "https://ils-stgallen.ch/sprachkurse/fide-test-stgallen/"
+},
+{
+"name": "Wil",
+"slug": "wil",
+"country": "Швейцария",
+"url": "https://www.onlinedeutsch.ch/"
+},
+{
+"name": "Schaffhausen",
+"slug": "schaffhausen",
+"country": "Швейцария",
+"url": "https://sah-sh.ch/sprachzertifikate/#fide-test"
+},
+{
+"name": "Olten",
+"slug": "olten",
+"country": "Швейцария",
+"url": "https://www.vhs-so.ch/pruefungen/fide/"
+},
+{
+"name": "Solothurn",
+"slug": "solothurn",
+"country": "Швейцария",
+"url": "https://www.vhs-so.ch/pruefungen/fide/"
+},
+{
+"name": "Brunnen",
+"slug": "brunnen",
+"country": "Швейцария",
+"url": "https://www.kom-in.ch/"
+},
+{
+"name": "Siebnen",
+"slug": "siebnen",
+"country": "Швейцария"
+},
+{
+"name": "Amriswil",
+"slug": "amriswil",
+"country": "Швейцария",
+"url": "https://www.heks.ch/was-wir-tun/heks-fra#fide-test"
+},
+{
+"name": "Frauenfeld",
+"slug": "frauenfeld",
+"country": "Швейцария",
+"url": "https://www.klubschule.ch/standorte/frauenfeld/"
+},
+{
+"name": "Romanshorn",
+"slug": "romanshorn",
+"country": "Швейцария",
+"url": "https://www.hds.ch/pruefungszentrum/fide/"
+},
+{
+"name": "Visp",
+"slug": "visp",
+"country": "Швейцария",
+"url": "https://www.forum-migration.ch/was-wir-tun-anbieten/sprache-verstaendigung/fide-tests"
+},
+{
+"name": "Baar",
+"slug": "baar",
+"country": "Швейцария",
+"url": "https://softlanding.ch/fide"
+},
+{
+"name": "Zug",
+"slug": "zug",
+"country": "Швейцария",
+"url": "https://www.fmzug.ch/deutsch-test-goethe-und-fide/niederlassung-und-einbuergerung"
+},
+{
+"name": "Winterthur",
+"slug": "winterthur",
+"country": "Швейцария",
+"url": "https://www.klubschule.ch/standorte/winterthur/"
+},
+{
+"name": "Zürich",
+"slug": "zurich",
+"country": "Швейцария",
+"url": "https://ils-zuerich.ch/sprachkurse/fide-test-zuerich/",
+"fact": "Im Dezember 2026 meldete das Prüfungszentrum ILS in Zürich die Termine vom 5., 6., 12., 13. und 20. Januar 2027 als ausgebucht."
+}
+]
+},
+{
+"part": "inscription-test-fide",
+"lang": "fr",
+"h1": "Inscription au test fide à {city}",
+"place": "Centre d'examen fide accrédité à {city}",
+"service": "Test fide (passeport des langues)",
+"release": "Chaque centre accrédité publie ses propres dates et reçoit lui-même les inscriptions. Les inscriptions sont closes au plus tard 15 jours avant le test.",
+"portal_url": "https://fide-service.ch/en/proofs/fide-test",
+"ru_office": "Аккредитованный центр экзамена fide",
+"ru_service": "Экзамен fide (языковой паспорт Швейцарии)",
+"ru_client": "Иностранцы в Швейцарии: вид на жительство, постоянное проживание, гражданство",
+"ru_scarcity": "26.12.2026: у Proactif заняты полные экзамены 20 января 2027 в Веве и 23 января в Лозанне; позже места есть, а в Лозанне у другого центра (DFC) они были с 22 января. По остальным городам дефицит не проверен.",
+"ru_blockers": "Единого портала нет, у каждого центра своя запись; онлайн-форму видели в Лозанне, Веве, Кран-Монтане, Сьере и Шиппи, в прочих городах проверить до первого заказа. У многих центров сейчас нет дат. Правил о записи другим лицом не найдено. Полный экзамен 250 франков.",
+"profit": 2,
+"cities": [
+{
+"name": "Bienne",
+"slug": "bienne",
+"country": "Швейцария",
+"url": "https://orbiteformations.ch/tests-fide-fr/"
+},
+{
+"name": "Tramelan",
+"slug": "tramelan",
+"country": "Швейцария",
+"url": "https://csp.ch/berne-jura/test-fide/"
+},
+{
+"name": "Fribourg",
+"slug": "fribourg",
+"country": "Швейцария",
+"url": "https://unipopfr.ch/fr/programme-des-cours/fide"
+},
+{
+"name": "Granges-Paccot",
+"slug": "granges-paccot",
+"country": "Швейцария",
+"url": "https://cpi.ch/cours/evaluation-de-langue-fide/"
+},
+{
+"name": "Genève",
+"slug": "geneve",
+"country": "Швейцария",
+"url": "https://asc-languages.ch/test-fide/"
+},
+{
+"name": "Delémont",
+"slug": "delemont",
+"country": "Швейцария",
+"url": "https://www.avenirformation.ch/cours/langues/detail/L50"
+},
+{
+"name": "La Chaux-de-Fonds",
+"slug": "la-chaux-de-fonds",
+"country": "Швейцария",
+"url": "https://www.interlangues.ch/test-fide"
+},
+{
+"name": "Neuchâtel",
+"slug": "neuchatel",
+"country": "Швейцария",
+"url": "https://www.interlangues.ch/informations-et-dates/informations-et-dates/"
+},
+{
+"name": "Aigle",
+"slug": "aigle",
+"country": "Швейцария",
+"url": "https://centrelinguistique.ch/tests-et-certifications-fide/"
+},
+{
+"name": "Gland",
+"slug": "gland",
+"country": "Швейцария",
+"url": "https://ecole-declic.ch/fide/"
+},
+{
+"name": "Lausanne",
+"slug": "lausanne",
+"country": "Швейцария",
+"url": "https://www.proactif.ch/test-fide-sessions-inscriptions.html",
+"fact": "En décembre 2026, le centre Proactif affichait complet pour le test fide entier du 23 janvier 2027 à Lausanne."
+},
+{
+"name": "Montreux",
+"slug": "montreux",
+"country": "Швейцария",
+"url": "https://swisslanguagecorner.ch/fide-passeport-des-langues"
+},
+{
+"name": "Nyon",
+"slug": "nyon",
+"country": "Швейцария",
+"url": "https://dfcformation.ch/test-fide-nyon/"
+},
+{
+"name": "Payerne",
+"slug": "payerne",
+"country": "Швейцария",
+"url": "https://www.payerne.ch/controle-habitants-bureau-etrangers/test-fide/"
+},
+{
+"name": "Renens",
+"slug": "renens",
+"country": "Швейцария",
+"url": "https://swisslanguagecorner.ch/fide-passeport-des-langues/"
+},
+{
+"name": "Vevey",
+"slug": "vevey",
+"country": "Швейцария",
+"url": "https://www.proactif.ch/test-fide-sessions-inscriptions.html",
+"fact": "En décembre 2026, le centre Proactif affichait complet pour le test fide entier du 20 janvier 2027 à Vevey."
+},
+{
+"name": "Yverdon-les-Bains",
+"slug": "yverdon-les-bains",
+"country": "Швейцария",
+"url": "https://dfcformation.ch/test-fide-yverdon-les-bains/"
+},
+{
+"name": "Crans-Montana",
+"slug": "crans-montana",
+"country": "Швейцария",
+"url": "https://www.cransmontana.ch/jeunesse/integration/test-fide/"
+},
+{
+"name": "Sierre",
+"slug": "sierre",
+"country": "Швейцария",
+"url": "https://www.cransmontana.ch/jeunesse/integration/test-fide/"
+},
+{
+"name": "Chippis",
+"slug": "chippis",
+"country": "Швейцария",
+"url": "https://www.cransmontana.ch/jeunesse/integration/test-fide/"
+},
+{
+"name": "Martigny",
+"slug": "martigny",
+"country": "Швейцария",
+"url": "https://www.ecole-club.ch/Lieux/Valais/Martigny"
+},
+{
+"name": "Monthey",
+"slug": "monthey",
+"country": "Швейцария",
+"url": "https://maisondumonde.ch/bureau-de-lintegration/fide-passeport-des-langues/"
+},
+{
+"name": "Sion",
+"slug": "sion",
+"country": "Швейцария",
+"url": "https://inlingua-valais.ch/fr/test-fide"
+},
+{
+"name": "Verbier",
+"slug": "verbier",
+"country": "Швейцария"
+}
+]
+},
+{
+"part": "iscrizione-test-fide",
+"lang": "it",
+"h1": "Iscrizione al test fide a {city}",
+"place": "Centro d'esame fide accreditato a {city}",
+"service": "Test fide (passaporto delle lingue)",
+"release": "Ogni centro accreditato pubblica le proprie date e riceve direttamente le iscrizioni. Le iscrizioni si chiudono al più tardi 15 giorni prima del test.",
+"portal_url": "https://fide-service.ch/en/proofs/fide-test",
+"ru_office": "Аккредитованный центр экзамена fide",
+"ru_service": "Экзамен fide (языковой паспорт Швейцарии)",
+"ru_client": "Иностранцы в Тичино: вид на жительство, постоянное проживание, гражданство",
+"ru_scarcity": "Дефицит в городах Тичино не проверен; занятые даты видели только в Люцерне, Цюрихе, Веве и Лозанне (26.12.2026).",
+"ru_blockers": "Единого портала нет, у каждого центра своя запись; есть ли онлайн-форма, в этих городах не проверено. У многих центров сейчас нет дат. Правил о записи другим лицом не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Bellinzona",
+"slug": "bellinzona",
+"country": "Швейцария",
+"url": "https://www.scuola-club.ch/ricerca/?q=fide"
+},
+{
+"name": "Chiasso",
+"slug": "chiasso",
+"country": "Швейцария",
+"url": "https://www.crs-corsiti.ch/corsi-tutti/corsi-di-italiano-e-test-fide"
+},
+{
+"name": "Lamone",
+"slug": "lamone",
+"country": "Швейцария",
+"url": "https://www.ecap.ch/it/Centri-regionali/Ticino-Unia/Esami-e-certificati"
+},
+{
+"name": "Losone",
+"slug": "losone",
+"country": "Швейцария",
+"url": "https://www.lets-speak.ch/about-5"
+},
+{
+"name": "Lugano",
+"slug": "lugano",
+"country": "Швейцария",
+"url": "https://www.scuolaili.ch/test-fide/"
+},
+{
+"name": "Riazzino",
+"slug": "riazzino",
+"country": "Швейцария"
+}
+]
+}
+]

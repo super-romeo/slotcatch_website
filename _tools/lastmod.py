@@ -17,7 +17,9 @@ for line in log.splitlines():
         day = line[1:]
     elif line and (W / line).exists():
         dates.setdefault("/" + line.removesuffix("index.html"), day)
-(W / "_data" / "lastmod.json").write_text(json.dumps(dates, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
+common = max(set(dates.values()), key=list(dates.values()).count)
+short = {"all": common, **{u: d for u, d in dates.items() if d != common}}  # all — день большинства страниц, остальные поимённо
+(W / "_data" / "lastmod.json").write_text(json.dumps(short, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
 groups = defaultdict(list)
 for f in sorted(W.rglob("index.html")):
     head = f.read_text(encoding="utf-8").split("\n---\n")[0]

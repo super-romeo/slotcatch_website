@@ -1,0 +1,5202 @@
+[
+{
+"part": "fuehrerscheinstelle",
+"lang": "de",
+"h1": "Termin bei der Führerscheinstelle {city}",
+"place": "Führerscheinstelle {city}",
+"service": "Führerscheinangelegenheiten",
+"release": "Termine werden online über das Buchungssystem der Stadt vergeben. Neue Termine werden täglich gegen 8 Uhr freigeschaltet. Die Buchung wird über einen Link per E-Mail bestätigt.",
+"portal_url": "https://termine.stadt-muenster.de/select2?md=19",
+"ru_office": "Отдел водительских прав городской администрации",
+"ru_service": "Водительские права: обмен, продление, замена карточки",
+"ru_client": "Жители города, в том числе приезжие с иностранными правами",
+"ru_scarcity": "Страница города (без даты, прочитана 26.12.2026): онлайн-записи из-за высокого спроса часто быстро разбирают. Новые места каждый день около 8:00.",
+"ru_blockers": "Вход не нужен, подтверждение по ссылке из письма. Правил о третьих лицах на странице нет. Категория записи общая с регистрацией автомобилей; обмен иностранных прав отдельной строкой не назван — проверить до первого заказа.",
+"profit": 3,
+"cities": [
+{
+"name": "Münster",
+"slug": "munster",
+"country": "Германия",
+"url": "https://termine.stadt-muenster.de/select2?md=19",
+"fact": "Im Dezember 2026 wies die Stadt Münster auf ihrer Website darauf hin, dass Online-Termine wegen der hohen Nachfrage häufig schnell ausgebucht sind.",
+"source": "https://www.stadt-muenster.de/kfz/terminvereinbarung"
+}
+]
+},
+{
+"part": "mawid-jawaz-safar-masri",
+"lang": "ar",
+"h1": "حجز موعد جواز السفر المصري في {city}",
+"place": "القنصلية المصرية في {city}",
+"service": "جواز السفر المصري والرقم القومي",
+"release": "تُحجز المواعيد إلكترونيًا عبر تطبيق القنصلية الرسمي للهاتف، ورابطه منشور في صفحة الحجز على موقع القنصلية.",
+"portal_url": "https://riyadh.egyptconsulates.org/booking.html",
+"ru_office": "Консульство Египта",
+"ru_service": "Египетский паспорт, удостоверение личности и другие консульские услуги",
+"ru_client": "Граждане Египта, живущие в Саудовской Аравии",
+"ru_scarcity": "Дефицит не проверен: источника за 2026 год нет.",
+"ru_blockers": "Запись в мобильном приложении консульства, вход в него не проверен (по Джидде жалуются, что коды не приходят). Запрета записи другими не найдено; продление паспорта — лично, доверенность не годится. Возможен частичный повтор старой строки списка о консульствах Египта в Саудовской Аравии.",
+"profit": 2,
+"cities": [
+{
+"name": "الرياض",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://riyadh.egyptconsulates.org/booking.html"
+}
+]
+},
+{
+"part": "mawid-jawaz-safar-masri",
+"lang": "ar",
+"h1": "حجز موعد جواز السفر المصري في {city}",
+"place": "القنصلية المصرية في {city}",
+"service": "جواز السفر المصري والرقم القومي",
+"release": "تُحجز المواعيد إلكترونيًا عبر تطبيق القنصلية الرسمي للهاتف، ورابطه منشور في صفحة الحجز على موقع القنصلية.",
+"portal_url": "https://jeddah.egyptconsulates.org/booking.html",
+"ru_office": "Генеральное консульство Египта",
+"ru_service": "Египетский паспорт, удостоверение личности и другие консульские услуги",
+"ru_client": "Граждане Египта, живущие в Саудовской Аравии",
+"ru_scarcity": "Только неофициальный путеводитель (обновлён 24.12.2026): запись — дефицит; ответ читателю от 08.06.2026 — места иногда быстро кончаются. Официального подтверждения нет.",
+"ru_blockers": "Запись только в мобильном приложении консульства, что нужно для входа — не проверено; есть жалоба, что коды не приходят. Официального запрета для посредников не найдено, путеводитель пишет, что они не имеют статуса.",
+"profit": 3,
+"cities": [
+{
+"name": "جدة",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://jeddah.egyptconsulates.org/booking.html",
+"fact": "في يونيو 2026 أفاد دليل غير رسمي للخدمات القنصلية بأن مواعيد القنصلية المصرية في جدة تنفد سريعًا في بعض الأحيان.",
+"source": "https://www.capsulaa.sa/saudi-arabia-services/كيفية-حجز-موعد-القنصلية-المصرية-بجدة/"
+}
+]
+},
+{
+"part": "mawid-jawaz-safar-masri",
+"lang": "ar",
+"h1": "حجز موعد جواز السفر المصري في {city}",
+"place": "القنصلية المصرية في {city}",
+"service": "جواز السفر المصري والرقم القومي",
+"release": "تُحجز المواعيد إلكترونيًا عبر تطبيق القنصلية الرسمي للهاتف.",
+"portal_url": "https://egyconskwt.com/ServiceE",
+"ru_office": "Консульство Египта",
+"ru_service": "Продление египетского паспорта и другие консульские услуги",
+"ru_client": "Граждане Египта, живущие в Кувейте",
+"ru_scarcity": "Дефицит не подтверждён: одна общая строка в коммерческом путеводителе (23.12.2026) — места выкладывают партиями, при нехватке смотреть приложение утром.",
+"ru_blockers": "Личный кабинет в приложении, данные должны совпадать с паспортом и удостоверением. Одна запись на человека; с 15 лет явка личная. Запрета записи другими не найдено. Официальный сайт не открылся (403) — проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "الكويت",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://egyconskwt.com/ServiceE",
+"fact": "في ديسمبر 2026 ذكر دليل غير رسمي للخدمات القنصلية أن مواعيد القنصلية المصرية في الكويت تُطرح على دفعات، ونصح بمراجعة التطبيق صباحًا عند نفادها.",
+"source": "https://www.capsulaa.sa/saudi-arabia-services/تجديد-جواز-السفر-المصري-مستعجل-الكويت/"
+}
+]
+},
+{
+"part": "cita-pasaporte-salvadoreno",
+"lang": "es",
+"h1": "Cita para pasaporte salvadoreño en {city}",
+"place": "Consulado de El Salvador en {city}",
+"service": "pasaporte salvadoreño y DUI",
+"release": "Las citas se reservan en línea en el portal de citas del Ministerio de Relaciones Exteriores de El Salvador.",
+"portal_url": "https://portalcitas.rree.gob.sv/",
+"ru_office": "Консульство Сальвадора",
+"ru_service": "Сальвадорский паспорт и удостоверение личности (DUI)",
+"ru_client": "Граждане Сальвадора, живущие в США",
+"ru_scarcity": "Дефицит не проверен. 13.10.2025 elsalvador.com писал, что в некоторых консульствах запись ждут неделями, города не названы. Спрос может падать: появились продление онлайн и киоски DUI.",
+"ru_blockers": "Портал не открылся (403), вход и правила о третьих лицах неизвестны. Список консульств — из справочника юридической фирмы. Перед первым заказом осмотреть портал и проверить наличие мест.",
+"profit": 2,
+"cities": [
+{
+"name": "Charlotte",
+"slug": "charlotte",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+},
+{
+"name": "Tampa",
+"slug": "tampa",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+},
+{
+"name": "Woodbridge",
+"slug": "woodbridge",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+},
+{
+"name": "Dallas",
+"slug": "dallas",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+},
+{
+"name": "Los Ángeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+},
+{
+"name": "Nueva York",
+"slug": "nueva-york",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+},
+{
+"name": "Springdale",
+"slug": "springdale",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+},
+{
+"name": "Saint Paul",
+"slug": "saint-paul",
+"country": "США",
+"url": "https://portalcitas.rree.gob.sv/"
+}
+]
+},
+{
+"part": "eritrean-passport",
+"lang": "en",
+"h1": "Eritrean passport appointment in {city}",
+"place": "Embassy of Eritrea in {city}",
+"service": "Eritrean passport and ID card",
+"release": "The embassy handles passports, ID cards, powers of attorney and other consular services by appointment only. Appointments are booked in its online booking system.",
+"portal_url": "https://london.eriembassy.org/",
+"ru_office": "Посольство Эритреи",
+"ru_service": "Эритрейский паспорт, удостоверение личности, доверенность",
+"ru_client": "Граждане Эритреи, живущие в Великобритании",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Портал закрыт по региону — вероятно, нужен британский адрес сети. У других миссий вход по учётной записи (почта и пароль или Google). Правил о третьих лицах не найдено; календарь не осмотрен.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://london.eriembassy.org/app/"
+}
+]
+},
+{
+"part": "estonian-passport",
+"lang": "en",
+"h1": "Estonian passport appointment in {city}",
+"place": "Estonian representation in {city}",
+"service": "Estonian passport and ID card",
+"release": "Appointments with the consul are booked online in the booking system of the Estonian Ministry of Foreign Affairs. You choose the representation and the number of persons first.",
+"portal_url": "https://broneering.mfa.ee/en/",
+"ru_office": "Представительство Эстонии (приём консула)",
+"ru_service": "Эстонский паспорт и ID-карта",
+"ru_client": "Граждане Эстонии, живущие за границей",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "На первой странице вход не нужен. Правил о третьих лицах не найдено. Какие услуги оказывает каждое представительство, не проверено — перед первым заказом убедиться, что паспорт в этом городе принимают.",
+"profit": 2,
+"cities": [
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://broneering.mfa.ee/en/"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://broneering.mfa.ee/en/"
+}
+]
+},
+{
+"part": "estonian-residence-permit",
+"lang": "en",
+"h1": "Estonian residence permit appointment in {city}",
+"place": "Police and Border Guard Board service point in {city}",
+"service": "residence permit application or extension",
+"release": "Appointments are booked online in the booking system of the Police and Border Guard Board. The calendar shows offices and free days without an account; personal data are asked for at the last step.",
+"portal_url": "https://broneering.politsei.ee/qmaticwebbooking/#/",
+"ru_office": "Отделение Департамента полиции и погранохраны Эстонии (PPA)",
+"ru_service": "Вид на жительство: подача и продление",
+"ru_client": "Иностранцы, живущие в Эстонии",
+"ru_scarcity": "Календарь 26.12.2026: первый свободный день — Нарва 14.01, Йыхви 18.01, Тарту 20–21.01, Пярну 15–29.01, Таллин 9–17.02.2027. Места есть, ждать 3–8 недель. По гражданству свободных дней почти нет, но данные двух просмотров расходятся.",
+"ru_blockers": "Вход не нужен, на странице reCAPTCHA, последний шаг не осмотрен. Правил о третьих лицах на странице записи нет.",
+"profit": 2,
+"cities": [
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/",
+"fact": "In late December 2026 the Police and Border Guard Board calendar showed the first free day for residence permits in Tallinn in February 2027."
+},
+{
+"name": "Tartu",
+"slug": "tartu",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+},
+{
+"name": "Narva",
+"slug": "narva",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+},
+{
+"name": "Pärnu",
+"slug": "parnu",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+},
+{
+"name": "Jõhvi",
+"slug": "johvi",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+}
+]
+},
+{
+"part": "estonian-id-card",
+"lang": "en",
+"h1": "Estonian ID card and passport appointment in {city}",
+"place": "Police and Border Guard Board service point in {city}",
+"service": "ID card and passport application",
+"release": "Appointments to apply for identity documents are booked online in the booking system of the Police and Border Guard Board. The calendar shows offices and free days without an account; personal data are asked for at the last step.",
+"portal_url": "https://broneering.politsei.ee/qmaticwebbooking/#/",
+"ru_office": "Отделение Департамента полиции и погранохраны Эстонии (PPA)",
+"ru_service": "Эстонский паспорт, ID-карта и другие документы внутри страны",
+"ru_client": "Жители Эстонии, которым нужен документ",
+"ru_scarcity": "Дефицит подтверждён только в Таллине: 26.12.2026 первый свободный день — 02.03.2027, одно место. В Тарту, Пярну, Раквере, Нарве, Рапле, Йыхви и Вильянди ждать две–четыре недели.",
+"ru_blockers": "Вход не нужен, на странице reCAPTCHA, последний шаг не осмотрен. Правил о третьих лицах не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/",
+"fact": "In late December 2026 the Police and Border Guard Board calendar showed the first free day for document applications in Tallinn in early March 2027."
+},
+{
+"name": "Tartu",
+"slug": "tartu",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+},
+{
+"name": "Pärnu",
+"slug": "parnu",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+},
+{
+"name": "Narva",
+"slug": "narva",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+},
+{
+"name": "Jõhvi",
+"slug": "johvi",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+},
+{
+"name": "Rakvere",
+"slug": "rakvere",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+},
+{
+"name": "Rapla",
+"slug": "rapla",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+},
+{
+"name": "Viljandi",
+"slug": "viljandi",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/qmaticwebbooking/#/"
+}
+]
+},
+{
+"part": "estonia-d-visa",
+"lang": "en",
+"h1": "Estonian long-stay D visa appointment in {city}",
+"place": "Embassy of Estonia in {city}",
+"service": "Estonian long-stay D visa",
+"release": "Long-stay visa and residence permit applications are taken by appointment only, booked online in the calendar of the Estonian Ministry of Foreign Affairs. The number of the pre-filled visa application and the applicant's own phone number are required.",
+"portal_url": "https://broneering.mfa.ee/en/",
+"ru_office": "Посольство Эстонии",
+"ru_service": "Долгосрочная виза D (учёба, работа, стартап, семья)",
+"ru_client": "Иностранцы, едущие в Эстонию учиться, работать или к семье",
+"ru_scarcity": "Дефицит за 2026 год не проверен. Абу-Даби и Каир пишут, что пустой календарь означает «всё занято», но страницы без даты.",
+"ru_blockers": "Вход на первой странице не нужен. Абу-Даби и Каир требуют номер заполненной анкеты и цель поездки, допускают одну запись на заявителя и удаляют лишние. Киев не принимает на визы до 06.01.2027. В Канберре, Дублине и Лондоне календарь назван для консульского приёма вообще — уточнить, что виза D там же.",
+"profit": 2,
+"cities": [
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://abudhabi.mfa.ee/booking-an-appointment/"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://cairo.mfa.ee/booking-an-appointment/"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://beijing.mfa.ee/"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://singapore.mfa.ee/visa-applications/"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия",
+"url": "https://tbilisi.mfa.ee/long-term-stay-in-estonia/"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://kyiv.mfa.ee/en/long-stay-d-visa/"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://canberra.mfa.ee/en/long-stay-d-visa/"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://dublin.mfa.ee/applying-for-long-stay-d-visa/"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://london.mfa.ee/long-stay-d-visa/"
+}
+]
+},
+{
+"part": "estonia-d-visa",
+"lang": "en",
+"h1": "Estonian long-stay D visa appointment in {city}",
+"place": "Embassy of Estonia in {city}",
+"service": "Estonian long-stay D visa",
+"release": "Long-stay visa and residence permit applications are taken by appointment only, booked online in the calendar of the Estonian Ministry of Foreign Affairs. The number of the pre-filled visa application and the applicant's own phone number are required. The embassy in New Delhi asks applicants to make the booking themselves, does not allow double bookings and may delete incorrect ones.",
+"portal_url": "https://broneering.mfa.ee/en/",
+"ru_office": "Посольство Эстонии",
+"ru_service": "Долгосрочная виза D и временный вид на жительство",
+"ru_client": "Граждане Индии, едущие в Эстонию учиться или работать",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Посольство просит заявителя записываться лично, запрещает двойные записи и может удалить неверные. Нужны номер анкеты и собственный телефон заявителя. Список мест не осмотрен.",
+"profit": 2,
+"cities": [
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://broneering.mfa.ee/en/",
+"source": "not stated"
+}
+]
+},
+{
+"part": "ethiopian-passport",
+"lang": "en",
+"h1": "Ethiopian passport appointment in {city}",
+"place": "Embassy of Ethiopia in {city}",
+"service": "Ethiopian e-passport",
+"release": "Applications for the Ethiopian e-passport go through the official portal immigration.gov.et, and the appointment itself is held at the embassy.",
+"portal_url": "https://immigration.gov.et/",
+"ru_office": "Посольство Эфиопии",
+"ru_service": "Электронный паспорт Эфиопии: запись на подачу и биометрию",
+"ru_client": "Граждане Эфиопии, живущие в Канаде, Великобритании и США",
+"ru_scarcity": "Дефицит не проверен. По Вашингтону — газетный путеводитель от 3 ноября 2026 со слов заявителей: ближайшее место примерно через 45 дней после оплаты, весь срок 45–90 дней. По Оттаве и Лондону данных нет.",
+"ru_blockers": "Нужна учётная запись на immigration.gov.et; место выбирают вместе с оплатой сбора. По неофициальным путеводителям неоплаченная бронь снимается через 3 часа. Запрета на запись за другого не найдено. До первого заказа проверить: в Лондоне — что место выбирают на этом же портале (старая страница называла Digital INVEA); список посольств виден только после регистрации.",
+"profit": 2,
+"cities": [
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://immigration.gov.et/"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://immigration.gov.et/"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://immigration.gov.et/",
+"fact": "In November 2026 the newspaper Capital reported, based on applicants' accounts, that the earliest slot in Washington was about 45 days after payment.",
+"source": "https://www.capitalmarketethiopia.com/ethiopian-passport-renewal-abroad/"
+}
+]
+},
+{
+"part": "fuehrerschein-umschreibung",
+"lang": "de",
+"h1": "Termin zur Führerschein-Umschreibung in {city}",
+"place": "Fahrerlaubnisbehörde {city}",
+"service": "Umschreibung ausländischer Führerschein",
+"release": "Termine für die Umschreibung eines ausländischen Führerscheins werden online über das offizielle Terminportal der Stadt gebucht. Der Antrag wird persönlich in der Behörde gestellt.",
+"portal_url": "https://termine-ordnungsamt.dresden.de/select2?md=2",
+"ru_office": "Городское ведомство водительских прав",
+"ru_service": "Обмен иностранных водительских прав, в том числе украинских",
+"ru_client": "Иностранцы, живущие в городе, в том числе украинцы после новых правил августа 2026",
+"ru_scarcity": "Дрезден: дефицит подтверждён, официальная страница (без даты, прочитана 26 декабря 2026) говорит об ограниченном числе мест. Нюрнберг: не подтверждён, объявление об отсутствии дополнительных мест (после 18 августа 2026) видно только в поиске, сама страница снята.",
+"ru_blockers": "Порталы у городов разные: Дрезден — termine-ordnungsamt.dresden.de, Нюрнберг — nuernberg.termine-reservieren.de. Вход не упомянут, в Нюрнберге нужна почта. Нюрнберг прямо разрешает запись за другого; Дрезден просит не слать повторных запросов и требует основное место жительства в городе. Проверить, что выкладка в 6:30 в Нюрнберге относится и к ведомству прав.",
+"profit": 3,
+"cities": [
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://termine-ordnungsamt.dresden.de/select2?md=2",
+"fact": "Im Dezember 2026 wies die Stadt Dresden auf ihrer Internetseite auf begrenzte Terminkapazitäten hin; buchbar waren Termine bis zu zwei Monate im Voraus.",
+"source": "https://www.dresden.de/de/rathaus/dienstleistungen/auslaendischen-fuehrerschein-umschreiben.php"
+},
+{
+"name": "Nürnberg",
+"slug": "nurnberg",
+"country": "Германия",
+"url": "https://nuernberg.termine-reservieren.de/",
+"fact": "Nach Angaben auf der allgemeinen Terminseite der Stadt Nürnberg (Stand Dezember 2026) werden neue Termine montags bis freitags um 6:30 Uhr für zwei Wochen im Voraus freigeschaltet.",
+"source": "https://www.nuernberg.de/internet/ordnungsamt/aktuell_99840.html"
+}
+]
+},
+{
+"part": "overseas-driver-licence-transfer",
+"lang": "en",
+"h1": "Overseas driver licence transfer appointment in {city}",
+"place": "Motor Vehicle Registry (MVR) in {city}",
+"service": "Overseas driver licence transfer",
+"release": "The Motor Vehicle Registry takes appointments online on the Northern Territory Government site and adds new ones every week. When no times are showing, all appointments have been booked. Under the booking terms an appointment is to be made by a person, not a company, and incorrect details or misuse can lead to cancellation.",
+"portal_url": "https://service.nt.gov.au/services/driving-transport/book-an-appointment-at-mvr",
+"ru_office": "Реестр транспорта Северной территории (MVR)",
+"ru_service": "Обмен иностранных водительских прав",
+"ru_client": "Приехавшие жить в Северную территорию Австралии с иностранными правами",
+"ru_scarcity": "Дефицит не проверен: страница без даты (прочитана 26 декабря 2026) лишь условно говорит, что при пустом календаре всё занято. Новость ведомства от 29 мая 2026 говорит о расширении числа мест.",
+"ru_blockers": "Есть и обычная живая очередь без записи — услуга может быть не нужна. Входа нет: имя, почта, мобильный. В условиях запрета на запись за другого нет, но записывать должен человек, а не компания; неверные данные и злоупотребление ведут к отмене. Экзамен по вождению сюда не входит. Проверить выбор Палмерстона в форме.",
+"profit": 2,
+"cities": [
+{
+"name": "Darwin",
+"slug": "darwin",
+"country": "Австралия",
+"url": "https://booking.nt.gov.au/service/mvr/appointment?lang=en-AU",
+"source": "https://service.nt.gov.au/services/driving-transport/book-an-appointment-at-mvr"
+},
+{
+"name": "Palmerston",
+"slug": "palmerston",
+"country": "Австралия",
+"url": "https://booking.nt.gov.au/service/mvr/appointment?lang=en-AU",
+"source": "https://service.nt.gov.au/services/driving-transport/book-an-appointment-at-mvr"
+}
+]
+},
+{
+"part": "finnish-passport",
+"lang": "en",
+"h1": "Finnish passport appointment in {city}",
+"place": "Finnish mission in {city}",
+"service": "Finnish passport and ID card",
+"release": "Finnish missions abroad take appointments online at finlandappointment.fi. The customer opens an account there with an email address and a password.",
+"portal_url": "https://finlandappointment.fi/",
+"ru_office": "Посольство или генконсульство Финляндии",
+"ru_service": "Паспорт и удостоверение личности Финляндии",
+"ru_client": "Граждане Финляндии, живущие за границей",
+"ru_scarcity": "Дефицит не проверен: ни одна открытая страница не говорит, что места кончились. По США — лишь условный совет в выдержке поиска следить за отменами. Дублин выкладывает помесячно (август 2026), Ханой — через равные промежутки (июнь 2026).",
+"ru_blockers": "Нужна учётная запись по почте, электронное удостоверение не требуется. Правил о записи за другого не видели. Ссылки городов ведут на новости посольств, сама запись — на finlandappointment.fi. Проверить по Варшаве, Нью-Йорку и Лос-Анджелесу, что паспорт там есть в списке услуг.",
+"profit": 2,
+"cities": [
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"fact": "In August 2026 the Embassy of Finland in Dublin said that appointments for passports and ID cards are released month by month.",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://finlandabroad.fi/web/usa/appointment"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://finlandabroad.fi/web/usa/appointment"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://finlandappointment.fi/"
+}
+]
+},
+{
+"part": "yki-test",
+"lang": "en",
+"h1": "YKI Finnish test registration in {city}",
+"place": "YKI test centre in {city}",
+"service": "YKI Finnish language test",
+"release": "Registration for each test session opens at 10:00 on a date published by the Finnish National Agency for Education, and seats go first come, first served. When a session is full, candidates can join a queue, and freed seats go to the queue. In its guidance for the 2027 test dates the agency says that seats for intermediate Finnish often fill quickly.",
+"portal_url": "https://yki.opintopolku.fi/yki/ilmoittautuminen",
+"ru_office": "Центр экзамена YKI",
+"ru_service": "Экзамен по финскому YKI, средний уровень (для гражданства)",
+"ru_client": "Иностранцы в Финляндии, которым нужен финский B1–B2 для гражданства",
+"ru_scarcity": "Дефицит подтверждён по стране, не по городам: агентство образования (OPH) пишет, что места среднего уровня часто быстро кончаются; тест 7 ноября 2026 был полон (сообщение сентября 2026).",
+"ru_blockers": "Вход через Suomi.fi или по почте (вход по почте не проверен). Регистрация именная, данные участника потом не меняются; запрет на помощь не заявлен, платить может другой. Уровень и язык по каждому городу не сверены. Тест 24 апреля 2027 — только базовый, 22 мая 2027 — только высший уровень.",
+"profit": 3,
+"cities": [
+{
+"name": "Espoo",
+"slug": "espoo",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Vantaa",
+"slug": "vantaa",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Tampere",
+"slug": "tampere",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Turku",
+"slug": "turku",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Oulu",
+"slug": "oulu",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Jyväskylä",
+"slug": "jyvaskyla",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Lahti",
+"slug": "lahti",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Kuopio",
+"slug": "kuopio",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Salo",
+"slug": "salo",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Pori",
+"slug": "pori",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Vaasa",
+"slug": "vaasa",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Rovaniemi",
+"slug": "rovaniemi",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Kotka",
+"slug": "kotka",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Lappeenranta",
+"slug": "lappeenranta",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Seinäjoki",
+"slug": "seinajoki",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Kokkola",
+"slug": "kokkola",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Porvoo",
+"slug": "porvoo",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Hämeenlinna",
+"slug": "hameenlinna",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Hyvinkää",
+"slug": "hyvinkaa",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Riihimäki",
+"slug": "riihimaki",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Forssa",
+"slug": "forssa",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Mikkeli",
+"slug": "mikkeli",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Iisalmi",
+"slug": "iisalmi",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Kemi",
+"slug": "kemi",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Ylivieska",
+"slug": "ylivieska",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Punkaharju",
+"slug": "punkaharju",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+},
+{
+"name": "Karjaa",
+"slug": "karjaa",
+"country": "Финляндия",
+"url": "https://yki.opintopolku.fi/yki/ilmoittautuminen"
+}
+]
+},
+{
+"part": "finland-residence-permit",
+"lang": "en",
+"h1": "Finland residence permit appointment in {city}",
+"place": "Embassy of Finland in {city}",
+"service": "Finland residence permit",
+"release": "Residence permit appointments at the embassy are booked online at finlandappointment.fi. The applicant opens an account there with an email address and a password.",
+"portal_url": "https://finlandappointment.fi/",
+"ru_office": "Посольство Финляндии",
+"ru_service": "Вид на жительство в Финляндии: подтверждение личности",
+"ru_client": "Работники, студенты и члены семей, которые едут в Финляндию",
+"ru_scarcity": "Дефицит не проверен. Ханой (24 июня 2026) велит самим следить за новыми местами и на вопросы о выкладке не отвечает. По Приштине есть объявление о неполадках календаря, без даты.",
+"ru_blockers": "Нужна учётная запись по почте. Запрета на запись за другого не найдено, но Ханой предупреждает: запись бесплатна, никому за неё не платить. По Дублину виден только заголовок объявления — до первого заказа проверить, что вид на жительство есть в списке услуг. В Ханое вторник — для работников и прочих, среда и четверг — для студентов.",
+"profit": 2,
+"cities": [
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://finlandappointment.fi/?country=VN",
+"fact": "In June 2026 the Embassy of Finland in Hanoi said that new times open at regular intervals and that applicants must watch the calendar themselves."
+},
+{
+"name": "Pristina",
+"slug": "pristina",
+"country": "Косово",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://finlandappointment.fi/"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://finlandappointment.fi/"
+}
+]
+},
+{
+"part": "migri-residence-permit",
+"lang": "en",
+"h1": "Migri residence permit appointment in {city}",
+"place": "Finnish Immigration Service (Migri) in {city}",
+"service": "Residence permit at Migri",
+"release": "The Finnish Immigration Service shows all bookable times in its online calendar. An appointment can be cancelled up to four hours before the visit, so cancelled times can return to the calendar. In December 2026 the home page of the booking service itself spoke of congestion in appointments.",
+"portal_url": "https://migri.vihta.com/public/migri/#/reservation",
+"ru_office": "Иммиграционная служба Финляндии (Migri)",
+"ru_service": "Вид на жительство: подтверждение личности, продление, карта",
+"ru_client": "Иностранцы в Финляндии: работники, студенты, семьи",
+"ru_scarcity": "Дефицит подтверждён: главная страница записи говорит о перегрузке (декабрь 2026). В календаре 26 декабря 2026 первые места на рабочий ВНЖ: Хельсинки и Турку — с 5 апреля 2027, Лахти и Мариехамн — с 8 марта, Рованиеми — с 1 марта, Лаппеэнранта и Вааса — с 15 февраля, Тампере — с 25 января, Оулу и Куопио — с 18 января; второй раз даты не сверяли.",
+"ru_blockers": "Главная страница велит брать запись только в собственном сервисе Migri — предупреждение клиентам о купленных местах; текста об отмене чужих записей не видели, решить до первого заказа. Неявка — 50 евро. Нужен ли вход на последнем шаге, не проверено.",
+"profit": 3,
+"cities": [
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/reservation",
+"fact": "On 26 December 2026 Migri's online calendar showed the first free times for a work residence permit in Helsinki in the week of 5 April 2027."
+},
+{
+"name": "Turku",
+"slug": "turku",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/reservation",
+"fact": "On 26 December 2026 Migri's online calendar showed the first free times for a work residence permit at the Turku office in the week of 5 April 2027."
+},
+{
+"name": "Tampere",
+"slug": "tampere",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/reservation",
+"fact": "On 26 December 2026 Migri's online calendar showed the first free times for a work residence permit in Tampere in the week of 25 January 2027."
+},
+{
+"name": "Oulu",
+"slug": "oulu",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/reservation"
+},
+{
+"name": "Lahti",
+"slug": "lahti",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/reservation",
+"fact": "On 26 December 2026 Migri's online calendar showed the first free times for a work residence permit in Lahti in the week of 8 March 2027."
+},
+{
+"name": "Kuopio",
+"slug": "kuopio",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/reservation"
+},
+{
+"name": "Lappeenranta",
+"slug": "lappeenranta",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/reservation",
+"fact": "On 26 December 2026 Migri's online calendar showed the first free times for a work residence permit in Lappeenranta in the week of 15 February 2027."
+},
+{
+"name": "Rovaniemi",
+"slug": "rovaniemi",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/reservation",
+"fact": "On 26 December 2026 Migri's online calendar showed the first free times for a work residence permit in Rovaniemi in the week of 1 March 2027."
+},
+{
+"name": "Vaasa",
+"slug": "vaasa",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/reservation",
+"fact": "On 26 December 2026 Migri's online calendar showed the first free times for a work residence permit in Vaasa in the week of 15 February 2027."
+},
+{
+"name": "Mariehamn",
+"slug": "mariehamn",
+"country": "Финляндия",
+"url": "https://migri.vihta.com/public/migri/#/reservation",
+"fact": "On 26 December 2026 Migri's online calendar showed the first free times for a work residence permit in Mariehamn in the week of 8 March 2027."
+}
+]
+},
+{
+"part": "croatia-residence-permit",
+"lang": "en",
+"h1": "Croatia residence and work permit appointment in {city}",
+"place": "Police administration in {city}",
+"service": "Residence and work permit",
+"release": "The police administration takes appointments online through Redomat, the booking system of the Croatian Ministry of the Interior. The calendar covers only the coming weeks, and each user can hold one active number.",
+"portal_url": "https://redomat.mup.hr/",
+"ru_office": "Полицейское управление Хорватии, отдел по делам иностранцев",
+"ru_service": "Вид на жительство и разрешение на работу",
+"ru_client": "Иностранцы, работающие в Хорватии, и их работодатели",
+"ru_scarcity": "Дефицит не доказан: наше наблюдение 26 декабря 2026 — в Сплите 7 свободных мест на 14 дней (первое 7 января), в Риеке ничего до 18 января 2027. Второй раз не сверено, сообщений 2026 года о нехватке нет.",
+"ru_blockers": "Входа нет, на странице Google reCAPTCHA. Один действующий номер на пользователя; запрета на запись за другого в прочитанных условиях нет. Окно записи: Сплит — 14 дней, Риека — 30, час выкладки неизвестен. Проверить список услуг за согласием с условиями. В Риеке заявления на работу подают работодатели. Страница на английском: хорватского языка на сайте нет.",
+"profit": 2,
+"cities": [
+{
+"name": "Split",
+"slug": "split",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/",
+"fact": "On 26 December 2026 the Interior Ministry's booking calendar showed seven free times in Split for the following 14 days, the first on 7 January 2027.",
+"source": "https://redomat.mup.hr/"
+},
+{
+"name": "Rijeka",
+"slug": "rijeka",
+"country": "Хорватия",
+"url": "https://redomat.mup.hr/",
+"fact": "On 26 December 2026 the Interior Ministry's booking calendar showed no free time in Rijeka before 18 January 2027.",
+"source": "https://redomat.mup.hr/"
+}
+]
+},
+{
+"part": "rendez-vous-retrait-titre-de-sejour",
+"lang": "fr",
+"h1": "Rendez-vous retrait titre de séjour : {city}",
+"place": "Préfecture ou sous-préfecture, {city}",
+"service": "Remise du titre de séjour",
+"release": "Le rendez-vous pour retirer une carte de séjour prête se prend en ligne sur le site officiel RDV Préfecture.",
+"portal_url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/",
+"ru_office": "Префектура или супрефектура",
+"ru_service": "Получение готовой карты вида на жительство",
+"ru_client": "Иностранцы во Франции, чья карта уже готова",
+"ru_scarcity": "Подтверждён для Монпелье (7 сентября 2026: пусто на четырёх стойках; префектура ответила, что выложила более 500 мест и ещё более 500 на следующую неделю — нехватка может быть короткой). Палезо — жалоба 9 января 2026. По остальным городам дефицит не проверен.",
+"ru_blockers": "Клиент сперва получает СМС префектуры о готовности карты (сообщалось о Монпелье и Анси). Страницы записи не открывались (403), условия портала не прочитаны; есть меры против перепродажи мест. Номера процедур — из частного обзора от 19 августа 2026.",
+"profit": 3,
+"cities": [
+{
+"name": "Agen",
+"slug": "agen",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/12662/"
+},
+{
+"name": "Ajaccio",
+"slug": "ajaccio",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4520/"
+},
+{
+"name": "Albi",
+"slug": "albi",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/5082/"
+},
+{
+"name": "Alençon",
+"slug": "alencon",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/23620/"
+},
+{
+"name": "Amiens",
+"slug": "amiens",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/17660/"
+},
+{
+"name": "Annecy",
+"slug": "annecy",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/10741/"
+},
+{
+"name": "Arras",
+"slug": "arras",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3742/"
+},
+{
+"name": "Aurillac",
+"slug": "aurillac",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4291/"
+},
+{
+"name": "Auxerre",
+"slug": "auxerre",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/2123/"
+},
+{
+"name": "Avignon",
+"slug": "avignon",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4201/"
+},
+{
+"name": "Basse-Terre",
+"slug": "basse-terre",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/15980/"
+},
+{
+"name": "Beauvais",
+"slug": "beauvais",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4292/"
+},
+{
+"name": "Belfort",
+"slug": "belfort",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4381/"
+},
+{
+"name": "Bordeaux",
+"slug": "bordeaux",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/5660/"
+},
+{
+"name": "Bourg-en-Bresse",
+"slug": "bourg-en-bresse",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3621/"
+},
+{
+"name": "Bourges",
+"slug": "bourges",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3893/"
+},
+{
+"name": "Cahors",
+"slug": "cahors",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4740/"
+},
+{
+"name": "Carcassonne",
+"slug": "carcassonne",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/10163/"
+},
+{
+"name": "Cayenne",
+"slug": "cayenne",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/12400/"
+},
+{
+"name": "Cergy",
+"slug": "cergy",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/1380/"
+},
+{
+"name": "Châlons-en-Champagne",
+"slug": "chalons-en-champagne",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3851/"
+},
+{
+"name": "Chartres",
+"slug": "chartres",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3344/"
+},
+{
+"name": "Chaumont",
+"slug": "chaumont",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3690/"
+},
+{
+"name": "Clermont-Ferrand",
+"slug": "clermont-ferrand",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3768/"
+},
+{
+"name": "Compiègne",
+"slug": "compiegne",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/21740/"
+},
+{
+"name": "Créteil",
+"slug": "creteil",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/16040/"
+},
+{
+"name": "Dijon",
+"slug": "dijon",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4124/"
+},
+{
+"name": "Épinal",
+"slug": "epinal",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/1250/"
+},
+{
+"name": "Étampes",
+"slug": "etampes",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/2180/"
+},
+{
+"name": "Évry",
+"slug": "evry",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/2200/"
+},
+{
+"name": "Foix",
+"slug": "foix",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3789/"
+},
+{
+"name": "Fort-de-France",
+"slug": "fort-de-france",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/11523/"
+},
+{
+"name": "Gap",
+"slug": "gap",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/1903/"
+},
+{
+"name": "La Roche-sur-Yon",
+"slug": "la-roche-sur-yon",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/2366/"
+},
+{
+"name": "La Rochelle",
+"slug": "la-rochelle",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/2661/"
+},
+{
+"name": "Laon",
+"slug": "laon",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/1303/"
+},
+{
+"name": "Laval",
+"slug": "laval",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4888/"
+},
+{
+"name": "Le Mans",
+"slug": "le-mans",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/2520/"
+},
+{
+"name": "Le Puy-en-Velay",
+"slug": "le-puy-en-velay",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/11403/"
+},
+{
+"name": "Limoges",
+"slug": "limoges",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4709/"
+},
+{
+"name": "Lons-le-Saunier",
+"slug": "lons-le-saunier",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/7720/"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/9040/"
+},
+{
+"name": "Montpellier",
+"slug": "montpellier",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4803/",
+"fact": "En septembre 2026, un usager n'a trouvé aucun créneau aux quatre guichets de remise de Montpellier ; la préfecture de l'Hérault a répondu avoir mis en ligne plus de 500 créneaux le 7 septembre, puis plus de 500 autres pour la semaine suivante."
+},
+{
+"name": "Nancy",
+"slug": "nancy",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3771/"
+},
+{
+"name": "Nantes",
+"slug": "nantes",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/11800/"
+},
+{
+"name": "Narbonne",
+"slug": "narbonne",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/10961/"
+},
+{
+"name": "Nîmes",
+"slug": "nimes",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4446/"
+},
+{
+"name": "Niort",
+"slug": "niort",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/16923/"
+},
+{
+"name": "Palaiseau",
+"slug": "palaiseau",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/2246/",
+"fact": "En janvier 2026, un usager de l'Essonne a signalé sur le site public d'avis des services de l'État n'avoir trouvé aucun créneau de remise, à Palaiseau comme aux autres guichets du département."
+},
+{
+"name": "Pau",
+"slug": "pau",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/9761/"
+},
+{
+"name": "Périgueux",
+"slug": "perigueux",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4865/"
+},
+{
+"name": "Perpignan",
+"slug": "perpignan",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4820/"
+},
+{
+"name": "Pointe-à-Pitre",
+"slug": "pointe-a-pitre",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/12801/"
+},
+{
+"name": "Poitiers",
+"slug": "poitiers",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/1243/"
+},
+{
+"name": "Quimper",
+"slug": "quimper",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/10400/"
+},
+{
+"name": "Rodez",
+"slug": "rodez",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4191/"
+},
+{
+"name": "Saint-Denis",
+"slug": "saint-denis",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/10281/"
+},
+{
+"name": "Sens",
+"slug": "sens",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/2780/"
+},
+{
+"name": "Strasbourg",
+"slug": "strasbourg",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3120/"
+},
+{
+"name": "Toulouse",
+"slug": "toulouse",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4089/"
+},
+{
+"name": "Tours",
+"slug": "tours",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/20341/"
+},
+{
+"name": "Tulle",
+"slug": "tulle",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3849/"
+},
+{
+"name": "Valence",
+"slug": "valence",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/16902/"
+},
+{
+"name": "Versailles",
+"slug": "versailles",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/1021/"
+},
+{
+"name": "Vesoul",
+"slug": "vesoul",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/4014/"
+}
+]
+},
+{
+"part": "rendez-vous-commission-medicale-permis",
+"lang": "fr",
+"h1": "Rendez-vous commission médicale permis à {city}",
+"place": "Commission médicale du permis de conduire à {city}",
+"service": "Commission médicale du permis",
+"release": "Le rendez-vous se prend en ligne sur le site de la préfecture ou sur RDV Préfecture. Chaque préfecture fixe son propre calendrier de mise en ligne des créneaux.",
+"portal_url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/",
+"ru_office": "Медицинская комиссия по водительским правам при префектуре",
+"ru_service": "Медкомиссия для возврата или продления прав",
+"ru_client": "Водители после лишения прав за алкоголь или наркотики и с правами на ограниченный срок",
+"ru_scarcity": "Подтверждён для Бордо (жалобы 21 января и 6 ноября 2026, префектура подтвердила 70 мест в неделю). Жалобы 2026 года есть по Ренну, Монпелье, Ла-Рошели, Сен-Жан-д’Анжели, Перпиньяну и Даксу; только 2025 года — Клермон-Ферран, Орлеан, Драгиньян, Бобиньи. По остальным дефицит не проверен.",
+"ru_blockers": "Входа нет: имя, почта, подтверждение по ссылке из письма (в Ла-Рошели за 20 минут); в Бордо, по отзыву, капча. Клиент должен жить в департаменте или совершить там нарушение. Запрета на запись за другого не найдено, но префектуры предупреждают, что запись бесплатна и посредники приём не гарантируют. Ссылки городов не проверены (сбросы и 403); Нант, Гренобль, Ницца, Каркасон, Гере, Бурк-ан-Брес, Страсбург и Орлеан подставлены как центр департамента.",
+"profit": 3,
+"cities": [
+{
+"name": "Clermont-Ferrand",
+"slug": "clermont-ferrand",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/3870/cgu/"
+},
+{
+"name": "Orléans",
+"slug": "orleans",
+"country": "Франция",
+"url": "https://www.rdv-prefecture.interieur.gouv.fr/rdvpref/reservation/demarche/1821/"
+},
+{
+"name": "Draguignan",
+"slug": "draguignan",
+"country": "Франция",
+"url": "https://www.var.gouv.fr/Demarches/Conduire/Permis-de-conduire/Prenez-un-rendez-vous-medical"
+},
+{
+"name": "Bobigny",
+"slug": "bobigny",
+"country": "Франция",
+"url": "https://www.seine-saint-denis.gouv.fr/layout/set/print/Prendre-un-rendez-vous/Prefecture-de-la-Seine-Saint-Denis/Reglementation-routiere-Commission-medicale-permis-de-conduire"
+},
+{
+"name": "Strasbourg",
+"slug": "strasbourg",
+"country": "Франция",
+"url": "https://www.bas-rhin.gouv.fr/layout/set/print/booking/create/16671"
+},
+{
+"name": "Valenciennes",
+"slug": "valenciennes",
+"country": "Франция",
+"url": "https://www.nord.gouv.fr/layout/set/print/booking/create/47451"
+},
+{
+"name": "Nantes",
+"slug": "nantes",
+"country": "Франция",
+"url": "https://www.loire-atlantique.gouv.fr/Rendez-vous/Prendre-rendez-vous-en-commission-medicale-du-permis-de-conduire"
+},
+{
+"name": "Grenoble",
+"slug": "grenoble",
+"country": "Франция",
+"url": "https://www.isere.gouv.fr/Demarches/Permis-de-conduire-routiers/Rendez-vous-Commission-medicale-des-permis-de-conduire"
+},
+{
+"name": "Nice",
+"slug": "nice",
+"country": "Франция",
+"url": "https://www.alpes-maritimes.gouv.fr/Demarches/Permis-de-conduire/Visites-medicales-liees-aux-permis-de-conduire"
+},
+{
+"name": "Carcassonne",
+"slug": "carcassonne",
+"country": "Франция",
+"url": "https://www.aude.gouv.fr/Technique/Prendre-un-rendez-vous/RENDEZ-VOUS-COMMISSIONS-MEDICALES-PERMIS-DE-CONDUIRE/COMMISSIONS-MEDICALES-PERMIS-DE-CONDUIRE"
+},
+{
+"name": "Guéret",
+"slug": "gueret",
+"country": "Франция",
+"url": "https://www.creuse.gouv.fr/Prendre-un-rendez-vous/Demande-de-visite-en-commission-medicale/Rendez-vous-commission-medicale"
+},
+{
+"name": "Bourg-en-Bresse",
+"slug": "bourg-en-bresse",
+"country": "Франция",
+"url": "https://www.ain.gouv.fr/Demarches/Permis-de-conduire/3-Informations-complementaires/Commission-medicale-prise-de-rendez-vous/Commission-medicale-prise-de-rendez-vous"
+}
+]
+},
+{
+"part": "examen-civique-naturalisation",
+"lang": "fr",
+"h1": "Examen civique naturalisation : {city}",
+"place": "Centre d'examen agréé, {city}",
+"service": "Examen civique pour la naturalisation",
+"release": "L'inscription se fait en ligne sur le site de la CCI Paris Île-de-France, auprès d'un centre agréé. Chaque centre ouvre ses propres sessions.",
+"portal_url": "https://francais.cci-paris-idf.fr/",
+"ru_office": "Аккредитованный центр экзамена (сеть CCI Paris Île-de-France)",
+"ru_service": "Гражданский экзамен для натурализации",
+"ru_client": "Иностранцы, подающие на французское гражданство",
+"ru_scarcity": "Дефицит не проверен. Частная статья от 4 июня 2026 называет ожидание 4–12 недель. В декабре 2026: Марсель — одна дата (2 января 2027), Лион и Агд — дат не видно, что нехватки не доказывает; в Париже девять дат, в Тулоне шесть.",
+"ru_blockers": "Ссылки (produit-23) — только экзамен для натурализации; для карты на несколько лет и карты резидента нужны другие. Для записи, по частной статье, нужен номер AGDREF. Список центров — из частной переписи от 10 октября 2026, многие строки помечены «подтвердить»; календари большинства городов не смотрели. Правил о записи за другого не видели. Второй оператор — France Éducation international.",
+"profit": 2,
+"cities": [
+{
+"name": "Agde",
+"slug": "agde",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1019/produit-23"
+},
+{
+"name": "Agen",
+"slug": "agen",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1109/produit-23"
+},
+{
+"name": "Aix-en-Provence",
+"slug": "aix-en-provence",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1070/produit-23"
+},
+{
+"name": "Ajaccio",
+"slug": "ajaccio",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1008/produit-23"
+},
+{
+"name": "Albi",
+"slug": "albi",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-663/produit-23"
+},
+{
+"name": "Ambérieu-en-Bugey",
+"slug": "amberieu-en-bugey",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1088/produit-23"
+},
+{
+"name": "Amiens",
+"slug": "amiens",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-19/produit-23"
+},
+{
+"name": "Ancenis-Saint-Géréon",
+"slug": "ancenis-saint-gereon",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1051/produit-23"
+},
+{
+"name": "Angers",
+"slug": "angers",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-929/produit-23"
+},
+{
+"name": "Annemasse",
+"slug": "annemasse",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-434/produit-23"
+},
+{
+"name": "Argenteuil",
+"slug": "argenteuil",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-775/produit-23"
+},
+{
+"name": "Arras",
+"slug": "arras",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1011/produit-23"
+},
+{
+"name": "Aubenas",
+"slug": "aubenas",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-994/produit-23"
+},
+{
+"name": "Auch",
+"slug": "auch",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-847/produit-23"
+},
+{
+"name": "Aulnay-sous-Bois",
+"slug": "aulnay-sous-bois",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-805/produit-23"
+},
+{
+"name": "Auxerre",
+"slug": "auxerre",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-435/produit-23"
+},
+{
+"name": "Avignon",
+"slug": "avignon",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-824/produit-23"
+},
+{
+"name": "Bastia",
+"slug": "bastia",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1076/produit-23"
+},
+{
+"name": "Bayonne",
+"slug": "bayonne",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-960/produit-23"
+},
+{
+"name": "Beauvais",
+"slug": "beauvais",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-834/produit-23"
+},
+{
+"name": "Belfort",
+"slug": "belfort",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1062/produit-23"
+},
+{
+"name": "Bergerac",
+"slug": "bergerac",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1108/produit-23"
+},
+{
+"name": "Besançon",
+"slug": "besancon",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-433/produit-23"
+},
+{
+"name": "Béziers",
+"slug": "beziers",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1020/produit-23"
+},
+{
+"name": "Biarritz",
+"slug": "biarritz",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-607/produit-23"
+},
+{
+"name": "Blois",
+"slug": "blois",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1077/produit-23"
+},
+{
+"name": "Bobigny",
+"slug": "bobigny",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1009/produit-23"
+},
+{
+"name": "Boissy-Saint-Léger",
+"slug": "boissy-saint-leger",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1046/produit-23"
+},
+{
+"name": "Bordeaux",
+"slug": "bordeaux",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-637/produit-23"
+},
+{
+"name": "Boulogne-Billancourt",
+"slug": "boulogne-billancourt",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1128/produit-23"
+},
+{
+"name": "Bourg-en-Bresse",
+"slug": "bourg-en-bresse",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-436/produit-23"
+},
+{
+"name": "Bourges",
+"slug": "bourges",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1003/produit-23"
+},
+{
+"name": "Brest",
+"slug": "brest",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1048/produit-23"
+},
+{
+"name": "Brive-la-Gaillarde",
+"slug": "brive-la-gaillarde",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1073/produit-23"
+},
+{
+"name": "Bussy-Saint-Georges",
+"slug": "bussy-saint-georges",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-638/produit-23"
+},
+{
+"name": "Caen",
+"slug": "caen",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-985/produit-23"
+},
+{
+"name": "Cahors",
+"slug": "cahors",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1037/produit-23"
+},
+{
+"name": "Canet-en-Roussillon",
+"slug": "canet-en-roussillon",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1032/produit-23"
+},
+{
+"name": "Cannes",
+"slug": "cannes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-928/produit-23"
+},
+{
+"name": "Carcassonne",
+"slug": "carcassonne",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1034/produit-23"
+},
+{
+"name": "Carquefou",
+"slug": "carquefou",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-350/produit-23"
+},
+{
+"name": "Castelnaudary",
+"slug": "castelnaudary",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1033/produit-23"
+},
+{
+"name": "Castelsarrasin",
+"slug": "castelsarrasin",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1043/produit-23"
+},
+{
+"name": "Castres",
+"slug": "castres",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1125/produit-23"
+},
+{
+"name": "Cergy",
+"slug": "cergy",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-660/produit-23"
+},
+{
+"name": "Chalon-sur-Saône",
+"slug": "chalon-sur-saone",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-467/produit-23"
+},
+{
+"name": "Chambéry",
+"slug": "chambery",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-468/produit-23"
+},
+{
+"name": "Champigny-sur-Marne",
+"slug": "champigny-sur-marne",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-764/produit-23"
+},
+{
+"name": "Changis",
+"slug": "changis",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1089/produit-23"
+},
+{
+"name": "Charleville-Mézières",
+"slug": "charleville-mezieres",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1063/produit-23"
+},
+{
+"name": "Chartres",
+"slug": "chartres",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1052/produit-23"
+},
+{
+"name": "Château-Thierry",
+"slug": "chateau-thierry",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1012/produit-23"
+},
+{
+"name": "Châteaudun",
+"slug": "chateaudun",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1053/produit-23"
+},
+{
+"name": "Châtillon",
+"slug": "chatillon",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-14/produit-23"
+},
+{
+"name": "Chaumont",
+"slug": "chaumont",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-437/produit-23"
+},
+{
+"name": "Cherbourg-en-Cotentin",
+"slug": "cherbourg-en-cotentin",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1086/produit-23"
+},
+{
+"name": "Chessy",
+"slug": "chessy",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1142/produit-23"
+},
+{
+"name": "Cholet",
+"slug": "cholet",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-21/produit-23"
+},
+{
+"name": "Clermont-Ferrand",
+"slug": "clermont-ferrand",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-438/produit-23"
+},
+{
+"name": "Clichy",
+"slug": "clichy",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1085/produit-23"
+},
+{
+"name": "Colmar",
+"slug": "colmar",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-415/produit-23"
+},
+{
+"name": "Colombes",
+"slug": "colombes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1080/produit-23"
+},
+{
+"name": "Compiègne",
+"slug": "compiegne",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-378/produit-23"
+},
+{
+"name": "Condom",
+"slug": "condom",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1040/produit-23"
+},
+{
+"name": "Annecy",
+"slug": "annecy",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-432/produit-23"
+},
+{
+"name": "Creil",
+"slug": "creil",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1010/produit-23"
+},
+{
+"name": "Dieppe",
+"slug": "dieppe",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1014/produit-23"
+},
+{
+"name": "Dijon",
+"slug": "dijon",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-439/produit-23"
+},
+{
+"name": "Dole",
+"slug": "dole",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-379/produit-23"
+},
+{
+"name": "Dreux",
+"slug": "dreux",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1049/produit-23"
+},
+{
+"name": "Dunkerque",
+"slug": "dunkerque",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1059/produit-23"
+},
+{
+"name": "Dzaoudzi",
+"slug": "dzaoudzi",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1081/produit-23"
+},
+{
+"name": "Échirolles",
+"slug": "echirolles",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-469/produit-23"
+},
+{
+"name": "Étampes",
+"slug": "etampes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-878/produit-23"
+},
+{
+"name": "Évreux",
+"slug": "evreux",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-769/produit-23"
+},
+{
+"name": "Évry-Courcouronnes",
+"slug": "evry-courcouronnes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1069/produit-23"
+},
+{
+"name": "Figeac",
+"slug": "figeac",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1038/produit-23"
+},
+{
+"name": "Foix",
+"slug": "foix",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-848/produit-23"
+},
+{
+"name": "Franconville",
+"slug": "franconville",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1/produit-23"
+},
+{
+"name": "Gagny",
+"slug": "gagny",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-876/produit-23"
+},
+{
+"name": "Gap",
+"slug": "gap",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-603/produit-23"
+},
+{
+"name": "Garges-lès-Gonesse",
+"slug": "garges-les-gonesse",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-16/produit-23"
+},
+{
+"name": "Grenoble",
+"slug": "grenoble",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-941/produit-23"
+},
+{
+"name": "Joigny",
+"slug": "joigny",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-440/produit-23"
+},
+{
+"name": "L'Isle-d'Espagnac",
+"slug": "lisle-despagnac",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1106/produit-23"
+},
+{
+"name": "L'Isle-Jourdain",
+"slug": "lisle-jourdain",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1041/produit-23"
+},
+{
+"name": "La Roche-sur-Yon",
+"slug": "la-roche-sur-yon",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-351/produit-23"
+},
+{
+"name": "Lannemezan",
+"slug": "lannemezan",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1045/produit-23"
+},
+{
+"name": "Lavelanet",
+"slug": "lavelanet",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1028/produit-23"
+},
+{
+"name": "Le Bourget",
+"slug": "le-bourget",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1057/produit-23"
+},
+{
+"name": "Le Havre",
+"slug": "le-havre",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1015/produit-23"
+},
+{
+"name": "Le Puy-en-Velay",
+"slug": "le-puy-en-velay",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-441/produit-23"
+},
+{
+"name": "Lens",
+"slug": "lens",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-669/produit-23"
+},
+{
+"name": "Les Abymes",
+"slug": "les-abymes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-743/produit-23"
+},
+{
+"name": "Les Mureaux",
+"slug": "les-mureaux",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-772/produit-23"
+},
+{
+"name": "Lieusaint",
+"slug": "lieusaint",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1026/produit-23"
+},
+{
+"name": "Lille",
+"slug": "lille",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-996/produit-23"
+},
+{
+"name": "Limoges",
+"slug": "limoges",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-986/produit-23"
+},
+{
+"name": "Lons-le-Saunier",
+"slug": "lons-le-saunier",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-431/produit-23"
+},
+{
+"name": "Lorient",
+"slug": "lorient",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1061/produit-23"
+},
+{
+"name": "Lormont",
+"slug": "lormont",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1121/produit-23"
+},
+{
+"name": "Lourdes",
+"slug": "lourdes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1044/produit-23"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-477/produit-23"
+},
+{
+"name": "Mâcon",
+"slug": "macon",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-442/produit-23"
+},
+{
+"name": "Mamoudzou",
+"slug": "mamoudzou",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1095/produit-23"
+},
+{
+"name": "Manosque",
+"slug": "manosque",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-662/produit-23"
+},
+{
+"name": "Mantes-la-Jolie",
+"slug": "mantes-la-jolie",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-997/produit-23"
+},
+{
+"name": "Marseille",
+"slug": "marseille",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-939/produit-23",
+"fact": "Fin décembre 2026, le calendrier en ligne d'un centre de Marseille sur le site de la CCI n'affichait qu'une seule date, le 2 janvier 2027."
+},
+{
+"name": "Massy",
+"slug": "massy",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-812/produit-23"
+},
+{
+"name": "Melun",
+"slug": "melun",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-813/produit-23"
+},
+{
+"name": "Mende",
+"slug": "mende",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1066/produit-23"
+},
+{
+"name": "Metz",
+"slug": "metz",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-626/produit-23"
+},
+{
+"name": "Millau",
+"slug": "millau",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-995/produit-23"
+},
+{
+"name": "Montauban",
+"slug": "montauban",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1042/produit-23"
+},
+{
+"name": "Montbéliard",
+"slug": "montbeliard",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-451/produit-23"
+},
+{
+"name": "Montceau-les-Mines",
+"slug": "montceau-les-mines",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-444/produit-23"
+},
+{
+"name": "Montélimar",
+"slug": "montelimar",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1111/produit-23"
+},
+{
+"name": "Montluel",
+"slug": "montluel",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1097/produit-23"
+},
+{
+"name": "Montpellier",
+"slug": "montpellier",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-619/produit-23"
+},
+{
+"name": "Montreuil",
+"slug": "montreuil",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-402/produit-23"
+},
+{
+"name": "Morlaix",
+"slug": "morlaix",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1100/produit-23"
+},
+{
+"name": "Mulhouse",
+"slug": "mulhouse",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-445/produit-23"
+},
+{
+"name": "Nancy",
+"slug": "nancy",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-585/produit-23"
+},
+{
+"name": "Nanterre",
+"slug": "nanterre",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1079/produit-23"
+},
+{
+"name": "Nantes",
+"slug": "nantes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-991/produit-23"
+},
+{
+"name": "Narbonne",
+"slug": "narbonne",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1035/produit-23"
+},
+{
+"name": "Nevers",
+"slug": "nevers",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-883/produit-23"
+},
+{
+"name": "Nice",
+"slug": "nice",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-584/produit-23"
+},
+{
+"name": "Nîmes",
+"slug": "nimes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-403/produit-23"
+},
+{
+"name": "Niort",
+"slug": "niort",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1104/produit-23"
+},
+{
+"name": "Nogent-sur-Oise",
+"slug": "nogent-sur-oise",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-875/produit-23"
+},
+{
+"name": "Nogent-sur-Marne",
+"slug": "nogent-sur-marne",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-771/produit-23"
+},
+{
+"name": "Noisy-le-Grand",
+"slug": "noisy-le-grand",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-766/produit-23"
+},
+{
+"name": "Orléans",
+"slug": "orleans",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1027/produit-23"
+},
+{
+"name": "Pamiers",
+"slug": "pamiers",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1029/produit-23"
+},
+{
+"name": "Pantin",
+"slug": "pantin",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-488/produit-23"
+},
+{
+"name": "Pau",
+"slug": "pau",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1078/produit-23"
+},
+{
+"name": "Perpignan",
+"slug": "perpignan",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1031/produit-23"
+},
+{
+"name": "Persan",
+"slug": "persan",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-894/produit-23"
+},
+{
+"name": "Pieusse",
+"slug": "pieusse",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1036/produit-23"
+},
+{
+"name": "Poitiers",
+"slug": "poitiers",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-987/produit-23"
+},
+{
+"name": "Pontault-Combault",
+"slug": "pontault-combault",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1112/produit-23"
+},
+{
+"name": "Pontivy",
+"slug": "pontivy",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1071/produit-23"
+},
+{
+"name": "Puteaux",
+"slug": "puteaux",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-858/produit-23"
+},
+{
+"name": "Quimper",
+"slug": "quimper",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1050/produit-23"
+},
+{
+"name": "Reims",
+"slug": "reims",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-839/produit-23"
+},
+{
+"name": "Rémire-Montjoly",
+"slug": "remire-montjoly",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-250/produit-23"
+},
+{
+"name": "Rennes",
+"slug": "rennes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1064/produit-23"
+},
+{
+"name": "Rezé",
+"slug": "reze",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-352/produit-23"
+},
+{
+"name": "Roanne",
+"slug": "roanne",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1023/produit-23"
+},
+{
+"name": "Rodez",
+"slug": "rodez",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-260/produit-23"
+},
+{
+"name": "Rosny-sous-Bois",
+"slug": "rosny-sous-bois",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1099/produit-23"
+},
+{
+"name": "Roubaix",
+"slug": "roubaix",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1075/produit-23"
+},
+{
+"name": "Rouen",
+"slug": "rouen",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-184/produit-23"
+},
+{
+"name": "Rueil-Malmaison",
+"slug": "rueil-malmaison",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1054/produit-23"
+},
+{
+"name": "Saint-Girons",
+"slug": "saint-girons",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1030/produit-23"
+},
+{
+"name": "Saint-Flour",
+"slug": "saint-flour",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1016/produit-23"
+},
+{
+"name": "Saint-Brieuc",
+"slug": "saint-brieuc",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1065/produit-23"
+},
+{
+"name": "Saint-Chamond",
+"slug": "saint-chamond",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-471/produit-23"
+},
+{
+"name": "Saint-Denis",
+"slug": "saint-denis",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-911/produit-23"
+},
+{
+"name": "Saint-Dié-des-Vosges",
+"slug": "saint-die-des-vosges",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1000/produit-23"
+},
+{
+"name": "Marigot",
+"slug": "marigot",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-365/produit-23"
+},
+{
+"name": "Saint-Nazaire",
+"slug": "saint-nazaire",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-353/produit-23"
+},
+{
+"name": "Saint-Ouen-l'Aumône",
+"slug": "saint-ouen-laumone",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-980/produit-23"
+},
+{
+"name": "Sartrouville",
+"slug": "sartrouville",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-666/produit-23"
+},
+{
+"name": "Saumur",
+"slug": "saumur",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-380/produit-23"
+},
+{
+"name": "Savigny-le-Temple",
+"slug": "savigny-le-temple",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1120/produit-23"
+},
+{
+"name": "Séné",
+"slug": "sene",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-927/produit-23"
+},
+{
+"name": "Sens",
+"slug": "sens",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1096/produit-23"
+},
+{
+"name": "Sète",
+"slug": "sete",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1021/produit-23"
+},
+{
+"name": "Soissons",
+"slug": "soissons",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1072/produit-23"
+},
+{
+"name": "Souillac",
+"slug": "souillac",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1039/produit-23"
+},
+{
+"name": "Stains",
+"slug": "stains",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-18/produit-23"
+},
+{
+"name": "Strasbourg",
+"slug": "strasbourg",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-282/produit-23"
+},
+{
+"name": "Tarbes",
+"slug": "tarbes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-849/produit-23"
+},
+{
+"name": "Thiais",
+"slug": "thiais",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-851/produit-23"
+},
+{
+"name": "Toulouse",
+"slug": "toulouse",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-831/produit-23"
+},
+{
+"name": "Tours",
+"slug": "tours",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-782/produit-23"
+},
+{
+"name": "Trappes",
+"slug": "trappes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-902/produit-23"
+},
+{
+"name": "Troyes",
+"slug": "troyes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-447/produit-23"
+},
+{
+"name": "Valence",
+"slug": "valence",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-472/produit-23"
+},
+{
+"name": "Valenciennes",
+"slug": "valenciennes",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1055/produit-23"
+},
+{
+"name": "Valserhône",
+"slug": "valserhone",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-448/produit-23"
+},
+{
+"name": "Vaulx-en-Velin",
+"slug": "vaulx-en-velin",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-473/produit-23"
+},
+{
+"name": "Vichy",
+"slug": "vichy",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-449/produit-23"
+},
+{
+"name": "Villepinte",
+"slug": "villepinte",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-850/produit-23"
+},
+{
+"name": "Villeurbanne",
+"slug": "villeurbanne",
+"country": "Франция",
+"url": "https://francais.cci-paris-idf.fr/inscription-candidat/centre-1018/produit-23"
+}
+]
+},
+{
+"part": "tcf-french-exam",
+"lang": "en",
+"h1": "TCF French exam registration in {city}",
+"place": "TCF exam centre in {city}",
+"service": "TCF French exam",
+"release": "Candidates register with the exam centre itself. Each centre sets its own TCF sessions according to its capacity.",
+"portal_url": "https://www.france-education-international.fr/centres-d-examen/liste?pays=112&type-centre=tcf",
+"ru_office": "Центр экзамена TCF",
+"ru_service": "Экзамен по французскому TCF",
+"ru_client": "Иммигранты в Канаде, которым нужен французский для вида на жительство или гражданства",
+"ru_scarcity": "Дефицит не проверен: по этим центрам данных нет.",
+"ru_blockers": "Справочник не говорит, какой вид TCF у центра (Canada, Québec, общий) — уточнить до заказа; поэтому страница отдельно от TCF Canada. Онлайн-запись подтверждена только в Виннипеге и Келоуне; у Монктона, Оттавы, Труа-Ривьер и Уинсора способ не назван, адрес Шикутими отвечал 404, у Бе-Комо в справочнике сайта нет. Виннипег просит номер паспорта или другого документа. Повтор TCF Canada — через 20 дней. Нью-Уэстминстер и Миссиссага, похоже, филиалы центров Ванкувера и Торонто.",
+"profit": 2,
+"cities": [
+{
+"name": "Baie-Comeau",
+"slug": "baie-comeau",
+"country": "Канада"
+},
+{
+"name": "Chicoutimi",
+"slug": "chicoutimi",
+"country": "Канада"
+},
+{
+"name": "Drummondville",
+"slug": "drummondville",
+"country": "Канада"
+},
+{
+"name": "Edmundston",
+"slug": "edmundston",
+"country": "Канада",
+"url": "https://ccnb.ca/"
+},
+{
+"name": "Gaspé",
+"slug": "gaspe",
+"country": "Канада",
+"url": "https://cegepgim.ca/"
+},
+{
+"name": "Halifax",
+"slug": "halifax",
+"country": "Канада"
+},
+{
+"name": "Iqaluit",
+"slug": "iqaluit",
+"country": "Канада",
+"url": "https://www.ikajungaservicesnu.com/"
+},
+{
+"name": "Kelowna",
+"slug": "kelowna",
+"country": "Канада",
+"url": "https://www.aconacademy.ca/"
+},
+{
+"name": "Kirkland",
+"slug": "kirkland",
+"country": "Канада",
+"url": "https://www.kuperacademy.ca"
+},
+{
+"name": "La Pocatière",
+"slug": "la-pocatiere",
+"country": "Канада",
+"url": "https://www.frenchimmersionschool.ca"
+},
+{
+"name": "Laval",
+"slug": "laval",
+"country": "Канада"
+},
+{
+"name": "Lethbridge",
+"slug": "lethbridge",
+"country": "Канада",
+"url": "https://www.ulethbridge.ca/artsci/modern-languages/french-language-centre"
+},
+{
+"name": "Mississauga",
+"slug": "mississauga",
+"country": "Канада",
+"url": "https://www.alliance-francaise.ca/fr/"
+},
+{
+"name": "Moncton",
+"slug": "moncton",
+"country": "Канада",
+"url": "https://afmoncton.ca/en/inscription-au-tcf-canada/"
+},
+{
+"name": "New Westminster",
+"slug": "new-westminster",
+"country": "Канада"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада"
+},
+{
+"name": "Quebec City",
+"slug": "quebec-city",
+"country": "Канада"
+},
+{
+"name": "Regina",
+"slug": "regina",
+"country": "Канада",
+"url": "https://www.collegemathieu.sk.ca"
+},
+{
+"name": "Rouyn-Noranda",
+"slug": "rouyn-noranda",
+"country": "Канада"
+},
+{
+"name": "Saint-Constant",
+"slug": "saint-constant",
+"country": "Канада"
+},
+{
+"name": "Saskatoon",
+"slug": "saskatoon",
+"country": "Канада",
+"url": "https://www.collegemathieu.sk.ca"
+},
+{
+"name": "Sept-Îles",
+"slug": "sept-iles",
+"country": "Канада"
+},
+{
+"name": "Trois-Rivières",
+"slug": "trois-rivieres",
+"country": "Канада"
+},
+{
+"name": "Windsor",
+"slug": "windsor",
+"country": "Канада",
+"url": "https://collegeboreal.ca/"
+},
+{
+"name": "Winnipeg",
+"slug": "winnipeg",
+"country": "Канада"
+}
+]
+},
+{
+"part": "rendez-vous-depistage-cegidd",
+"lang": "fr",
+"h1": "Rendez-vous de dépistage au CeGIDD à {city}",
+"place": "CeGIDD de l'hôpital Édouard Herriot à {city}",
+"service": "Dépistage VIH, hépatites et IST",
+"release": "Le rendez-vous de dépistage se prend uniquement en ligne, sur le site des Hospices Civils. De nouveaux créneaux sont publiés chaque vendredi pour la semaine suivante. Un rendez-vous est nécessaire pour chaque personne.",
+"portal_url": "https://www.chu-lyon.fr/cegidd-hopital-edouard-herriot",
+"ru_office": "CeGIDD больницы Эдуар Эррио (Hospices Civils de Lyon)",
+"ru_service": "Бесплатная проверка на ВИЧ, гепатиты и половые инфекции",
+"ru_client": "Жители Лиона, которым нужна бесплатная проверка",
+"ru_scarcity": "Дефицит не проверен: страница лишь объясняет, что без свободных мест услуга в списке не видна. Новые места — каждую пятницу на следующую неделю.",
+"ru_blockers": "Услуга бесплатная и медицинская, возможна анонимно: данные клиента чувствительные. Одна запись на человека. Правил о записи через других не видно; нужен ли вход — не проверено.",
+"profit": 2,
+"cities": [
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://myhcl.sante-ra.fr/Espacepublic/rendezvous.aspx?CR=21526",
+"fact": "En décembre 2026, la page de l'hôpital indiquait que les nouveaux créneaux sont mis en ligne chaque vendredi pour la semaine suivante.",
+"source": "https://www.chu-lyon.fr/cegidd-hopital-edouard-herriot"
+}
+]
+},
+{
+"part": "visado-larga-duracion-francia",
+"lang": "es",
+"h1": "Cita para visado de larga duración de Francia en {city}",
+"place": "Consulado General de Francia en {city}",
+"service": "Visado francés de larga duración",
+"release": "El consulado atiende las solicitudes de visado solo con cita previa por internet. Primero se rellena la solicitud en France-Visas y después se elige la cita en la página del consulado. El consulado indica que pueden abrirse nuevas citas y aconseja consultar el calendario con frecuencia.",
+"portal_url": "https://consulat.gouv.fr/consulat-general-de-france-a-madrid/rendez-vous",
+"ru_office": "Генеральное консульство Франции",
+"ru_service": "Французская долгосрочная виза (работа, самозанятость, супруг гражданина Франции)",
+"ru_client": "Законные жители Испании, Португалии и Андорры, которые переезжают во Францию",
+"ru_scarcity": "Дефицит подтверждён: жалобы от 1 и 17 декабря 2026 на полное отсутствие мест; 22 декабря консульство признало трудность. Жалоба от 17 декабря вида визы не называет.",
+"ru_blockers": "Нужна учётная запись France-Visas; за проверкой на робота список услуг не прочитан — вид визы в календаре проверить до первого заказа. Запрета записи через других не видно. Заявитель сообщал об отменённой консульством записи: данные вводить без ошибок. Запись бесплатная.",
+"profit": 3,
+"cities": [
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://consulat.gouv.fr/consulat-general-de-france-a-madrid/rendez-vous",
+"fact": "En diciembre de 2026, dos solicitantes se quejaron en el portal de opiniones de la administración francesa de que el calendario no mostraba citas, y el consulado reconoció la dificultad.",
+"source": "https://www.plus.transformation.gouv.fr/experiences/7629119_systeme-de-prise-de-rendez-vous"
+}
+]
+},
+{
+"part": "georgian-passport",
+"lang": "en",
+"h1": "Georgian passport appointment in {city}",
+"place": "Georgian consular office in {city}",
+"service": "Georgian passport and consular services",
+"release": "Visits to Georgian consular offices abroad are planned online on the state consular portal. The applicant chooses the consular office responsible for the district of residence.",
+"portal_url": "https://geoconsul.gov.ge/en/register/visit",
+"ru_office": "Консульское учреждение Грузии",
+"ru_service": "Паспорт Грузии и другие консульские услуги",
+"ru_client": "Граждане Грузии, живущие за границей",
+"ru_scarcity": "Дефицит не проверен: сообщений 2026 года о нехватке мест на паспорт нет. Посольство в Иордании пишет о визах, что без видимых мест всё занято (без даты).",
+"ru_blockers": "Форма открывается без входа; нужен ли личный кабинет для завершения — не проверено. Выбирают консульство своего округа. Список городов и наличие календаря в каждом не подтверждены: сайты миссий не открылись. Для Бразилии, Кубы и Израиля портал город не называет, подставлены Бразилиа, Гавана, Тель-Авив — сверить. На Кипре, по выдержке поиска, визиты планируются по пятницам. О записи через других правил не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://italy.mfa.gov.ge"
+},
+{
+"name": "Milan",
+"slug": "milan",
+"country": "Италия",
+"url": "https://geoconsul.gov.ge/en/register/visit"
+},
+{
+"name": "Bari",
+"slug": "bari",
+"country": "Италия",
+"url": "https://bari.mfa.gov.ge/"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://greece.mfa.gov.ge/en"
+},
+{
+"name": "Thessaloniki",
+"slug": "thessaloniki",
+"country": "Греция",
+"url": "https://thessaloniki.mfa.gov.ge"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.germany.mfa.gov.ge"
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://geoconsul.gov.ge/en/register/visit"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия",
+"url": "https://geoconsul.gov.ge/en/register/visit"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://france.mfa.gov.ge"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://www.lyon.mfa.gov.ge"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://www.spain.mfa.gov.ge"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://barcelona.mfa.gov.ge"
+},
+{
+"name": "Lisbon",
+"slug": "lisbon",
+"country": "Португалия",
+"url": "https://www.portugal.mfa.gov.ge"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://uk.mfa.gov.ge"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://ireland.mfa.gov.ge"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://belgium.mfa.gov.ge"
+},
+{
+"name": "The Hague",
+"slug": "the-hague",
+"country": "Нидерланды",
+"url": "https://www.netherlands.mfa.gov.ge"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://www.switzerland.mfa.gov.ge"
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://austria.mfa.gov.ge/en/consular-portal"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://poland.mfa.gov.ge/pl/consular-portal"
+},
+{
+"name": "Kraków",
+"slug": "krakow",
+"country": "Польша",
+"url": "https://krakow.mfa.gov.ge/"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://czech.mfa.gov.ge"
+},
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://www.slovakia.mfa.gov.ge"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://hungary.mfa.gov.ge"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://slovenia.mfa.gov.ge"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://www.croatia.mfa.gov.ge"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://www.romania.mfa.gov.ge"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://www.bulgaria.mfa.gov.ge"
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://geoconsul.gov.ge/en/register/visit"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://estonia.mfa.gov.ge"
+},
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://www.latvia.mfa.gov.ge"
+},
+{
+"name": "Vilnius",
+"slug": "vilnius",
+"country": "Литва",
+"url": "https://lithuania.mfa.gov.ge"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://www.finland.mfa.gov.ge"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://sweden.mfa.gov.ge"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://norway.mfa.gov.ge"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://denmark.mfa.gov.ge"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://newyork.mfa.gov.ge/en/passport-for-adult"
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://usa.mfa.gov.ge/"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://sanfrancisco.mfa.gov.ge/"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://www.canada.mfa.gov.ge"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://www.mexico.mfa.gov.ge"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://www.argentina.mfa.gov.ge"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://www.brazil.mfa.gov.ge"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://cuba.mfa.gov.ge"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина",
+"url": "https://ukraine.mfa.gov.ge"
+},
+{
+"name": "Odesa",
+"slug": "odesa",
+"country": "Украина",
+"url": "https://odessa.mfa.gov.ge/en/consular-portal"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau",
+"country": "Молдавия",
+"url": "https://moldova.mfa.gov.ge"
+},
+{
+"name": "Minsk",
+"slug": "minsk",
+"country": "Белоруссия",
+"url": "https://www.belarus.mfa.gov.ge"
+},
+{
+"name": "Moscow",
+"slug": "moscow",
+"country": "Россия",
+"url": "https://russia.mfa.gov.ge"
+},
+{
+"name": "Yerevan",
+"slug": "yerevan",
+"country": "Армения",
+"url": "https://armenia.mfa.gov.ge"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://www.azerbaijan.mfa.gov.ge"
+},
+{
+"name": "Ganja",
+"slug": "ganja",
+"country": "Азербайджан",
+"url": "https://ganja.mfa.gov.ge/"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://kazakhstan.mfa.gov.ge"
+},
+{
+"name": "Tashkent",
+"slug": "tashkent",
+"country": "Узбекистан",
+"url": "https://www.uzbekistan.mfa.gov.ge"
+},
+{
+"name": "Ashgabat",
+"slug": "ashgabat",
+"country": "Туркмения",
+"url": "https://turkmenistan.mfa.gov.ge"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://www.israel.mfa.gov.ge"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://geoconsul.gov.ge/en/register/visit"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://egypt.mfa.gov.ge"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://www.kuwait.mfa.gov.ge"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://qatar.mfa.gov.ge"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://geoconsul.gov.ge/en/register/visit"
+},
+{
+"name": "Riyadh",
+"slug": "riyadh",
+"country": "Саудовская Аравия",
+"url": "https://geoconsul.gov.ge/en/register/visit"
+},
+{
+"name": "Tehran",
+"slug": "tehran",
+"country": "Иран",
+"url": "https://www.iran.mfa.gov.ge"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://india.mfa.gov.ge"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://www.china.mfa.gov.ge"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://japan.mfa.gov.ge/jp/consular-portal"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://korea.mfa.gov.ge"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://malaysia.mfa.gov.ge"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия",
+"url": "https://www.indonesia.mfa.gov.ge"
+},
+{
+"name": "Canberra",
+"slug": "canberra",
+"country": "Австралия",
+"url": "https://australia.mfa.gov.ge"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://rsa.mfa.gov.ge"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://ethiopia.mfa.gov.ge/"
+}
+]
+},
+{
+"part": "truck-driving-test-georgia",
+"lang": "en",
+"h1": "Truck driving test in {city}, Georgia",
+"place": "Service Agency exam unit in {city}",
+"service": "Practical truck driving exam",
+"release": "A place for the city stage of the practical exam must be booked in the Service Agency's online calendar, which shows the free dates. The booking is paid online. After a missed exam a new booking is possible after 30 days.",
+"portal_url": "https://exam-booking.sa.gov.ge/practical-exam",
+"ru_office": "Агентство обслуживания МВД Грузии",
+"ru_service": "Практический экзамен на права, второй этап (город), категория C",
+"ru_client": "Будущие водители грузовиков в Грузии",
+"ru_scarcity": "Дефицит не проверен: страница говорит лишь, что запись обязательна.",
+"ru_blockers": "Сайт записи от нас не открылся. Нужны личный номер или номер документа, мобильный телефон и оплата онлайн в отведённое время. Для категории B эти города не подтверждены; автобусы и прицепы — только Рустави и Кутаиси. Перенос без штрафа — не позже чем за 72 часа. О записи через других правил нет.",
+"profit": 2,
+"cities": [
+{
+"name": "Rustavi",
+"slug": "rustavi",
+"country": "Грузия",
+"url": "https://exam-booking.sa.gov.ge/practical-exam"
+},
+{
+"name": "Kutaisi",
+"slug": "kutaisi",
+"country": "Грузия",
+"url": "https://exam-booking.sa.gov.ge/practical-exam"
+},
+{
+"name": "Telavi",
+"slug": "telavi",
+"country": "Грузия",
+"url": "https://exam-booking.sa.gov.ge/practical-exam"
+},
+{
+"name": "Poti",
+"slug": "poti",
+"country": "Грузия",
+"url": "https://exam-booking.sa.gov.ge/practical-exam"
+}
+]
+},
+{
+"part": "germany-national-visa",
+"lang": "en",
+"h1": "Germany national visa appointment in {city}",
+"place": "German mission in {city}",
+"service": "German long-stay visa",
+"release": "Visa appointments are booked online in the appointment system of the German Foreign Office. Each mission sets its own visa categories and decides how far ahead dates open; some missions use a waiting list for certain categories. Only one booking per person is accepted.",
+"portal_url": "https://service2.diplo.de/rktermin/extern/choose_realmList.do?locationCode=wars&request_locale=en",
+"ru_office": "Посольство или консульство Германии",
+"ru_service": "Немецкая национальная виза (D): работа, учёба, семья, au pair",
+"ru_client": "Те, кто едет в Германию надолго: работники, студенты, семьи",
+"ru_scarcity": "Подтверждён страницами самих миссий, прочитано 26.12.2026: Варшава, Амстердам, Лос-Анджелес, Нью-Йорк, София. По остальным городам не проверен.",
+"ru_blockers": "Общего запрета нет; в Аккре, Аддис-Абебе, Дакке, Лагосе и Будапеште третьим лицам записывать можно. Аккра, Лагос и Коломбо с агентами не сотрудничают; Скопье, Таллин и Тбилиси пишут, что у агентств нет особого доступа. Одна запись на человека, нужны номер паспорта и почта. Многие случаи учёбы, работы и семьи теперь начинаются в Consular Services Portal — вид визы проверить до заказа. Около 20 городов (Латинская Америка, франкоязычная Африка) по категориям не подтверждены; Берн, Осака, Сингапур, Сидней, Веллингтон показывают только общую визу; в Пекине, Шанхае, Дубае, Кампале, Кигали, Дар-эс-Саламе и Приштине часть категорий — лист ожидания.",
+"profit": 3,
+"cities": [
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=accr&realmId=279"
+},
+{
+"name": "Addis Ababa",
+"slug": "addis-ababa",
+"country": "Эфиопия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=addi&realmId=414"
+},
+{
+"name": "Amsterdam",
+"slug": "amsterdam",
+"country": "Нидерланды",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=amst&realmId=1113",
+"fact": "In December 2026 the German mission's booking page said that demand was very high and that getting an appointment could take several weeks."
+},
+{
+"name": "Antananarivo",
+"slug": "antananarivo",
+"country": "Мадагаскар",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=anta&realmId=1251"
+},
+{
+"name": "Asunción",
+"slug": "asuncion",
+"country": "Парагвай",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=asun&realmId=712"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=baku&realmId=163"
+},
+{
+"name": "Bamako",
+"slug": "bamako",
+"country": "Мали",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=bama&realmId=872"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=bern&realmId=198"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=bogo&realmId=230"
+},
+{
+"name": "Boston",
+"slug": "boston",
+"country": "США",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=bost&realmId=106"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=brue&realmId=476"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=buka&realmId=1069"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=buda&realmId=402",
+"fact": "In December 2026 the German mission's booking page said that new dates open every working day."
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=buen&realmId=541"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=kaps&realmId=863"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=chic&realmId=10"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=colo&realmId=690"
+},
+{
+"name": "Conakry",
+"slug": "conakry",
+"country": "Гвинея",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=cona&realmId=737"
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=kope&realmId=626",
+"fact": "In December 2026 the German mission's booking page said that new dates usually open every morning, six weeks ahead."
+},
+{
+"name": "Cotonou",
+"slug": "cotonou",
+"country": "Бенин",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=coto&realmId=552"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=daka&realmId=565"
+},
+{
+"name": "Dar es Salaam",
+"slug": "dar-es-salaam",
+"country": "Танзания",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=dare&realmId=820"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=doha&realmId=1542"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=duba&realmId=1067"
+},
+{
+"name": "Gaborone",
+"slug": "gaborone",
+"country": "Ботсвана",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=gabo&realmId=678"
+},
+{
+"name": "Guangzhou",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=kant&realmId=352"
+},
+{
+"name": "Guatemala City",
+"slug": "guatemala-city",
+"country": "Гватемала",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=guat&realmId=1163"
+},
+{
+"name": "Harare",
+"slug": "harare",
+"country": "Зимбабве",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=hara&realmId=888"
+},
+{
+"name": "Havana",
+"slug": "havana",
+"country": "Куба",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=hava&realmId=439"
+},
+{
+"name": "Helsinki",
+"slug": "helsinki",
+"country": "Финляндия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=hels&realmId=876"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=hoch&realmId=827"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=hong&realmId=711"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=hous&realmId=1261"
+},
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=kamp&realmId=539",
+"fact": "In December 2026 the German mission's booking page said that new dates open daily, eight weeks ahead."
+},
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=kiga&realmId=1044"
+},
+{
+"name": "Kinshasa",
+"slug": "kinshasa",
+"country": "ДР Конго",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=kins&realmId=731"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=kual&realmId=502"
+},
+{
+"name": "Kuwait City",
+"slug": "kuwait-city",
+"country": "Кувейт",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=kuwa&realmId=47"
+},
+{
+"name": "La Paz",
+"slug": "la-paz",
+"country": "Боливия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=lapa&realmId=1303"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=lima&realmId=910"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=laib&realmId=266"
+},
+{
+"name": "Lomé",
+"slug": "lome",
+"country": "Того",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=lome&realmId=796"
+},
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=lond&realmId=35"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=losa&realmId=56",
+"fact": "In December 2026 the German mission's booking page said that new dates open daily except Friday and Saturday, two weeks ahead, and that the visa section is quickly fully booked."
+},
+{
+"name": "Lusaka",
+"slug": "lusaka",
+"country": "Замбия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=lusa&realmId=1115"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=mani&realmId=191"
+},
+{
+"name": "Maputo",
+"slug": "maputo",
+"country": "Мозамбик",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=mapu&realmId=699"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=mexi&realmId=322"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=miam&realmId=870"
+},
+{
+"name": "Muscat",
+"slug": "muscat",
+"country": "Оман",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=mask&realmId=354"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=nair&realmId=493"
+},
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=newy&realmId=14",
+"fact": "In December 2026 the German mission's booking page reported waiting times of several weeks, with dates opening no earlier than seven weeks ahead, or four weeks in some categories."
+},
+{
+"name": "Nicosia",
+"slug": "nicosia",
+"country": "Кипр",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=niko&realmId=926"
+},
+{
+"name": "Osaka",
+"slug": "osaka",
+"country": "Япония",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=osak&realmId=1532"
+},
+{
+"name": "Ouagadougou",
+"slug": "ouagadougou",
+"country": "Буркина-Фасо",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=ouag&realmId=795"
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=peki&realmId=12"
+},
+{
+"name": "Phnom Penh",
+"slug": "phnom-penh",
+"country": "Камбоджа",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=phno&realmId=684"
+},
+{
+"name": "Podgorica",
+"slug": "podgorica",
+"country": "Черногория",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=podg&realmId=823"
+},
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=prag&realmId=921"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=pret&realmId=457"
+},
+{
+"name": "Pristina",
+"slug": "pristina",
+"country": "Косово",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=pris&realmId=362"
+},
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=quit&realmId=113"
+},
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=riga&realmId=1078"
+},
+{
+"name": "Rome",
+"slug": "rome",
+"country": "Италия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=rom&realmId=433"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=sanf&realmId=94",
+"fact": "In December 2026 the German mission's booking page said that dates open between one and nine weeks ahead."
+},
+{
+"name": "San José",
+"slug": "san-jose",
+"country": "Коста-Рика",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=sanj&realmId=1447"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=saop&realmId=525"
+},
+{
+"name": "Sarajevo",
+"slug": "sarajevo",
+"country": "Босния и Герцеговина",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=sarj&realmId=412"
+},
+{
+"name": "Shanghai",
+"slug": "shanghai",
+"country": "Китай",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=shan&realmId=1315"
+},
+{
+"name": "Shenyang",
+"slug": "shenyang",
+"country": "Китай",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=shen&realmId=588"
+},
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=sing&realmId=1142"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=skop&realmId=1203"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=sofi&realmId=596",
+"fact": "In December 2026 the German mission's booking page said that appointments can be full several weeks ahead."
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=sydn&realmId=661"
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=taip&realmId=128"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=tall&realmId=976"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=tela&realmId=328"
+},
+{
+"name": "Tirana",
+"slug": "tirana",
+"country": "Албания",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=tira&realmId=654"
+},
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=toro&realmId=146",
+"fact": "In December 2026 the German mission's booking page said that dates open about five weeks ahead."
+},
+{
+"name": "Vienna",
+"slug": "vienna",
+"country": "Австрия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=wien&realmId=291",
+"fact": "In December 2026 the German mission's booking page said that new dates open on Mondays from 10 to 11 and on Thursdays from 16 to 17, with extra dates usually on Fridays."
+},
+{
+"name": "Vientiane",
+"slug": "vientiane",
+"country": "Лаос",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=vien&realmId=716"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=wars&realmId=24",
+"fact": "In December 2026 the German mission's booking page said that new dates open every day at midnight, up to four weeks ahead, and that they are quickly booked up."
+},
+{
+"name": "Washington, DC",
+"slug": "washington",
+"country": "США",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=wash&realmId=97"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=well&realmId=511"
+},
+{
+"name": "Windhoek",
+"slug": "windhoek",
+"country": "Намибия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=wind&realmId=1490"
+},
+{
+"name": "Yangon",
+"slug": "yangon",
+"country": "Мьянма",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=rang&realmId=904"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=zagr&realmId=340"
+}
+]
+},
+{
+"part": "kirchenaustritt-termin",
+"lang": "de",
+"h1": "Termin für den Kirchenaustritt in {city}",
+"place": "Amtsgericht in {city}",
+"service": "Erklärung des Kirchenaustritts",
+"release": "Der Kirchenaustritt wird persönlich beim Amtsgericht erklärt, das für den Wohnort zuständig ist; alternativ ist eine notariell beglaubigte Erklärung möglich. Den Termin beim Gericht bucht man online über die Seite des Gerichts.",
+"portal_url": "https://www.justiztermine.nrw.de/",
+"ru_office": "Участковый суд (Amtsgericht), Северный Рейн — Вестфалия",
+"ru_service": "Выход из церкви (Kirchenaustritt)",
+"ru_client": "Жители округа суда, которые выходят из церкви, чтобы не платить церковный налог",
+"ru_scarcity": "Подтверждён только в Реда-Виденбрюке: в начале января 2026 ближайшее место — 17 марта 2026 (местная газета, 14.01.2026). По Дюссельдорфу — лишь выдержка поиска за начало 2026. По остальным не проверен.",
+"ru_blockers": "Явка лично, доверенность не принимают; только жители округа суда. Есть обход — заявление через нотариуса без записи. Страницы судов не открылись: онлайн-запись и дни выкладки (Мюльхайм и Мюнстер — начало месяца) сверить. Местами сбор 30 евро платят заранее. Правил о записи через других не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Aachen",
+"slug": "aachen",
+"country": "Германия",
+"url": "https://www.ag-aachen.nrw.de/aufgaben/abteilungen/Kirchenaustritte/index.php"
+},
+{
+"name": "Bergisch Gladbach",
+"slug": "bergisch-gladbach",
+"country": "Германия",
+"url": "https://www.ag-bergisch-gladbach.nrw.de/aufgaben/abteilungen/Kirchenaustritte/index.php"
+},
+{
+"name": "Bielefeld",
+"slug": "bielefeld",
+"country": "Германия",
+"url": "https://www.ag-bielefeld.nrw.de/aufgaben/abteilungen/Kirchenaustritte/index.php",
+"fact": "Nach Angaben des Amtsgerichts wurden die Termine für Januar 2027 am 1. November 2026 um 7 Uhr freigeschaltet."
+},
+{
+"name": "Bocholt",
+"slug": "bocholt",
+"country": "Германия",
+"url": "https://www.ag-bocholt.nrw.de/aufgaben/abteilungen/Kirchenaustritte/"
+},
+{
+"name": "Bonn",
+"slug": "bonn",
+"country": "Германия",
+"url": "https://www.ag-bonn.nrw.de/aufgaben/abteilungen/Kirchenaustritte/index.php"
+},
+{
+"name": "Dortmund",
+"slug": "dortmund",
+"country": "Германия",
+"url": "https://www.ag-dortmund.nrw.de/aufgaben/abteilungen/Kirchenaustritte/index.php"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://www.ag-duesseldorf.nrw.de/aufgaben/abteilungen/Kirchenaustritte1/index.php"
+},
+{
+"name": "Essen",
+"slug": "essen",
+"country": "Германия",
+"url": "https://www.ag-essen.nrw.de/aufgaben/abteilungen/Kirchenaustritte/index.php"
+},
+{
+"name": "Jülich",
+"slug": "julich",
+"country": "Германия",
+"url": "https://www.ag-juelich.nrw.de/behoerde/Aktuelles/index.php"
+},
+{
+"name": "Köln",
+"slug": "koeln",
+"country": "Германия",
+"url": "https://www.ag-koeln.nrw.de/aufgaben/abteilungen/Kirchenaustritte_Info/index.php"
+},
+{
+"name": "Mülheim an der Ruhr",
+"slug": "mulheim-an-der-ruhr",
+"country": "Германия",
+"url": "https://www.ag-muelheim.nrw.de/aufgaben/abteilungen/Kirchenaustritte/index.php"
+},
+{
+"name": "Münster",
+"slug": "munster",
+"country": "Германия",
+"url": "https://www.ag-muenster.nrw.de/aufgaben/abteilungen/Kirchenaustritte/index.php"
+},
+{
+"name": "Rheda-Wiedenbrück",
+"slug": "rheda-wiedenbruck",
+"country": "Германия",
+"url": "https://www.ag-rheda-wiedenbrueck.nrw.de/behoerde/Terminbuchung/index.php",
+"fact": "Anfang Januar 2026 war der nächste freie Termin erst am 17. März 2026 zu haben, wie ein lokales Nachrichtenportal berichtete; das Gericht verwies auf die sehr hohe Nachfrage."
+}
+]
+},
+{
+"part": "kirchenaustritt-termin",
+"lang": "de",
+"h1": "Termin für den Kirchenaustritt in {city}",
+"place": "Amtsgericht in {city}",
+"service": "Erklärung des Kirchenaustritts",
+"release": "Der Kirchenaustritt wird persönlich beim Amtsgericht erklärt, das für den Wohnort zuständig ist; alternativ ist eine notariell beglaubigte Erklärung möglich. Den Termin beim Gericht bucht man online über die Seite des Gerichts.",
+"portal_url": "https://service.berlin.de/dienstleistung/326908/",
+"ru_office": "Участковый суд (Amtsgericht), Берлин",
+"ru_service": "Выход из церкви (Kirchenaustritt)",
+"ru_client": "Жители Берлина, которые выходят из церкви, чтобы не платить церковный налог",
+"ru_scarcity": "Подтверждён только для суда Митте: запрос от 2 января 2026 — мест нет до марта 2026; страница суда поясняет, что без видимых мест ближайшие 30 дней заняты. Кройцберг и Веддинг не проверены.",
+"ru_blockers": "Явка лично, суд по месту жительства; есть обход через нотариуса. Запись Митте: https://service.berlin.de/terminvereinbarung/termin/provider/327623/326908/ . Для Веддинга онлайн-запись известна только из выдержки поиска — проверить до заказа. Правил о записи через других не найдено. Адрес страницы общий с семьёй Северного Рейна — Вестфалии: услуга та же, портал другой.",
+"profit": 3,
+"cities": [
+{
+"name": "Berlin-Mitte",
+"slug": "berlin-mitte",
+"country": "Германия",
+"url": "https://service.berlin.de/dienstleistung/326908/standort/327623/",
+"fact": "Im Januar 2026 waren laut einer Bürgeranfrage auf dem Portal FragDenStaat bis März 2026 keine freien Termine verfügbar."
+},
+{
+"name": "Berlin-Kreuzberg",
+"slug": "berlin-kreuzberg",
+"country": "Германия",
+"url": "https://www.berlin.de/gerichte/amtsgericht-kreuzberg/"
+},
+{
+"name": "Berlin-Wedding",
+"slug": "berlin-wedding",
+"country": "Германия",
+"url": "https://www.berlin.de/gerichte/amtsgericht-wedding/kontakt/formular.361831.php"
+}
+]
+},
+{
+"part": "testas-exam",
+"lang": "en",
+"h1": "TestAS exam registration in {city}",
+"place": "TestAS test centre in {city}",
+"service": "TestAS aptitude test",
+"release": "Registration is online, through a participant account on the g.a.s.t. portal. It opens by exam date, for all test centres at the same time. For the 2027 exams from April onwards the portal set 4 January 2027 as the opening day.",
+"portal_url": "https://www.gast.de/portal/center-search/testas",
+"ru_office": "Центр экзамена TestAS (оператор g.a.s.t.)",
+"ru_service": "TestAS — тест способностей для поступления в вузы Германии",
+"ru_client": "Иностранные абитуриенты немецких вузов",
+"ru_scarcity": "26.12.2026 по данным портала ноль мест: Ереван (18 марта 2027), Ченнаи и Алматы (25 февраля 2027). В большинстве городов места есть, местами 100 и больше.",
+"ru_blockers": "Нужна учётная запись участника на портале g.a.s.t. Отдельного правила TestAS о записи через других не найдено; у TestDaF того же оператора нужна доверенность в оригинале — спросить до первого заказа. Перед рекламой города смотреть места: к адресу центра добавить /2.",
+"profit": 2,
+"cities": [
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ"
+},
+{
+"name": "Kabul",
+"slug": "kabul",
+"country": "Афганистан"
+},
+{
+"name": "Tirana",
+"slug": "tirana",
+"country": "Албания"
+},
+{
+"name": "Yerevan",
+"slug": "yerevan",
+"country": "Армения",
+"fact": "In December 2026 the g.a.s.t. portal showed no free seats at the test centre for the exam of 18 March 2027."
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина"
+},
+{
+"name": "Baku",
+"slug": "baku",
+"country": "Азербайджан"
+},
+{
+"name": "Plovdiv",
+"slug": "plovdiv",
+"country": "Болгария"
+},
+{
+"name": "La Paz",
+"slug": "la-paz",
+"country": "Боливия"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили"
+},
+{
+"name": "Alexandria",
+"slug": "alexandria",
+"country": "Египет"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"country": "Испания"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция"
+},
+{
+"name": "Tbilisi",
+"slug": "tbilisi",
+"country": "Грузия"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия"
+},
+{
+"name": "Chennai",
+"slug": "chennai",
+"country": "Индия",
+"fact": "In December 2026 the g.a.s.t. portal showed no free seats at the test centre for the exam of 25 February 2027."
+},
+{
+"name": "Pune",
+"slug": "pune",
+"country": "Индия"
+},
+{
+"name": "Bangalore",
+"slug": "bangalore",
+"country": "Индия"
+},
+{
+"name": "Ahmedabad",
+"slug": "ahmedabad",
+"country": "Индия"
+},
+{
+"name": "Mananthavady",
+"slug": "mananthavady",
+"country": "Индия"
+},
+{
+"name": "Bhopal",
+"slug": "bhopal",
+"country": "Индия"
+},
+{
+"name": "Mohali",
+"slug": "mohali",
+"country": "Индия"
+},
+{
+"name": "Chandigarh",
+"slug": "chandigarh",
+"country": "Индия"
+},
+{
+"name": "Shiraz",
+"slug": "shiraz",
+"country": "Иран"
+},
+{
+"name": "Rasht",
+"slug": "rasht",
+"country": "Иран"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания"
+},
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения"
+},
+{
+"name": "Incheon",
+"slug": "incheon",
+"country": "Южная Корея"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея"
+},
+{
+"name": "Almaty",
+"slug": "almaty",
+"country": "Казахстан",
+"fact": "In December 2026 the g.a.s.t. portal showed no free seats at the test centre for the exam of 25 February 2027."
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau",
+"country": "Молдавия"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония"
+},
+{
+"name": "Ulaanbaatar",
+"slug": "ulaanbaatar",
+"country": "Монголия"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Мексика"
+},
+{
+"name": "Bangi",
+"slug": "bangi",
+"country": "Малайзия"
+},
+{
+"name": "Ibadan",
+"slug": "ibadan",
+"country": "Нигерия"
+},
+{
+"name": "Asunción",
+"slug": "asuncion",
+"country": "Парагвай"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия"
+},
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд"
+},
+{
+"name": "Dushanbe",
+"slug": "dushanbe",
+"country": "Таджикистан"
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина"
+},
+{
+"name": "Washington DC",
+"slug": "washington-dc",
+"country": "США"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США"
+},
+{
+"name": "Saint Paul",
+"slug": "saint-paul",
+"country": "США"
+},
+{
+"name": "Tashkent",
+"slug": "tashkent",
+"country": "Узбекистан"
+},
+{
+"name": "Andijan",
+"slug": "andijan",
+"country": "Узбекистан"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам"
+},
+{
+"name": "Ho Chi Minh City",
+"slug": "ho-chi-minh-city",
+"country": "Вьетнам"
+}
+]
+},
+{
+"part": "testdaf-exam",
+"lang": "en",
+"h1": "TestDaF exam registration in {city}",
+"place": "TestDaF test centre in {city}",
+"service": "TestDaF German exam",
+"release": "Registration is online, through a participant account on the g.a.s.t. portal, and opens by exam date for all test centres at the same time. For the 2027 exams from April onwards the portal set 4 January 2027, 08:00 German time, as the opening. Another person may register a candidate only with an original power of attorney.",
+"portal_url": "https://www.testdaf.de/de/teilnehmende/mein-testdaf/testzentrum-finden/",
+"ru_office": "Центр экзамена TestDaF (оператор g.a.s.t.)",
+"ru_service": "TestDaF — экзамен по немецкому для поступления в вуз",
+"ru_client": "Иностранные абитуриенты и студенты, которым нужен немецкий для вуза",
+"ru_scarcity": "26.12.2026 по данным портала: ноль мест у 21 из 112 центров на 20 января 2027 и у 15 из 107 на 3 марта 2027, у многих 1–5 мест. Какие именно города из списка полны, файл не называет.",
+"ru_blockers": "Запись третьим лицом — только с оригиналом доверенности (условия, п. 2.1). Нужна учётная запись участника, оплата онлайн. Перед рекламой города смотреть поле numFree; у одного из центров Штутгарта мест много.",
+"profit": 3,
+"cities": [
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ"
+},
+{
+"name": "Dubai",
+"slug": "dubai",
+"country": "ОАЭ"
+},
+{
+"name": "Tirana",
+"slug": "tirana",
+"country": "Албания"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия"
+},
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия"
+},
+{
+"name": "Sofia",
+"slug": "sofia",
+"country": "Болгария"
+},
+{
+"name": "Plovdiv",
+"slug": "plovdiv",
+"country": "Болгария"
+},
+{
+"name": "Varna",
+"slug": "varna",
+"country": "Болгария"
+},
+{
+"name": "La Paz",
+"slug": "la-paz",
+"country": "Боливия"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия"
+},
+{
+"name": "Porto Alegre",
+"slug": "porto-alegre",
+"country": "Бразилия"
+},
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия"
+},
+{
+"name": "São Carlos",
+"slug": "sao-carlos",
+"country": "Бразилия"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили"
+},
+{
+"name": "Yaoundé",
+"slug": "yaounde",
+"country": "Камерун"
+},
+{
+"name": "Mbouda",
+"slug": "mbouda",
+"country": "Камерун"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия"
+},
+{
+"name": "Medellín",
+"slug": "medellin",
+"country": "Колумбия"
+},
+{
+"name": "Ostrava",
+"slug": "ostrava",
+"country": "Чехия"
+},
+{
+"name": "Alexandria",
+"slug": "alexandria",
+"country": "Египет"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания"
+},
+{
+"name": "Oviedo",
+"slug": "oviedo",
+"country": "Испания"
+},
+{
+"name": "Málaga",
+"slug": "malaga",
+"country": "Испания"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"country": "Испания"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция"
+},
+{
+"name": "Strasbourg",
+"slug": "strasbourg",
+"country": "Франция"
+},
+{
+"name": "Metz",
+"slug": "metz",
+"country": "Франция"
+},
+{
+"name": "Bristol",
+"slug": "bristol",
+"country": "Великобритания"
+},
+{
+"name": "Accra",
+"slug": "accra",
+"country": "Гана"
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция"
+},
+{
+"name": "Thessaloniki",
+"slug": "thessaloniki",
+"country": "Греция"
+},
+{
+"name": "Hong Kong",
+"slug": "hong-kong",
+"country": "Гонконг"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия"
+},
+{
+"name": "Jakarta",
+"slug": "jakarta",
+"country": "Индонезия"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия"
+},
+{
+"name": "Pune",
+"slug": "pune",
+"country": "Индия"
+},
+{
+"name": "Ahmedabad",
+"slug": "ahmedabad",
+"country": "Индия"
+},
+{
+"name": "Mananthavady",
+"slug": "mananthavady",
+"country": "Индия"
+},
+{
+"name": "Chandigarh",
+"slug": "chandigarh",
+"country": "Индия"
+},
+{
+"name": "Shiraz",
+"slug": "shiraz",
+"country": "Иран"
+},
+{
+"name": "Pisa",
+"slug": "pisa",
+"country": "Италия"
+},
+{
+"name": "Verona",
+"slug": "verona",
+"country": "Италия"
+},
+{
+"name": "Trento",
+"slug": "trento",
+"country": "Италия"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония"
+},
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея"
+},
+{
+"name": "Almaty",
+"slug": "almaty",
+"country": "Казахстан"
+},
+{
+"name": "Astana",
+"slug": "astana",
+"country": "Казахстан"
+},
+{
+"name": "Kaunas",
+"slug": "kaunas",
+"country": "Литва"
+},
+{
+"name": "Luxembourg",
+"slug": "luxembourg",
+"country": "Люксембург"
+},
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия"
+},
+{
+"name": "Chișinău",
+"slug": "chisinau",
+"country": "Молдавия"
+},
+{
+"name": "Skopje",
+"slug": "skopje",
+"country": "Северная Македония"
+},
+{
+"name": "Ulaanbaatar",
+"slug": "ulaanbaatar",
+"country": "Монголия"
+},
+{
+"name": "Rose Hill",
+"slug": "rose-hill",
+"country": "Маврикий"
+},
+{
+"name": "Mexico City",
+"slug": "mexico-city",
+"country": "Мексика"
+},
+{
+"name": "Monterrey",
+"slug": "monterrey",
+"country": "Мексика"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Мексика"
+},
+{
+"name": "Querétaro",
+"slug": "queretaro",
+"country": "Мексика"
+},
+{
+"name": "Kuala Lumpur",
+"slug": "kuala-lumpur",
+"country": "Малайзия"
+},
+{
+"name": "Bangi",
+"slug": "bangi",
+"country": "Малайзия"
+},
+{
+"name": "Ibadan",
+"slug": "ibadan",
+"country": "Нигерия"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша"
+},
+{
+"name": "Asunción",
+"slug": "asuncion",
+"country": "Парагвай"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия"
+},
+{
+"name": "Dushanbe",
+"slug": "dushanbe",
+"country": "Таджикистан"
+},
+{
+"name": "Hammamet",
+"slug": "hammamet",
+"country": "Тунис"
+},
+{
+"name": "Taipei",
+"slug": "taipei",
+"country": "Тайвань"
+},
+{
+"name": "Kyiv",
+"slug": "kyiv",
+"country": "Украина"
+},
+{
+"name": "Washington DC",
+"slug": "washington-dc",
+"country": "США"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США"
+},
+{
+"name": "Saint Paul",
+"slug": "saint-paul",
+"country": "США"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам"
+},
+{
+"name": "Johannesburg",
+"slug": "johannesburg",
+"country": "ЮАР"
+},
+{
+"name": "Bielefeld",
+"slug": "bielefeld",
+"country": "Германия"
+},
+{
+"name": "Deggendorf",
+"slug": "deggendorf",
+"country": "Германия"
+},
+{
+"name": "Braunschweig",
+"slug": "braunschweig",
+"country": "Германия"
+},
+{
+"name": "Bochum",
+"slug": "bochum",
+"country": "Германия"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия"
+},
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия"
+},
+{
+"name": "Münster",
+"slug": "munster",
+"country": "Германия"
+},
+{
+"name": "Freiburg",
+"slug": "freiburg",
+"country": "Германия"
+},
+{
+"name": "Aachen",
+"slug": "aachen",
+"country": "Германия"
+},
+{
+"name": "Paderborn",
+"slug": "paderborn",
+"country": "Германия"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия"
+},
+{
+"name": "Konstanz",
+"slug": "konstanz",
+"country": "Германия"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия"
+},
+{
+"name": "Munich",
+"slug": "munich",
+"country": "Германия"
+},
+{
+"name": "Hildesheim",
+"slug": "hildesheim",
+"country": "Германия"
+},
+{
+"name": "Weiden in der Oberpfalz",
+"slug": "weiden-in-der-oberpfalz",
+"country": "Германия"
+},
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия"
+},
+{
+"name": "Rostock",
+"slug": "rostock",
+"country": "Германия"
+},
+{
+"name": "Kaiserslautern",
+"slug": "kaiserslautern",
+"country": "Германия"
+},
+{
+"name": "Clausthal-Zellerfeld",
+"slug": "clausthal-zellerfeld",
+"country": "Германия"
+},
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия"
+},
+{
+"name": "Duisburg",
+"slug": "duisburg",
+"country": "Германия"
+},
+{
+"name": "Heidelberg",
+"slug": "heidelberg",
+"country": "Германия"
+},
+{
+"name": "Cottbus",
+"slug": "cottbus",
+"country": "Германия"
+},
+{
+"name": "Zwickau",
+"slug": "zwickau",
+"country": "Германия"
+},
+{
+"name": "Tübingen",
+"slug": "tubingen",
+"country": "Германия"
+},
+{
+"name": "Regensburg",
+"slug": "regensburg",
+"country": "Германия"
+},
+{
+"name": "Vechta",
+"slug": "vechta",
+"country": "Германия"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия"
+},
+{
+"name": "Passau",
+"slug": "passau",
+"country": "Германия"
+},
+{
+"name": "Cologne",
+"slug": "cologne",
+"country": "Германия"
+},
+{
+"name": "Wiesbaden",
+"slug": "wiesbaden",
+"country": "Германия"
+},
+{
+"name": "Luckenwalde",
+"slug": "luckenwalde",
+"country": "Германия"
+},
+{
+"name": "Magdeburg",
+"slug": "magdeburg",
+"country": "Германия"
+},
+{
+"name": "Hanover",
+"slug": "hanover",
+"country": "Германия"
+},
+{
+"name": "Essen",
+"slug": "essen",
+"country": "Германия"
+},
+{
+"name": "Dortmund",
+"slug": "dortmund",
+"country": "Германия"
+},
+{
+"name": "Marburg",
+"slug": "marburg",
+"country": "Германия"
+},
+{
+"name": "Bonn",
+"slug": "bonn",
+"country": "Германия"
+},
+{
+"name": "Würzburg",
+"slug": "wurzburg",
+"country": "Германия"
+},
+{
+"name": "Mannheim",
+"slug": "mannheim",
+"country": "Германия"
+}
+]
+},
+{
+"part": "goethe-exam-nigeria",
+"lang": "en",
+"h1": "Goethe exam registration in {city}",
+"place": "Goethe-Institut in {city}",
+"service": "Goethe-Zertifikat A1 to C1",
+"release": "The online registration link is activated at 09:00 on designated days, first come, first served. After registering, the candidate receives a personal exam number and a payment deadline.",
+"portal_url": "https://www.goethe.de/ins/ng/en/spr/prf/anm.html",
+"ru_office": "Гёте-институт, Нигерия",
+"ru_service": "Экзамен Goethe-Zertifikat A1–C1",
+"ru_client": "Нигерийцы, которым нужен немецкий для визы, учёбы или работы",
+"ru_scarcity": "Датированного доказательства нет: страница института без даты пишет, что записаться трудно и мест мало.",
+"ru_blockers": "Страница автоматическому чтению не открылась, сведения из выдержек поиска. Дни открытия ссылки, нужен ли вход и можно ли записывать за другого — проверить до первого заказа (в Ливане институт это запрещает). Срок оплаты короткий.",
+"profit": 2,
+"cities": [
+{
+"name": "Lagos",
+"slug": "lagos",
+"country": "Нигерия",
+"url": "https://www.goethe.de/ins/ng/en/spr/prf/anm.html",
+"source": "https://www.goethe.de/ins/ng/en/spr/prf/anm.html"
+}
+]
+},
+{
+"part": "goethe-exam-beirut",
+"lang": "ar",
+"h1": "التسجيل في امتحان غوته في {city}",
+"place": "معهد غوته في {city}",
+"service": "امتحان شهادة غوته A1 إلى B2",
+"release": "يسجّل المتقدّم بنفسه عبر المتجر الإلكتروني لمعهد غوته أو حضورياً، وتُفتح المواعيد قبل أربعة إلى ثمانية أسابيع فقط. لا يقبل المعهد التسجيل عن طريق شخص آخر حتى بموجب وكالة، ولا يقبل الدفع من طرف ثالث. المواعيد المكتملة لا تعود تظهر في القائمة.",
+"portal_url": "https://www.goethe.de/ins/lb/en/spr/prf.html",
+"ru_office": "Гёте-институт, Ливан",
+"ru_service": "Экзамен Goethe-Zertifikat A1–B2",
+"ru_client": "Жители Ливана, которым нужен немецкий для визы, семьи или учёбы",
+"ru_scarcity": "Дефицит не проверен: полные даты исчезают из списка, но это общее правило, а не доказательство.",
+"ru_blockers": "Запись третьими лицами запрещена даже с доверенностью; с 1 марта 2026 офис не принимает и оплату от третьих лиц. Экзамены останавливались в марте 2026 и возобновились 6 июля 2026; открыта ли снова запись новых через webshop — проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "بيروت",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://www.goethe.de/ins/lb/en/spr/prf.html",
+"source": "https://www.goethe.de/ins/lb/en/spr/prf.html"
+}
+]
+},
+{
+"part": "goethe-exam-vietnam",
+"lang": "en",
+"h1": "Goethe B1 exam registration in {city}",
+"place": "Goethe-Institut in {city}",
+"service": "Goethe-Zertifikat B1",
+"release": "Registration and payment for the B1 exam are online only, with a my.goethe.de account. For those who did not manage to register, the institute also keeps a separate waiting list.",
+"portal_url": "https://www.goethe.de/ins/vn/vi/sta/han/prf/gzb1.cfm",
+"ru_office": "Гёте-институт, Вьетнам",
+"ru_service": "Экзамен Goethe-Zertifikat B1",
+"ru_client": "Вьетнамцы, которым нужен B1 для учёбы, профобучения или переезда в Германию",
+"ru_scarcity": "Дефицит не проверен: известно лишь, что есть лист ожидания для не успевших, без даты и чисел.",
+"ru_blockers": "Нужна учётная запись my.goethe.de. Правил о записи через других не найдено, но в Ливане институт это запрещает — прочитать условия Вьетнама до первого заказа. Время открытия записи неизвестно. Клиенты ищут по-вьетнамски, а страница английская.",
+"profit": 2,
+"cities": [
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://www.goethe.de/ins/vn/vi/sta/han/prf/gzb1.cfm",
+"source": "https://www.goethe.de/ins/vn/vi/sta/han/prf/gzb1.cfm"
+}
+]
+}
+]
