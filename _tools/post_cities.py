@@ -321,6 +321,7 @@ caxias-do-sul|Бразилия|Caxias do Sul|Кашиас-ду-Сул|Кашиа
 santos|Бразилия|Santos|Сантус|Сантусе|||
 uberlandia|Бразилия|Uberlândia|Уберландия|Уберландии|||
 sao-jose-dos-campos|Бразилия|São José dos Campos|Сан-Жозе-дус-Кампус|Сан-Жозе-дус-Кампус|||
+toledo|Испания|Toledo|Толедо|Толедо|||
 vienna|Австрия|Vienna|Вена|Вене|Wien|Viena|
 vientiane|Лаос|Vientiane|Вьентьян|Вьентьяне|||
 vigo|Испания|Vigo|Виго|Виго|||

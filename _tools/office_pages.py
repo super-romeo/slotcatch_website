@@ -5,21 +5,21 @@
 """
 
 NAMES = {"luebeck": "Lübeck", "lueneburg": "Lüneburg", "muenster": "Münster", "muelheim": "Mülheim an der Ruhr", "nuernberg": "Nürnberg", "koeln": "Köln", "duesseldorf": "Düsseldorf",
-         "moenchengladbach": "Mönchengladbach", "huerth": "Hürth", "giessen": "Gießen", "frankfurt": "Frankfurt am Main"}
+         "moenchengladbach": "Mönchengladbach", "huerth": "Hürth", "giessen": "Gießen", "goettingen": "Göttingen", "frankfurt": "Frankfurt am Main"}
 
 OFFICES = {
     # ключ: часть адреса, ведомство, услуга, заголовок, по-русски, города
     "buergeramt": ("Bürgeramt", "Ausweis, Pass und Ummeldung", "Termin beim Bürgeramt in {c}", "Бюргерамт", "Удостоверение, паспорт, прописка",
-                   "stuttgart koblenz luebeck leverkusen darmstadt bonn lueneburg muenster hagen muelheim bochum mainz kiel nuernberg hannover koeln leipzig dortmund frankfurt dormagen grevenbroich meerbusch bremen gladbeck duesseldorf moenchengladbach oberhausen bottrop delmenhorst mettmann hanau solingen magdeburg duisburg",
+                   "goettingen viersen wolfsburg erkrath stuttgart koblenz luebeck leverkusen darmstadt bonn lueneburg muenster hagen muelheim bochum mainz kiel nuernberg hannover koeln leipzig dortmund frankfurt dormagen grevenbroich meerbusch bremen gladbeck duesseldorf moenchengladbach oberhausen bottrop delmenhorst mettmann hanau solingen magdeburg duisburg ratingen haan remscheid rostock marburg krefeld",
                    "Ablaufende Ausweise und viele Umzüge sorgen in manchen Städten für volle Kalender."),
     "fuehrerscheinstelle": ("Führerscheinstelle", "Führerschein: Antrag und Umtausch", "Termin bei der Führerscheinstelle in {c}", "Ведомство водительских прав", "Обмен и выдача прав",
-                            "moenchengladbach neuss bochum hannover haan huerth duisburg oberhausen bonn koeln frankfurt hanau krefeld dortmund luebeck magdeburg leipzig solingen remscheid kiel cottbus stuttgart mainz rostock jena bottrop gummersbach mettmann duesseldorf",
+                            "wolfsburg langenfeld hilden moenchengladbach neuss bochum hannover haan huerth duisburg oberhausen bonn koeln frankfurt hanau krefeld dortmund luebeck magdeburg leipzig solingen remscheid kiel cottbus stuttgart mainz rostock jena bottrop gummersbach mettmann duesseldorf darmstadt koblenz hagen ratingen",
                             "Wegen des Pflichtumtauschs alter Führerscheine sind die Kalender in vielen Städten voll."),
     "kfz-zulassung": ("Kfz-Zulassungsstelle", "Auto anmelden, ummelden, abmelden", "Termin bei der Kfz-Zulassungsstelle in {c}", "Регистрация машин", "Постановка машины на учёт",
-                      "hannover haan giessen huerth koeln frankfurt moenchengladbach leipzig solingen remscheid marburg cottbus stuttgart mainz rostock jena bottrop wiehl krefeld delmenhorst ratingen hanau bonn nuernberg",
+                      "goettingen viersen wolfsburg erkrath langenfeld hilden hannover haan giessen huerth koeln frankfurt moenchengladbach leipzig solingen remscheid marburg cottbus stuttgart mainz rostock jena bottrop wiehl krefeld delmenhorst ratingen hanau bonn nuernberg duesseldorf bochum darmstadt koblenz dortmund muenster luebeck hagen dormagen",
                       "Kurzfristige Termine entstehen vor allem, wenn andere absagen."),
     "auslaenderbehoerde": ("Ausländerbehörde", "Aufenthaltstitel und eAT", "Termin bei der Ausländerbehörde in {c}", "Ведомство по делам иностранцев", "Вид на жительство",
-                           "duesseldorf frankfurt remscheid cottbus stuttgart mainz koeln marburg oberhausen hagen",
+                           "duesseldorf frankfurt remscheid cottbus stuttgart mainz koeln marburg oberhausen hagen bonn kiel rostock magdeburg leverkusen muelheim neuss duisburg moenchengladbach gladbeck",
                            "Manche Ausländerbehörden vergeben Termine nur auf schriftliche Anfrage."),
     "einbuergerung": ("Einbürgerungsbehörde", "Beratung und Antrag auf Einbürgerung", "Termin zur Einbürgerung in {c}", "Ведомство по гражданству", "Получение гражданства",
                       "neuss solingen remscheid oberhausen moenchengladbach muenster hagen",

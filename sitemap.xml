@@ -8,10 +8,10 @@ layout: null
   <url><loc>{{ site.url }}/en/schengen-visa-appointments/</loc></url>
 {%- assign directions = site.html_pages | where: "layout", "direction" | sort: "url" %}
 {%- for p in directions %}
-  <url><loc>{{ site.url }}{{ p.url }}</loc></url>
+  {% assign day = site.data.lastmod[p.url] %}<url><loc>{{ site.url }}{{ p.url }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
 {%- endfor %}
 {%- assign hubs = site.html_pages | where: "layout", "base" | where: "tool", "passport" | sort: "url" %}
 {%- for p in hubs %}
-  <url><loc>{{ site.url }}{{ p.url }}</loc></url>
+  {% assign day = site.data.lastmod[p.url] %}<url><loc>{{ site.url }}{{ p.url }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
 {%- endfor %}
 </urlset>
