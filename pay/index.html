@@ -22,12 +22,20 @@ layout: null
   </div>
   <h1 data-text="title">Payment</h1>
   <p id="note" role="status"></p>
+  <button class="btn" id="notpaid" type="button" data-text="notPaid" hidden></button>
 
   <div id="open" hidden>
     <dl class="card bill">
       <div><dt data-text="order"></dt><dd id="order"></dd></div>
       <div class="total"><dt data-text="total"></dt><dd id="sum"></dd></div>
     </dl>
+
+    <section id="card" hidden>
+      <h2 data-text="cardTitle"></h2>
+      <p data-text="cardHow"></p>
+      <p><a class="cta" id="cardlink" rel="noreferrer"><span data-text="cardButton"></span></a></p>
+      <p class="dim" data-text="cardCode"></p>
+    </section>
 
     <section id="usdt">
       <h2 data-text="usdtTitle"></h2>
@@ -59,7 +67,7 @@ layout: null
   </div>
   <p class="dim" data-text="free"></p>
 </div>
-<script src="/pay/texts.js?v=1"></script>
-<script src="/pay/pay.js?v=2"></script>
+<script src="/pay/texts.js?v=2"></script>
+<script src="/pay/pay.js?v=3"></script>
 </body>
 </html>
