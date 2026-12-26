@@ -1,0 +1,6694 @@
+{
+"abudhabi_passport": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/passport/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/passport/"
+},
+{
+"lang": "it",
+"url": "/it/abu-dhabi/passaporto/"
+}
+],
+"abudhabi_study_visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/study-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/study-visa/"
+},
+{
+"lang": "it",
+"url": "/it/abu-dhabi/visto-studio/"
+}
+],
+"ankara_visa": [
+{
+"lang": "en",
+"url": "/en/ankara/visa/"
+},
+{
+"lang": "it",
+"url": "/it/ankara/visto/"
+},
+{
+"lang": "tr",
+"url": "/tr/ankara/vize/"
+}
+],
+"ashgabat_visa": [
+{
+"lang": "en",
+"url": "/en/ashgabat/visa/"
+},
+{
+"lang": "it",
+"url": "/it/ashgabat/visto/"
+},
+{
+"lang": "ru",
+"url": "/ru/ashhabad/viza/"
+},
+{
+"lang": "tk",
+"url": "/tk/ashgabat/wiza/"
+}
+],
+"athens_national_visa": [
+{
+"lang": "el",
+"url": "/el/athina/ethniki-visa/"
+},
+{
+"lang": "en",
+"url": "/en/athens/national-visa/"
+},
+{
+"lang": "it",
+"url": "/it/atene/visto-nazionale/"
+}
+],
+"australia_visa": [
+{
+"lang": "en-AU",
+"url": "/en/australia/visa/"
+},
+{
+"lang": "it",
+"url": "/it/australia/visto/"
+}
+],
+"ba_ciudadania": [
+{
+"lang": "en",
+"url": "/en/buenos-aires/citizenship/"
+},
+{
+"lang": "es-AR",
+"url": "/es/buenos-aires/ciudadania/"
+},
+{
+"lang": "it",
+"url": "/it/buenos-aires/cittadinanza/"
+}
+],
+"ba_pasaporte": [
+{
+"lang": "en",
+"url": "/en/buenos-aires/passport/"
+},
+{
+"lang": "es-AR",
+"url": "/es/buenos-aires/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/buenos-aires/passaporto/"
+}
+],
+"bahiablanca_ciudadania": [
+{
+"lang": "en",
+"url": "/en/bahia-blanca/citizenship/"
+},
+{
+"lang": "es-AR",
+"url": "/es/bahia-blanca/ciudadania/"
+},
+{
+"lang": "it",
+"url": "/it/bahia-blanca/cittadinanza/"
+}
+],
+"bahiablanca_pasaporte": [
+{
+"lang": "en",
+"url": "/en/bahia-blanca/passport/"
+},
+{
+"lang": "es-AR",
+"url": "/es/bahia-blanca/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/bahia-blanca/passaporto/"
+}
+],
+"barcelona_pasaporte": [
+{
+"lang": "en",
+"url": "/en/barcelona/passport/"
+},
+{
+"lang": "es-ES",
+"url": "/es/barcelona/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/barcellona/passaporto/"
+}
+],
+"basel_passport": [
+{
+"lang": "de-CH",
+"url": "/de/basel/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/basel/passport/"
+},
+{
+"lang": "fr-CH",
+"url": "/fr/bale/passeport/"
+},
+{
+"lang": "it",
+"url": "/it/basilea/passaporto/"
+}
+],
+"beijing_national_visa": [
+{
+"lang": "en",
+"url": "/en/beijing/national-visa/"
+},
+{
+"lang": "it",
+"url": "/it/pechino/visto-nazionale/"
+},
+{
+"lang": "zh-CN",
+"url": "/zh/beijing/national-visa/"
+}
+],
+"beirut_passport": [
+{
+"lang": "ar",
+"url": "/ar/beirut/passport/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/passport/"
+},
+{
+"lang": "it",
+"url": "/it/beirut/passaporto/"
+}
+],
+"belgrade_family_visa": [
+{
+"lang": "en",
+"url": "/en/belgrade/family-visa/"
+},
+{
+"lang": "it",
+"url": "/it/belgrado/visto-famiglia/"
+},
+{
+"lang": "ru",
+"url": "/ru/belgrad/vossoedinenie-semi/"
+},
+{
+"lang": "sr-Latn-RS",
+"url": "/sr/beograd/spajanje-porodice/"
+}
+],
+"belgrade_russia_passport": [
+{
+"lang": "en",
+"url": "/en/belgrade/russian-passport/"
+},
+{
+"lang": "ru",
+"url": "/ru/belgrad/zagranpasport-rf/"
+}
+],
+"belgrade_tourism": [
+{
+"lang": "en",
+"url": "/en/belgrade/tourist-visa/"
+},
+{
+"lang": "it",
+"url": "/it/belgrado/visto-turismo/"
+},
+{
+"lang": "ru",
+"url": "/ru/belgrad/turizm/"
+},
+{
+"lang": "sr-Latn-RS",
+"url": "/sr/beograd/turisticka-viza/"
+}
+],
+"berlin_reisepass": [
+{
+"lang": "de-DE",
+"url": "/de/berlin/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/berlin/passport/"
+},
+{
+"lang": "it",
+"url": "/it/berlino/passaporto/"
+}
+],
+"berlin_russia_passport": [
+{
+"lang": "en",
+"url": "/en/berlin/russian-passport/"
+},
+{
+"lang": "ru",
+"url": "/ru/berlin/zagranpasport-rf/"
+}
+],
+"bern_reisepass": [
+{
+"lang": "de-CH",
+"url": "/de/bern/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/bern/passport/"
+},
+{
+"lang": "fr-CH",
+"url": "/fr/berne/passeport/"
+},
+{
+"lang": "it",
+"url": "/it/berna/passaporto/"
+}
+],
+"bh_passaporte": [
+{
+"lang": "en",
+"url": "/en/belo-horizonte/passport/"
+},
+{
+"lang": "it",
+"url": "/it/belo-horizonte/passaporto/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/belo-horizonte/passaporte/"
+}
+],
+"boston_citizenship": [
+{
+"lang": "en-US",
+"url": "/en/boston/citizenship/"
+},
+{
+"lang": "it",
+"url": "/it/boston/cittadinanza/"
+}
+],
+"boston_passport": [
+{
+"lang": "en-US",
+"url": "/en/boston/passport/"
+},
+{
+"lang": "it",
+"url": "/it/boston/passaporto/"
+}
+],
+"brisbane_passport": [
+{
+"lang": "en-AU",
+"url": "/en/brisbane/passport/"
+},
+{
+"lang": "it",
+"url": "/it/brisbane/passaporto/"
+}
+],
+"bruxelles_passeport": [
+{
+"lang": "de-BE",
+"url": "/de/bruessel/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/brussels/passport/"
+},
+{
+"lang": "fr-BE",
+"url": "/fr/bruxelles/passeport/"
+},
+{
+"lang": "it",
+"url": "/it/bruxelles/passaporto/"
+},
+{
+"lang": "nl-BE",
+"url": "/nl/brussel/paspoort/"
+}
+],
+"cairo_marriage": [
+{
+"lang": "ar",
+"url": "/ar/cairo/marriage-nulla-osta/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/marriage-nulla-osta/"
+},
+{
+"lang": "it",
+"url": "/it/cairo/nulla-osta-matrimonio/"
+}
+],
+"capetown_passport": [
+{
+"lang": "en-ZA",
+"url": "/en/cape-town/passport/"
+},
+{
+"lang": "it",
+"url": "/it/citta-del-capo/passaporto/"
+}
+],
+"caracas_pasaporte": [
+{
+"lang": "en",
+"url": "/en/caracas/passport/"
+},
+{
+"lang": "es-VE",
+"url": "/es/caracas/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/caracas/passaporto/"
+}
+],
+"chicago_citizenship": [
+{
+"lang": "en-US",
+"url": "/en/chicago/citizenship/"
+},
+{
+"lang": "it",
+"url": "/it/chicago/cittadinanza/"
+}
+],
+"chicago_passport": [
+{
+"lang": "en-US",
+"url": "/en/chicago/passport/"
+},
+{
+"lang": "it",
+"url": "/it/chicago/passaporto/"
+}
+],
+"colombo_family_visa": [
+{
+"lang": "en",
+"url": "/en/colombo/family-visa/"
+},
+{
+"lang": "it",
+"url": "/it/colombo/visto-famiglia/"
+},
+{
+"lang": "si",
+"url": "/si/colombo/family-visa/"
+},
+{
+"lang": "ta",
+"url": "/ta/colombo/family-visa/"
+}
+],
+"colombo_passport": [
+{
+"lang": "en",
+"url": "/en/colombo/passport/"
+},
+{
+"lang": "it",
+"url": "/it/colombo/passaporto/"
+},
+{
+"lang": "si",
+"url": "/si/colombo/passport/"
+},
+{
+"lang": "ta",
+"url": "/ta/colombo/passport/"
+}
+],
+"cordoba_pasaporte": [
+{
+"lang": "en",
+"url": "/en/cordoba/passport/"
+},
+{
+"lang": "es-AR",
+"url": "/es/cordoba/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/cordoba/passaporto/"
+}
+],
+"cuiaba_passaporte": [
+{
+"lang": "en",
+"url": "/en/cuiaba/passport/"
+},
+{
+"lang": "it",
+"url": "/it/cuiaba/passaporto/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/cuiaba/passaporte/"
+}
+],
+"curitiba_passaporte": [
+{
+"lang": "en",
+"url": "/en/curitiba/passport/"
+},
+{
+"lang": "it",
+"url": "/it/curitiba/passaporto/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/curitiba/passaporte/"
+}
+],
+"dakar_france_visa": [
+{
+"lang": "en",
+"url": "/en/dakar/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/dakar/visa-france/"
+}
+],
+"dakar_schengen": [
+{
+"lang": "en",
+"url": "/en/dakar/schengen-visa/"
+},
+{
+"lang": "fr-SN",
+"url": "/fr/dakar/visa-schengen/"
+},
+{
+"lang": "it",
+"url": "/it/dakar/visto-schengen/"
+}
+],
+"detroit_citizenship": [
+{
+"lang": "en-US",
+"url": "/en/detroit/citizenship/"
+},
+{
+"lang": "it",
+"url": "/it/detroit/cittadinanza/"
+}
+],
+"detroit_passport": [
+{
+"lang": "en-US",
+"url": "/en/detroit/passport/"
+},
+{
+"lang": "it",
+"url": "/it/detroit/passaporto/"
+}
+],
+"dhaka_passport": [
+{
+"lang": "bn",
+"url": "/bn/dhaka/passport/"
+},
+{
+"lang": "en",
+"url": "/en/dhaka/passport/"
+},
+{
+"lang": "it",
+"url": "/it/dacca/passaporto/"
+}
+],
+"dortmund_reisepass": [
+{
+"lang": "de-DE",
+"url": "/de/dortmund/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/dortmund/passport/"
+},
+{
+"lang": "it",
+"url": "/it/dortmund/passaporto/"
+}
+],
+"dubai_passport": [
+{
+"lang": "ar",
+"url": "/ar/dubai/passport/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/passport/"
+},
+{
+"lang": "it",
+"url": "/it/dubai/passaporto/"
+}
+],
+"dublin_germany_passport": [
+{
+"lang": "de",
+"url": "/de/dublin/deutscher-reisepass/"
+},
+{
+"lang": "en-IE",
+"url": "/en/dublin/german-passport/"
+}
+],
+"dublin_id_card": [
+{
+"lang": "en-IE",
+"url": "/en/dublin/id-card/"
+},
+{
+"lang": "it",
+"url": "/it/dublino/carta-identita/"
+}
+],
+"dublin_national_visa": [
+{
+"lang": "en-IE",
+"url": "/en/dublin/national-visa/"
+},
+{
+"lang": "it",
+"url": "/it/dublino/visto-nazionale/"
+}
+],
+"dublin_passport": [
+{
+"lang": "en",
+"url": "/en/dublin/passport/"
+},
+{
+"lang": "it",
+"url": "/it/dublino/passaporto/"
+}
+],
+"dublin_schengen": [
+{
+"lang": "en",
+"url": "/en/dublin/schengen-visa/"
+},
+{
+"lang": "it",
+"url": "/it/dublino/visto-schengen/"
+}
+],
+"edinburgh_id_card": [
+{
+"lang": "en-GB",
+"url": "/en/edinburgh/id-card/"
+},
+{
+"lang": "it",
+"url": "/it/edimburgo/carta-identita/"
+}
+],
+"edinburgh_passport": [
+{
+"lang": "en-GB",
+"url": "/en/edinburgh/passport/"
+},
+{
+"lang": "it",
+"url": "/it/edimburgo/passaporto/"
+}
+],
+"en_abidjan_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/abidjan/belgium-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/abidjan/visa-belgique/"
+}
+],
+"en_abidjan_france-visa": [
+{
+"lang": "en",
+"url": "/en/abidjan/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/abidjan/visa-france/"
+}
+],
+"en_abidjan_germany-visa": [
+{
+"lang": "en",
+"url": "/en/abidjan/germany-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/abidjan/visa-allemagne/"
+}
+],
+"en_abidjan_italy-visa": [
+{
+"lang": "en",
+"url": "/en/abidjan/italy-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/abidjan/visa-italie/"
+}
+],
+"en_abidjan_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/abidjan/portugal-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/abidjan/visa-portugal/"
+}
+],
+"en_abidjan_spain-visa": [
+{
+"lang": "en",
+"url": "/en/abidjan/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/abidjan/visa-espagne/"
+}
+],
+"en_abidjan_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/abidjan/switzerland-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/abidjan/visa-suisse/"
+}
+],
+"en_abu-dhabi_austria-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/austria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/austria-visa/"
+}
+],
+"en_abu-dhabi_belgium-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/belgium-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/belgium-visa/"
+}
+],
+"en_abu-dhabi_czech-republic-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/czech-republic-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/czech-republic-visa/"
+}
+],
+"en_abu-dhabi_finland-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/finland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/finland-visa/"
+}
+],
+"en_abu-dhabi_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/france-visa/"
+}
+],
+"en_abu-dhabi_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/greece-visa/"
+}
+],
+"en_abu-dhabi_hungary-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/hungary-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/hungary-visa/"
+}
+],
+"en_abu-dhabi_latvia-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/latvia-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/latvia-visa/"
+}
+],
+"en_abu-dhabi_luxembourg-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/luxembourg-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/luxembourg-visa/"
+}
+],
+"en_abu-dhabi_norway-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/norway-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/norway-visa/"
+}
+],
+"en_abu-dhabi_poland-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/poland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/poland-visa/"
+}
+],
+"en_abu-dhabi_portugal-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/portugal-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/portugal-visa/"
+}
+],
+"en_abu-dhabi_slovakia-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/slovakia-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/slovakia-visa/"
+}
+],
+"en_abu-dhabi_slovenia-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/slovenia-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/slovenia-visa/"
+}
+],
+"en_abu-dhabi_sweden-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/sweden-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/sweden-visa/"
+}
+],
+"en_abu-dhabi_switzerland-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/switzerland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/switzerland-visa/"
+}
+],
+"en_alexandria_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/alexandria/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/alexandria/greece-visa/"
+}
+],
+"en_almaty_germany-visa": [
+{
+"lang": "en",
+"url": "/en/almaty/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/almaty/viza-germaniya/"
+}
+],
+"en_almaty_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/almaty/hungary-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/almaty/viza-vengriya/"
+}
+],
+"en_almaty_lithuania-visa": [
+{
+"lang": "en",
+"url": "/en/almaty/lithuania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/almaty/viza-litva/"
+}
+],
+"en_almaty_poland-visa": [
+{
+"lang": "en",
+"url": "/en/almaty/poland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/almaty/viza-polsha/"
+}
+],
+"en_amman_austria-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/austria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/austria-visa/"
+}
+],
+"en_amman_belgium-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/belgium-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/belgium-visa/"
+}
+],
+"en_amman_bulgaria-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/bulgaria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/bulgaria-visa/"
+}
+],
+"en_amman_czech-republic-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/czech-republic-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/czech-republic-visa/"
+}
+],
+"en_amman_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/france-visa/"
+}
+],
+"en_amman_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/germany-visa/"
+}
+],
+"en_amman_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/greece-visa/"
+}
+],
+"en_amman_hungary-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/hungary-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/hungary-visa/"
+}
+],
+"en_amman_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/italy-visa/"
+}
+],
+"en_amman_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/netherlands-visa/"
+}
+],
+"en_amman_norway-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/norway-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/norway-visa/"
+}
+],
+"en_amman_poland-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/poland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/poland-visa/"
+}
+],
+"en_amman_romania-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/romania-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/romania-visa/"
+}
+],
+"en_amman_spain-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/spain-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/spain-visa/"
+}
+],
+"en_amman_sweden-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/sweden-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/sweden-visa/"
+}
+],
+"en_amman_switzerland-visa": [
+{
+"lang": "ar",
+"url": "/ar/amman/switzerland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/amman/switzerland-visa/"
+}
+],
+"en_antananarivo_france-visa": [
+{
+"lang": "en",
+"url": "/en/antananarivo/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/antananarivo/visa-france/"
+}
+],
+"en_antananarivo_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/antananarivo/switzerland-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/antananarivo/visa-suisse/"
+}
+],
+"en_ashgabat_germany-visa": [
+{
+"lang": "en",
+"url": "/en/ashgabat/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/ashhabad/viza-germaniya/"
+}
+],
+"en_ashgabat_romania-visa": [
+{
+"lang": "en",
+"url": "/en/ashgabat/romania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/ashhabad/viza-rumyniya/"
+}
+],
+"en_astana_austria-visa": [
+{
+"lang": "en",
+"url": "/en/astana/austria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-avstriya/"
+}
+],
+"en_astana_bulgaria-visa": [
+{
+"lang": "en",
+"url": "/en/astana/bulgaria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-bolgariya/"
+}
+],
+"en_astana_croatia-visa": [
+{
+"lang": "en",
+"url": "/en/astana/croatia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-horvatiya/"
+}
+],
+"en_astana_czech-republic-visa": [
+{
+"lang": "en",
+"url": "/en/astana/czech-republic-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-chehiya/"
+}
+],
+"en_astana_estonia-visa": [
+{
+"lang": "en",
+"url": "/en/astana/estonia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-estoniya/"
+}
+],
+"en_astana_finland-visa": [
+{
+"lang": "en",
+"url": "/en/astana/finland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-finlyandiya/"
+}
+],
+"en_astana_france-visa": [
+{
+"lang": "en",
+"url": "/en/astana/france-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-franciya/"
+}
+],
+"en_astana_germany-visa": [
+{
+"lang": "en",
+"url": "/en/astana/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-germaniya/"
+}
+],
+"en_astana_greece-visa": [
+{
+"lang": "en",
+"url": "/en/astana/greece-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-greciya/"
+}
+],
+"en_astana_italy-visa": [
+{
+"lang": "en",
+"url": "/en/astana/italy-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-italiya/"
+}
+],
+"en_astana_latvia-visa": [
+{
+"lang": "en",
+"url": "/en/astana/latvia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-latviya/"
+}
+],
+"en_astana_lithuania-visa": [
+{
+"lang": "en",
+"url": "/en/astana/lithuania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-litva/"
+}
+],
+"en_astana_poland-visa": [
+{
+"lang": "en",
+"url": "/en/astana/poland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-polsha/"
+}
+],
+"en_astana_romania-visa": [
+{
+"lang": "en",
+"url": "/en/astana/romania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-rumyniya/"
+}
+],
+"en_astana_slovakia-visa": [
+{
+"lang": "en",
+"url": "/en/astana/slovakia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-slovakiya/"
+}
+],
+"en_astana_spain-visa": [
+{
+"lang": "en",
+"url": "/en/astana/spain-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-ispaniya/"
+}
+],
+"en_astana_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/astana/switzerland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/astana/viza-shveycariya/"
+}
+],
+"en_baghdad_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/baghdad/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/baghdad/france-visa/"
+}
+],
+"en_baghdad_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/baghdad/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/baghdad/germany-visa/"
+}
+],
+"en_baghdad_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/baghdad/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/baghdad/greece-visa/"
+}
+],
+"en_baghdad_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/baghdad/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/baghdad/italy-visa/"
+}
+],
+"en_baghdad_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/baghdad/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/baghdad/netherlands-visa/"
+}
+],
+"en_baghdad_romania-visa": [
+{
+"lang": "ar",
+"url": "/ar/baghdad/romania-visa/"
+},
+{
+"lang": "en",
+"url": "/en/baghdad/romania-visa/"
+}
+],
+"en_baghdad_spain-visa": [
+{
+"lang": "ar",
+"url": "/ar/baghdad/spain-visa/"
+},
+{
+"lang": "en",
+"url": "/en/baghdad/spain-visa/"
+}
+],
+"en_baku_austria-visa": [
+{
+"lang": "en",
+"url": "/en/baku/austria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-avstriya/"
+}
+],
+"en_baku_bulgaria-visa": [
+{
+"lang": "en",
+"url": "/en/baku/bulgaria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-bolgariya/"
+}
+],
+"en_baku_croatia-visa": [
+{
+"lang": "en",
+"url": "/en/baku/croatia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-horvatiya/"
+}
+],
+"en_baku_czech-republic-visa": [
+{
+"lang": "en",
+"url": "/en/baku/czech-republic-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-chehiya/"
+}
+],
+"en_baku_france-visa": [
+{
+"lang": "en",
+"url": "/en/baku/france-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-franciya/"
+}
+],
+"en_baku_germany-visa": [
+{
+"lang": "en",
+"url": "/en/baku/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-germaniya/"
+}
+],
+"en_baku_greece-visa": [
+{
+"lang": "en",
+"url": "/en/baku/greece-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-greciya/"
+}
+],
+"en_baku_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/baku/hungary-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-vengriya/"
+}
+],
+"en_baku_italy-visa": [
+{
+"lang": "en",
+"url": "/en/baku/italy-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-italiya/"
+}
+],
+"en_baku_latvia-visa": [
+{
+"lang": "en",
+"url": "/en/baku/latvia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-latviya/"
+}
+],
+"en_baku_lithuania-visa": [
+{
+"lang": "en",
+"url": "/en/baku/lithuania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-litva/"
+}
+],
+"en_baku_poland-visa": [
+{
+"lang": "en",
+"url": "/en/baku/poland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-polsha/"
+}
+],
+"en_baku_romania-visa": [
+{
+"lang": "en",
+"url": "/en/baku/romania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-rumyniya/"
+}
+],
+"en_baku_slovakia-visa": [
+{
+"lang": "en",
+"url": "/en/baku/slovakia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-slovakiya/"
+}
+],
+"en_baku_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/baku/switzerland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/baku/viza-shveycariya/"
+}
+],
+"en_bamako_france-visa": [
+{
+"lang": "en",
+"url": "/en/bamako/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/bamako/visa-france/"
+}
+],
+"en_bamako_germany-visa": [
+{
+"lang": "en",
+"url": "/en/bamako/germany-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/bamako/visa-allemagne/"
+}
+],
+"en_bamako_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/bamako/netherlands-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/bamako/visa-pays-bas/"
+}
+],
+"en_bamako_spain-visa": [
+{
+"lang": "en",
+"url": "/en/bamako/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/bamako/visa-espagne/"
+}
+],
+"en_bangui_france-visa": [
+{
+"lang": "en",
+"url": "/en/bangui/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/bangui/visa-france/"
+}
+],
+"en_bata_spain-visa": [
+{
+"lang": "en",
+"url": "/en/bata/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/bata/visa-espana/"
+}
+],
+"en_beijing_austria-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/austria-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/austria-visa/"
+}
+],
+"en_beijing_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/belgium-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/belgium-visa/"
+}
+],
+"en_beijing_bulgaria-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/bulgaria-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/bulgaria-visa/"
+}
+],
+"en_beijing_croatia-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/croatia-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/croatia-visa/"
+}
+],
+"en_beijing_czech-republic-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/czech-republic-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/czech-republic-visa/"
+}
+],
+"en_beijing_denmark-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/denmark-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/denmark-visa/"
+}
+],
+"en_beijing_estonia-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/estonia-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/estonia-visa/"
+}
+],
+"en_beijing_finland-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/finland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/finland-visa/"
+}
+],
+"en_beijing_france-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/france-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/france-visa/"
+}
+],
+"en_beijing_germany-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/germany-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/germany-visa/"
+}
+],
+"en_beijing_greece-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/greece-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/greece-visa/"
+}
+],
+"en_beijing_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/hungary-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/hungary-visa/"
+}
+],
+"en_beijing_iceland-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/iceland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/iceland-visa/"
+}
+],
+"en_beijing_latvia-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/latvia-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/latvia-visa/"
+}
+],
+"en_beijing_luxembourg-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/luxembourg-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/luxembourg-visa/"
+}
+],
+"en_beijing_malta-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/malta-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/malta-visa/"
+}
+],
+"en_beijing_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/netherlands-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/netherlands-visa/"
+}
+],
+"en_beijing_norway-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/norway-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/norway-visa/"
+}
+],
+"en_beijing_poland-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/poland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/poland-visa/"
+}
+],
+"en_beijing_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/portugal-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/portugal-visa/"
+}
+],
+"en_beijing_romania-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/romania-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/romania-visa/"
+}
+],
+"en_beijing_slovakia-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/slovakia-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/slovakia-visa/"
+}
+],
+"en_beijing_slovenia-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/slovenia-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/slovenia-visa/"
+}
+],
+"en_beijing_spain-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/spain-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/spain-visa/"
+}
+],
+"en_beijing_sweden-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/sweden-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/sweden-visa/"
+}
+],
+"en_beijing_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/beijing/switzerland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/beijing/switzerland-visa/"
+}
+],
+"en_beira_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/beira/portugal-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/beira/visto-portugal/"
+}
+],
+"en_beirut_austria-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/austria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/austria-visa/"
+}
+],
+"en_beirut_belgium-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/belgium-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/belgium-visa/"
+}
+],
+"en_beirut_bulgaria-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/bulgaria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/bulgaria-visa/"
+}
+],
+"en_beirut_czech-republic-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/czech-republic-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/czech-republic-visa/"
+}
+],
+"en_beirut_denmark-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/denmark-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/denmark-visa/"
+}
+],
+"en_beirut_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/france-visa/"
+}
+],
+"en_beirut_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/germany-visa/"
+}
+],
+"en_beirut_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/greece-visa/"
+}
+],
+"en_beirut_hungary-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/hungary-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/hungary-visa/"
+}
+],
+"en_beirut_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/italy-visa/"
+}
+],
+"en_beirut_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/netherlands-visa/"
+}
+],
+"en_beirut_poland-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/poland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/poland-visa/"
+}
+],
+"en_beirut_romania-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/romania-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/romania-visa/"
+}
+],
+"en_beirut_spain-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/spain-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/spain-visa/"
+}
+],
+"en_beirut_switzerland-visa": [
+{
+"lang": "ar",
+"url": "/ar/beirut/switzerland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/beirut/switzerland-visa/"
+}
+],
+"en_benghazi_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/benghazi/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/benghazi/greece-visa/"
+}
+],
+"en_benghazi_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/benghazi/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/benghazi/italy-visa/"
+}
+],
+"en_benguela_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/benguela/portugal-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/benguela/visto-portugal/"
+}
+],
+"en_bishkek_germany-visa": [
+{
+"lang": "en",
+"url": "/en/bishkek/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/bishkek/viza-germaniya/"
+}
+],
+"en_bishkek_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/bishkek/hungary-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/bishkek/viza-vengriya/"
+}
+],
+"en_bishkek_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/bishkek/switzerland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/bishkek/viza-shveycariya/"
+}
+],
+"en_bissau_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/bissau/portugal-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/bissau/visto-portugal/"
+}
+],
+"en_bissau_spain-visa": [
+{
+"lang": "en",
+"url": "/en/bissau/spain-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/bissau/visto-espanha/"
+}
+],
+"en_brazzaville_france-visa": [
+{
+"lang": "en",
+"url": "/en/brazzaville/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/brazzaville/visa-france/"
+}
+],
+"en_brazzaville_italy-visa": [
+{
+"lang": "en",
+"url": "/en/brazzaville/italy-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/brazzaville/visa-italie/"
+}
+],
+"en_brest_poland-visa": [
+{
+"lang": "en",
+"url": "/en/brest/poland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/brest/viza-polsha/"
+}
+],
+"en_bujumbura_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/bujumbura/belgium-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/bujumbura/visa-belgique/"
+}
+],
+"en_cairo_austria-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/austria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/austria-visa/"
+}
+],
+"en_cairo_belgium-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/belgium-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/belgium-visa/"
+}
+],
+"en_cairo_bulgaria-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/bulgaria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/bulgaria-visa/"
+}
+],
+"en_cairo_croatia-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/croatia-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/croatia-visa/"
+}
+],
+"en_cairo_czech-republic-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/czech-republic-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/czech-republic-visa/"
+}
+],
+"en_cairo_denmark-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/denmark-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/denmark-visa/"
+}
+],
+"en_cairo_finland-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/finland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/finland-visa/"
+}
+],
+"en_cairo_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/france-visa/"
+}
+],
+"en_cairo_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/germany-visa/"
+}
+],
+"en_cairo_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/greece-visa/"
+}
+],
+"en_cairo_hungary-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/hungary-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/hungary-visa/"
+}
+],
+"en_cairo_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/italy-visa/"
+}
+],
+"en_cairo_lithuania-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/lithuania-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/lithuania-visa/"
+}
+],
+"en_cairo_malta-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/malta-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/malta-visa/"
+}
+],
+"en_cairo_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/netherlands-visa/"
+}
+],
+"en_cairo_poland-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/poland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/poland-visa/"
+}
+],
+"en_cairo_portugal-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/portugal-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/portugal-visa/"
+}
+],
+"en_cairo_romania-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/romania-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/romania-visa/"
+}
+],
+"en_cairo_slovenia-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/slovenia-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/slovenia-visa/"
+}
+],
+"en_cairo_spain-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/spain-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/spain-visa/"
+}
+],
+"en_cairo_sweden-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/sweden-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/sweden-visa/"
+}
+],
+"en_cairo_switzerland-visa": [
+{
+"lang": "ar",
+"url": "/ar/cairo/switzerland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/switzerland-visa/"
+}
+],
+"en_caracas_spain-visa": [
+{
+"lang": "en",
+"url": "/en/caracas/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/caracas/visa-espana/"
+}
+],
+"en_chengdu_france-visa": [
+{
+"lang": "en",
+"url": "/en/chengdu/france-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/chengdu/france-visa/"
+}
+],
+"en_chengdu_germany-visa": [
+{
+"lang": "en",
+"url": "/en/chengdu/germany-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/chengdu/germany-visa/"
+}
+],
+"en_chengdu_spain-visa": [
+{
+"lang": "en",
+"url": "/en/chengdu/spain-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/chengdu/spain-visa/"
+}
+],
+"en_chongqing_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/chongqing/hungary-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/chongqing/hungary-visa/"
+}
+],
+"en_chongqing_italy-visa": [
+{
+"lang": "en",
+"url": "/en/chongqing/italy-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/chongqing/italy-visa/"
+}
+],
+"en_conakry_france-visa": [
+{
+"lang": "en",
+"url": "/en/conakry/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/conakry/visa-france/"
+}
+],
+"en_conakry_germany-visa": [
+{
+"lang": "en",
+"url": "/en/conakry/germany-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/conakry/visa-allemagne/"
+}
+],
+"en_conakry_spain-visa": [
+{
+"lang": "en",
+"url": "/en/conakry/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/conakry/visa-espagne/"
+}
+],
+"en_cotonou_france-visa": [
+{
+"lang": "en",
+"url": "/en/cotonou/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/cotonou/visa-france/"
+}
+],
+"en_cotonou_germany-visa": [
+{
+"lang": "en",
+"url": "/en/cotonou/germany-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/cotonou/visa-allemagne/"
+}
+],
+"en_cotonou_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/cotonou/netherlands-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/cotonou/visa-pays-bas/"
+}
+],
+"en_dakar_austria-visa": [
+{
+"lang": "en",
+"url": "/en/dakar/austria-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/dakar/visa-autriche/"
+}
+],
+"en_dakar_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/dakar/belgium-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/dakar/visa-belgique/"
+}
+],
+"en_dakar_germany-visa": [
+{
+"lang": "en",
+"url": "/en/dakar/germany-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/dakar/visa-allemagne/"
+}
+],
+"en_dakar_greece-visa": [
+{
+"lang": "en",
+"url": "/en/dakar/greece-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/dakar/visa-grece/"
+}
+],
+"en_dakar_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/dakar/netherlands-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/dakar/visa-pays-bas/"
+}
+],
+"en_dakar_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/dakar/portugal-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/dakar/visa-portugal/"
+}
+],
+"en_dakar_spain-visa": [
+{
+"lang": "en",
+"url": "/en/dakar/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/dakar/visa-espagne/"
+}
+],
+"en_dakar_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/dakar/switzerland-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/dakar/visa-suisse/"
+}
+],
+"en_damascus_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/damascus/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/damascus/greece-visa/"
+}
+],
+"en_damascus_romania-visa": [
+{
+"lang": "ar",
+"url": "/ar/damascus/romania-visa/"
+},
+{
+"lang": "en",
+"url": "/en/damascus/romania-visa/"
+}
+],
+"en_djibouti_france-visa": [
+{
+"lang": "en",
+"url": "/en/djibouti/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/djibouti/visa-france/"
+}
+],
+"en_doha_belgium-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/belgium-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/belgium-visa/"
+}
+],
+"en_doha_bulgaria-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/bulgaria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/bulgaria-visa/"
+}
+],
+"en_doha_croatia-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/croatia-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/croatia-visa/"
+}
+],
+"en_doha_czech-republic-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/czech-republic-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/czech-republic-visa/"
+}
+],
+"en_doha_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/france-visa/"
+}
+],
+"en_doha_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/germany-visa/"
+}
+],
+"en_doha_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/greece-visa/"
+}
+],
+"en_doha_hungary-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/hungary-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/hungary-visa/"
+}
+],
+"en_doha_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/italy-visa/"
+}
+],
+"en_doha_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/netherlands-visa/"
+}
+],
+"en_doha_poland-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/poland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/poland-visa/"
+}
+],
+"en_doha_portugal-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/portugal-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/portugal-visa/"
+}
+],
+"en_doha_spain-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/spain-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/spain-visa/"
+}
+],
+"en_doha_switzerland-visa": [
+{
+"lang": "ar",
+"url": "/ar/doha/switzerland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/doha/switzerland-visa/"
+}
+],
+"en_douala_france-visa": [
+{
+"lang": "en",
+"url": "/en/douala/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/douala/visa-france/"
+}
+],
+"en_dubai_bulgaria-visa": [
+{
+"lang": "ar",
+"url": "/ar/dubai/bulgaria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/bulgaria-visa/"
+}
+],
+"en_dubai_croatia-visa": [
+{
+"lang": "ar",
+"url": "/ar/dubai/croatia-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/croatia-visa/"
+}
+],
+"en_dubai_denmark-visa": [
+{
+"lang": "ar",
+"url": "/ar/dubai/denmark-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/denmark-visa/"
+}
+],
+"en_dubai_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/dubai/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/germany-visa/"
+}
+],
+"en_dubai_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/dubai/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/italy-visa/"
+}
+],
+"en_dubai_malta-visa": [
+{
+"lang": "ar",
+"url": "/ar/dubai/malta-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/malta-visa/"
+}
+],
+"en_dubai_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/dubai/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/netherlands-visa/"
+}
+],
+"en_dubai_romania-visa": [
+{
+"lang": "ar",
+"url": "/ar/dubai/romania-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/romania-visa/"
+}
+],
+"en_dushanbe_germany-visa": [
+{
+"lang": "en",
+"url": "/en/dushanbe/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/dushanbe/viza-germaniya/"
+}
+],
+"en_erbil_czech-republic-visa": [
+{
+"lang": "ar",
+"url": "/ar/erbil/czech-republic-visa/"
+},
+{
+"lang": "en",
+"url": "/en/erbil/czech-republic-visa/"
+}
+],
+"en_erbil_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/erbil/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/erbil/france-visa/"
+}
+],
+"en_erbil_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/erbil/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/erbil/germany-visa/"
+}
+],
+"en_erbil_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/erbil/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/erbil/greece-visa/"
+}
+],
+"en_erbil_hungary-visa": [
+{
+"lang": "ar",
+"url": "/ar/erbil/hungary-visa/"
+},
+{
+"lang": "en",
+"url": "/en/erbil/hungary-visa/"
+}
+],
+"en_erbil_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/erbil/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/erbil/italy-visa/"
+}
+],
+"en_erbil_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/erbil/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/erbil/netherlands-visa/"
+}
+],
+"en_erbil_poland-visa": [
+{
+"lang": "ar",
+"url": "/ar/erbil/poland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/erbil/poland-visa/"
+}
+],
+"en_grodno_poland-visa": [
+{
+"lang": "en",
+"url": "/en/grodno/poland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/grodno/viza-polsha/"
+}
+],
+"en_guangzhou_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/belgium-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/belgium-visa/"
+}
+],
+"en_guangzhou_denmark-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/denmark-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/denmark-visa/"
+}
+],
+"en_guangzhou_france-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/france-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/france-visa/"
+}
+],
+"en_guangzhou_germany-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/germany-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/germany-visa/"
+}
+],
+"en_guangzhou_greece-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/greece-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/greece-visa/"
+}
+],
+"en_guangzhou_italy-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/italy-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/italy-visa/"
+}
+],
+"en_guangzhou_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/netherlands-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/netherlands-visa/"
+}
+],
+"en_guangzhou_poland-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/poland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/poland-visa/"
+}
+],
+"en_guangzhou_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/portugal-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/portugal-visa/"
+}
+],
+"en_guangzhou_spain-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/spain-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/spain-visa/"
+}
+],
+"en_guangzhou_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/guangzhou/switzerland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/guangzhou/switzerland-visa/"
+}
+],
+"en_guayaquil_spain-visa": [
+{
+"lang": "en",
+"url": "/en/guayaquil/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/guayaquil/visa-espana/"
+}
+],
+"en_havana_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/havana/belgium-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-habana/visa-belgica/"
+}
+],
+"en_havana_france-visa": [
+{
+"lang": "en",
+"url": "/en/havana/france-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-habana/visa-francia/"
+}
+],
+"en_havana_germany-visa": [
+{
+"lang": "en",
+"url": "/en/havana/germany-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-habana/visa-alemania/"
+}
+],
+"en_havana_italy-visa": [
+{
+"lang": "en",
+"url": "/en/havana/italy-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-habana/visa-italia/"
+}
+],
+"en_havana_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/havana/netherlands-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-habana/visa-paises-bajos/"
+}
+],
+"en_havana_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/havana/portugal-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-habana/visa-portugal/"
+}
+],
+"en_havana_spain-visa": [
+{
+"lang": "en",
+"url": "/en/havana/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-habana/visa-espana/"
+}
+],
+"en_havana_sweden-visa": [
+{
+"lang": "en",
+"url": "/en/havana/sweden-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-habana/visa-suecia/"
+}
+],
+"en_havana_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/havana/switzerland-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-habana/visa-suiza/"
+}
+],
+"en_hong-kong_austria-visa": [
+{
+"lang": "en",
+"url": "/en/hong-kong/austria-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/hong-kong/austria-visa/"
+}
+],
+"en_hong-kong_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/hong-kong/belgium-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/hong-kong/belgium-visa/"
+}
+],
+"en_hong-kong_finland-visa": [
+{
+"lang": "en",
+"url": "/en/hong-kong/finland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/hong-kong/finland-visa/"
+}
+],
+"en_hong-kong_france-visa": [
+{
+"lang": "en",
+"url": "/en/hong-kong/france-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/hong-kong/france-visa/"
+}
+],
+"en_hong-kong_germany-visa": [
+{
+"lang": "en",
+"url": "/en/hong-kong/germany-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/hong-kong/germany-visa/"
+}
+],
+"en_hong-kong_italy-visa": [
+{
+"lang": "en",
+"url": "/en/hong-kong/italy-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/hong-kong/italy-visa/"
+}
+],
+"en_hong-kong_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/hong-kong/netherlands-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/hong-kong/netherlands-visa/"
+}
+],
+"en_hong-kong_spain-visa": [
+{
+"lang": "en",
+"url": "/en/hong-kong/spain-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/hong-kong/spain-visa/"
+}
+],
+"en_hong-kong_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/hong-kong/switzerland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/hong-kong/switzerland-visa/"
+}
+],
+"en_jeddah_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/jeddah/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/jeddah/france-visa/"
+}
+],
+"en_jeddah_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/jeddah/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/jeddah/italy-visa/"
+}
+],
+"en_kaliningrad_lithuania-visa": [
+{
+"lang": "en",
+"url": "/en/kaliningrad/lithuania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/kaliningrad/viza-litva/"
+}
+],
+"en_kazan_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/kazan/hungary-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/kazan/viza-vengriya/"
+}
+],
+"en_kinshasa_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/kinshasa/belgium-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/kinshasa/visa-belgique/"
+}
+],
+"en_kinshasa_greece-visa": [
+{
+"lang": "en",
+"url": "/en/kinshasa/greece-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/kinshasa/visa-grece/"
+}
+],
+"en_kinshasa_spain-visa": [
+{
+"lang": "en",
+"url": "/en/kinshasa/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/kinshasa/visa-espagne/"
+}
+],
+"en_kinshasa_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/kinshasa/switzerland-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/kinshasa/visa-suisse/"
+}
+],
+"en_kuwait-city_austria-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/austria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/austria-visa/"
+}
+],
+"en_kuwait-city_belgium-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/belgium-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/belgium-visa/"
+}
+],
+"en_kuwait-city_bulgaria-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/bulgaria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/bulgaria-visa/"
+}
+],
+"en_kuwait-city_croatia-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/croatia-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/croatia-visa/"
+}
+],
+"en_kuwait-city_czech-republic-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/czech-republic-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/czech-republic-visa/"
+}
+],
+"en_kuwait-city_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/france-visa/"
+}
+],
+"en_kuwait-city_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/germany-visa/"
+}
+],
+"en_kuwait-city_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/greece-visa/"
+}
+],
+"en_kuwait-city_hungary-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/hungary-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/hungary-visa/"
+}
+],
+"en_kuwait-city_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/italy-visa/"
+}
+],
+"en_kuwait-city_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/netherlands-visa/"
+}
+],
+"en_kuwait-city_poland-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/poland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/poland-visa/"
+}
+],
+"en_kuwait-city_spain-visa": [
+{
+"lang": "ar",
+"url": "/ar/kuwait-city/spain-visa/"
+},
+{
+"lang": "en",
+"url": "/en/kuwait-city/spain-visa/"
+}
+],
+"en_la-paz_germany-visa": [
+{
+"lang": "en",
+"url": "/en/la-paz/germany-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-paz/visa-alemania/"
+}
+],
+"en_la-paz_italy-visa": [
+{
+"lang": "en",
+"url": "/en/la-paz/italy-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-paz/visa-italia/"
+}
+],
+"en_la-paz_spain-visa": [
+{
+"lang": "en",
+"url": "/en/la-paz/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/la-paz/visa-espana/"
+}
+],
+"en_libreville_france-visa": [
+{
+"lang": "en",
+"url": "/en/libreville/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/libreville/visa-france/"
+}
+],
+"en_libreville_italy-visa": [
+{
+"lang": "en",
+"url": "/en/libreville/italy-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/libreville/visa-italie/"
+}
+],
+"en_libreville_spain-visa": [
+{
+"lang": "en",
+"url": "/en/libreville/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/libreville/visa-espagne/"
+}
+],
+"en_lome_france-visa": [
+{
+"lang": "en",
+"url": "/en/lome/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/lome/visa-france/"
+}
+],
+"en_lome_germany-visa": [
+{
+"lang": "en",
+"url": "/en/lome/germany-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/lome/visa-allemagne/"
+}
+],
+"en_luanda_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/luanda/belgium-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/luanda/visto-belgica/"
+}
+],
+"en_luanda_france-visa": [
+{
+"lang": "en",
+"url": "/en/luanda/france-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/luanda/visto-franca/"
+}
+],
+"en_luanda_germany-visa": [
+{
+"lang": "en",
+"url": "/en/luanda/germany-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/luanda/visto-alemanha/"
+}
+],
+"en_luanda_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/luanda/hungary-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/luanda/visto-hungria/"
+}
+],
+"en_luanda_italy-visa": [
+{
+"lang": "en",
+"url": "/en/luanda/italy-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/luanda/visto-italia/"
+}
+],
+"en_luanda_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/luanda/netherlands-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/luanda/visto-paises-baixos/"
+}
+],
+"en_luanda_poland-visa": [
+{
+"lang": "en",
+"url": "/en/luanda/poland-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/luanda/visto-polonia/"
+}
+],
+"en_luanda_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/luanda/portugal-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/luanda/visto-portugal/"
+}
+],
+"en_luanda_spain-visa": [
+{
+"lang": "en",
+"url": "/en/luanda/spain-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/luanda/visto-espanha/"
+}
+],
+"en_lubumbashi_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/lubumbashi/belgium-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/lubumbashi/visa-belgique/"
+}
+],
+"en_malabo_france-visa": [
+{
+"lang": "en",
+"url": "/en/malabo/france-visa/"
+},
+{
+"lang": "es",
+"url": "/es/malabo/visa-francia/"
+}
+],
+"en_malabo_spain-visa": [
+{
+"lang": "en",
+"url": "/en/malabo/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/malabo/visa-espana/"
+}
+],
+"en_manama_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/manama/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/manama/france-visa/"
+}
+],
+"en_manama_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/manama/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/manama/germany-visa/"
+}
+],
+"en_manama_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/manama/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/manama/italy-visa/"
+}
+],
+"en_maputo_france-visa": [
+{
+"lang": "en",
+"url": "/en/maputo/france-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/maputo/visto-franca/"
+}
+],
+"en_maputo_germany-visa": [
+{
+"lang": "en",
+"url": "/en/maputo/germany-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/maputo/visto-alemanha/"
+}
+],
+"en_maputo_italy-visa": [
+{
+"lang": "en",
+"url": "/en/maputo/italy-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/maputo/visto-italia/"
+}
+],
+"en_maputo_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/maputo/netherlands-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/maputo/visto-paises-baixos/"
+}
+],
+"en_maputo_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/maputo/portugal-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/maputo/visto-portugal/"
+}
+],
+"en_maputo_spain-visa": [
+{
+"lang": "en",
+"url": "/en/maputo/spain-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/maputo/visto-espanha/"
+}
+],
+"en_mexico-city_france-visa": [
+{
+"lang": "en",
+"url": "/en/mexico-city/france-visa/"
+},
+{
+"lang": "es",
+"url": "/es/ciudad-de-mexico/visa-francia/"
+}
+],
+"en_mexico-city_spain-visa": [
+{
+"lang": "en",
+"url": "/en/mexico-city/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/ciudad-de-mexico/visa-espana/"
+}
+],
+"en_minsk_bulgaria-visa": [
+{
+"lang": "en",
+"url": "/en/minsk/bulgaria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/minsk/viza-bolgariya/"
+}
+],
+"en_minsk_france-visa": [
+{
+"lang": "en",
+"url": "/en/minsk/france-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/minsk/viza-franciya/"
+}
+],
+"en_minsk_germany-visa": [
+{
+"lang": "en",
+"url": "/en/minsk/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/minsk/viza-germaniya/"
+}
+],
+"en_minsk_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/minsk/hungary-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/minsk/viza-vengriya/"
+}
+],
+"en_minsk_lithuania-visa": [
+{
+"lang": "en",
+"url": "/en/minsk/lithuania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/minsk/viza-litva/"
+}
+],
+"en_minsk_poland-visa": [
+{
+"lang": "en",
+"url": "/en/minsk/poland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/minsk/viza-polsha/"
+}
+],
+"en_minsk_romania-visa": [
+{
+"lang": "en",
+"url": "/en/minsk/romania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/minsk/viza-rumyniya/"
+}
+],
+"en_minsk_slovakia-visa": [
+{
+"lang": "en",
+"url": "/en/minsk/slovakia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/minsk/viza-slovakiya/"
+}
+],
+"en_montreal_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/montreal/belgium-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/montreal/visa-belgique/"
+}
+],
+"en_montreal_france-visa": [
+{
+"lang": "en",
+"url": "/en/montreal/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/montreal/visa-france/"
+}
+],
+"en_montreal_italy-visa": [
+{
+"lang": "en",
+"url": "/en/montreal/italy-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/montreal/visa-italie/"
+}
+],
+"en_montreal_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/montreal/portugal-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/montreal/visa-portugal/"
+}
+],
+"en_montreal_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/montreal/switzerland-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/montreal/visa-suisse/"
+}
+],
+"en_moroni_france-visa": [
+{
+"lang": "en",
+"url": "/en/moroni/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/moroni/visa-france/"
+}
+],
+"en_moscow_austria-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/austria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-avstriya/"
+}
+],
+"en_moscow_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/belgium-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-belgiya/"
+}
+],
+"en_moscow_bulgaria-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/bulgaria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-bolgariya/"
+}
+],
+"en_moscow_croatia-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/croatia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-horvatiya/"
+}
+],
+"en_moscow_estonia-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/estonia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-estoniya/"
+}
+],
+"en_moscow_finland-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/finland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-finlyandiya/"
+}
+],
+"en_moscow_germany-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-germaniya/"
+}
+],
+"en_moscow_greece-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/greece-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-greciya/"
+}
+],
+"en_moscow_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/hungary-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-vengriya/"
+}
+],
+"en_moscow_italy-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/italy-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-italiya/"
+}
+],
+"en_moscow_latvia-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/latvia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-latviya/"
+}
+],
+"en_moscow_lithuania-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/lithuania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-litva/"
+}
+],
+"en_moscow_luxembourg-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/luxembourg-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-lyuksemburg/"
+}
+],
+"en_moscow_malta-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/malta-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-malta/"
+}
+],
+"en_moscow_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/netherlands-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-niderlandy/"
+}
+],
+"en_moscow_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/portugal-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-portugaliya/"
+}
+],
+"en_moscow_slovakia-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/slovakia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-slovakiya/"
+}
+],
+"en_moscow_slovenia-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/slovenia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-sloveniya/"
+}
+],
+"en_moscow_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/moscow/switzerland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-shveycariya/"
+}
+],
+"en_muscat_austria-visa": [
+{
+"lang": "ar",
+"url": "/ar/muscat/austria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/muscat/austria-visa/"
+}
+],
+"en_muscat_france-visa": [
+{
+"lang": "ar",
+"url": "/ar/muscat/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/muscat/france-visa/"
+}
+],
+"en_muscat_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/muscat/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/muscat/germany-visa/"
+}
+],
+"en_muscat_hungary-visa": [
+{
+"lang": "ar",
+"url": "/ar/muscat/hungary-visa/"
+},
+{
+"lang": "en",
+"url": "/en/muscat/hungary-visa/"
+}
+],
+"en_muscat_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/muscat/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/muscat/italy-visa/"
+}
+],
+"en_muscat_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/muscat/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/muscat/netherlands-visa/"
+}
+],
+"en_muscat_spain-visa": [
+{
+"lang": "ar",
+"url": "/ar/muscat/spain-visa/"
+},
+{
+"lang": "en",
+"url": "/en/muscat/spain-visa/"
+}
+],
+"en_ndjamena_france-visa": [
+{
+"lang": "en",
+"url": "/en/ndjamena/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/ndjamena/visa-france/"
+}
+],
+"en_niamey_spain-visa": [
+{
+"lang": "en",
+"url": "/en/niamey/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/niamey/visa-espagne/"
+}
+],
+"en_nouakchott_france-visa": [
+{
+"lang": "en",
+"url": "/en/nouakchott/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/nouakchott/visa-france/"
+}
+],
+"en_nouakchott_germany-visa": [
+{
+"lang": "en",
+"url": "/en/nouakchott/germany-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/nouakchott/visa-allemagne/"
+}
+],
+"en_nouakchott_spain-visa": [
+{
+"lang": "en",
+"url": "/en/nouakchott/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/nouakchott/visa-espagne/"
+}
+],
+"en_novorossiysk_greece-visa": [
+{
+"lang": "en",
+"url": "/en/novorossiysk/greece-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/novorossiysk/viza-greciya/"
+}
+],
+"en_ouagadougou_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/ouagadougou/belgium-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/ouagadougou/visa-belgique/"
+}
+],
+"en_ouagadougou_france-visa": [
+{
+"lang": "en",
+"url": "/en/ouagadougou/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/ouagadougou/visa-france/"
+}
+],
+"en_ouagadougou_germany-visa": [
+{
+"lang": "en",
+"url": "/en/ouagadougou/germany-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/ouagadougou/visa-allemagne/"
+}
+],
+"en_panama-city_spain-visa": [
+{
+"lang": "en",
+"url": "/en/panama-city/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/ciudad-de-panama/visa-espana/"
+}
+],
+"en_pointe-noire_france-visa": [
+{
+"lang": "en",
+"url": "/en/pointe-noire/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/pointe-noire/visa-france/"
+}
+],
+"en_port-au-prince_france-visa": [
+{
+"lang": "en",
+"url": "/en/port-au-prince/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/port-au-prince/visa-france/"
+}
+],
+"en_port-au-prince_spain-visa": [
+{
+"lang": "en",
+"url": "/en/port-au-prince/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/port-au-prince/visa-espagne/"
+}
+],
+"en_praia_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/praia/portugal-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/praia/visto-portugal/"
+}
+],
+"en_praia_spain-visa": [
+{
+"lang": "en",
+"url": "/en/praia/spain-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/praia/visto-espanha/"
+}
+],
+"en_quito_france-visa": [
+{
+"lang": "en",
+"url": "/en/quito/france-visa/"
+},
+{
+"lang": "es",
+"url": "/es/quito/visa-francia/"
+}
+],
+"en_quito_germany-visa": [
+{
+"lang": "en",
+"url": "/en/quito/germany-visa/"
+},
+{
+"lang": "es",
+"url": "/es/quito/visa-alemania/"
+}
+],
+"en_quito_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/quito/hungary-visa/"
+},
+{
+"lang": "es",
+"url": "/es/quito/visa-hungria/"
+}
+],
+"en_quito_spain-visa": [
+{
+"lang": "en",
+"url": "/en/quito/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/quito/visa-espana/"
+}
+],
+"en_quito_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/quito/switzerland-visa/"
+},
+{
+"lang": "es",
+"url": "/es/quito/visa-suiza/"
+}
+],
+"en_ramallah_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/ramallah/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/ramallah/germany-visa/"
+}
+],
+"en_ramallah_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/ramallah/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/ramallah/netherlands-visa/"
+}
+],
+"en_ramallah_switzerland-visa": [
+{
+"lang": "ar",
+"url": "/ar/ramallah/switzerland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/ramallah/switzerland-visa/"
+}
+],
+"en_riyadh_austria-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/austria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/austria-visa/"
+}
+],
+"en_riyadh_belgium-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/belgium-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/belgium-visa/"
+}
+],
+"en_riyadh_bulgaria-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/bulgaria-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/bulgaria-visa/"
+}
+],
+"en_riyadh_czech-republic-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/czech-republic-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/czech-republic-visa/"
+}
+],
+"en_riyadh_denmark-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/denmark-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/denmark-visa/"
+}
+],
+"en_riyadh_germany-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/germany-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/germany-visa/"
+}
+],
+"en_riyadh_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/greece-visa/"
+}
+],
+"en_riyadh_hungary-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/hungary-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/hungary-visa/"
+}
+],
+"en_riyadh_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/italy-visa/"
+}
+],
+"en_riyadh_malta-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/malta-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/malta-visa/"
+}
+],
+"en_riyadh_netherlands-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/netherlands-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/netherlands-visa/"
+}
+],
+"en_riyadh_poland-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/poland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/poland-visa/"
+}
+],
+"en_riyadh_portugal-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/portugal-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/portugal-visa/"
+}
+],
+"en_riyadh_spain-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/spain-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/spain-visa/"
+}
+],
+"en_riyadh_sweden-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/sweden-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/sweden-visa/"
+}
+],
+"en_riyadh_switzerland-visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/switzerland-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/switzerland-visa/"
+}
+],
+"en_santa-cruz_spain-visa": [
+{
+"lang": "en",
+"url": "/en/santa-cruz/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/santa-cruz/visa-espana/"
+}
+],
+"en_santiago_spain-visa": [
+{
+"lang": "en",
+"url": "/en/santiago/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/santiago/visa-espana/"
+}
+],
+"en_santo-domingo_france-visa": [
+{
+"lang": "en",
+"url": "/en/santo-domingo/france-visa/"
+},
+{
+"lang": "es",
+"url": "/es/santo-domingo/visa-francia/"
+}
+],
+"en_santo-domingo_germany-visa": [
+{
+"lang": "en",
+"url": "/en/santo-domingo/germany-visa/"
+},
+{
+"lang": "es",
+"url": "/es/santo-domingo/visa-alemania/"
+}
+],
+"en_santo-domingo_italy-visa": [
+{
+"lang": "en",
+"url": "/en/santo-domingo/italy-visa/"
+},
+{
+"lang": "es",
+"url": "/es/santo-domingo/visa-italia/"
+}
+],
+"en_santo-domingo_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/santo-domingo/netherlands-visa/"
+},
+{
+"lang": "es",
+"url": "/es/santo-domingo/visa-paises-bajos/"
+}
+],
+"en_santo-domingo_spain-visa": [
+{
+"lang": "en",
+"url": "/en/santo-domingo/spain-visa/"
+},
+{
+"lang": "es",
+"url": "/es/santo-domingo/visa-espana/"
+}
+],
+"en_santo-domingo_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/santo-domingo/switzerland-visa/"
+},
+{
+"lang": "es",
+"url": "/es/santo-domingo/visa-suiza/"
+}
+],
+"en_sao-tome_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/sao-tome/portugal-visa/"
+},
+{
+"lang": "pt",
+"url": "/pt/sao-tome/visto-portugal/"
+}
+],
+"en_shanghai_austria-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/austria-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/austria-visa/"
+}
+],
+"en_shanghai_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/belgium-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/belgium-visa/"
+}
+],
+"en_shanghai_bulgaria-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/bulgaria-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/bulgaria-visa/"
+}
+],
+"en_shanghai_czech-republic-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/czech-republic-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/czech-republic-visa/"
+}
+],
+"en_shanghai_denmark-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/denmark-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/denmark-visa/"
+}
+],
+"en_shanghai_finland-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/finland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/finland-visa/"
+}
+],
+"en_shanghai_france-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/france-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/france-visa/"
+}
+],
+"en_shanghai_germany-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/germany-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/germany-visa/"
+}
+],
+"en_shanghai_greece-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/greece-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/greece-visa/"
+}
+],
+"en_shanghai_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/hungary-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/hungary-visa/"
+}
+],
+"en_shanghai_italy-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/italy-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/italy-visa/"
+}
+],
+"en_shanghai_luxembourg-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/luxembourg-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/luxembourg-visa/"
+}
+],
+"en_shanghai_malta-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/malta-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/malta-visa/"
+}
+],
+"en_shanghai_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/netherlands-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/netherlands-visa/"
+}
+],
+"en_shanghai_norway-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/norway-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/norway-visa/"
+}
+],
+"en_shanghai_poland-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/poland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/poland-visa/"
+}
+],
+"en_shanghai_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/portugal-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/portugal-visa/"
+}
+],
+"en_shanghai_romania-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/romania-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/romania-visa/"
+}
+],
+"en_shanghai_slovakia-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/slovakia-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/slovakia-visa/"
+}
+],
+"en_shanghai_spain-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/spain-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/spain-visa/"
+}
+],
+"en_shanghai_sweden-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/sweden-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/sweden-visa/"
+}
+],
+"en_shanghai_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/shanghai/switzerland-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shanghai/switzerland-visa/"
+}
+],
+"en_shenyang_france-visa": [
+{
+"lang": "en",
+"url": "/en/shenyang/france-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shenyang/france-visa/"
+}
+],
+"en_shenyang_germany-visa": [
+{
+"lang": "en",
+"url": "/en/shenyang/germany-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/shenyang/germany-visa/"
+}
+],
+"en_st-petersburg_bulgaria-visa": [
+{
+"lang": "en",
+"url": "/en/st-petersburg/bulgaria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/sankt-peterburg/viza-bolgariya/"
+}
+],
+"en_st-petersburg_greece-visa": [
+{
+"lang": "en",
+"url": "/en/st-petersburg/greece-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/sankt-peterburg/viza-greciya/"
+}
+],
+"en_st-petersburg_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/st-petersburg/hungary-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/sankt-peterburg/viza-vengriya/"
+}
+],
+"en_st-petersburg_italy-visa": [
+{
+"lang": "en",
+"url": "/en/st-petersburg/italy-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/sankt-peterburg/viza-italiya/"
+}
+],
+"en_st-petersburg_spain-visa": [
+{
+"lang": "en",
+"url": "/en/st-petersburg/spain-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/sankt-peterburg/viza-ispaniya/"
+}
+],
+"en_tashkent_bulgaria-visa": [
+{
+"lang": "en",
+"url": "/en/tashkent/bulgaria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tashkent/viza-bolgariya/"
+}
+],
+"en_tashkent_czech-republic-visa": [
+{
+"lang": "en",
+"url": "/en/tashkent/czech-republic-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tashkent/viza-chehiya/"
+}
+],
+"en_tashkent_france-visa": [
+{
+"lang": "en",
+"url": "/en/tashkent/france-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tashkent/viza-franciya/"
+}
+],
+"en_tashkent_germany-visa": [
+{
+"lang": "en",
+"url": "/en/tashkent/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tashkent/viza-germaniya/"
+}
+],
+"en_tashkent_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/tashkent/hungary-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tashkent/viza-vengriya/"
+}
+],
+"en_tashkent_italy-visa": [
+{
+"lang": "en",
+"url": "/en/tashkent/italy-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tashkent/viza-italiya/"
+}
+],
+"en_tashkent_latvia-visa": [
+{
+"lang": "en",
+"url": "/en/tashkent/latvia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tashkent/viza-latviya/"
+}
+],
+"en_tashkent_poland-visa": [
+{
+"lang": "en",
+"url": "/en/tashkent/poland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tashkent/viza-polsha/"
+}
+],
+"en_tashkent_slovakia-visa": [
+{
+"lang": "en",
+"url": "/en/tashkent/slovakia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tashkent/viza-slovakiya/"
+}
+],
+"en_tbilisi_austria-visa": [
+{
+"lang": "en",
+"url": "/en/tbilisi/austria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tbilisi/viza-avstriya/"
+}
+],
+"en_tbilisi_france-visa": [
+{
+"lang": "en",
+"url": "/en/tbilisi/france-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tbilisi/viza-franciya/"
+}
+],
+"en_tbilisi_germany-visa": [
+{
+"lang": "en",
+"url": "/en/tbilisi/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tbilisi/viza-germaniya/"
+}
+],
+"en_tbilisi_latvia-visa": [
+{
+"lang": "en",
+"url": "/en/tbilisi/latvia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tbilisi/viza-latviya/"
+}
+],
+"en_tbilisi_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/tbilisi/netherlands-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tbilisi/viza-niderlandy/"
+}
+],
+"en_tbilisi_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/tbilisi/switzerland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tbilisi/viza-shveycariya/"
+}
+],
+"en_tripoli_greece-visa": [
+{
+"lang": "ar",
+"url": "/ar/tripoli/greece-visa/"
+},
+{
+"lang": "en",
+"url": "/en/tripoli/greece-visa/"
+}
+],
+"en_tripoli_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/tripoli/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/tripoli/italy-visa/"
+}
+],
+"en_tripoli_malta-visa": [
+{
+"lang": "ar",
+"url": "/ar/tripoli/malta-visa/"
+},
+{
+"lang": "en",
+"url": "/en/tripoli/malta-visa/"
+}
+],
+"en_tripoli_spain-visa": [
+{
+"lang": "ar",
+"url": "/ar/tripoli/spain-visa/"
+},
+{
+"lang": "en",
+"url": "/en/tripoli/spain-visa/"
+}
+],
+"en_tunis_austria-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/austria-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-autriche/"
+}
+],
+"en_tunis_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/belgium-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-belgique/"
+}
+],
+"en_tunis_czech-republic-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/czech-republic-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-republique-tcheque/"
+}
+],
+"en_tunis_finland-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/finland-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-finlande/"
+}
+],
+"en_tunis_france-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-france/"
+}
+],
+"en_tunis_germany-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/germany-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-allemagne/"
+}
+],
+"en_tunis_greece-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/greece-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-grece/"
+}
+],
+"en_tunis_italy-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/italy-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-italie/"
+}
+],
+"en_tunis_malta-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/malta-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-malte/"
+}
+],
+"en_tunis_netherlands-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/netherlands-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-pays-bas/"
+}
+],
+"en_tunis_poland-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/poland-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-pologne/"
+}
+],
+"en_tunis_portugal-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/portugal-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-portugal/"
+}
+],
+"en_tunis_romania-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/romania-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-roumanie/"
+}
+],
+"en_tunis_spain-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-espagne/"
+}
+],
+"en_tunis_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/tunis/switzerland-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/tunis/visa-suisse/"
+}
+],
+"en_vitebsk_latvia-visa": [
+{
+"lang": "en",
+"url": "/en/vitebsk/latvia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/vitebsk/viza-latviya/"
+}
+],
+"en_wuhan_france-visa": [
+{
+"lang": "en",
+"url": "/en/wuhan/france-visa/"
+},
+{
+"lang": "zh",
+"url": "/zh/wuhan/france-visa/"
+}
+],
+"en_yaounde_belgium-visa": [
+{
+"lang": "en",
+"url": "/en/yaounde/belgium-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/yaounde/visa-belgique/"
+}
+],
+"en_yaounde_france-visa": [
+{
+"lang": "en",
+"url": "/en/yaounde/france-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/yaounde/visa-france/"
+}
+],
+"en_yaounde_germany-visa": [
+{
+"lang": "en",
+"url": "/en/yaounde/germany-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/yaounde/visa-allemagne/"
+}
+],
+"en_yaounde_italy-visa": [
+{
+"lang": "en",
+"url": "/en/yaounde/italy-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/yaounde/visa-italie/"
+}
+],
+"en_yaounde_spain-visa": [
+{
+"lang": "en",
+"url": "/en/yaounde/spain-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/yaounde/visa-espagne/"
+}
+],
+"en_yaounde_switzerland-visa": [
+{
+"lang": "en",
+"url": "/en/yaounde/switzerland-visa/"
+},
+{
+"lang": "fr",
+"url": "/fr/yaounde/visa-suisse/"
+}
+],
+"en_yekaterinburg_hungary-visa": [
+{
+"lang": "en",
+"url": "/en/yekaterinburg/hungary-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/ekaterinburg/viza-vengriya/"
+}
+],
+"en_yerevan_bulgaria-visa": [
+{
+"lang": "en",
+"url": "/en/yerevan/bulgaria-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/erevan/viza-bolgariya/"
+}
+],
+"en_yerevan_czech-republic-visa": [
+{
+"lang": "en",
+"url": "/en/yerevan/czech-republic-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/erevan/viza-chehiya/"
+}
+],
+"en_yerevan_france-visa": [
+{
+"lang": "en",
+"url": "/en/yerevan/france-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/erevan/viza-franciya/"
+}
+],
+"en_yerevan_germany-visa": [
+{
+"lang": "en",
+"url": "/en/yerevan/germany-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/erevan/viza-germaniya/"
+}
+],
+"en_yerevan_greece-visa": [
+{
+"lang": "en",
+"url": "/en/yerevan/greece-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/erevan/viza-greciya/"
+}
+],
+"en_yerevan_italy-visa": [
+{
+"lang": "en",
+"url": "/en/yerevan/italy-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/erevan/viza-italiya/"
+}
+],
+"en_yerevan_lithuania-visa": [
+{
+"lang": "en",
+"url": "/en/yerevan/lithuania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/erevan/viza-litva/"
+}
+],
+"en_yerevan_poland-visa": [
+{
+"lang": "en",
+"url": "/en/yerevan/poland-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/erevan/viza-polsha/"
+}
+],
+"en_yerevan_romania-visa": [
+{
+"lang": "en",
+"url": "/en/yerevan/romania-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/erevan/viza-rumyniya/"
+}
+],
+"en_yerevan_slovakia-visa": [
+{
+"lang": "en",
+"url": "/en/yerevan/slovakia-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/erevan/viza-slovakiya/"
+}
+],
+"frankfurt_national_visa": [
+{
+"lang": "de-DE",
+"url": "/de/frankfurt/nationales-visum/"
+},
+{
+"lang": "en",
+"url": "/en/frankfurt/national-visa/"
+},
+{
+"lang": "it",
+"url": "/it/francoforte/visto-nazionale/"
+}
+],
+"frankfurt_passport": [
+{
+"lang": "de-DE",
+"url": "/de/frankfurt/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/frankfurt/passport/"
+},
+{
+"lang": "it",
+"url": "/it/francoforte/passaporto/"
+}
+],
+"geneve_passeport": [
+{
+"lang": "de-CH",
+"url": "/de/genf/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/geneva/passport/"
+},
+{
+"lang": "fr-CH",
+"url": "/fr/geneve/passeport/"
+},
+{
+"lang": "it",
+"url": "/it/ginevra/passaporto/"
+}
+],
+"hague_passport": [
+{
+"lang": "en",
+"url": "/en/the-hague/passport/"
+},
+{
+"lang": "it",
+"url": "/it/l-aja/passaporto/"
+},
+{
+"lang": "nl-NL",
+"url": "/nl/den-haag/paspoort/"
+}
+],
+"hannover_reisepass": [
+{
+"lang": "de-DE",
+"url": "/de/hannover/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/hanover/passport/"
+},
+{
+"lang": "it",
+"url": "/it/hannover/passaporto/"
+}
+],
+"home": [
+{
+"lang": "en",
+"url": "/"
+},
+{
+"lang": "it",
+"url": "/it/"
+}
+],
+"houston_citizenship": [
+{
+"lang": "en-US",
+"url": "/en/houston/citizenship/"
+},
+{
+"lang": "it",
+"url": "/it/houston/cittadinanza/"
+}
+],
+"houston_passport": [
+{
+"lang": "en-US",
+"url": "/en/houston/passport/"
+},
+{
+"lang": "it",
+"url": "/it/houston/passaporto/"
+}
+],
+"jerusalem_visa": [
+{
+"lang": "ar",
+"url": "/ar/jerusalem/visa/"
+},
+{
+"lang": "en",
+"url": "/en/jerusalem/visa/"
+},
+{
+"lang": "he",
+"url": "/he/jerusalem/visa/"
+},
+{
+"lang": "it",
+"url": "/it/gerusalemme/visto/"
+}
+],
+"johannesburg_passport": [
+{
+"lang": "en-ZA",
+"url": "/en/johannesburg/passport/"
+},
+{
+"lang": "it",
+"url": "/it/johannesburg/passaporto/"
+}
+],
+"koeln_passport": [
+{
+"lang": "de-DE",
+"url": "/de/koeln/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/cologne/passport/"
+},
+{
+"lang": "it",
+"url": "/it/colonia/passaporto/"
+}
+],
+"lagos_dov": [
+{
+"lang": "en-NG",
+"url": "/en/lagos/declaration-of-value/"
+},
+{
+"lang": "it",
+"url": "/it/lagos/dichiarazione-valore/"
+}
+],
+"laplata_ciudadania": [
+{
+"lang": "en",
+"url": "/en/la-plata/citizenship/"
+},
+{
+"lang": "es-AR",
+"url": "/es/la-plata/ciudadania/"
+},
+{
+"lang": "it",
+"url": "/it/la-plata/cittadinanza/"
+}
+],
+"laplata_pasaporte": [
+{
+"lang": "en",
+"url": "/en/la-plata/passport/"
+},
+{
+"lang": "es-AR",
+"url": "/es/la-plata/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/la-plata/passaporto/"
+}
+],
+"lisboa_passaporte": [
+{
+"lang": "en",
+"url": "/en/lisbon/passport/"
+},
+{
+"lang": "it",
+"url": "/it/lisbona/passaporto/"
+},
+{
+"lang": "pt-PT",
+"url": "/pt/lisboa/passaporte/"
+}
+],
+"lisboa_visto_nacional": [
+{
+"lang": "en",
+"url": "/en/lisbon/national-visa/"
+},
+{
+"lang": "it",
+"url": "/it/lisbona/visto-nazionale/"
+},
+{
+"lang": "pt-PT",
+"url": "/pt/lisboa/visto-nacional/"
+}
+],
+"lisbon_brazil_passport": [
+{
+"lang": "en",
+"url": "/en/lisbon/brazilian-passport/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/lisboa/passaporte-brasileiro/"
+}
+],
+"lomas_ciudadania": [
+{
+"lang": "en",
+"url": "/en/lomas-de-zamora/citizenship/"
+},
+{
+"lang": "es-AR",
+"url": "/es/lomas-de-zamora/ciudadania/"
+},
+{
+"lang": "it",
+"url": "/it/lomas-de-zamora/cittadinanza/"
+}
+],
+"lomas_pasaporte": [
+{
+"lang": "en",
+"url": "/en/lomas-de-zamora/passport/"
+},
+{
+"lang": "es-AR",
+"url": "/es/lomas-de-zamora/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/lomas-de-zamora/passaporto/"
+}
+],
+"london_cie": [
+{
+"lang": "en",
+"url": "/en/london/id-card/"
+},
+{
+"lang": "it",
+"url": "/it/londra/carta-identita/"
+}
+],
+"london_citizenship": [
+{
+"lang": "en-GB",
+"url": "/en/london/citizenship/"
+},
+{
+"lang": "it",
+"url": "/it/londra/cittadinanza/"
+}
+],
+"london_marriage": [
+{
+"lang": "en-GB",
+"url": "/en/london/marriage-banns/"
+},
+{
+"lang": "it",
+"url": "/it/londra/pubblicazioni-matrimonio/"
+}
+],
+"london_passport": [
+{
+"lang": "en-GB",
+"url": "/en/london/passport/"
+},
+{
+"lang": "it",
+"url": "/it/londra/passaporto/"
+}
+],
+"losangeles_citizenship": [
+{
+"lang": "en-US",
+"url": "/en/los-angeles/citizenship/"
+},
+{
+"lang": "it",
+"url": "/it/los-angeles/cittadinanza/"
+}
+],
+"losangeles_passport": [
+{
+"lang": "en-US",
+"url": "/en/los-angeles/passport/"
+},
+{
+"lang": "it",
+"url": "/it/los-angeles/passaporto/"
+}
+],
+"lugano_cie": [
+{
+"lang": "de-CH",
+"url": "/de/lugano/identitaetskarte/"
+},
+{
+"lang": "en",
+"url": "/en/lugano/id-card/"
+},
+{
+"lang": "fr-CH",
+"url": "/fr/lugano/carte-identite/"
+},
+{
+"lang": "it-CH",
+"url": "/it/lugano/carta-identita/"
+}
+],
+"lugano_passaporto": [
+{
+"lang": "de-CH",
+"url": "/de/lugano/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/lugano/passport/"
+},
+{
+"lang": "fr-CH",
+"url": "/fr/lugano/passeport/"
+},
+{
+"lang": "it-CH",
+"url": "/it/lugano/passaporto/"
+}
+],
+"manchester_cie": [
+{
+"lang": "en-GB",
+"url": "/en/manchester/id-card/"
+},
+{
+"lang": "it",
+"url": "/it/manchester/carta-identita/"
+}
+],
+"manchester_passport": [
+{
+"lang": "en",
+"url": "/en/manchester/passport/"
+},
+{
+"lang": "it",
+"url": "/it/manchester/passaporto/"
+}
+],
+"mardelplata_pasaporte": [
+{
+"lang": "en",
+"url": "/en/mar-del-plata/passport/"
+},
+{
+"lang": "es-AR",
+"url": "/es/mar-del-plata/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/mar-del-plata/passaporto/"
+}
+],
+"marseille_passeport": [
+{
+"lang": "en",
+"url": "/en/marseille/passport/"
+},
+{
+"lang": "fr-FR",
+"url": "/fr/marseille/passeport/"
+},
+{
+"lang": "it",
+"url": "/it/marsiglia/passaporto/"
+}
+],
+"mdp_ciudadania": [
+{
+"lang": "en",
+"url": "/en/mar-del-plata/citizenship/"
+},
+{
+"lang": "es-AR",
+"url": "/es/mar-del-plata/ciudadania/"
+},
+{
+"lang": "it",
+"url": "/it/mar-del-plata/cittadinanza/"
+}
+],
+"melbourne_passport": [
+{
+"lang": "en",
+"url": "/en/melbourne/passport/"
+},
+{
+"lang": "it",
+"url": "/it/melbourne/passaporto/"
+}
+],
+"mendoza_ciudadania": [
+{
+"lang": "en",
+"url": "/en/mendoza/citizenship/"
+},
+{
+"lang": "es-AR",
+"url": "/es/mendoza/ciudadania/"
+},
+{
+"lang": "it",
+"url": "/it/mendoza/cittadinanza/"
+}
+],
+"mendoza_pasaporte": [
+{
+"lang": "en",
+"url": "/en/mendoza/passport/"
+},
+{
+"lang": "es-AR",
+"url": "/es/mendoza/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/mendoza/passaporto/"
+}
+],
+"miami_passport": [
+{
+"lang": "en-US",
+"url": "/en/miami/passport/"
+},
+{
+"lang": "it",
+"url": "/it/miami/passaporto/"
+}
+],
+"minsk_national_visa": [
+{
+"lang": "be",
+"url": "/be/minsk/natsyyanalnaya-viza/"
+},
+{
+"lang": "en",
+"url": "/en/minsk/national-visa/"
+},
+{
+"lang": "it",
+"url": "/it/minsk/visto-nazionale/"
+},
+{
+"lang": "ru",
+"url": "/ru/minsk/nacionalnaya-viza/"
+}
+],
+"montevideo_estado_civil": [
+{
+"lang": "en",
+"url": "/en/montevideo/civil-status/"
+},
+{
+"lang": "es-UY",
+"url": "/es/montevideo/estado-civil/"
+},
+{
+"lang": "it",
+"url": "/it/montevideo/stato-civile/"
+}
+],
+"montevideo_pasaporte": [
+{
+"lang": "en",
+"url": "/en/montevideo/passport/"
+},
+{
+"lang": "es-AR",
+"url": "/es/montevideo/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/montevideo/passaporto/"
+}
+],
+"moron_ciudadania": [
+{
+"lang": "en",
+"url": "/en/moron/citizenship/"
+},
+{
+"lang": "es-AR",
+"url": "/es/moron/ciudadania/"
+},
+{
+"lang": "it",
+"url": "/it/moron/cittadinanza/"
+}
+],
+"moron_pasaporte": [
+{
+"lang": "en",
+"url": "/en/moron/passport/"
+},
+{
+"lang": "es-AR",
+"url": "/es/moron/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/moron/passaporto/"
+}
+],
+"moscow_france_visa": [
+{
+"lang": "en",
+"url": "/en/moscow/france-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-franciya/"
+}
+],
+"moscow_passport": [
+{
+"lang": "en",
+"url": "/en/moscow/passport/"
+},
+{
+"lang": "it",
+"url": "/it/mosca/passaporto/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/pasport/"
+}
+],
+"moscow_spain_visa": [
+{
+"lang": "en",
+"url": "/en/moscow/spain-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/moskva/viza-ispaniya/"
+}
+],
+"muenchen_passport": [
+{
+"lang": "de-DE",
+"url": "/de/muenchen/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/munich/passport/"
+},
+{
+"lang": "it",
+"url": "/it/monaco-di-baviera/passaporto/"
+}
+],
+"newdelhi_dov": [
+{
+"lang": "en-IN",
+"url": "/en/new-delhi/declaration-of-value/"
+},
+{
+"lang": "hi",
+"url": "/hi/new-delhi/declaration-of-value/"
+},
+{
+"lang": "it",
+"url": "/it/nuova-delhi/dichiarazione-valore/"
+}
+],
+"newyork_passport": [
+{
+"lang": "en-US",
+"url": "/en/new-york/passport/"
+},
+{
+"lang": "it",
+"url": "/it/new-york/passaporto/"
+}
+],
+"nice_passeport": [
+{
+"lang": "en",
+"url": "/en/nice/passport/"
+},
+{
+"lang": "fr-FR",
+"url": "/fr/nice/passeport/"
+},
+{
+"lang": "it",
+"url": "/it/nizza/passaporto/"
+}
+],
+"nicosia_national_visa": [
+{
+"lang": "el",
+"url": "/el/lefkosia/ethniki-visa/"
+},
+{
+"lang": "en",
+"url": "/en/nicosia/national-visa/"
+},
+{
+"lang": "it",
+"url": "/it/nicosia/visto-nazionale/"
+},
+{
+"lang": "ru",
+"url": "/ru/nikosiya/nacionalnaya-viza/"
+},
+{
+"lang": "tr",
+"url": "/tr/lefkosa/ulusal-vize/"
+}
+],
+"nicosia_schengen": [
+{
+"lang": "el",
+"url": "/el/lefkosia/visa-schengen/"
+},
+{
+"lang": "en",
+"url": "/en/nicosia/schengen-visa/"
+},
+{
+"lang": "it",
+"url": "/it/nicosia/visto-schengen/"
+},
+{
+"lang": "ru",
+"url": "/ru/nikosiya/shengen/"
+},
+{
+"lang": "tr",
+"url": "/tr/lefkosa/schengen-vizesi/"
+},
+{
+"lang": "zh-CN",
+"url": "/zh/nicosia/schengen-visa/"
+}
+],
+"panama_servicios": [
+{
+"lang": "en",
+"url": "/en/panama-city/consular-services/"
+},
+{
+"lang": "es-PA",
+"url": "/es/panama/servicios-consulares/"
+},
+{
+"lang": "it",
+"url": "/it/panama/servizi-consolari/"
+}
+],
+"paris_passeport": [
+{
+"lang": "en",
+"url": "/en/paris/passport/"
+},
+{
+"lang": "fr-FR",
+"url": "/fr/paris/passeport/"
+},
+{
+"lang": "it",
+"url": "/it/parigi/passaporto/"
+}
+],
+"paris_visa_national": [
+{
+"lang": "en",
+"url": "/en/paris/national-visa/"
+},
+{
+"lang": "fr-FR",
+"url": "/fr/paris/visa-national/"
+},
+{
+"lang": "it",
+"url": "/it/parigi/visto-nazionale/"
+}
+],
+"perth_passport": [
+{
+"lang": "en-AU",
+"url": "/en/perth/passport/"
+},
+{
+"lang": "it",
+"url": "/it/perth/passaporto/"
+}
+],
+"podgorica_visa": [
+{
+"lang": "en",
+"url": "/en/podgorica/visa/"
+},
+{
+"lang": "it",
+"url": "/it/podgorica/visto/"
+},
+{
+"lang": "ru",
+"url": "/ru/podgorica/viza/"
+},
+{
+"lang": "sr-Latn-ME",
+"url": "/sr/podgorica/viza/"
+}
+],
+"quito_visa_familiar": [
+{
+"lang": "en",
+"url": "/en/quito/family-visa/"
+},
+{
+"lang": "es-EC",
+"url": "/es/quito/visa-familiar/"
+},
+{
+"lang": "it",
+"url": "/it/quito/visto-famiglia/"
+}
+],
+"recife_passaporte": [
+{
+"lang": "en",
+"url": "/en/recife/passport/"
+},
+{
+"lang": "it",
+"url": "/it/recife/passaporto/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/recife/passaporte/"
+}
+],
+"rio_cidadania": [
+{
+"lang": "en",
+"url": "/en/rio-de-janeiro/citizenship/"
+},
+{
+"lang": "it",
+"url": "/it/rio-de-janeiro/cittadinanza/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/rio-de-janeiro/cidadania/"
+}
+],
+"rio_passaporte": [
+{
+"lang": "en",
+"url": "/en/rio-de-janeiro/passport/"
+},
+{
+"lang": "it",
+"url": "/it/rio-de-janeiro/passaporto/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/rio-de-janeiro/passaporte/"
+}
+],
+"riyadh_france_visa": [
+{
+"lang": "ar",
+"url": "/ar/riyadh/france-visa/"
+},
+{
+"lang": "en",
+"url": "/en/riyadh/france-visa/"
+}
+],
+"rosario_ciudadania": [
+{
+"lang": "en",
+"url": "/en/rosario/citizenship/"
+},
+{
+"lang": "es-AR",
+"url": "/es/rosario/ciudadania/"
+},
+{
+"lang": "it",
+"url": "/it/rosario/cittadinanza/"
+}
+],
+"rosario_pasaporte": [
+{
+"lang": "en",
+"url": "/en/rosario/passport/"
+},
+{
+"lang": "es-AR",
+"url": "/es/rosario/pasaporte/"
+},
+{
+"lang": "it",
+"url": "/it/rosario/passaporto/"
+}
+],
+"sanfrancisco_citizenship": [
+{
+"lang": "en-US",
+"url": "/en/san-francisco/citizenship/"
+},
+{
+"lang": "it",
+"url": "/it/san-francisco/cittadinanza/"
+}
+],
+"sanfrancisco_passport": [
+{
+"lang": "en-US",
+"url": "/en/san-francisco/passport/"
+},
+{
+"lang": "it",
+"url": "/it/san-francisco/passaporto/"
+}
+],
+"saopaulo_cidadania": [
+{
+"lang": "en",
+"url": "/en/sao-paulo/citizenship/"
+},
+{
+"lang": "it",
+"url": "/it/san-paolo/cittadinanza/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/sao-paulo/cidadania/"
+}
+],
+"seoul_visa": [
+{
+"lang": "en",
+"url": "/en/seoul/visa/"
+},
+{
+"lang": "it",
+"url": "/it/seul/visto/"
+},
+{
+"lang": "ko",
+"url": "/ko/seoul/visa/"
+}
+],
+"singapore_study_visa": [
+{
+"lang": "en-SG",
+"url": "/en/singapore/study-visa/"
+},
+{
+"lang": "it",
+"url": "/it/singapore/visto-studio/"
+},
+{
+"lang": "ms",
+"url": "/ms/singapura/visa-pelajar/"
+},
+{
+"lang": "ta",
+"url": "/ta/singapore/study-visa/"
+},
+{
+"lang": "zh-CN",
+"url": "/zh/singapore/study-visa/"
+}
+],
+"sp_cidadania_filhos": [
+{
+"lang": "en",
+"url": "/en/sao-paulo/citizenship-children/"
+},
+{
+"lang": "it",
+"url": "/it/san-paolo/cittadinanza-figli/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/sao-paulo/cidadania-filhos/"
+}
+],
+"sp_passaporte": [
+{
+"lang": "en",
+"url": "/en/sao-paulo/passport/"
+},
+{
+"lang": "it",
+"url": "/it/san-paolo/passaporto/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/sao-paulo/passaporte/"
+}
+],
+"sp_renovacao": [
+{
+"lang": "en",
+"url": "/en/sao-paulo/passport-renewal/"
+},
+{
+"lang": "it",
+"url": "/it/san-paolo/rinnovo-passaporto/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/sao-paulo/renovacao-passaporte/"
+}
+],
+"stuttgart_passport": [
+{
+"lang": "de-DE",
+"url": "/de/stuttgart/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/stuttgart/passport/"
+},
+{
+"lang": "it",
+"url": "/it/stoccarda/passaporto/"
+}
+],
+"sydney_citizenship_minors": [
+{
+"lang": "en-AU",
+"url": "/en/sydney/citizenship-children/"
+},
+{
+"lang": "it",
+"url": "/it/sydney/cittadinanza-figli/"
+}
+],
+"sydney_id_card": [
+{
+"lang": "en-AU",
+"url": "/en/sydney/id-card/"
+},
+{
+"lang": "it",
+"url": "/it/sydney/carta-identita/"
+}
+],
+"sydney_passport": [
+{
+"lang": "en-AU",
+"url": "/en/sydney/passport/"
+},
+{
+"lang": "it",
+"url": "/it/sydney/passaporto/"
+}
+],
+"tbilisi_schengen": [
+{
+"lang": "en",
+"url": "/en/tbilisi/schengen-visa/"
+},
+{
+"lang": "it",
+"url": "/it/tbilisi/visto-schengen/"
+},
+{
+"lang": "ka",
+"url": "/ka/tbilisi/schengen-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tbilisi/shengen/"
+}
+],
+"tbilisi_study": [
+{
+"lang": "en",
+"url": "/en/tbilisi/study-visa/"
+},
+{
+"lang": "it",
+"url": "/it/tbilisi/visto-studio/"
+},
+{
+"lang": "ka",
+"url": "/ka/tbilisi/study-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/tbilisi/uchebnaya-viza/"
+}
+],
+"tbilisi_work_visa": [
+{
+"lang": "en",
+"url": "/en/tbilisi/work-visa/"
+},
+{
+"lang": "it",
+"url": "/it/tbilisi/visto-lavoro/"
+},
+{
+"lang": "ka",
+"url": "/ka/tbilisi/work-visa/"
+}
+],
+"telaviv_passport": [
+{
+"lang": "en",
+"url": "/en/tel-aviv/passport/"
+},
+{
+"lang": "he",
+"url": "/he/tel-aviv/passport/"
+},
+{
+"lang": "it",
+"url": "/it/tel-aviv/passaporto/"
+}
+],
+"telaviv_study_visa": [
+{
+"lang": "en",
+"url": "/en/tel-aviv/study-visa/"
+},
+{
+"lang": "he",
+"url": "/he/tel-aviv/study-visa/"
+},
+{
+"lang": "it",
+"url": "/it/tel-aviv/visto-studio/"
+}
+],
+"telaviv_visa": [
+{
+"lang": "en",
+"url": "/en/tel-aviv/visa/"
+},
+{
+"lang": "he",
+"url": "/he/tel-aviv/visa/"
+},
+{
+"lang": "it",
+"url": "/it/tel-aviv/visto/"
+}
+],
+"tirana_national_visa": [
+{
+"lang": "en",
+"url": "/en/tirana/national-visa/"
+},
+{
+"lang": "it",
+"url": "/it/tirana/visto-nazionale/"
+},
+{
+"lang": "sq",
+"url": "/sq/tirane/vize-kombetare/"
+}
+],
+"tokyo_national_visa": [
+{
+"lang": "en",
+"url": "/en/tokyo/national-visa/"
+},
+{
+"lang": "it",
+"url": "/it/tokyo/visto-nazionale/"
+},
+{
+"lang": "ja",
+"url": "/ja/tokyo/national-visa/"
+}
+],
+"toronto_citizenship": [
+{
+"lang": "en-CA",
+"url": "/en/toronto/citizenship/"
+},
+{
+"lang": "fr-CA",
+"url": "/fr/toronto/citoyennete/"
+},
+{
+"lang": "it",
+"url": "/it/toronto/cittadinanza/"
+}
+],
+"toronto_france_visa": [
+{
+"lang": "en-CA",
+"url": "/en/toronto/france-visa/"
+},
+{
+"lang": "fr-CA",
+"url": "/fr/toronto/visa-france/"
+}
+],
+"toronto_passport": [
+{
+"lang": "en",
+"url": "/en/toronto/passport/"
+},
+{
+"lang": "fr-CA",
+"url": "/fr/toronto/passeport/"
+},
+{
+"lang": "it",
+"url": "/it/toronto/passaporto/"
+}
+],
+"toronto_spain_visa": [
+{
+"lang": "en-CA",
+"url": "/en/toronto/spain-visa/"
+},
+{
+"lang": "fr-CA",
+"url": "/fr/toronto/visa-espagne/"
+}
+],
+"usa_nomad": [
+{
+"lang": "en",
+"url": "/en/usa/digital-nomad-visa/"
+},
+{
+"lang": "it",
+"url": "/it/stati-uniti/visto-nomadi-digitali/"
+}
+],
+"usa_study_visa": [
+{
+"lang": "en-US",
+"url": "/en/usa/study-visa/"
+},
+{
+"lang": "it",
+"url": "/it/stati-uniti/visto-studio/"
+}
+],
+"valletta_passport": [
+{
+"lang": "en",
+"url": "/en/valletta/passport/"
+},
+{
+"lang": "it",
+"url": "/it/la-valletta/passaporto/"
+},
+{
+"lang": "mt",
+"url": "/mt/valletta/passaport/"
+}
+],
+"vancouver_passport": [
+{
+"lang": "en-CA",
+"url": "/en/vancouver/passport/"
+},
+{
+"lang": "fr-CA",
+"url": "/fr/vancouver/passeport/"
+},
+{
+"lang": "it",
+"url": "/it/vancouver/passaporto/"
+}
+],
+"vlora_national_visa": [
+{
+"lang": "en",
+"url": "/en/vlore/national-visa/"
+},
+{
+"lang": "it",
+"url": "/it/valona/visto-nazionale/"
+},
+{
+"lang": "sq",
+"url": "/sq/vlore/vize-kombetare/"
+}
+],
+"washington_citizenship": [
+{
+"lang": "en-US",
+"url": "/en/washington/citizenship/"
+},
+{
+"lang": "it",
+"url": "/it/washington/cittadinanza/"
+}
+],
+"washington_passport": [
+{
+"lang": "en-US",
+"url": "/en/washington/passport/"
+},
+{
+"lang": "it",
+"url": "/it/washington/passaporto/"
+}
+],
+"wellington_visa": [
+{
+"lang": "en-NZ",
+"url": "/en/wellington/visa/"
+},
+{
+"lang": "it",
+"url": "/it/wellington/visto/"
+}
+],
+"wien_reisepass": [
+{
+"lang": "de-AT",
+"url": "/de/wien/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/vienna/passport/"
+},
+{
+"lang": "it",
+"url": "/it/vienna/passaporto/"
+}
+],
+"zurich_passport": [
+{
+"lang": "de-CH",
+"url": "/de/zuerich/reisepass/"
+},
+{
+"lang": "en",
+"url": "/en/zurich/passport/"
+},
+{
+"lang": "fr-CH",
+"url": "/fr/zurich/passeport/"
+},
+{
+"lang": "it",
+"url": "/it/zurigo/passaporto/"
+}
+]
+}

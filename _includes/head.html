@@ -9,7 +9,7 @@
 {%- if page.mass %}{% unless site.data.google_open contains page.group %}
 <meta name="googlebot" content="noindex">
 {%- endunless %}{% endif %}
-{%- assign versions = site.html_pages | where: "group", page.group %}
+{%- assign versions = site.data.versions[page.group] %}
 {%- if versions.size > 1 %}{% for p in versions %}
 {%- assign code = p.lang | slice: 0, 2 %}
 {%- assign version_url = p.url | replace: "index.html", "" | absolute_url %}

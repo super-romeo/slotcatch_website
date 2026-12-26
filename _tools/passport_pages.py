@@ -11,9 +11,10 @@ import unicodedata
 from collections import defaultdict
 from pathlib import Path
 
+import city_groups
 from consulate_names import DEST
 from office_pages import NAMES, OFFICE_ASK, OFFICE_NEW, OFFICE_PRIV, OFFICES, RU_CITY, RU_VISAS
-from passport_extra import EXTRA, NO_PAGE, ROWS
+from passport_extra import EXTRA, NO_PAGE, RETURNED, ROWS
 from post_cities import CITY, RU_SLUG
 
 W = Path(__file__).resolve().parent.parent
@@ -105,7 +106,7 @@ EXAM_RU = dict(sub="Следим за датой открытия записи �
                step2="В день открытия записываем вас на ваше имя. Если места вернутся позже, пробуем ещё раз.",
                step3="Вы получаете дату и подтверждение и идёте на экзамен со своим документом.")
 EXAM_NEW_RU = "Места обычно уходят в день открытия и возвращаются редко, поэтому напишите нам до него."
-MORE = {"it": "Altre città", "ru": "Другие города", "pt": "Outras cidades", "de": "Andere Städte", "es": "Otras ciudades", "fr": "Autres villes", "en": "Other cities"}
+MORE = {"nl": "Andere plaatsen", "ar": "مدن أخرى", "zh": "其他城市", "it": "Altre città", "ru": "Другие города", "pt": "Outras cidades", "de": "Andere Städte", "es": "Otras ciudades", "fr": "Autres villes", "en": "Other cities"}
 
 S = {
     "ru": dict(lang="ru", path="zagranpasport-rf", of="России", service_ru="Загранпаспорт РФ", service="Загранпаспорт РФ", portal=lambda x: f"{x}.kdmid.ru/queue", site=lambda x: f"https://{x}.kdmid.ru/queue/",
@@ -257,10 +258,13 @@ POSTS = {
 }
 AGENT = "консульство не принимает или отменяет запись через посредника"
 WAIT = "место раздаёт лист ожидания: ловить нечего"
-NO = {("br", c): AGENT for c in "atlanta dublin miami orlando washington porto".split()}
-NO |= {("de", "buenos-aires"): WAIT, ("de", "tel-aviv"): WAIT, ("de", "paris"): WAIT, ("de", "san-francisco"): WAIT + " (не меньше трёх месяцев)", ("de", "havana"): "записи с почты посредников не принимают",
-       ("es", "guadalajara"): "консульство пишет, что запись личная, и просит не пользоваться чужими услугами", ("es", "havana"): "консульство предупреждает о блокировке и отмене записей, сделанных посредником", ("es", "boston"): "места дают по письму, а не на сайте",
-       ("pl", "manila"): "посольство пишет, что посредники запись обеспечить не могут"}
+# запрет ведомства страницу не отменяет (слово Владельца 26.12.2026: «только если уголовная ответственность»), но на странице сказан прямо
+BANNED = {("br", c): AGENT for c in "atlanta dublin miami orlando washington porto".split()}
+BANNED |= {("de", "havana"): "записи с почты посредников не принимают", ("es", "guadalajara"): "консульство пишет, что запись личная, и просит не пользоваться чужими услугами",
+           ("es", "havana"): "консульство предупреждает о блокировке и отмене записей, сделанных посредником", ("pl", "manila"): "посольство пишет, что посредники запись обеспечить не могут"}
+WARN = {"pt": "O consulado pede que o próprio interessado faça o agendamento e pode cancelar o que for feito por outra pessoa.", "es": "El Consulado pide que cada persona reserve su propia cita y puede anular la que haga otra persona.",
+        "de": "Die Vertretung verlangt, dass Antragsteller ihren Termin selbst buchen, und kann von anderen gebuchte Termine streichen.", "en": "The embassy asks applicants to book for themselves and may cancel a booking made by someone else."}
+NO = {("de", "buenos-aires"): WAIT, ("de", "tel-aviv"): WAIT, ("de", "paris"): WAIT, ("de", "san-francisco"): WAIT + " (не меньше трёх месяцев)", ("es", "boston"): "места дают по письму, а не на сайте"}
 NO |= {("ptc", c): "запись — по распознаванию лица самого заявителя" for c in "curitiba belo-horizonte porto-alegre sao-paulo rio-de-janeiro recife".split()}
 # что известно про выпуск мест именно в этом городе: первым предложением вместо общего
 FACT = {
@@ -359,7 +363,7 @@ def main():
                 live.append(c)
             if (key, c) not in HAND:
                 kind = RU_KIND[c] if key == "ru" and c != "tbilisi" else "Секция интересов" if key == "ru" else "Консульство"
-                rows.append(row(CITY[c]["country"], "Генконсульство Бразилии в Порту" if (key, c) == ("br", "porto") else f"{kind} {s['of']} {vru(c)}", s["service_ru"], s["group"], ("Как открывают места именно здесь — на странице. " if (key, c) in FACT else "") + s["scarcity"], s["blockers"],
+                rows.append(row(CITY[c]["country"], "Генконсульство Бразилии в Порту" if (key, c) == ("br", "porto") else f"{kind} {s['of']} {vru(c)}", s["service_ru"], s["group"], ("Как открывают места именно здесь — на странице. " if (key, c) in FACT else "") + s["scarcity"], BANNED[key, c] + ". " + s["blockers"] if (key, c) in BANNED else s["blockers"],
                                 ("адрес — по источнику, сам сайт не открывали" if key in ("pl", "ma", "mae", "ptc", "ve") else "сайт консульства открылся 26.12.2026, саму запись не пробовали") + "; нехватка в этом городе не проверена; выгода — оценка до замера спроса",
                                 f"без страницы: {why}" if why else f"страница для органики slotcatch.app/{lang}/{city_slug(lang, c)}/{s['path']}/ с {TODAY}; рекламы и ловли нет", " · ".join(x for x in (s["site"](code), s["src"]) if x), 1 if why else 2))
         for h_key, c in HAND:
@@ -377,6 +381,8 @@ def main():
             near = [x for x in by_country[CITY[c]["country"]] if x != c]
             near = (near + [x for x in order[i + 1:] + order[:i] if x not in near])[:10]
             release = f"{FACT[key, c]} {CLOSE[lang]}" if (key, c) in FACT else s["release"]
+            if (key, c) in BANNED:
+                release = f"{WARN[lang]} {release}"
             code = POSTS[key][c]
             head = dict(layout="direction", lang="pt-BR" if key == "br" else lang, title=s["title"].format(h=h), description=s["desc"].format(h=h), place=s["place"](c), service=s["service"], h1=h, goal="visa_page",
                         group=f"{key}_passport_{c}".replace("-", "_"), variant=f"other-{lang}", portal=s["portal"](code), portal_url=s["site"](code) if s["portal"](code).split("/")[0] in s["site"](code) else f"https://{s['portal'](code)}/", step1=STEP1[lang], release=release)
@@ -416,7 +422,7 @@ def main():
         rows.append(row(CITY[c]["country"], cons, serv, group, scarcity, blockers, "источник прочитан 26.12.2026 или приведён в выдаче поиска; выгода — оценка до замера спроса", f"страница для органики slotcatch.app/{path}/ с {TODAY}; рекламы и ловли нет", src, profit))
         stat["extra"] += 1
     for country, cons, serv, scarcity, why, src in NO_PAGE:
-        rows.append(row(country, cons, serv, "", scarcity, why, "источник прочитан 26.12.2026", f"без страницы: {why}", src, 1))
+        rows.append(row(country, cons, serv, "", scarcity, why, "источник прочитан 26.12.2026", f"страницы по городам — отдельными строками с {TODAY}; прежде без страницы: {why}" if any(x in f"{cons}|{serv}" for x in RETURNED) else f"без страницы: {why}", src, 1))
     for part, (office, service, title, ru, ru_service, cities, fact) in OFFICES.items():
         cities = cities.split()
         url = {c: f"de/{c}/{part}" for c in cities}
@@ -438,7 +444,13 @@ def main():
                                                             links("ru", [(f"ru/{x}/{part}", f"{h0} — {RU_CITY[x][1]}") for x in cities.split() if x != c]))
             rows.append(row("Россия", f"{center.replace(' (', f' в {RU_CITY[c][0]} (')}", "Виза", "Граждане РФ и жители России", scarcity, blockers, "цены и города — с сайтов сервисов; своими замерами не проверено; выгода — оценка до замера спроса", f"страница для органики slotcatch.app/ru/{c}/{part}/ с {TODAY}; рекламы и ловли нет", src, profit))
             stat["ru_visa"] += 1
+    taken = lambda p: W / p / "index.html" in made or ((W / p / "index.html").exists() and W / p / "index.html" not in mine)
+    group_pages, group_rows = city_groups.build(taken, page, links, row, STEP1, TODAY)
+    made |= {W / p / "index.html": text for p, text in group_pages}
+    stat["groups"] = len(group_pages)
     rows += [row(*r) for r in ROWS]
+    known = {(r["country"], r["consulate"], r["service"]) for r in rows}
+    rows += [r for r in group_rows if (r["country"], r["consulate"], r["service"]) not in known]
     clash = [p for p in made if p.exists() and p not in mine]
     assert not clash, clash[:5]
     keys = [(r["country"], r["consulate"], r["service"]) for r in rows]
