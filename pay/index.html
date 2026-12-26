@@ -1,0 +1,65 @@
+---
+layout: null
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Payment | SlotCatch</title>
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="stylesheet" href="/style.css?v=12">
+<link rel="stylesheet" href="/pay/pay.css?v=1">
+</head>
+<!-- No counter here on purpose: it would send the address of the page, and the key of the order is in it. -->
+<body data-api="https://api.slotcatch.app/prenotami/pay/">
+<div class="wrap pay">
+  <div class="brandbar"><a class="logo" href="/">Slot<span>Catch</span></a>
+    <select id="lang" aria-label="Language"></select>
+  </div>
+  <h1 data-text="title">Payment</h1>
+  <p id="note" role="status"></p>
+
+  <div id="open" hidden>
+    <dl class="card bill">
+      <div><dt data-text="order"></dt><dd id="order"></dd></div>
+      <div class="total"><dt data-text="total"></dt><dd id="sum"></dd></div>
+    </dl>
+
+    <section id="usdt">
+      <h2 data-text="usdtTitle"></h2>
+      <p data-text="usdtHow"></p>
+      <div class="copyrow">
+        <span class="lbl" data-text="amount"></span>
+        <code id="amount"></code>
+        <button class="btn" type="button" data-copy="amount"></button>
+      </div>
+      <div class="copyrow">
+        <span class="lbl" data-text="address"></span>
+        <code id="address"></code>
+        <button class="btn" type="button" data-copy="address"></button>
+      </div>
+      <ul>
+        <li data-text="exact"></li>
+        <li data-text="network"></li>
+        <li data-text="after"></li>
+      </ul>
+    </section>
+
+    <h2 data-text="otherTitle"></h2>
+    <p data-text="other"></p>
+  </div>
+
+  <div class="cta-pair" id="support">
+    <a class="cta" href="{{ site.data.messengers.wa.href }}" rel="noopener noreferrer"><span>{{ site.data.messengers.wa.name }}</span></a>
+    <a class="cta" href="{{ site.data.messengers.tg.href }}" rel="noopener noreferrer"><span>{{ site.data.messengers.tg.name }}</span></a>
+  </div>
+  <p class="dim" data-text="free"></p>
+</div>
+<script src="/pay/texts.js?v=1"></script>
+<script src="/pay/pay.js?v=2"></script>
+</body>
+</html>
