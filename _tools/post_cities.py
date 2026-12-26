@@ -33,6 +33,7 @@ bari|Италия|Bari|Бари|Бари|||
 bayonne|Франция|Bayonne|Байонна|Байонне||Bayona|
 beijing|Китай|Beijing|Пекин|Пекине|Peking|Pekín|Pequim
 beirut|Ливан|Beirut|Бейрут|Бейруте|||Beirute
+belem|Бразилия|Belém|Белен|Белене|||
 belgrade|Сербия|Belgrade|Белград|Белграде|Belgrad|Belgrado|Belgrado
 belo-horizonte|Бразилия|Belo Horizonte|Белу-Оризонти|Белу-Оризонти|||
 berlin|Германия|Berlin|Берлин|Берлине||Berlín|Berlim
@@ -209,6 +210,7 @@ phuket|Таиланд|Phuket|Пхукет|Пхукете|||
 podgorica|Черногория|Podgorica|Подгорица|Подгорице|||
 port-of-spain|Тринидад и Тобаго|Port of Spain|Порт-оф-Спейн|Порт-оф-Спейне|||
 portland|США|Portland|Портленд|Портленде|||
+porto-velho|Бразилия|Porto Velho|Порту-Велью|Порту-Велью|||
 porto|Португалия|Porto|Порту|Порту||Oporto|
 porto-alegre|Бразилия|Porto Alegre|Порту-Алегри|Порту-Алегри|||
 prague|Чехия|Prague|Прага|Праге|Prag|Praga|Praga

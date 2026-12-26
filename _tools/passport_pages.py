@@ -12,8 +12,8 @@ from collections import defaultdict
 from pathlib import Path
 
 from consulate_names import DEST
-from office_pages import NAMES, OFFICE_NEW, OFFICE_PRIV, OFFICES, RU_CITY, RU_VISAS
-from passport_extra import EXTRA, NO_PAGE
+from office_pages import NAMES, OFFICE_ASK, OFFICE_NEW, OFFICE_PRIV, OFFICES, RU_CITY, RU_VISAS
+from passport_extra import EXTRA, NO_PAGE, ROWS
 from post_cities import CITY, RU_SLUG
 
 W = Path(__file__).resolve().parent.parent
@@ -45,6 +45,16 @@ def city_slug(lang, c):
     return c if lang == "en" else slug(name(lang, c))
 
 
+def vru(c):
+    prep = CITY[c]["prep"]
+    return ("на " if c == "phuket" else "во " if prep[:2] in ("Фр", "Фл", "Вр") else "в ") + prep
+
+
+def afr(c):
+    n = name("fr", c)
+    return "à la " + n[3:] if n.startswith("La ") else "à " + n
+
+
 def em(c):
     return {"porto": "no", "cairo": "no", "mexico-city": "na", "panama-city": "na", "cape-town": "na"}.get(c, "em")
 
@@ -52,26 +62,36 @@ def em(c):
 # что пишет общая часть: язык → отдельные тексты
 STEP1 = {
     "ru": "Напишите нам, какие даты подходят и сколько человек. Сначала мы проверим, как это консульство раздаёт места и можем ли мы вас там записать, затем назовём цену и скажем, какие данные нужны.",
-    "pt": "Escreva para nós: quais datas servem e quantas pessoas. Primeiro verificamos como este consulado distribui as vagas e se podemos agendar lá; depois informamos o preço e os dados necessários.",
+    "pt": "Escreva para nós: quais datas servem e quantas pessoas. Primeiro verificamos como este órgão distribui as vagas e se podemos agendar lá; depois informamos o preço e os dados necessários.",
     "de": "Schreiben Sie uns, welche Tage passen und für wie viele Personen. Wir prüfen zuerst, wie diese Vertretung Termine vergibt und ob wir dort für Sie buchen können. Danach nennen wir Preis und nötige Angaben.",
     "es": "Escríbanos: qué fechas le sirven y cuántas personas. Primero comprobamos cómo da las citas este consulado y si podemos reservar allí; después le decimos el precio y qué datos hacen falta.",
     "fr": "Écrivez-nous : quelles dates vous conviennent et combien de personnes. Nous vérifions d'abord comment ce consulat attribue les rendez-vous et si nous pouvons y réserver, puis nous vous indiquons le prix et les données nécessaires.",
     "en": "Write to us: which dates suit you and how many people. We first check how this office gives out appointments and whether we can book there, then tell you the price and which details the booking needs.",
 }
+CLOSE = {
+    "de": "Dazwischen werden stornierte Termine wieder frei, deshalb prüfen wir den Kalender nach Ihrer Anfrage den ganzen Tag.",
+    "es": "Entre una apertura y otra vuelven a salir citas canceladas, por eso, después de su pedido, revisamos el sitio todo el día.",
+    "fr": "Entre deux ouvertures, des places annulées réapparaissent : après votre demande, nous vérifions donc le site toute la journée.",
+    "pt": "Entre uma abertura e outra voltam a aparecer vagas canceladas, por isso, depois do seu pedido, verificamos o site o dia todo.",
+    "en": "Cancelled appointments come back in between, so once you order, we check the booking site all day.",
+}
+EXAM = dict(sub="We follow the opening day and register you in your name as soon as registration opens. You pay only after the registration is confirmed.",
+            step2="On the opening day we register you in your name. If seats come back later, we try again.", step3="You get the date and the confirmation and go to the exam with your ID.")
+EXAM_NEW = "Seats usually go on the opening day and rarely come back, so write to us before it: we check the rules of this exam centre and tell you whether we can register you."
 MORE = {"ru": "Другие города", "pt": "Outras cidades", "de": "Andere Städte", "es": "Otras ciudades", "fr": "Autres villes", "en": "Other cities"}
 
 S = {
     "ru": dict(lang="ru", path="zagranpasport-rf", of="России", service_ru="Загранпаспорт РФ", service="Загранпаспорт РФ", portal=lambda x: f"{x}.kdmid.ru/queue", site=lambda x: f"https://{x}.kdmid.ru/queue/",
-               h1=lambda c: f"Запись на загранпаспорт РФ в {CITY[c]['prep']}", place=lambda c: f"{'Генконсульство' if c in RU_GK else 'Секция интересов' if c == 'tbilisi' else 'Посольство'} России в {CITY[c]['prep']}",
+               h1=lambda c: f"Запись на загранпаспорт РФ {vru(c)}", place=lambda c: f"{'Генконсульство' if c in RU_GK else 'Секция интересов' if c == 'tbilisi' else 'Посольство'} России {vru(c)}",
                title="{h} — поможем поймать место", desc="{h}: следим за официальным сайтом и записываем вас на ваше имя. Оплата только после записи.", hub=("ru/zagranpasport-rf-za-granicey", "Запись на загранпаспорт РФ за границей"),
                scarcity="Запись в консульства РФ по всему миру не работала с 16.12.2026; в Европе и до сбоя ждали недели и месяцы",
                blockers="МИД РФ предупреждает о ботах и посредниках; запрета записывать другого не нашли. Данные записи должны совпадать с данными посетителя",
                src="https://meduza.io/news/2026/12/22/zapis-v-rossiyskie-konsulstva-po-vsemu-miru-ne-rabotaet-pochti-nedelyu-v-nekotoryh-stranah-ee-i-tak-prihoditsya-zhdat-mesyatsami (22.12.2026)", group="Граждане РФ, живущие за границей",
-               release="Запись открывается только на ближайший календарный месяц. Если свободного времени нет, система ставит вас в лист ожидания, а предложенное место держится 24 часа. С 16 декабря 2026 года запись в российские консульства не работала, МИД России обещал открыть её после 25 декабря. Поэтому после вашей заявки мы проверяем сайт весь день."),
+               release="Запись открывается только на ближайший календарный месяц. Если свободного времени нет, система ставит вас в лист ожидания, а предложенное место держится 24 часа. Во второй половине декабря 2026 года запись не работала во всех консульствах сразу, и желающих накопилось много. После вашей заявки мы проверяем сайт весь день."),
     "br": dict(lang="pt", path="passaporte-brasileiro", of="Бразилии", service_ru="Бразильский паспорт", service="Passaporte brasileiro", portal=lambda x: f"ec-{x}.itamaraty.gov.br", site=lambda x: f"https://ec-{x}.itamaraty.gov.br/",
                h1=lambda c: f"Agendamento de passaporte brasileiro {em(c)} {name('pt', c)}", place=lambda c: f"Consulado do Brasil {em(c)} {name('pt', c)}",
                title="{h} — ajuda com a vaga", desc="{h}: acompanhamos o site oficial e agendamos em seu nome. Pagamento só depois do agendamento.", hub=("pt/passaporte-brasileiro-no-exterior", "Agendamento de passaporte brasileiro no exterior"),
-               scarcity="Свежая жалоба на нехватку мест — у соседних постов в Португалии (07.12.2026); по этому городу жалобы не нашли", blockers="Личный вход e-Consular: сначала проверка документов, потом даты",
+               scarcity="Жалоб по этому городу не нашли; свежая жалоба — на бразильские консульства в Португалии (07.12.2026)", blockers="Личный вход e-Consular: сначала проверка документов, потом даты",
                src="https://dnbrasil.dn.pt/diplomacia-br/brasileiros-enfrentam-falta-de-vagas-para-renovar-passaporte-em-portugal-itamaraty-nega (07.12.2026)", group="Бразильцы, живущие за границей",
                release="Primeiro os documentos são enviados pelo e-Consular; o consulado confere e só depois libera as datas para escolher. As vagas abrem em horários diferentes, por isso, depois do seu pedido, verificamos o site o dia todo."),
     "de": dict(lang="de", path="deutscher-reisepass", of="Германии", service_ru="Немецкий паспорт и удостоверение личности", service="Reisepass und Personalausweis", portal=lambda x: "service2.diplo.de",
@@ -111,7 +131,7 @@ S = {
                scarcity="Жалобы по этому городу не нашли", blockers="Личный вход в систему записи", src="", group="Эквадорцы, живущие за границей",
                release="La cita se pide en el sistema de la Cancillería del Ecuador. Las citas nuevas y las canceladas aparecen a distintas horas, por eso, después de su pedido, revisamos el sitio todo el día."),
     "fr": dict(lang="fr", path="passeport-francais", of="Франции", service_ru="Французский паспорт и удостоверение личности", service="Passeport et carte d'identité", portal=lambda x: f"{x}.consulfrance.org", site=lambda x: f"https://{x}.consulfrance.org/",
-               h1=lambda c: f"Rendez-vous passeport français à {name('fr', c)}", place=lambda c: f"Consulat de France à {name('fr', c)}",
+               h1=lambda c: f"Rendez-vous passeport français {afr(c)}", place=lambda c: f"Consulat de France {afr(c)}",
                title="{h} — aide à la réservation", desc="{h} : nous surveillons le site officiel et réservons à votre nom. Paiement après la réservation.", hub=("fr/passeport-francais-a-l-etranger", "Rendez-vous passeport français à l'étranger"),
                scarcity="Жалобы 2026 года на сайте Services Publics+: Нью-Йорк, Сан-Франциско, Лондон, Ливерпуль; по прочим городам не нашли", blockers="Паспорт подают лично; запрета записывать другого не нашли", src="https://www.plus.transformation.gouv.fr/experiences/7550406_difficile-dobtenir-un-rdv-et-une-des-agente-tres-desagreable (15.10.2026)", group="Французы, живущие за границей",
                release="Le passeport se demande au consulat uniquement sur rendez-vous. Les nouveaux créneaux et les annulations apparaissent à des heures variables : après votre demande, nous vérifions donc le site toute la journée."),
@@ -122,7 +142,7 @@ MAGHREB = {"dz": ("algérien", "Алжира", "Алжирский паспор�
 
 def maghreb(key, portal, site, scarcity, blockers, src, release):
     adj, of, service_ru, people, de = MAGHREB[key]
-    return dict(lang="fr", path=f"passeport-{slug(adj)}", of=of, service_ru=service_ru, service=f"Passeport {adj}", portal=portal, site=site, h1=lambda c: f"Rendez-vous passeport {adj} à {name('fr', c)}", place=lambda c: f"Consulat {de} à {name('fr', c)}",
+    return dict(lang="fr", path=f"passeport-{slug(adj)}", of=of, service_ru=service_ru, service=f"Passeport {adj}", portal=portal, site=site, h1=lambda c: f"Rendez-vous passeport {adj} {afr(c)}", place=lambda c: f"Consulat {de} {afr(c)}",
                 title="{h} — aide à la réservation", desc="{h} : nous surveillons le site officiel et réservons à votre nom. Paiement après la réservation.", hub=(f"fr/passeport-{slug(adj)}-a-l-etranger", f"Rendez-vous passeport {adj} à l'étranger"),
                 scarcity=scarcity, blockers=blockers, src=src, group=f"{people}, живущие за границей", release=release)
 
@@ -130,7 +150,7 @@ def maghreb(key, portal, site, scarcity, blockers, src, release):
 S["dz"] = maghreb("dz", lambda x: f"{x}.mfa.gov.dz", lambda x: f"https://{x}.mfa.gov.dz/", "Марсель — первое место через четыре месяца, Монпелье — на октябрь нет ни одного (2026); по прочим городам свежих данных нет", "Подаёт сам заявитель; для каждого человека своё место; в Монреале нужен номер консульской карты",
                   "https://www.visa-algerie.com/passeport-algerien-nantes-lille-montpellier-voici-letat-des-rendez-vous-dans-les-consulats-dalgerie-en-france/ · https://algerienomades.com/consulat-algerie-lille-passeport-biometrique-document-rdv/",
                   "Le passeport se demande au consulat uniquement sur rendez-vous, et chaque personne a le sien, même un nourrisson. Les créneaux s'ouvrent par vagues et des places annulées réapparaissent à tout moment : après votre demande, nous vérifions donc le site toute la journée.")
-S["ma"] = maghreb("ma", lambda x: "rdv.consulat.ma", lambda x: "https://rdv.consulat.ma/", "Во Франции ждут три-четыре недели, есть платные помощники с записью (2026)", "Личный кабинет rdv.consulat.ma; нужна запись в консульском реестре",
+S["ma"] = maghreb("ma", lambda x: "rdv.consulat.ma", lambda x: "https://rdv.consulat.ma/", "Во Франции ждут три-четыре недели, есть платные помощники с записью (2026)", "Официальная инструкция разрешает владельцу кабинета записать другого человека; на приём он приходит сам",
                   "https://www.prepa-rdv-consulat-maroc.fr/guide-complet-rdv-consulat-maroc-mre · https://marocains-du-monde.org/rendez-vous-consulat-maroc-par-pays/",
                   "Le rendez-vous est obligatoire pour la CNIE et le passeport. Il se prend sur le portail des consulats. Les nouveaux créneaux et les annulations apparaissent à des heures variables : après votre demande, nous vérifions donc le portail toute la journée.")
 S["tn"] = maghreb("tn", lambda x: f"{x}.econsulat.tn", lambda x: f"https://{x}.econsulat.tn/fr", "Консульства просят подавать заранее: Милан (14.11.2026), Париж (04.12.2026); жалоб на нехватку мест не нашли", "Личный кабинет E-Consulat: сначала документы, потом место",
@@ -141,6 +161,10 @@ S["ptc"] = dict(S["br"], path="passaporte-portugues", of="Португалии",
                 scarcity="Консульства выкладывают места порциями — раз в неделю или раз в месяц; людей в консульствах не хватает (2026). Жалоб по этому городу не нашли", blockers="Личный вход на портал; Бенгела отменяет записи с нарушениями. В Бразилии запись — по распознаванию лица",
                 src="https://theportugalpost.com/posts/host-country-hiring-mandates-threaten-to-thin-staff-at-portuguese-consulates · https://curitiba.consuladoportugal.mne.gov.pt/pt/assuntos-consulares/agendamento",
                 release="Muitos consulados abrem as vagas por lotes, uma vez por semana ou por mês. Entre um lote e outro aparecem vagas canceladas, por isso, depois do seu pedido, verificamos o portal o dia todo.")
+S["ve"] = dict(S["pe"], path="pasaporte-venezolano", of="Венесуэлы", service_ru="Венесуэльский паспорт", service="Pasaporte venezolano", portal=lambda x: "www.saime.gob.ve", site=lambda x: "https://www.saime.gob.ve/", h1=lambda c: f"Cita para el pasaporte venezolano en {name('es', c)}",
+               place=lambda c: f"Embajada de Venezuela en {name('es', c)}", hub=("es/pasaporte-venezolano-en-el-exterior", "Cita para el pasaporte venezolano en el exterior"), group="Венесуэльцы, живущие за границей",
+               scarcity="На декабрь открыли только три дня, новых дат 2026 года не объявили (03.12.2026)", blockers="Личный кабинет SAIME", src="https://gestion.pe/peru/venezolanos-abarrotan-embajada-en-lima-ante-las-ultimas-citas-de-pasaporte-del-2026-noticia/",
+               release="Las citas se piden en la cuenta personal del SAIME y se dan para pocos días. En diciembre de 2026 solo hubo tres días de atención, y no se anunciaron más fechas para ese año. Después de su pedido revisamos el sitio todo el día.")
 S["mae"] = dict(S["es"], path="pasaporte-marroqui", of="Марокко", service_ru="Марокканский паспорт и удостоверение (CNIE)", service="Pasaporte marroquí", portal=lambda x: "www.consulat.ma", site=lambda x: "https://www.consulat.ma/", h1=lambda c: f"Cita para el pasaporte marroquí en {name('es', c)}",
                 place=lambda c: f"Consulado de Marruecos en {name('es', c)}", hub=("es/pasaporte-marroqui-en-espana", "Cita para el pasaporte marroquí en España"), group="Марокканцы Испании",
                 scarcity="Февраль 2026: мест нет, их перепродают по 30–100 €; апрель: Мурсия занята до конца мая. Свежих данных за осень нет", blockers="Личный кабинет; запрета записывать другого не нашли", src="https://en.bladi.net/moroccan-consulates-in-spain-overwhelmed-regularization,119323.html",
@@ -201,6 +225,7 @@ POSTS = {
     "mae": SAME("madrid barcelona bilbao valencia algeciras almeria tarragona murcia"),
     "tn": dict(x.split(":") for x in "berlin:ber genoa:gen grenoble:gre london:lon lyon:lyo madrid:mad marseille:mar milan:mil munich:mun naples:nap palermo:pal paris:par rome:rom strasbourg:str toulouse:tou vienna:vie".split()),
     "ptc": dict(x.split(":") for x in "london:londres manchester:manchester paris:paris lyon:lyon bordeaux:bordeus strasbourg:estrasburgo marseille:marselha toulouse:toulouse luxembourg:luxemburgo geneva:genebra zurich:zurique stuttgart:estugarda dusseldorf:dusseldorf hamburg:hamburgo newark:newark new-york:novaiorque boston:boston san-francisco:saofrancisco toronto:toronto montreal:montreal vancouver:vancouver luanda:luanda maputo:maputo barcelona:barcelona sydney:sydney curitiba:curitiba belo-horizonte:belohorizonte porto-alegre:portoalegre sao-paulo:saopaulo rio-de-janeiro:riodejaneiro recife:recife".split()),
+    "ve": SAME("lima"),
     "am": dict(x.split(":") for x in "washington:usa budapest:hungary rome:italy london:uk brussels:belgium sofia:bulgaria tbilisi:georgia athens:greece bucharest:romania warsaw:poland the-hague:netherlands tel-aviv:israel kuwait-city:kuwait abu-dhabi:uae".split()),
 }
 AGENT = "консульство не принимает или отменяет запись через посредника"
@@ -236,7 +261,9 @@ FACT = {
     ("ar", "madrid"): "La agenda abre los miércoles a las 13:00 para la semana siguiente.",
     ("ar", "new-york"): "Además de los turnos nuevos, aparecen los que otras personas cancelan.",
     ("ar", "vigo"): "En noviembre de 2026 se agotaron los turnos de la jornada itinerante del Consulado en Gijón.",
-    ("mx", "atlanta"): "En abril de 2026 la prensa local contó que hay quien paga por conseguir una cita en este consulado.",
+    ("mx", "atlanta"): "En abril de 2026 la prensa local contó que hay quien pasa semanas sin conseguir cita en este consulado.",
+    ("mx", "dallas"): "El Consulado suele abrir citas nuevas los miércoles a las 10 de la mañana.",
+    ("ec", "newark"): "Las citas suelen aparecer de lunes a viernes a partir de las 16:00.",
     ("mx", "washington"): "Las citas nuevas se abren los martes.",
     ("mx", "paris"): "Las citas se abren una vez al mes: las de diciembre de 2026 se abrieron el 13 de noviembre.",
     ("mx", "london"): "El Consulado publica con antelación los días en que abre las citas de cada mes.",
@@ -305,8 +332,8 @@ def main():
                 live.append(c)
             if (key, c) not in HAND:
                 kind = RU_KIND[c] if key == "ru" and c != "tbilisi" else "Секция интересов" if key == "ru" else "Консульство"
-                rows.append(row(CITY[c]["country"], "Генконсульство Бразилии в Порту" if (key, c) == ("br", "porto") else f"{kind} {s['of']} в {CITY[c]['prep']}", s["service_ru"], s["group"], FACT.get((key, c)) and "Факт о выпуске мест — на странице; " + s["scarcity"][0].lower() + s["scarcity"][1:] or s["scarcity"], s["blockers"],
-                                "сайт записи открылся 26.12.2026; нехватка в этом городе своими замерами не проверена; выгода — оценка до замера спроса",
+                rows.append(row(CITY[c]["country"], "Генконсульство Бразилии в Порту" if (key, c) == ("br", "porto") else f"{kind} {s['of']} {vru(c)}", s["service_ru"], s["group"], ("Как открывают места именно здесь — на странице. " if (key, c) in FACT else "") + s["scarcity"], s["blockers"],
+                                ("адрес — по источнику, сам сайт не открывали" if key in ("pl", "ma", "mae", "ptc", "ve") else "сайт консульства открылся 26.12.2026, саму запись не пробовали") + "; нехватка в этом городе не проверена; выгода — оценка до замера спроса",
                                 f"без страницы: {why}" if why else f"страница для органики slotcatch.app/{lang}/{city_slug(lang, c)}/{s['path']}/ с {TODAY}; рекламы и ловли нет", " · ".join(x for x in (s["site"](code), s["src"]) if x), 1 if why else 2))
         for h_key, c in HAND:
             if h_key == key and (W / lang / city_slug(lang, c) / s["path"] / "index.html").exists():
@@ -322,15 +349,15 @@ def main():
             h, i = s["h1"](c), order.index(c)
             near = [x for x in by_country[CITY[c]["country"]] if x != c]
             near = (near + [x for x in order[i + 1:] + order[:i] if x not in near])[:10]
-            release = (FACT[key, c] + " " + s["release"].split(". ", 1 if key != "ru" else 0)[-1]) if (key, c) in FACT else s["release"]
+            release = f"{FACT[key, c]} {CLOSE[lang]}" if (key, c) in FACT else s["release"]
             code = POSTS[key][c]
             head = dict(layout="direction", lang="pt-BR" if key == "br" else lang, title=s["title"].format(h=h), description=s["desc"].format(h=h), place=s["place"](c), service=s["service"], h1=h, goal="visa_page",
-                        group=f"{key}_passport_{c}".replace("-", "_"), variant=f"other-{lang}", portal=s["portal"](code), portal_url=s["site"](code), step1=STEP1[lang], release=release)
+                        group=f"{key}_passport_{c}".replace("-", "_"), variant=f"other-{lang}", portal=s["portal"](code), portal_url=s["site"](code) if s["portal"](code).split("/")[0] in s["site"](code) else f"https://{s['portal'](code)}/", step1=STEP1[lang], release=release)
             hub_link = f'<p><a href="/{s["hub"][0]}/">{s["hub"][1]}</a></p>\n'
             made[W / url[c] / "index.html"] = page(head, links(lang, [(url[x], s["h1"](x)) for x in near]) + hub_link)
             stat[key] += 1
         body = f"<h1>{s['hub'][1]}</h1>\n<ul class=\"directions\">\n" + "".join(f'<li><a href="/{url[c]}/">{s["h1"](c)}</a></li>\n' for c in sorted(live, key=lambda c: name(lang, c))) + "</ul>\n"
-        made[W / s["hub"][0] / "index.html"] = page(dict(layout="base", lang="pt-BR" if key == "br" else lang, group=f"{key}_passport_hub", title=f"{s['hub'][1]} — SlotCatch", description=f"{s['hub'][1]}: {len(live)}.", h1=s["hub"][1]), body)
+        made[W / s["hub"][0] / "index.html"] = page(dict(layout="base", lang="pt-BR" if key == "br" else lang, group=f"{key}_passport_hub", title=f"{s['hub'][1]} — SlotCatch", description=f"{s['hub'][1]}: {', '.join(name(lang, c) for c in sorted(live, key=lambda c: name(lang, c))[:9])}…", h1=s["hub"][1]), body)
     for c, dests in ROUTES.items():
         done = [d for d in dests.split() if (W / "en" / c / f"{d}-visa" / "index.html") not in mine and (W / "en" / c / f"{d}-visa" / "index.html").exists()]
         todo = [d for d in dict.fromkeys(dests.split()) if d not in done]
@@ -340,21 +367,26 @@ def main():
             the = "the " if d in ("netherlands", "czech-republic") else ""
             h = f"{en} visa appointment in {city}"
             empty = d in EMPTY.get(c, "").split()
-            head = dict(layout="direction", lang="en", title=f"{h} — booking help", description=f"{h}: we watch the official site and book in your name. You pay only after the booking.", place=f"Visa application centre for {the}{en} in {city}",
+            head = dict(layout="direction", lang="en", title=f"{h} — booking help", description=f"{h}: we watch the official site and book in your name. You pay only after the booking.", place=f"Visa applications for {the}{en} in {city}",
                         service="Visa appointment", h1=h, goal="visa_page", group=f"visa_{c}_{d}".replace("-", "_"), variant="other-en", portal=portal, private_text=VISA_PRIV, step1=STEP1["en"],
-                        release="Applications in this city go through a visa application centre, not the consulate itself. " + ("On 26 December 2026 no free appointments were showing for this centre. " if empty else "") + NEW)
+                        release=("We first check where this country takes applications in " + city + ": at a visa centre or at its own office. " if d in ("ireland", "south-africa", "new-zealand", "singapore", "japan", "cyprus") else f"Applications in {city} usually go through a visa application centre, not the consulate itself. ")
+                                + ("On 26 December 2026 a public appointment tracker showed no free dates here. " if empty else "") + NEW)
             near = [(f"en/{c}/{x}-visa", f"{OTHER_DEST[x][0]} visa appointment in {city}") for x in dict.fromkeys(done + todo) if x != d and x in OTHER_DEST][:10]
             made[W / "en" / c / f"{d}-visa" / "index.html"] = page(head, links("en", near).replace(MORE["en"], f"Other visas in {city}"))
-            rows.append(row(CITY[c]["country"], f"Визовый центр {ru} в {CITY[c]['prep']}", "Виза", f"Жители города {CITY[c]['ru']} и округа без права на безвизовый въезд", "26.12.2026 трекер показал: мест нет" if empty else "Маршрут продают платные трекеры записи; на 26.12.2026 дефицит не проверен",
-                            "Визовый центр просит записываться самому и предупреждает о продавцах записи; клиенту сказать до заказа", "маршрут — из карт сайтов двух трекеров; своими замерами не проверен; выгода — оценка до замера спроса",
+            rows.append(row(CITY[c]["country"], f"Визовый центр {ru} {vru(c)}", "Виза", f"Жители города {CITY[c]['ru']} и округа без права на безвизовый въезд", "26.12.2026 трекер показал: мест нет" if empty else "Маршрут продают платные трекеры записи; на 26.12.2026 дефицит не проверен",
+                            "Правила именно этого центра не читали: проверить до заказа; VFS и BLS предупреждают о продавцах записи", "маршрут — из карт сайтов двух трекеров; своими замерами не проверен; выгода — оценка до замера спроса",
                             f"страница для органики slotcatch.app/en/{c}/{d}-visa/ с {TODAY}; рекламы и ловли нет", "https://visacatcher.bot/sitemap.xml · https://schengenappointments.com/ (26.12.2026)", 3 if empty else 2))
             stat["visa"] += 1
-    for c, part, place, service, h, url, fact, cons, serv, group, scarcity, blockers, src, profit in EXTRA:
-        head = dict(layout="direction", lang="en", title=f"{h} — booking help", description=f"{h}: we watch the official site and book in your name. You pay only after the booking.", place=place, service=service, h1=h, goal="visa_page",
-                    group=f"{part}_{c}".replace("-", "_"), variant="other-en", portal=re.sub(r"^https://([^/]+).*", r"\1", url), portal_url=url, step1=STEP1["en"], release=f"{fact} {NEW}")
-        twins = [(f"en/{x[0]}/{x[1]}", x[4]) for x in EXTRA if x[1] == part and x[0] != c]
-        made[W / "en" / c / part / "index.html"] = page(head, links("en", twins))
-        rows.append(row(CITY[c]["country"], cons, serv, group, scarcity, blockers, "источник прочитан 26.12.2026 или приведён в выдаче поиска; выгода — оценка до замера спроса", f"страница для органики slotcatch.app/en/{c}/{part}/ с {TODAY}; рекламы и ловли нет", src, profit))
+    lang_of = {(x[0], x[1]): x[14] if len(x) > 14 else "en" for x in EXTRA}
+    for c, part, place, service, h, url, fact, cons, serv, group, scarcity, blockers, src, profit, *_ in EXTRA:
+        exam, lang = any(w in part for w in ("exam", "-test", "sproochentest")), lang_of[c, part]
+        texts = S["br"] if lang == "pt" else S["pl"]
+        path = f"{lang}/{city_slug(lang, c)}/{part}"
+        head = dict(layout="direction", lang="pt-BR" if lang == "pt" else lang, title=texts["title"].format(h=h), description=texts["desc"].format(h=h), place=place, service=service, h1=h, goal="visa_page", group=f"{part}_{c}".replace("-", "_"),
+                    variant=f"other-{lang}", portal=re.sub(r"^https://([^/]+).*", r"\1", url), portal_url=url, step1=STEP1[lang], release=f"{fact} {EXAM_NEW if exam else NEW if lang == 'en' else CLOSE[lang]}", **(EXAM if exam else {}))
+        twins = [(f"{lang}/{city_slug(lang, x[0])}/{x[1]}", x[4]) for x in EXTRA if x[1] == part and x[0] != c]
+        made[W / path / "index.html"] = page(head, links(lang, twins))
+        rows.append(row(CITY[c]["country"], cons, serv, group, scarcity, blockers, "источник прочитан 26.12.2026 или приведён в выдаче поиска; выгода — оценка до замера спроса", f"страница для органики slotcatch.app/{path}/ с {TODAY}; рекламы и ловли нет", src, profit))
         stat["extra"] += 1
     for country, cons, serv, scarcity, why, src in NO_PAGE:
         rows.append(row(country, cons, serv, "", scarcity, why, "источник прочитан 26.12.2026", f"без страницы: {why}", src, 1))
@@ -367,7 +399,7 @@ def main():
             near = [(url[x], head_of[x]) for x in cities[i + 1:] + cities[:i]][:8]
             here = [(f"de/{c}/{k}", v[2].format(c=city)) for k, v in OFFICES.items() if k != part and c in v[5].split()]
             made[W / url[c] / "index.html"] = page(dict(layout="direction", lang="de", title=f"{h} — Hilfe bei der Buchung", description=f"{h}: Wir beobachten den Kalender der Stadt und buchen auf Ihren Namen. Zahlung erst nach der Buchung.", place=f"{office} {city}", service=service, h1=h,
-                                                        goal="visa_page", group=f"office_{part}_{c}".replace("-", "_"), variant="other-de", private_text=OFFICE_PRIV, step1=STEP1["de"].replace("diese Vertretung", "dieses Amt"), release=f"{fact} {OFFICE_NEW}"), links("de", here + near))
+                                                        goal="visa_page", group=f"office_{part}_{c}".replace("-", "_"), variant="other-de", private_text=OFFICE_PRIV, step1=STEP1["de"].replace("diese Vertretung", "dieses Amt"), release=f"{fact} {OFFICE_ASK if part in ('auslaenderbehoerde', 'einbuergerung') else OFFICE_NEW}"), links("de", here + near))
             rows.append(row("Германия", f"{ru}, {city}", ru_service, "Жители города", "За запись платят 15–25 € на terminli.de и 30–96 € на schnell-beim-amt.de; своими замерами не проверена", "Запрета записывать другого не нашли, кроме Берлина; у каждого города свой сайт записи",
                             "пара «ведомство — город» — из карты сайта terminli.de; выгода — оценка до замера спроса", f"страница для органики slotcatch.app/{url[c]}/ с {TODAY}; рекламы и ловли нет", "https://www.terminli.de/sitemap.xml · https://schnell-beim-amt.de/ (26.12.2026)", 3))
             stat["office"] += 1
@@ -379,15 +411,16 @@ def main():
                                                             links("ru", [(f"ru/{x}/{part}", f"{h0} — {RU_CITY[x][1]}") for x in cities.split() if x != c]))
             rows.append(row("Россия", f"{center.replace(' (', f' в {RU_CITY[c][0]} (')}", "Виза", "Граждане РФ и жители России", scarcity, blockers, "цены и города — с сайтов сервисов; своими замерами не проверено; выгода — оценка до замера спроса", f"страница для органики slotcatch.app/ru/{c}/{part}/ с {TODAY}; рекламы и ловли нет", src, profit))
             stat["ru_visa"] += 1
-    for p in mine - set(made):
-        p.unlink()
+    rows += [row(*r) for r in ROWS]
     clash = [p for p in made if p.exists() and p not in mine]
     assert not clash, clash[:5]
+    keys = [(r["country"], r["consulate"], r["service"]) for r in rows]
+    assert len(set(keys)) == len(keys), [k for k in keys if keys.count(k) > 1][:5]
+    for p in mine - set(made):
+        p.unlink()
     for p, text in made.items():
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(text, encoding="utf-8", newline="\n")
-    keys = [(r["country"], r["consulate"], r["service"]) for r in rows]
-    assert len(set(keys)) == len(keys), [k for k in keys if keys.count(k) > 1][:5]
     Path(sys.argv[1]).write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
     print("страниц", len(made), dict(stat), "| строк базы", len(rows), "| без страницы", sum(r["our_status"].startswith("без") for r in rows))
 

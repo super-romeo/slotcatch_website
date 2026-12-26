@@ -11,7 +11,7 @@ OFFICES = {
     # ключ: часть адреса, ведомство, услуга, заголовок, по-русски, города
     "buergeramt": ("Bürgeramt", "Ausweis, Pass und Ummeldung", "Termin beim Bürgeramt in {c}", "Бюргерамт", "Удостоверение, паспорт, прописка",
                    "stuttgart koblenz luebeck leverkusen darmstadt bonn lueneburg muenster hagen muelheim bochum mainz kiel nuernberg hannover koeln leipzig dortmund frankfurt dormagen grevenbroich meerbusch bremen gladbeck duesseldorf moenchengladbach oberhausen bottrop delmenhorst mettmann hanau solingen magdeburg duisburg",
-                   "Alte Papierführerscheine und ablaufende Ausweise sorgen in vielen Städten für volle Kalender."),
+                   "Ablaufende Ausweise und viele Umzüge sorgen in manchen Städten für volle Kalender."),
     "fuehrerscheinstelle": ("Führerscheinstelle", "Führerschein: Antrag und Umtausch", "Termin bei der Führerscheinstelle in {c}", "Ведомство водительских прав", "Обмен и выдача прав",
                             "moenchengladbach neuss bochum hannover haan huerth duisburg oberhausen bonn koeln frankfurt hanau krefeld dortmund luebeck magdeburg leipzig solingen remscheid kiel cottbus stuttgart mainz rostock jena bottrop gummersbach mettmann duesseldorf",
                             "Wegen des Pflichtumtauschs alter Führerscheine sind die Kalender in vielen Städten voll."),
@@ -20,13 +20,15 @@ OFFICES = {
                       "Kurzfristige Termine entstehen vor allem, wenn andere absagen."),
     "auslaenderbehoerde": ("Ausländerbehörde", "Aufenthaltstitel und eAT", "Termin bei der Ausländerbehörde in {c}", "Ведомство по делам иностранцев", "Вид на жительство",
                            "duesseldorf frankfurt remscheid cottbus stuttgart mainz koeln marburg oberhausen hagen",
-                           "Manche Ausländerbehörden vergeben Termine nur auf Anfrage und nicht im Kalender. Das prüfen wir zuerst."),
+                           "Manche Ausländerbehörden vergeben Termine nur auf schriftliche Anfrage."),
     "einbuergerung": ("Einbürgerungsbehörde", "Beratung und Antrag auf Einbürgerung", "Termin zur Einbürgerung in {c}", "Ведомство по гражданству", "Получение гражданства",
                       "neuss solingen remscheid oberhausen moenchengladbach muenster hagen",
-                      "Manche Behörden nehmen den Antrag inzwischen online an. Ob ein Termin nötig ist, prüfen wir zuerst."),
+                      "Manche Behörden nehmen den Antrag inzwischen online an, dann ist kein Termin nötig."),
 }
 OFFICE_PRIV = "Wir sind ein privater Dienst und gehören zu keiner Behörde. Termine vergibt die Stadt kostenlos, und Sie können auf der Internetseite Ihrer Stadt selbst buchen. Sie bezahlen uns dafür, dass wir den Kalender beobachten und für Sie buchen."
 OFFICE_NEW = "Neue und stornierte Termine erscheinen zu unterschiedlichen Zeiten, deshalb prüfen wir den Kalender nach Ihrer Anfrage den ganzen Tag."
+
+OFFICE_ASK = "Wie es in Ihrer Stadt läuft, prüfen wir zuerst. Gibt es einen Kalender, sehen wir nach Ihrer Anfrage den ganzen Tag nach neuen und stornierten Terminen."
 
 RU_CITY = {"moskva": ("Москве", "Москва"), "sankt-peterburg": ("Санкт-Петербурге", "Санкт-Петербург"), "ekaterinburg": ("Екатеринбурге", "Екатеринбург"), "novosibirsk": ("Новосибирске", "Новосибирск"), "rostov-na-donu": ("Ростове-на-Дону", "Ростов-на-Дону"),
            "nizhniy-novgorod": ("Нижнем Новгороде", "Нижний Новгород"), "samara": ("Самаре", "Самара"), "kazan": ("Казани", "Казань")}
