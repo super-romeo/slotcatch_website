@@ -19,9 +19,9 @@ SRC = "https://home-affairs.ec.europa.eu/policies/schengen/visa-policy/short-sta
 MIN = 500
 YEAR = 2025  # стоит и в текстах T: новый год — поправить их вместе
 LAW = {"TÜRKIYE": "дела о торговле записью", "MOROCCO": "дела о торговле записью", "ALGERIA": "дела о торговле записью", "IRAN": "оплату из страны не принять"}
-# у этих городов уже есть страница итальянской визы (Prenot@mi); Приштина — консульство Италии грозит посредникам
+# у этих городов уже есть страница итальянской визы (Prenot@mi)
 IT_DONE = {"ASHGABAT", "SYDNEY", "MELBOURNE", "CANBERRA", "BELGRADE", "COLOMBO", "DAKAR", "DUBLIN", "JERUSALEM", "TEL AVIV", "MINSK", "NICOSIA", "BEIJING", "PODGORICA", "QUITO",
-           "SEOUL", "SINGAPORE", "TBILISSI", "TOKYO", "WELLINGTON", "ABU DHABI", "PRISTINA"}
+           "SEOUL", "SINGAPORE", "TBILISSI", "TOKYO", "WELLINGTON", "ABU DHABI"}
 
 
 def q(s):
@@ -180,9 +180,10 @@ def main():
         (W / f"_data/texts/other-{lang}.yml").write_text("".join(f"{k}: {q(v)}\n" for k, v in OTHER[lang].items()), encoding="utf-8", newline="\n")
     live = []
     for d in data:
-        d["why"] = (LAW.get(d["country"]) or ("меньше 500 заявлений" if d["applied"] < MIN else "")
+        italy = d["state"] == "Italy"
+        d["why"] = (LAW.get(d["country"]) or ("консульство Италии грозит посредникам" if italy and d["city"] == "PRISTINA" else "")
+                    or ("своя страница Prenot@mi" if italy and d["city"] in IT_DONE else "") or ("меньше 500 заявлений" if d["applied"] < MIN else "")
                     or ("запись посредника не принимают" if d["state"] == "Spain" and d["country"] == "UNITED ARAB EMIRATES" else "")
-                    or ("своя страница Prenot@mi или отказ консульства" if d["state"] == "Italy" and d["city"] in IT_DONE else "")
                     or ("нет счёта выданных и отказов" if d["rate"] is None else ""))
         d["langs"] = [] if d["why"] else ["en"] + ([LANG[d["country"]]] if d["country"] in LANG else [])
         if d["country"] == "CANADA" and d["city"] == "MONTREAL" and not d["why"]:
@@ -265,6 +266,9 @@ def main():
         p.write_text(text, encoding="utf-8", newline="\n")
     base = [dict(state=d["state"], country=d["country"], city=d["city"], year=YEAR, applied=d["applied"], issued=d["issued"], refused=d["refused"],
                  page=" ".join(f"/{p}/" for p in d["path"].values()), no_page_reason=d["why"]) for d in data]
+    # страница на сайте одна, строк по годам несколько: адрес держит только последний год
+    base += [dict(state=r["state"], country=r["country"], city=r["city"], year=r["year"], page="", no_page_reason="прежний год")
+             for r in con.execute("SELECT state, country, city, year FROM schengen_consulates WHERE year <> ? AND page <> ''", (YEAR,))]
     Path(sys.argv[2]).write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in base), encoding="utf-8")
     print(f"консульств в базе {len(base)}, со страницей {len(live)}, страниц новых {n}, оставлено прежних {kept}, по языкам",
           {lg: sum(p.startswith(lg + "/") for p in seen) for lg in T})

@@ -1,6 +1,7 @@
 """Файл Еврокомиссии «Visa statistics for consulates» (xlsx) → строки jsonl для задания upsert, таблица schengen_consulates.
 
-python -I _tools/read_statistics.py <файл.xlsx> <год> <куда.jsonl>; page и no_page_reason проставит consulate_pages.py.
+python -I _tools/read_statistics.py <файл.xlsx> <год> <куда.jsonl>; page и no_page_reason потом проставит
+consulate_pages.py: загрузить эти строки в базу, поправить YEAR и год в текстах, запустить его и загрузить его ответ.
 """
 import json
 import re
@@ -38,6 +39,6 @@ for r in rows[1:]:
     name = [str(r.get(i, "")).strip() for i in (0, 1, 2)]
     if all(name) and "otal" not in name[0]:
         a, b, c = (int(float(r.get(i) or 0)) for i in (8, 9, 13))
-        out.append(dict(state=name[0], country=name[1], city=name[2], year=int(sys.argv[2]), applied=a, issued=b, refused=c))
+        out.append(dict(state=name[0], country=name[1], city=name[2], year=int(sys.argv[2]), applied=a, issued=b, refused=c, page="", no_page_reason="страницы ещё не собраны"))
 Path(sys.argv[3]).write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in out), encoding="utf-8")
 print(len(out))
