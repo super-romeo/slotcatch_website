@@ -309,6 +309,7 @@ parla|Испания|Parla|Парла|Парле|||
 inca|Испания|Inca|Инка|Инке|||
 goslar|Германия|Goslar|Гослар|Госларе|||
 bad-ems|Германия|Bad Ems|Бад-Эмс|Бад-Эмсе|||
+cologne|Германия|Köln|Кёльн|Кёльне|Köln||
 vienna|Австрия|Vienna|Вена|Вене|Wien|Viena|
 vientiane|Лаос|Vientiane|Вьентьян|Вьентьяне|||
 vigo|Испания|Vigo|Виго|Виго|||
