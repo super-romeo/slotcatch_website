@@ -1,10 +1,11 @@
-// The payment page. The order comes from the server by the key after «#» in the address: #<number>.<key>.
+// The payment page. The order comes from the server by the key after «#» in the address: #<number>.<key>.<language>.
+// No language in an old link — the browser's one.
 // The model is docs/модели/модель-payment-page.md of visa_bot_italy.
 (() => {
   const byId = (id) => document.getElementById(id);
   const texts = window.PAY_TEXTS;
-  const [, number, key] = /^#(\d{1,9})\.([A-Za-z0-9_-]{24})$/.exec(location.hash) || [];
-  let lang = (navigator.languages || []).map((code) => code.slice(0, 2)).find((code) => texts[code]) || 'en';
+  const [, number, key, linkLang] = /^#(\d{1,9})\.([A-Za-z0-9_-]{24})(?:\.([a-z]{2}))?$/.exec(location.hash) || [];
+  let lang = [linkLang, ...(navigator.languages || []).map((code) => code.slice(0, 2))].find((code) => texts[code]) || 'en';
   let order = { state: 'loading' };
 
   const money = (sum, currency) => new Intl.NumberFormat(lang, { style: 'currency', currency, maximumFractionDigits: 0 }).format(sum);
