@@ -305,6 +305,10 @@ granada|Испания|Granada|Гранада|Гранаде|||
 ibiza|Испания|Ibiza|Ибица|Ибице|||
 a-coruna|Испания|A Coruña|Ла-Корунья|Ла-Корунье|||
 lorca|Испания|Lorca|Лорка|Лорке|||
+parla|Испания|Parla|Парла|Парле|||
+inca|Испания|Inca|Инка|Инке|||
+goslar|Германия|Goslar|Гослар|Госларе|||
+bad-ems|Германия|Bad Ems|Бад-Эмс|Бад-Эмсе|||
 vienna|Австрия|Vienna|Вена|Вене|Wien|Viena|
 vientiane|Лаос|Vientiane|Вьентьян|Вьентьяне|||
 vigo|Испания|Vigo|Виго|Виго|||
