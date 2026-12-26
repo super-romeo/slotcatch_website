@@ -4105,57 +4105,6 @@
 "h1": "Cita para pasaporte colombiano en {city}",
 "place": "Consulado de Colombia en {city}",
 "service": "pasaporte colombiano y trámites consulares",
-"release": "Las citas se reservan en línea en la página oficial del consulado. Desde el 11 de septiembre de 2026 se abren solo para el siguiente día hábil. La Cancillería ha introducido la verificación de identidad del solicitante para impedir el uso de intermediarios, por lo que el solicitante debe participar en la reserva.",
-"portal_url": "https://cancilleria.gov.co/",
-"ru_office": "Консульство Колумбии",
-"ru_service": "Колумбийский паспорт и другие консульские услуги",
-"ru_client": "Граждане Колумбии, живущие в США и Испании",
-"ru_scarcity": "Майами: La Nación (2026) — места кончаются за минуты. Орландо: документ консульства за июнь 2026 (виден лишь в поиске) — спрос высок, записи быстро расходятся. Нью-Йорк, Ньюарк, Барселона: только общий высокий спрос (Infobae, 11.04.2026). Выкладка: Нью-Йорк и Ньюарк 9:00, Майами 10:00 — на следующий рабочий день.",
-"ru_blockers": "Проверка лица заявителя: без участия клиента запись, вероятно, невозможна. Работает в Майами и Барселоне, в Орландо с 20.04.2026; Нью-Йорк и Ньюарк названы следующими. МИД пишет, что площадка убирает посредников и перепродажу; об отмене чужих записей текста не видели. Сайты ответили 403, форму не видели; порядок Ньюарка — из поисковой выдержки (по вторникам приём без записи). До первого заказа пройти запись вместе с клиентом.",
-"profit": 4,
-"cities": [
-{
-"name": "Orlando",
-"slug": "orlando",
-"country": "США",
-"url": "https://agendamientoorlando.cancilleria.gov.co/",
-"fact": "En junio de 2026 el consulado en Orlando señalaba que la demanda es alta y que las citas suelen agotarse rápidamente. Desde el 20 de abril de 2026 la reserva exige verificar la identidad del solicitante, una medida de la Cancillería para impedir el uso de intermediarios."
-},
-{
-"name": "Newark",
-"slug": "newark",
-"country": "США",
-"url": "https://agendamientonewark.cancilleria.gov.co/",
-"fact": "Según el manual del consulado de marzo de 2026, las citas en Newark se abrían cada día hábil a las 9:00 para el siguiente día de atención."
-},
-{
-"name": "Nueva York",
-"slug": "nueva-york",
-"country": "США",
-"url": "https://agendamientonuevayork.cancilleria.gov.co/",
-"fact": "Según un aviso de abril de 2026, las citas del consulado en Nueva York se reservaban el día hábil anterior a las 9:00."
-},
-{
-"name": "Miami",
-"slug": "miami",
-"country": "США",
-"url": "https://agendamientomiami.cancilleria.gov.co/",
-"fact": "En 2026 el diario La Nación informó de que las citas del consulado en Miami suelen agotarse en minutos; según un aviso de abril de 2026, se abrían a las 10:00 para el siguiente día hábil. La reserva exige verificar la identidad del solicitante, una medida de la Cancillería para impedir el uso de intermediarios."
-},
-{
-"name": "Barcelona",
-"slug": "barcelona",
-"country": "Испания",
-"url": "https://agendamientobarcelona.cancilleria.gov.co/"
-}
-]
-},
-{
-"part": "pasaporte-colombiano",
-"lang": "es",
-"h1": "Cita para pasaporte colombiano en {city}",
-"place": "Consulado de Colombia en {city}",
-"service": "pasaporte colombiano y trámites consulares",
 "release": "Las citas se reservan en línea en la página oficial del consulado. Desde el 11 de septiembre de 2026 se abren solo para el siguiente día hábil. La Cancillería está introduciendo la verificación de identidad del solicitante para impedir el uso de intermediarios.",
 "portal_url": "https://cancilleria.gov.co/",
 "ru_office": "Консульство Колумбии",
@@ -4706,6 +4655,120 @@
 "url": "https://portal.irishimmigration.ie/en/",
 "fact": "Appointments for first-time immigration registration are booked online on the Immigration Service Delivery portal, after creating an account and passing an identity check. The service says that appointments can only be booked by the applicant and cannot be booked through third parties. In September 2025 The Irish Times reported that registration appointments for newly arrived international students were in very short supply.",
 "source": "https://www.irishtimes.com/ireland/social-affairs/2025/09/30/exceptional-demand-for-immigration-registration-delaying-international-students"
+}
+]
+},
+{
+"part": "rendez-vous-retraite",
+"lang": "fr",
+"h1": "Rendez-vous retraite avec un conseiller à {city}",
+"place": "Assurance retraite, {city}",
+"service": "Rendez-vous conseiller retraite",
+"release": "Le rendez-vous avec un conseiller se demande en ligne depuis l'espace personnel de l'Assurance retraite. Le site indique que de nouveaux créneaux sont proposés régulièrement. Un seul rendez-vous à venir est possible à la fois.",
+"portal_url": "https://www.lassuranceretraite.fr/",
+"ru_office": "Пенсионная касса Франции (L'Assurance retraite / Carsat)",
+"ru_service": "Приём у консультанта по государственной пенсии (в офисе, по телефону, по видео)",
+"ru_client": "Жители Франции, оформляющие пенсию",
+"ru_scarcity": "Жалоба 28.08.2026 из Верхней Гаронны: свободных мест нет; касса ответила, что места порой уходят очень быстро. Есть упоминания таких же жалоб 2026 года в других департаментах, сами они не открывались. По остальным городам дефицит не проверен.",
+"ru_blockers": "Нужен личный кабинет пенсионера; обязателен ли FranceConnect — не проверено. Предлагаемые приёмы определяет касса, где лежит дело, город свободно не выбрать. Адрес «Париж» в справочнике — Нуази-ле-Гран. Правил о третьих лицах не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Strasbourg",
+"slug": "strasbourg",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Bordeaux",
+"slug": "bordeaux",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Clermont-Ferrand",
+"slug": "clermont-ferrand",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Dijon",
+"slug": "dijon",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Rennes",
+"slug": "rennes",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Limoges",
+"slug": "limoges",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Orléans",
+"slug": "orleans",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Montpellier",
+"slug": "montpellier",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Toulouse",
+"slug": "toulouse",
+"country": "Франция",
+"fact": "En août 2026, un usager de Haute-Garonne a signalé sur le site public Services Publics + qu'aucun créneau n'était disponible pour préparer sa retraite.",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Nancy",
+"slug": "nancy",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Villeneuve-d'Ascq",
+"slug": "villeneuve-dascq",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Rouen",
+"slug": "rouen",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Nantes",
+"slug": "nantes",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
+},
+{
+"name": "Marseille",
+"slug": "marseille",
+"country": "Франция",
+"url": "https://www.lassuranceretraite.fr/"
 }
 ]
 }

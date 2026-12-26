@@ -1,119 +1,5 @@
 [
 {
-"part": "rendez-vous-retraite",
-"lang": "fr",
-"h1": "Rendez-vous retraite avec un conseiller à {city}",
-"place": "Assurance retraite, {city}",
-"service": "Rendez-vous conseiller retraite",
-"release": "Le rendez-vous avec un conseiller se demande en ligne depuis l'espace personnel de l'Assurance retraite. Le site indique que de nouveaux créneaux sont proposés régulièrement. Un seul rendez-vous à venir est possible à la fois.",
-"portal_url": "https://www.lassuranceretraite.fr/",
-"ru_office": "Пенсионная касса Франции (L'Assurance retraite / Carsat)",
-"ru_service": "Приём у консультанта по государственной пенсии (в офисе, по телефону, по видео)",
-"ru_client": "Жители Франции, оформляющие пенсию",
-"ru_scarcity": "Жалоба 28.08.2026 из Верхней Гаронны: свободных мест нет; касса ответила, что места порой уходят очень быстро. Есть упоминания таких же жалоб 2026 года в других департаментах, сами они не открывались. По остальным городам дефицит не проверен.",
-"ru_blockers": "Нужен личный кабинет пенсионера; обязателен ли FranceConnect — не проверено. Предлагаемые приёмы определяет касса, где лежит дело, город свободно не выбрать. Адрес «Париж» в справочнике — Нуази-ле-Гран. Правил о третьих лицах не найдено.",
-"profit": 3,
-"cities": [
-{
-"name": "Paris",
-"slug": "paris",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Strasbourg",
-"slug": "strasbourg",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Bordeaux",
-"slug": "bordeaux",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Clermont-Ferrand",
-"slug": "clermont-ferrand",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Dijon",
-"slug": "dijon",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Rennes",
-"slug": "rennes",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Limoges",
-"slug": "limoges",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Orléans",
-"slug": "orleans",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Montpellier",
-"slug": "montpellier",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Toulouse",
-"slug": "toulouse",
-"country": "Франция",
-"fact": "En août 2026, un usager de Haute-Garonne a signalé sur le site public Services Publics + qu'aucun créneau n'était disponible pour préparer sa retraite.",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Nancy",
-"slug": "nancy",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Villeneuve-d'Ascq",
-"slug": "villeneuve-dascq",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Rouen",
-"slug": "rouen",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Nantes",
-"slug": "nantes",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Lyon",
-"slug": "lyon",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-},
-{
-"name": "Marseille",
-"slug": "marseille",
-"country": "Франция",
-"url": "https://www.lassuranceretraite.fr/"
-}
-]
-},
-{
 "part": "rendez-vous-passeport-carte-identite",
 "lang": "fr",
 "h1": "Rendez-vous passeport et carte d'identité à {city}",
@@ -2205,56 +2091,6 @@
 "url": "https://www.rcsi.com/dublin/about/faculty-of-nursing-and-midwifery/education/overseas-aptitude-test/apply",
 "fact": "In December 2026 the RCSI page gave 8 May 2027 as the next test open for applications, although sittings were listed from January 2027.",
 "source": "https://www.rcsi.com/dublin/professional-cpd/nursing-and-midwifery/overseas-aptitude-test/apply"
-}
-]
-},
-{
-"part": "ore-part-1-exam",
-"lang": "en",
-"h1": "ORE Part 1 exam booking for overseas dentists in {city}",
-"place": "General Dental Council exam venue in {city}",
-"service": "ORE Part 1 exam",
-"release": "Booking opens eight weeks before each sitting, and the General Dental Council announces the exact time by email and on its booking dates page. Priority candidates book first, then places are first come, first served, and the window reopens when places are withdrawn. Booking is possible only in the candidate's own GDC account, and the GDC says candidates must not share their login details with anyone.",
-"portal_url": "https://www.gdc-uk.org/registration/overseas-registration-exam/applying-for-ore/booking-your-exam",
-"ru_office": "Генеральный стоматологический совет Великобритании (GDC)",
-"ru_service": "Экзамен ORE, часть 1 (компьютерный) для стоматологов",
-"ru_client": "Стоматологи с иностранным дипломом, чьё заявление на ORE принято",
-"ru_scarcity": "Подтверждён: на 26.12.2026 сессия 2–3 февраля 2027 (600 мест) полностью занята, по странице дат GDC.",
-"ru_blockers": "Запись только в личном кабинете GDC принятого кандидата, одно устройство одновременно; кандидату запрещено передавать кому-либо данные входа, третьему лицу разрешено только платить. Записать за клиента без нарушения нельзя — до первого заказа решить, как работать (например, только оповещение).",
-"profit": 3,
-"cities": [
-{
-"name": "London",
-"slug": "london",
-"country": "Великобритания",
-"url": "https://www.gdc-uk.org/registration/overseas-registration-exam/applying-for-ore/booking-your-exam",
-"fact": "In December 2026 the General Dental Council listed the sitting of 2 and 3 February 2027 as fully booked. Booking is possible only in the candidate's own GDC account, and the GDC says candidates must not share their login details with anyone.",
-"source": "https://www.gdc-uk.org/registration/overseas-registration-exam/ore-booking-dates"
-}
-]
-},
-{
-"part": "ore-part-2-exam",
-"lang": "en",
-"h1": "ORE Part 2 exam booking for overseas dentists in {city}",
-"place": "UCL Eastman Dental Institute in {city}",
-"service": "ORE Part 2 clinical exam",
-"release": "Booking opens eight weeks before each sitting, and the General Dental Council says places are normally taken on the day the window opens. Priority candidates book first, the rest are first come, first served, and the window reopens when places are withdrawn. Booking is possible only in the candidate's own GDC account, and the GDC says candidates must not share their login details with anyone.",
-"portal_url": "https://www.gdc-uk.org/registration/overseas-registration-exam/ore-part-2",
-"ru_office": "Генеральный стоматологический совет Великобритании (GDC), площадка UCL Eastman Dental Institute",
-"ru_service": "Экзамен ORE, часть 2 (практический) для стоматологов",
-"ru_client": "Стоматологи с иностранным дипломом, допущенные ко второй части ORE",
-"ru_scarcity": "Подтверждён: GDC пишет, что места обычно уходят в день открытия записи; на 26.12.2026 сессия 21–24 января 2027 (200 мест) полностью занята.",
-"ru_blockers": "Запись только в личном кабинете GDC принятого кандидата, одно устройство одновременно; кандидату запрещено передавать кому-либо данные входа. Записать за клиента без нарушения нельзя — до первого заказа решить, как работать (например, только оповещение).",
-"profit": 4,
-"cities": [
-{
-"name": "London",
-"slug": "london",
-"country": "Великобритания",
-"url": "https://www.gdc-uk.org/registration/overseas-registration-exam/ore-part-2",
-"fact": "In December 2026 the General Dental Council listed the sitting of 21 to 24 January 2027 as fully booked, and it says places are normally taken on the day the window opens. Booking is possible only in the candidate's own GDC account, and the GDC says candidates must not share their login details with anyone.",
-"source": "https://www.gdc-uk.org/registration/overseas-registration-exam/applying-for-ore/booking-your-exam"
 }
 ]
 },
@@ -4676,6 +4512,281 @@
 "slug": "dubai",
 "country": "ОАЭ",
 "url": "https://queue.passports.gov.sd/app/first/pp12f3vvr/confirm"
+}
+]
+},
+{
+"part": "mawid-jawaz-sudani",
+"lang": "ar",
+"h1": "حجز موعد الجواز السوداني في {city}",
+"place": "مكتب الجوازات في {city}",
+"service": "جواز السفر السوداني",
+"release": "يُحجز الموعد إلكترونياً عبر المنصة الرسمية لحجز مواعيد الجوازات السودانية، ويصل تأكيد الموعد عبر واتساب. وتحظر شروط المنصة الاستخدام التجاري وحجز المواعيد للمواطنين مقابل أجر.",
+"portal_url": "https://queue.passports.gov.sd",
+"ru_office": "Паспортный отдел в Судане",
+"ru_service": "Паспорт гражданина Судана",
+"ru_client": "Граждане Судана внутри страны",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "ВАЖНО: правила портала прямо запрещают коммерческое использование и платную запись граждан — решить до первого заказа, берёмся ли вообще. Учётная запись не нужна, подтверждение приходит в WhatsApp клиента. Форму не открывали. В Порт-Судане два отдела, главный и для живущих за границей, — уточнять у клиента.",
+"profit": 1,
+"cities": [
+{
+"name": "بورتسودان",
+"slug": "port-sudan",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/othagzbif/confirm"
+},
+{
+"name": "الأبيض",
+"slug": "el-obeid",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/yoehujazd/confirm"
+},
+{
+"name": "مروي",
+"slug": "merowe",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/ny4tzbhfu/confirm"
+},
+{
+"name": "القضارف",
+"slug": "gedaref",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/87yyai6ic/confirm"
+},
+{
+"name": "سنار",
+"slug": "sennar",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/wsw7bka65/confirm"
+},
+{
+"name": "كوستي",
+"slug": "kosti",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/jontowp5t/confirm"
+},
+{
+"name": "شندي",
+"slug": "shendi",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/wnpfy7muy/confirm"
+},
+{
+"name": "دنقلا",
+"slug": "dongola",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/93cjftdhh/confirm"
+},
+{
+"name": "ود مدني",
+"slug": "wad-madani",
+"country": "Судан",
+"url": "https://queue.passports.gov.sd/app/first/wz5kptfyb/confirm"
+}
+]
+},
+{
+"part": "swedish-passport",
+"lang": "en",
+"h1": "Swedish passport appointment in {city}",
+"place": "Embassy of Sweden in {city}",
+"service": "Swedish passport and ID card",
+"release": "Appointments to apply for a Swedish passport or national ID card are booked online. Swedish embassies use the visit booking system of the Swedish Migration Agency.",
+"portal_url": "https://www.swedenabroad.se/",
+"ru_office": "Посольство Швеции",
+"ru_service": "Шведский паспорт и национальное удостоверение личности",
+"ru_client": "Граждане Швеции за рубежом",
+"ru_scarcity": "Дефицит не проверен. Брюссель советует часто проверять: новые окна раз в месяц, отменённые возвращаются.",
+"ru_blockers": "Вход на первой странице не нужен; Брюссель требует шведский личный или координационный номер. Правила о третьих лицах не найдено. Брюссель принимает заявления с 12.01.2027, до этого только выдача. Для Афин прямой ссылки на запись не нашли, адрес у каждого посольства свой (Брюссель — enhet=U0275, Сараево — U0965).",
+"profit": 2,
+"cities": [
+{
+"name": "Brussels",
+"slug": "brussels",
+"country": "Бельгия",
+"url": "https://www.migrationsverket.se/ansokanbokning/valjtyp?enhet=U0275&sprak=sv",
+"fact": "In December 2026 the embassy's website said that new times are published every month, cancelled times return to the calendar, and passport and ID applications are accepted from 12 January 2027."
+},
+{
+"name": "Athens",
+"slug": "athens",
+"country": "Греция",
+"url": "https://www.swedenabroad.se/sv/utlandsmyndigheter/grekland-athen/"
+}
+]
+},
+{
+"part": "schweizer-pass",
+"lang": "de",
+"h1": "Termin für den Schweizer Pass in {city}",
+"place": "Ausweisstelle / Passbüro {city}",
+"service": "Schweizer Pass und Identitätskarte",
+"release": "Zuerst wird der Antrag für den Schweizer Pass gestellt, online über schweizerpass.ch. Danach folgt der Termin für die Erfassung der biometrischen Daten bei der Ausweisstelle.",
+"portal_url": "https://www.schweizerpass.ch",
+"ru_office": "Кантональное паспортное бюро Швейцарии",
+"ru_service": "Швейцарский паспорт (и ID-карта) внутри страны: запись на снятие биометрии",
+"ru_client": "Граждане Швейцарии, живущие в немецкоязычных кантонах",
+"ru_scarcity": "Только Базель: на странице кантона от 5 ноября 2026 — ожидание биометрии несколько недель, прежде всего перед школьными каникулами. По остальным городам дефицит не проверен.",
+"ru_blockers": "Сперва заявление, потом выбор времени. Форма заявления не открывалась: нужен ли вход, не известно. Правил о записи третьими лицами не найдено. Страницы Тургау, Санкт-Галлена, Берна и Люцерна не ответили; перед первым заказом проверить, как город выдаёт время.",
+"profit": 2,
+"cities": [
+{
+"name": "Basel",
+"slug": "basel",
+"country": "Швейцария",
+"url": "https://www.bs.ch/themen/persoenliches-und-wohnen/pass-identitaetskarte-einbuergerung-und-beglaubigungen/ich-brauche-einen-neuen-pass-eine-neue-identitaetskarte",
+"fact": "Im November 2026 wies der Kanton Basel-Stadt auf mehrwöchige Wartezeiten für biometrische Termine hin, vor allem vor den Schulferien."
+},
+{
+"name": "Zürich",
+"slug": "zurich",
+"country": "Швейцария",
+"url": "https://www.zh.ch/pass"
+},
+{
+"name": "Bern",
+"slug": "bern",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Biel",
+"slug": "biel",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Interlaken",
+"slug": "interlaken",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Langenthal",
+"slug": "langenthal",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Langnau",
+"slug": "langnau",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Thun",
+"slug": "thun",
+"country": "Швейцария",
+"url": "https://www.pass-id.sid.be.ch/de/start.html"
+},
+{
+"name": "Aarau",
+"slug": "aarau",
+"country": "Швейцария"
+},
+{
+"name": "Appenzell",
+"slug": "appenzell",
+"country": "Швейцария"
+},
+{
+"name": "Herisau",
+"slug": "herisau",
+"country": "Швейцария"
+},
+{
+"name": "Liestal",
+"slug": "liestal",
+"country": "Швейцария"
+},
+{
+"name": "Glarus",
+"slug": "glarus",
+"country": "Швейцария"
+},
+{
+"name": "Chur",
+"slug": "chur",
+"country": "Швейцария"
+},
+{
+"name": "Zernez",
+"slug": "zernez",
+"country": "Швейцария"
+},
+{
+"name": "Luzern",
+"slug": "luzern",
+"country": "Швейцария"
+},
+{
+"name": "Stans",
+"slug": "stans",
+"country": "Швейцария"
+},
+{
+"name": "Sarnen",
+"slug": "sarnen",
+"country": "Швейцария",
+"url": "https://www.ow.ch/fachbereiche/1631"
+},
+{
+"name": "St. Gallen",
+"slug": "st-gallen",
+"country": "Швейцария",
+"url": "https://www.sg.ch/sicherheit/schweizer-pass-id.html"
+},
+{
+"name": "Sargans",
+"slug": "sargans",
+"country": "Швейцария",
+"url": "https://www.sg.ch/sicherheit/schweizer-pass-id.html"
+},
+{
+"name": "Schaffhausen",
+"slug": "schaffhausen",
+"country": "Швейцария",
+"url": "https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Verwaltung/Departement-des-Innern/Migrationsamt-und-Passb-ro/Passb-ro-399540-DE.html"
+},
+{
+"name": "Solothurn",
+"slug": "solothurn",
+"country": "Швейцария"
+},
+{
+"name": "Schwyz",
+"slug": "schwyz",
+"country": "Швейцария",
+"url": "https://www.sz.ch/passb%C3%BCro"
+},
+{
+"name": "Frauenfeld",
+"slug": "frauenfeld",
+"country": "Швейцария",
+"url": "https://passbuero.tg.ch/"
+},
+{
+"name": "Weinfelden",
+"slug": "weinfelden",
+"country": "Швейцария",
+"url": "https://passbuero.tg.ch/"
+},
+{
+"name": "Altdorf",
+"slug": "altdorf",
+"country": "Швейцария",
+"url": "https://www.ur.ch/dienstleistungen/3036"
+},
+{
+"name": "Visp",
+"slug": "visp",
+"country": "Швейцария"
+},
+{
+"name": "Zug",
+"slug": "zug",
+"country": "Швейцария"
 }
 ]
 }

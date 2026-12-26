@@ -1,0 +1,3054 @@
+[
+{
+"part": "termin-ordnungsamt",
+"lang": "de",
+"h1": "Termin beim Ordnungsamt {city}",
+"place": "Ordnungsamt {city}",
+"service": "Termin beim Ordnungsamt",
+"release": "Termine beim Ordnungsamt werden online im offiziellen Terminportal der Stadt vergeben. Abgesagte Termine können dort jederzeit wieder frei werden.",
+"portal_url": "https://nuernberg.termine-reservieren.de/",
+"ru_office": "Ведомство общественного порядка (Ordnungsamt)",
+"ru_service": "Приём в ведомстве порядка: торговля, порядок, безопасность",
+"ru_client": "Предприниматели и жители города",
+"ru_scarcity": "Дефицит не проверен: известен только порядок выкладки — пн–пт в 6:30 на 14 дней вперёд, общий для служб города (страница без даты, прочитана 26.12.2026).",
+"ru_blockers": "Входа не видно, подтверждение по почте; о третьих лицах не сказано. Конкретные услуги ведомства не открывали — сверить до первого заказа. Если мест нет, портал даёт оставить пожелание о записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Nürnberg",
+"slug": "nurnberg",
+"country": "Германия",
+"url": "https://nuernberg.termine-reservieren.de/",
+"fact": "Die Stadt Nürnberg gibt auf ihrer allgemeinen Seite zur Terminvereinbarung (Stand Dezember 2026) an, dass montags bis freitags um 6:30 Uhr neue Termine freigeschaltet werden, jeweils mit 14 Tagen Vorlauf.",
+"source": "https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/termin_vereinbaren.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "romania-rar-appointment",
+"lang": "en",
+"h1": "RAR vehicle appointment in {city}, Romania",
+"place": "Romanian Auto Register (RAR) in {city}",
+"service": "RAR vehicle appointment",
+"release": "Appointments at the Romanian Auto Register (RAR) are booked online on its official portal. In September 2026 RAR said that demand in Constanța and Suceava was above capacity, with waits of up to 25 days against a national average of 4 to 7 days. RAR warns drivers about websites that charge a fee for making a booking.",
+"portal_url": "https://portal.rarom.ro/rar-public/appointment",
+"ru_office": "Румынский авторегистр (RAR), уездное отделение",
+"ru_service": "Приём автомобиля в RAR для регистрации (подлинность, идентификация, омологация)",
+"ru_client": "Покупатели ввезённых и подержанных машин в Румынии",
+"ru_scarcity": "Умеренное ожидание: RAR в сентябре 2026 года — спрос выше мощности, но не больше 25 дней (в среднем по стране 4–7). Что места кончаются, не доказано; услуга в статье не названа.",
+"ru_blockers": "По неофициальному руководству, форма без аккаунта: VIN, имя, CNP, почта, телефон, уезд. Запрета не найдено, но RAR предостерегает от сайтов, берущих 50–300 леев за запись. Портал у нас не открылся — проверить форму и правила.",
+"profit": 2,
+"cities": [
+{
+"name": "Constanța",
+"slug": "constanta",
+"country": "Румыния",
+"url": "https://portal.rarom.ro/rar-public/appointment",
+"fact": "In September 2026 RAR said that vehicle numbers in Constanța exceeded the office's capacity and that waits there were up to 25 days. RAR warns drivers about websites that charge a fee for making a booking.",
+"source": "https://alba24.ro/rar-programarile-se-obtin-in-4-7-zile-iar-serviciul-este-gratuit-atentie-la-site-urile-care-cer-taxe-1160241.html"
+},
+{
+"name": "Suceava",
+"slug": "suceava",
+"country": "Румыния",
+"url": "https://portal.rarom.ro/rar-public/appointment",
+"fact": "In September 2026 RAR said that vehicle numbers in Suceava exceeded the office's capacity and that waits there were up to 25 days. RAR warns drivers about websites that charge a fee for making a booking.",
+"source": "https://alba24.ro/rar-programarile-se-obtin-in-4-7-zile-iar-serviciul-este-gratuit-atentie-la-site-urile-care-cer-taxe-1160241.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "foreign-document-registration",
+"lang": "en",
+"h1": "Foreign document registration appointment in {city}",
+"place": "Municipality of {city}, city office",
+"service": "foreign document registration",
+"release": "Residents book the appointment online through the city's website. The city says it adds extra places every day when it can.",
+"portal_url": "https://loket.digitaal.utrecht.nl/nl/producten/buitenlandse-documenten-inschrijven",
+"ru_office": "Муниципалитет, городская контора (Stadskantoor)",
+"ru_service": "Внесение иностранных документов (рождение, брак, развод) в реестр населения Нидерландов",
+"ru_client": "Иностранцы и вернувшиеся голландцы, уже прописанные в Утрехте",
+"ru_scarcity": "На странице города — объявление о большом спросе и нехватке сотрудников (без даты, прочитано 26.12.2026). Но в тот же день в календаре были места на 05.01.2027, через 10 дней: дефицит не подтверждён.",
+"ru_blockers": "Вход не нужен. Только для прописанных в Утрехте. Правил о записи третьими лицами не найдено. Перед первым заказом посмотреть календарь: возможно, место есть и без нас.",
+"profit": 2,
+"cities": [
+{
+"name": "Utrecht",
+"slug": "utrecht",
+"country": "Нидерланды",
+"url": "https://utrecht.qmatic.io/booking/singlebooking?selectedService=7ec3cd5a-1c76-4947-8f24-fa34636a0379",
+"fact": "In December 2026 the city's website said that demand for these appointments was high and that it was short of staff.",
+"source": "https://loket.digitaal.utrecht.nl/nl/producten/buitenlandse-documenten-inschrijven"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "termin-standesamt",
+"lang": "de",
+"h1": "Termin beim Standesamt in {city}",
+"place": "Standesamt {city}",
+"service": "Termin beim Standesamt",
+"release": "Termine werden online über das Terminportal der Stadt gebucht. Neue Termine gibt die Stadt montags bis freitags um 6:30 Uhr für den Tag in 14 Tagen frei. Abgesagte Termine erscheinen jederzeit wieder im Kalender.",
+"portal_url": "https://nuernberg.termine-reservieren.de/",
+"ru_office": "ЗАГС (Standesamt)",
+"ru_service": "Визит в ЗАГС: смена имени, признание отцовства, выход из церкви, смерть, запись о поле",
+"ru_client": "Жители Нюрнберга с делами гражданского состояния",
+"ru_scarcity": "Дефицит не проверен: есть только ежедневный выпуск в 6:30 на 14 дней вперёд и список пожеланий, о нехватке мест город не пишет (26.12.2026).",
+"ru_blockers": "Город прямо разрешает записывать другого человека. Запись нельзя передать другому, двойные записи могут отменить. Регистрации брака в списке услуг нет.",
+"profit": 2,
+"cities": [
+{
+"name": "Nürnberg",
+"slug": "nurnberg",
+"country": "Германия",
+"url": "https://nuernberg.termine-reservieren.de/",
+"fact": "Nach Angaben der Stadt vom Dezember 2026 werden neue Termine montags bis freitags um 6:30 Uhr für den Tag in 14 Tagen freigegeben, Termine für denselben Tag meist zwischen 7 und 8 Uhr.",
+"source": "https://www.nuernberg.de/internet/stadtportal/behoerdenwegweiser/dienstleistung/termin_vereinbaren.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "eu-citizen-right-of-residence",
+"lang": "en",
+"h1": "EU citizen right of residence appointment in {city}",
+"place": "Police and Border Guard Board service office in {city}",
+"service": "EU right of residence",
+"release": "Appointments for EU citizens and their family members are booked online in the Police and Border Guard Board's calendar. This is a separate service from the ordinary residence permit.",
+"portal_url": "https://broneering.politsei.ee/",
+"ru_office": "Департамент полиции и погранохраны Эстонии (PPA), бюро на Таммсааре",
+"ru_service": "Право проживания гражданина ЕС или члена его семьи: подача и продление",
+"ru_client": "Граждане ЕС и члены их семей, живущие в Эстонии",
+"ru_scarcity": "26.12.2026 первая свободная дата — 17.02.2027 (больше семи недель), дальше 19 свободных дат. Ждать долго, но места не кончились.",
+"ru_blockers": "Календарь открывается без входа, есть капча; последний шаг не открывали. Правил о третьих лицах не найдено. Не путать с нашей страницей о виде на жительство в том же бюро.",
+"profit": 2,
+"cities": [
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/",
+"fact": "In late December 2026 the office's own booking calendar showed 17 February 2027 as the first free date, more than seven weeks ahead.",
+"source": "https://broneering.politsei.ee/qmaticwebbooking/rest/schedule/branches/89f89ac30f7f6329397e447102ce1ed13e5459eaa5a630c071d0577bdae6600a/dates;servicePublicId=ec51980738b59466bad8b1048100202e7816f0bfbec40eea85c68cc7baf42b40;customSlotLength=60"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-gueterkraftverkehr",
+"lang": "de",
+"h1": "Fachkundeprüfung Güterkraftverkehr in {city}",
+"place": "IHK {city}",
+"service": "Fachkundeprüfung Güterkraftverkehr",
+"release": "Die IHK bietet mehrere feste Prüfungstermine im Jahr an. Die verbindliche Anmeldung läuft online über das Portal der Kammer.",
+"portal_url": "https://www.ihk.de/koeln/hauptnavigation/weiterbildung/fortbildungspruefungen/fachkundepruefung-gueterkraftverkehr-6741298",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на профпригодность для грузоперевозчиков",
+"ru_client": "Будущие владельцы и управляющие транспортных фирм",
+"ru_scarcity": "Дефицит подтверждён 26.12.2026: из шести дат 2027 года три (11.01, 05.03, 03.05) распроданы; у 06.09, 04.10 и 15.11 пометки нет.",
+"ru_blockers": "Своя регистрация на портале палаты (BundID и ELSTER необязательны), загрузка копии паспорта, регистрация обязывающая и платная. Запрета на запись другими не найдено. Проверить, приходят ли отменённые места.",
+"profit": 3,
+"cities": [
+{
+"name": "Köln",
+"slug": "koln",
+"country": "Германия",
+"url": "https://tibros.ihk-koeln.de/tibrosPP/PP_teilnehmer.jsp",
+"fact": "Im Dezember 2026 waren laut IHK Köln die Prüfungstermine am 11. Januar, 5. März und 3. Mai 2027 bereits ausgebucht.",
+"source": "https://www.ihk.de/koeln/hauptnavigation/weiterbildung/fortbildungspruefungen/fachkundepruefung-gueterkraftverkehr-6741298"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-taxi-mietwagen",
+"lang": "de",
+"h1": "Fachkundeprüfung Taxi und Mietwagen in {city}",
+"place": "IHK {city}",
+"service": "Fachkundeprüfung Taxi und Mietwagen",
+"release": "Die IHK vergibt die Plätze für feste Prüfungstermine über ein Online-Formular. Die Termine werden nacheinander zur Anmeldung freigegeben.",
+"portal_url": "https://www.ihk.de/",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на профпригодность для такси и проката с водителем",
+"ru_client": "Будущие владельцы такси и фирм проката с водителем",
+"ru_scarcity": "Дефицит подтверждён: Кобленц — экзамен 19.01.2027 распродан, других дат в форме нет (26.12.2026); Ахен — на 19.01.2027 заняты и места, и лист ожидания; Берлин — экзамен 10.11.2026 был распродан (23.09.2026), но 26.12.2026 открыта дата 15.02.2027. Ахен открывает запись в 10:00: 25.01, 22.03, 19.07, 13.09.2027.",
+"ru_blockers": "Формы у каждой палаты свои: eoa2.bildung1.gfi.ihk.de/kammer/berlin|koblenz|aachen/anmeldung/tax. Письмо подтверждается за 24 часа. Берлин: только жители города, только частное лицо со своей почтой, несколько записей запрещены. Кобленц: только жители округа. Ахен: удостоверение с адресом, одна дата на человека. Прямого запрета на помощь нет.",
+"profit": 3,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.ihk.de/berlin/pruefungen-lehrgaenge/pruefungen/html-verlinkungen-verkehr/taxi-mietwagenverkehr-elvis-anmeldung-tax-6948774",
+"fact": "Im September 2026 meldete die IHK Berlin den Prüfungstermin am 10. November 2026 als ausgebucht; durch Absagen frei gewordene Plätze können dort wieder gebucht werden. Anmelden können sich nur Privatpersonen mit Wohnsitz in Berlin und eigener E-Mail-Adresse, Mehrfachbuchungen sind nicht erlaubt.",
+"source": "https://www.ihk.de/berlin/pruefungen-lehrgaenge/pruefungen/html-verlinkungen-verkehr/fachkunde-taxi-und-mietwagenverkehr-2265100"
+},
+{
+"name": "Koblenz",
+"slug": "koblenz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/koblenz/anmeldung/tax",
+"fact": "Im Dezember 2026 war laut IHK Koblenz die Prüfung am 19. Januar 2027 ausgebucht, weitere Termine für 2027 sollten nach und nach folgen. Zugelassen sind nur Personen mit Wohnsitz im Kammerbezirk.",
+"source": "https://www.ihk.de/koblenz/unternehmensservice/berufszugang/pruefung-fachkunde-taxen-und-mietwagenverkehr--5091944"
+},
+{
+"name": "Aachen",
+"slug": "aachen",
+"country": "Германия",
+"url": "https://www.ihk.de/aachen/bildung/sach-und-fachkunde/taxi-mietwagen-fachkundepruefung-anmeldung-6030100",
+"fact": "Im Dezember 2026 waren laut IHK Aachen für die Prüfung am 19. Januar 2027 alle Plätze und auch die Warteliste belegt; die Anmeldung für die Prüfung am 8. März 2027 öffnet am 25. Januar 2027 um 10 Uhr.",
+"source": "https://www.ihk.de/aachen/bildung/sach-und-fachkunde/taxi-mietwagen-fachkundepruefung-anmeldung-6030100"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "unterrichtung-34a-bewachungsgewerbe",
+"lang": "de",
+"h1": "Unterrichtung im Bewachungsgewerbe nach § 34a in {city}",
+"place": "IHK {city}",
+"service": "Unterrichtung nach § 34a GewO",
+"release": "Die IHK bietet die Unterrichtung an festen Terminen an, die Anmeldung läuft online. Angenommen werden in erster Linie Personen aus dem eigenen Kammerbezirk.",
+"portal_url": "https://www.ihk.de/",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Обязательный курс для охранников по § 34a GewO (40 часов), не экзамен Sachkundeprüfung",
+"ru_client": "Люди, которые идут работать в охрану",
+"ru_scarcity": "На 26.12.2026: Ахен — январь и февраль 2027 распроданы, март–май открыты; Кобленц — 11–15.01.2027 распродано, 1–5.03 открыто, пять дат ещё не выпущены; Бонн — пишут о большом спросе, но распроданных дат нет.",
+"ru_blockers": "Только или прежде всего жители округа палаты. Ахен: справка B1 и копия паспорта; Ахен и Кобленц — подтверждение письмом за 24 часа. Бонн: портал со входом, отмена стоит 284 евро. Запрета на запись другими не найдено. Перед заказом проверить, нет ли открытой даты, которая клиенту подходит.",
+"profit": 3,
+"cities": [
+{
+"name": "Aachen",
+"slug": "aachen",
+"country": "Германия",
+"url": "https://www.ihk.de/aachen/bildung/sach-und-fachkunde/unterrichtung-fuer-beschaeftigte-im-bewachungsgewerbe-anmeldung-6056114",
+"fact": "Im Dezember 2026 waren laut IHK Aachen die Unterrichtungen im Januar und Februar 2027 ausgebucht.",
+"source": "https://www.ihk.de/aachen/bildung/sach-und-fachkundepruefungen/bewachungsgewerbe2/unterrichtung-fuer-beschaeftigte-im-bewachungsgewerbe-604608"
+},
+{
+"name": "Koblenz",
+"slug": "koblenz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/koblenz/anmeldung/bgu",
+"fact": "Im Dezember 2026 war laut IHK Koblenz die Unterrichtung vom 11. bis 15. Januar 2027 ausgebucht, fünf spätere Termine waren noch nicht zur Anmeldung freigegeben.",
+"source": "https://www.ihk.de/koblenz/unternehmensservice/berufszugang/bewachungsgewerbe/unterrichtung-bewachungsgewerbe-3434324"
+},
+{
+"name": "Bonn",
+"slug": "bonn",
+"country": "Германия",
+"url": "https://ihkportal.de/bonn/tibrosOA/login",
+"fact": "Im Dezember 2026 nahm die IHK Bonn/Rhein-Sieg wegen der hohen Nachfrage nur Teilnehmende aus dem eigenen Bezirk an.",
+"source": "https://ihk-bonn.de/berufsbildung-und-fachkraeftesicherung/weiterbildung/unterrichtung-im-bewachungsgewerbe-34a-gewo-1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "tirumala-special-entry-darshan",
+"lang": "en",
+"h1": "Tirumala special entry darshan booking, {city}",
+"place": "Sri Venkateswara temple, Tirumala, {city}",
+"service": "special entry darshan ticket",
+"release": "Tirumala Tirupati Devasthanams releases dated and timed tickets on its official website once a month, about three months ahead. Pilgrims show the ID used for the booking at the entrance. The temple administration warns pilgrims against intermediaries.",
+"portal_url": "https://ttdevasthanams.ap.gov.in/",
+"ru_office": "Управление храмов Тирумала Тирупати (TTD), храм Шри Венкатешвара",
+"ru_service": "Билет Special Entry Darshan за 300 рупий на дату и час",
+"ru_client": "Паломники из Индии и индийцы, живущие за границей",
+"ru_scarcity": "Дефицит подтверждён самим TTD 26.09.2026: билеты на популярные часы уходят за очень короткое время, спрос около 2,4 млн на 269 тысяч билетов. Билеты на март 2027 обещали выпустить 24.12.2026 в 10:00.",
+"ru_blockers": "Главный риск: TTD предостерегает от посредников, обещает меры и усиливает защиту от ботов; документ сверяют на входе. Прямого текста об отмене чужих записей не видели. Проверить до первого заказа: правила TTD, нужен ли Aadhaar, вход по телефону с кодом.",
+"profit": 4,
+"cities": [
+{
+"name": "Tirupati",
+"slug": "tirupati",
+"country": "Индия",
+"url": "https://ttdevasthanams.ap.gov.in/",
+"fact": "In September 2026 the temple administration said that tickets for popular slots can run out within a very short time, with demand for about 2.4 million tickets against about 269,000 available. It also warns pilgrims against intermediaries, and the ID used for the booking is checked at the entrance.",
+"source": "https://news.tirumala.org/%e0%b0%ad%e0%b0%be%e0%b0%b0%e0%b1%80-%e0%b0%a1%e0%b0%bf%e0%b0%ae%e0%b0%be%e0%b0%82%e0%b0%a1%e0%b1%8d-%e0%b0%95%e0%b0%be%e0%b0%b0%e0%b0%a3%e0%b0%82%e0%b0%97%e0%b0%be%e0%b0%a8%e0%b1%87-%e0%b0%b0/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "serbian-passport-id-card-in-serbia",
+"lang": "en",
+"h1": "Serbian passport and ID card appointment in {city}",
+"place": "Police stations in {city} that take online bookings",
+"service": "Serbian passport and ID card",
+"release": "Appointments at the police stations are booked online on the eUprava portal, which needs a user account. Cancelled appointments return to the calendar. Only the applicant or a family member may book: an account holder can book for themselves and for up to four family members.",
+"portal_url": "https://euprava.gov.rs/usluge/00005?isNew=True",
+"ru_office": "Полицейские участки МВД Сербии с онлайн-записью",
+"ru_service": "Загранпаспорт и удостоверение личности для жителей Сербии",
+"ru_client": "Взрослые граждане Сербии, живущие в Белграде",
+"ru_scarcity": "Kurir 13.03.2026: первые свободные места — 5 мая в Земуне и 11 мая в Новом Белграде, в других участках с 7 по 21 апреля. Это долгое ожидание, а не полное отсутствие мест.",
+"ru_blockers": "Записать может только сам гражданин или член семьи (до четырёх человек) со своей учётной записи eUprava, не больше трёх активных записей за 60 дней. Нам — только с учётной записи клиента и с его согласия. Проверить, хватает ли входа по паролю. Страница на английском: сербского среди языков нет.",
+"profit": 3,
+"cities": [
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://euprava.gov.rs/usluge/00005?isNew=True",
+"fact": "In March 2026 the newspaper Kurir reported that the first free appointments were on 5 May in Zemun and on 11 May in Novi Beograd. Only the applicant or a family member may book, from their own eUprava account.",
+"source": "https://www.kurir.rs/vesti/beograd/9939660/gde-zakazati-termin-za-pasos-u-beogradu-sve-informacije"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "property-registration-slot",
+"lang": "en",
+"h1": "Property registration slot booking in {city}",
+"place": "Sub-registrar offices in {city}",
+"service": "property registration slot",
+"release": "Slots to register a sale deed or another property document are booked online on the Telangana registration department's portal. Each sub-registrar office has a set number of slots a day.",
+"portal_url": "https://registration.telangana.gov.in/",
+"ru_office": "Районные регистрационные конторы (Sub-Registrar), штат Телангана",
+"ru_service": "Время на регистрацию сделки с недвижимостью",
+"ru_client": "Покупатели и продавцы недвижимости в Хайдарабаде",
+"ru_scarcity": "Hyderabad Mail 18.03.2026: ждать 10–15 дней, в благоприятные по календарю дни больше половины желающих не получают места. По прессе 2025 года — 48 мест в день на контору.",
+"ru_blockers": "Вход: номер телефона, пароль, капча; портал у нас не открылся (таймаут), возможно, нужен индийский адрес. Правил о третьих лицах не найдено. Несколько человек в день принимают без записи.",
+"profit": 3,
+"cities": [
+{
+"name": "Hyderabad",
+"slug": "hyderabad",
+"country": "Индия",
+"url": "https://registration.telangana.gov.in/",
+"fact": "In March 2026 the newspaper Hyderabad Mail reported waits of 10 to 15 days for a slot in several areas, and that more than half of applicants got no slot on auspicious dates.",
+"source": "https://hyderabadmail.com/hyderabad-registration-delays-slot-booking-issues/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "slovak-driving-licence",
+"lang": "en",
+"h1": "Slovak driving licence appointment in {city}",
+"place": "Police documents department in {city}",
+"service": "Slovak driving licence",
+"release": "Appointments are booked online in the Interior Ministry's reservation system and confirmed with a code sent by SMS. The name in the booking must match the identity document of the person who attends. The departments also serve people without a booking.",
+"portal_url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/",
+"ru_office": "Отдел документов полиции (oddelenie dokladov) МВД Словакии",
+"ru_service": "Словацкие водительские права: выдача и замена",
+"ru_client": "Жители Словакии, в том числе иностранцы, которые меняют права",
+"ru_scarcity": "Дефицит не проверен. TASR 10.04.2026: большая нагрузка в Братиславе и крупных городах, окно записи расширено с 28 до 40 дней, но это о паспортах и удостоверениях. В Братиславе за первый квартал 2026 по записи пришли лишь 3 727 из 32 664.",
+"ru_blockers": "Входа и чипа не нужно, код приходит по SMS на телефон. Имя должно совпасть с документом; неявка без отмены за 12 часов закрывает запись на 60 дней. Запрета на запись другими нет. Права подтверждены для отделов документов в целом, не по каждому городу. Принимают и без записи.",
+"profit": 1,
+"cities": [
+{
+"name": "Bratislava",
+"slug": "bratislava",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Bytča",
+"slug": "bytca",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Bánovce nad Bebravou",
+"slug": "banovce-nad-bebravou",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Dunajská Streda",
+"slug": "dunajska-streda",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Gelnica",
+"slug": "gelnica",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Humenné",
+"slug": "humenne",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Kežmarok",
+"slug": "kezmarok",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Komárno",
+"slug": "komarno",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Košice",
+"slug": "kosice",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Kysucké Nové Mesto",
+"slug": "kysucke-nove-mesto",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Levice",
+"slug": "levice",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Levoča",
+"slug": "levoca",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Liptovský Mikuláš",
+"slug": "liptovsky-mikulas",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Martin",
+"slug": "martin",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Medzilaborce",
+"slug": "medzilaborce",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Michalovce",
+"slug": "michalovce",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Myjava",
+"slug": "myjava",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Nitra",
+"slug": "nitra",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Pezinok",
+"slug": "pezinok",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Považská Bystrica",
+"slug": "povazska-bystrica",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Prešov",
+"slug": "presov",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Prievidza",
+"slug": "prievidza",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Rimavská Sobota",
+"slug": "rimavska-sobota",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Rožňava",
+"slug": "roznava",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Sabinov",
+"slug": "sabinov",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Senec",
+"slug": "senec",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Senica",
+"slug": "senica",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Skalica",
+"slug": "skalica",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Snina",
+"slug": "snina",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Spišská Nová Ves",
+"slug": "spisska-nova-ves",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Stará Ľubovňa",
+"slug": "stara-lubovna",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Stropkov",
+"slug": "stropkov",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Svidník",
+"slug": "svidnik",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Topoľčany",
+"slug": "topolcany",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Trebišov",
+"slug": "trebisov",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Trnava",
+"slug": "trnava",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Turčianske Teplice",
+"slug": "turcianske-teplice",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Tvrdošín",
+"slug": "tvrdosin",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Veľký Krtíš",
+"slug": "velky-krtis",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Vranov nad Topľou",
+"slug": "vranov-nad-toplou",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Zlaté Moravce",
+"slug": "zlate-moravce",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Šahy",
+"slug": "sahy",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Šaľa",
+"slug": "sala",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Štúrovo",
+"slug": "sturovo",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Želiezovce",
+"slug": "zeliezovce",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+},
+{
+"name": "Žilina",
+"slug": "zilina",
+"country": "Словакия",
+"url": "https://portal.minv.sk/wps/portal/domov/VYSYS/VYSYS01_MENU/VYSYS01/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "home-affairs-smart-id-passport",
+"lang": "en",
+"h1": "Home Affairs ID and passport appointment in {city}",
+"place": "Department of Home Affairs office in {city}",
+"service": "smart ID card and passport",
+"release": "Branch visits for a smart ID card or passport are booked online on the MyHomeAffairsOnline portal, after signing in to a profile. The portal replaced the earlier BABS booking system in June 2026.",
+"portal_url": "https://myhomeaffairsonline.dha.gov.za/",
+"ru_office": "Отделение Министерства внутренних дел ЮАР (Home Affairs)",
+"ru_service": "Удостоверение smart ID и паспорт ЮАР для жителей страны",
+"ru_client": "Граждане ЮАР и постоянные жители",
+"ru_scarcity": "IOL 06.02.2026: в Кейптауне мест не находят ни разу, в Сомерсет-Уэсте человек искал запись семь месяцев. Это до обновления системы в июне 2026; после него свидетельств нет. По остальным городам дефицит не проверен.",
+"ru_blockers": "Нужен профиль MyHomeAffairsOnline, привязанный к номеру удостоверения и почте клиента. Запрета на запись другими не найдено, но правительство 18.06.2026 назвало целью обновления борьбу с перепродажей мест. Список отделений взят из старого объявления BABS — проверить, что отделение есть в новом портале.",
+"profit": 3,
+"cities": [
+{
+"name": "Aliwal North",
+"slug": "aliwal-north",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Bizana",
+"slug": "bizana",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Butterworth",
+"slug": "butterworth",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Gqeberha",
+"slug": "gqeberha",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Engcobo",
+"slug": "engcobo",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Graaff-Reinet",
+"slug": "graaff-reinet",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Grahamstown",
+"slug": "grahamstown",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Humansdorp",
+"slug": "humansdorp",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Libode",
+"slug": "libode",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Mdantsane",
+"slug": "mdantsane",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Lusikisiki",
+"slug": "lusikisiki",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Mthatha",
+"slug": "mthatha",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "East London",
+"slug": "east-london",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "King William's Town",
+"slug": "king-williams-town",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Queenstown",
+"slug": "queenstown",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Mount Frere",
+"slug": "mount-frere",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Mount Ayliff",
+"slug": "mount-ayliff",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Qumbu",
+"slug": "qumbu",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Sterkspruit",
+"slug": "sterkspruit",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Uitenhage",
+"slug": "uitenhage",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/eastern-cape-province"
+},
+{
+"name": "Bethlehem",
+"slug": "bethlehem",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Botshabelo",
+"slug": "botshabelo",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Welkom",
+"slug": "welkom",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Phuthaditjhaba",
+"slug": "phuthaditjhaba",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Bloemfontein",
+"slug": "bloemfontein",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Bultfontein",
+"slug": "bultfontein",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Harrismith",
+"slug": "harrismith",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Koffiefontein",
+"slug": "koffiefontein",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Kroonstad",
+"slug": "kroonstad",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Sasolburg",
+"slug": "sasolburg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Thaba Nchu",
+"slug": "thaba-nchu",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/free-state-province"
+},
+{
+"name": "Benoni",
+"slug": "benoni",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Boksburg",
+"slug": "boksburg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Brakpan",
+"slug": "brakpan",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Bronkhorstspruit",
+"slug": "bronkhorstspruit",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Ga-Rankuwa",
+"slug": "ga-rankuwa",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Heidelberg",
+"slug": "heidelberg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Kempton Park",
+"slug": "kempton-park",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Akasia",
+"slug": "akasia",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Randburg",
+"slug": "randburg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Vereeniging",
+"slug": "vereeniging",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Randfontein",
+"slug": "randfontein",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Krugersdorp",
+"slug": "krugersdorp",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Germiston",
+"slug": "germiston",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Springs",
+"slug": "springs",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Alberton",
+"slug": "alberton",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Alexandra",
+"slug": "alexandra",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Soweto",
+"slug": "soweto",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Johannesburg",
+"slug": "johannesburg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Centurion",
+"slug": "centurion",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Roodepoort",
+"slug": "roodepoort",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Mamelodi",
+"slug": "mamelodi",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Nigel",
+"slug": "nigel",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Sebokeng",
+"slug": "sebokeng",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Soshanguve",
+"slug": "soshanguve",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Vanderbijlpark",
+"slug": "vanderbijlpark",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Edenvale",
+"slug": "edenvale",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/gauteng-province"
+},
+{
+"name": "Durban",
+"slug": "durban",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Empangeni",
+"slug": "empangeni",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Pinetown",
+"slug": "pinetown",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Prospecton",
+"slug": "prospecton",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Scottburgh",
+"slug": "scottburgh",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Umzimkulu",
+"slug": "umzimkulu",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Eshowe",
+"slug": "eshowe",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Ixopo",
+"slug": "ixopo",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "KwaDukuza",
+"slug": "kwadukuza",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Mtubatuba",
+"slug": "mtubatuba",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Tongaat",
+"slug": "tongaat",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Ndwedwe",
+"slug": "ndwedwe",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Port Shepstone",
+"slug": "port-shepstone",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Newcastle",
+"slug": "newcastle",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Ulundi",
+"slug": "ulundi",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Richards Bay",
+"slug": "richards-bay",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Pietermaritzburg",
+"slug": "pietermaritzburg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "New Hanover",
+"slug": "new-hanover",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Kokstad",
+"slug": "kokstad",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Dundee",
+"slug": "dundee",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Vryheid",
+"slug": "vryheid",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Estcourt",
+"slug": "estcourt",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Ladysmith",
+"slug": "ladysmith",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/kwazulu-natal-province"
+},
+{
+"name": "Dzanani",
+"slug": "dzanani",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Elim",
+"slug": "elim",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Groblersdal",
+"slug": "groblersdal",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Thabazimbi",
+"slug": "thabazimbi",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Lebowakgomo",
+"slug": "lebowakgomo",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Lephalale",
+"slug": "lephalale",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Malamulele",
+"slug": "malamulele",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Modimolle",
+"slug": "modimolle",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Modjadjiskloof",
+"slug": "modjadjiskloof",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Musina",
+"slug": "musina",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Phalaborwa",
+"slug": "phalaborwa",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Tzaneen",
+"slug": "tzaneen",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Jane Furse",
+"slug": "jane-furse",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Giyani",
+"slug": "giyani",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Mokopane",
+"slug": "mokopane",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Polokwane",
+"slug": "polokwane",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Thohoyandou",
+"slug": "thohoyandou",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Vuwani",
+"slug": "vuwani",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/limpopo-province"
+},
+{
+"name": "Hazyview",
+"slug": "hazyview",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Komatipoort",
+"slug": "komatipoort",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "White River",
+"slug": "white-river",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Emalahleni",
+"slug": "emalahleni",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Ermelo",
+"slug": "ermelo",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Mbombela",
+"slug": "mbombela",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Malelane",
+"slug": "malelane",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Mhala",
+"slug": "mhala",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Belfast",
+"slug": "belfast",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Bethal",
+"slug": "bethal",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Volksrust",
+"slug": "volksrust",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Barberton",
+"slug": "barberton",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Mashishing",
+"slug": "mashishing",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Piet Retief",
+"slug": "piet-retief",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Secunda",
+"slug": "secunda",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Standerton",
+"slug": "standerton",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Eerstehoek",
+"slug": "eerstehoek",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Middelburg",
+"slug": "middelburg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/mpumalanga-province"
+},
+{
+"name": "Calvinia",
+"slug": "calvinia",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/northern-cape-province"
+},
+{
+"name": "De Aar",
+"slug": "de-aar",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/northern-cape-province"
+},
+{
+"name": "Jan Kempdorp",
+"slug": "jan-kempdorp",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/northern-cape-province"
+},
+{
+"name": "Pampierstad",
+"slug": "pampierstad",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/northern-cape-province"
+},
+{
+"name": "Kuruman",
+"slug": "kuruman",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/northern-cape-province"
+},
+{
+"name": "Kimberley",
+"slug": "kimberley",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/northern-cape-province"
+},
+{
+"name": "Upington",
+"slug": "upington",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/northern-cape-province"
+},
+{
+"name": "Postmasburg",
+"slug": "postmasburg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/northern-cape-province"
+},
+{
+"name": "Prieska",
+"slug": "prieska",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/northern-cape-province"
+},
+{
+"name": "Springbok",
+"slug": "springbok",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/northern-cape-province"
+},
+{
+"name": "Atamelang",
+"slug": "atamelang",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Brits",
+"slug": "brits",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Ganyesa",
+"slug": "ganyesa",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Itsoseng",
+"slug": "itsoseng",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Lichtenburg",
+"slug": "lichtenburg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Mankwe",
+"slug": "mankwe",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Potchefstroom",
+"slug": "potchefstroom",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Vryburg",
+"slug": "vryburg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Wolmaransstad",
+"slug": "wolmaransstad",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Mmabatho",
+"slug": "mmabatho",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Rustenburg",
+"slug": "rustenburg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Klerksdorp",
+"slug": "klerksdorp",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Zeerust",
+"slug": "zeerust",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/north-west-province"
+},
+{
+"name": "Khayelitsha",
+"slug": "khayelitsha",
+"country": "ЮАР"
+},
+{
+"name": "Beaufort West",
+"slug": "beaufort-west",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Caledon",
+"slug": "caledon",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Malmesbury",
+"slug": "malmesbury",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Mitchells Plain",
+"slug": "mitchells-plain",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Mossel Bay",
+"slug": "mossel-bay",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Nyanga",
+"slug": "nyanga",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Oudtshoorn",
+"slug": "oudtshoorn",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Stellenbosch",
+"slug": "stellenbosch",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Vredendal",
+"slug": "vredendal",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Worcester",
+"slug": "worcester",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Paarl",
+"slug": "paarl",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Wynberg",
+"slug": "wynberg",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province",
+"fact": "In February 2026 the news site IOL quoted applicants at the Cape Town office who said the booking system found no slots every time they tried."
+},
+{
+"name": "Bellville",
+"slug": "bellville",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "George",
+"slug": "george",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province"
+},
+{
+"name": "Somerset West",
+"slug": "somerset-west",
+"country": "ЮАР",
+"url": "https://www.dha.gov.za/index.php/contact-us/western-cape-province",
+"fact": "In February 2026 the news site IOL reported that an applicant in Somerset West had needed seven months to get a booking."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-visado-nacional-espana",
+"lang": "es",
+"h1": "Cita para visado nacional de España en {city}",
+"place": "Centro de visados BLS de España en {city}",
+"service": "visado nacional de España",
+"release": "Las solicitudes de visado y las citas se gestionan en línea a través de BLS, la única empresa autorizada por el Consulado General de España. Cada cita vale para un solo trámite y solo para su titular.",
+"portal_url": "https://www.exteriores.gob.es/Consulados/santiagodechile/es/ServiciosConsulares/Paginas/CitaPrevia.aspx",
+"ru_office": "Визовый центр BLS при Генконсульстве Испании",
+"ru_service": "Национальная виза Испании (учёба и другие долгие поездки)",
+"ru_client": "Студенты и переезжающие в Испанию из Чили",
+"ru_scarcity": "Дефицит не проверен: свидетельств нехватки мест не найдено.",
+"ru_blockers": "Нужна учётная запись BLS (chile.blsspainglobal.com); сайт отвечал нам отказом 403. Запись действует только для своего владельца. Старая памятка консульства (запись по почте) не допускала регистрацию через третьих лиц — прочитать условия BLS до первого заказа. Проверить, что в BLS выбирается национальная виза.",
+"profit": 2,
+"cities": [
+{
+"name": "Santiago de Chile",
+"slug": "santiago-de-chile",
+"country": "Чили",
+"url": "https://chile.blsspainglobal.com/Global/account/login"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-previa-itv",
+"lang": "es",
+"h1": "Cita previa ITV en {city}",
+"place": "Estación de ITV de {city}",
+"service": "inspección técnica de vehículos",
+"release": "La cita se pide en la web de la empresa que gestiona la estación o por teléfono, según el Gobierno de Aragón. También se puede acudir sin cita, pero sin garantía de ser atendido.",
+"portal_url": "https://www.aragon.es/itv/directorio-de-estaciones",
+"ru_office": "Станция техосмотра (ITV), Арагон",
+"ru_service": "Обязательный техосмотр автомобиля",
+"ru_client": "Владельцы машин в Арагоне",
+"ru_scarcity": "Дефицит не проверен: сообщений 2026 года о нехватке мест в Арагоне нет.",
+"ru_blockers": "У каждой станции сайт своего оператора (itvbarbastro.com, applusiteuve.com, serviciositv.es), формы не открывали — проверить, что онлайн-запись на станции есть. Принимают и без записи; в Хаке запись обязательна только по субботам. О третьих лицах не сказано.",
+"profit": 1,
+"cities": [
+{
+"name": "Aínsa",
+"slug": "ainsa",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-ainsa"
+},
+{
+"name": "Albarracín",
+"slug": "albarracin",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-albarracin"
+},
+{
+"name": "Alcañiz",
+"slug": "alcaniz",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-alcaniz"
+},
+{
+"name": "Andorra de Teruel",
+"slug": "andorra-de-teruel",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-andorra"
+},
+{
+"name": "Barbastro",
+"slug": "barbastro",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-barbastro"
+},
+{
+"name": "Benasque",
+"slug": "benasque",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-benasque"
+},
+{
+"name": "Calaceite",
+"slug": "calaceite",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-calaceite"
+},
+{
+"name": "Calamocha",
+"slug": "calamocha",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-calamocha"
+},
+{
+"name": "Calatayud",
+"slug": "calatayud",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-calatayud"
+},
+{
+"name": "Cantavieja",
+"slug": "cantavieja",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-cantavieja"
+},
+{
+"name": "Cariñena",
+"slug": "carinena",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-carinena"
+},
+{
+"name": "Caspe",
+"slug": "caspe",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-caspe"
+},
+{
+"name": "Daroca",
+"slug": "daroca",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-daroca"
+},
+{
+"name": "Ejea de los Caballeros",
+"slug": "ejea-de-los-caballeros",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-ejea-de-los-caballeros"
+},
+{
+"name": "Fraga",
+"slug": "fraga",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-fraga"
+},
+{
+"name": "Gallur",
+"slug": "gallur",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-gallur"
+},
+{
+"name": "Graus",
+"slug": "graus",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-graus"
+},
+{
+"name": "Jaca",
+"slug": "jaca",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-jaca"
+},
+{
+"name": "La Almunia de Doña Godina",
+"slug": "la-almunia-de-dona-godina",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-la-almunia-de-dona-godina"
+},
+{
+"name": "La Puebla de Híjar",
+"slug": "la-puebla-de-hijar",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-la-puebla-de-hijar"
+},
+{
+"name": "Montalbán",
+"slug": "montalban",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-montalban"
+},
+{
+"name": "Monzón",
+"slug": "monzon",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-monzon"
+},
+{
+"name": "Quinto de Ebro",
+"slug": "quinto-de-ebro",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-quinto-de-ebro"
+},
+{
+"name": "Sabiñánigo",
+"slug": "sabinanigo",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-sabinanigo"
+},
+{
+"name": "Sariñena",
+"slug": "sarinena",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-sarinena"
+},
+{
+"name": "Sarrión",
+"slug": "sarrion",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-sarrion"
+},
+{
+"name": "Tamarite de Litera",
+"slug": "tamarite-de-litera",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-tamarite-de-litera"
+},
+{
+"name": "Tarazona",
+"slug": "tarazona",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-tarazona"
+},
+{
+"name": "Teruel",
+"slug": "teruel",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-teruel"
+},
+{
+"name": "Utebo",
+"slug": "utebo",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-utebo"
+},
+{
+"name": "Zaragoza",
+"slug": "zaragoza",
+"country": "Испания",
+"url": "https://www.aragon.es/-/itv-malpica"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sprachtest-einbuergerung",
+"lang": "de",
+"h1": "Sprachtest B1 zur Einbürgerung in {city}",
+"place": "Volkshochschulen in {city}",
+"service": "Sprachtest zur Einbürgerung",
+"release": "Die Volkshochschulen der Bezirke geben die Plätze für einzelne Prüfungstermine online zur Anmeldung frei. Teilnehmen können nur Personen, die in Berlin wohnen.",
+"portal_url": "https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseSearch.aspx?direkt=1&begonnen=0&beendet=0&stichw=Sprachtest%20Einb%FCrgerung",
+"ru_office": "Народные университеты районов Берлина (Volkshochschule)",
+"ru_service": "Языковой экзамен B1 для гражданства, 75 евро (не тест Einbürgerungstest)",
+"ru_client": "Жители Берлина, которые подают на гражданство",
+"ru_scarcity": "Дефицит подтверждён 26.12.2026: в поиске курсов проверенные даты в Штеглиц-Целендорфе и Шпандау (январь 2027) заняты, есть лист ожидания. Панков открывает запись около 12:00 05.01.2027 на 5 и 19 марта.",
+"ru_blockers": "Только жители Берлина. Оплата списанием со счёта (SEPA) при записи — нужны данные клиента. О третьих лицах не сказано. Проверить, нужна ли учётная запись и когда открывают запись другие районы.",
+"profit": 3,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://www.vhsit.berlin.de/VHSKURSE/BusinessPages/CourseSearch.aspx?direkt=1&begonnen=0&beendet=0&stichw=Sprachtest%20Einb%FCrgerung",
+"fact": "Im Dezember 2026 zeigte die Kurssuche der Volkshochschulen Januartermine in Steglitz-Zehlendorf und Spandau als belegt; die VHS Pankow kündigte die Anmeldung für die Tests am 5. und 19. März 2027 für den 5. Januar 2027 gegen 12 Uhr an.",
+"source": "https://www.berlin.de/vhs/deutscher-einbuergerungstest/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ntmi-driving-licence-medical",
+"lang": "en",
+"h1": "NTMI driving licence medical appointment in {city}",
+"place": "National Transport Medical Institute in {city}",
+"service": "driving licence medical certificate",
+"release": "Appointments can be reserved online on the National Transport Medical Institute's website and are confirmed with a code sent by SMS. The applicant attends in person with the original identity card or passport.",
+"portal_url": "https://appointment.ntmi.lk/",
+"ru_office": "Национальный институт транспортной медицины (NTMI), головная контора",
+"ru_service": "Медсправка для водительских прав",
+"ru_client": "Жители Шри-Ланки и иностранцы с визой дольше 12 месяцев",
+"ru_scarcity": "Дефицит не проверен: свидетельств нехватки мест нет.",
+"ru_blockers": "Без учётной записи: номер документа, имя, телефон и код по SMS. Запрета на запись другими не видели. Запись можно сделать, но она, похоже, не обязательна. Список районных контор прочитать не удалось.",
+"profit": 1,
+"cities": [
+{
+"name": "Nugegoda",
+"slug": "nugegoda",
+"country": "Шри-Ланка",
+"url": "https://appointment.ntmi.lk/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "asseverazione-traduzioni-perizie",
+"lang": "it",
+"h1": "Asseverazione traduzioni e perizie al Tribunale di {city}",
+"place": "Tribunale di {city}, sportello asseverazioni",
+"service": "asseverazione di traduzioni e perizie",
+"release": "Gli appuntamenti si prenotano online sulla pagina del Tribunale, senza registrazione. Dall'11 gennaio 2027 sono previste al massimo 15 prenotazioni online al giorno, dal martedì al venerdì, oltre a un massimo di 30 biglietti al giorno distribuiti allo sportello. Il traduttore deve presentarsi di persona.",
+"portal_url": "https://bookings.cloud.microsoft/book/URPTribunalediMilano@mingiustizia.onmicrosoft.com/",
+"ru_office": "Суд Милана, окно присяжных переводов (URP)",
+"ru_service": "Присяга переводчика или эксперта перед секретарём суда (asseverazione)",
+"ru_client": "Переводчики, бюро переводов и люди, которым нужен присяжный перевод",
+"ru_scarcity": "Дефицит подтверждён: служебная записка суда № 55 от 05.11.2026 признаёт, что вовремя записаться трудно; 26.12.2026 в календаре не было мест ни на один день до конца февраля 2027 (заняты они или ещё не выпущены — неизвестно).",
+"ru_blockers": "Вход не нужен. Приходит сам переводчик. Одному переводчику — одна запись в день и три в неделю, иначе могут отменить; до 20 документов. Проверить: пускают ли только переводчиков из реестра и когда выпускают даты. Есть и живая очередь — до 30 талонов в день.",
+"profit": 3,
+"cities": [
+{
+"name": "Milano",
+"slug": "milano",
+"country": "Италия",
+"url": "https://bookings.cloud.microsoft/book/URPTribunalediMilano@mingiustizia.onmicrosoft.com/",
+"fact": "Nel novembre 2026 una nota di servizio del Tribunale di Milano ha riconosciuto la difficoltà dei traduttori di ottenere un appuntamento in tempi brevi, e a fine dicembre 2026 il calendario online non mostrava orari disponibili fino a tutto febbraio 2027.",
+"source": "https://tribunale-milano.giustizia.it/cmsresources/cms/documents/55.Nota_di_servizio_55_asseverazioni_signed.pdf"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "theoriepruefung-fuehrerausweis",
+"lang": "de",
+"h1": "Theorieprüfung Führerausweis in {city}",
+"place": "Verkehrsamt des Kantons Schwyz in {city}",
+"service": "Theorieprüfung für den Führerausweis",
+"release": "Der Termin wird online im Portal des Kantons Schwyz gebucht. Dafür braucht es die Personennummer auf dem Zulassungsblatt, das per Post kommt.",
+"portal_url": "https://www.sz.ch/baudepartement/verkehrsamt/strassenverkehr/fuehrerzulassung/theoriepruefung.html/8756-8758-8802-9276-9293-9345-9373-9377",
+"ru_office": "Дорожное ведомство кантона Швиц (Verkehrsamt)",
+"ru_service": "Теоретический экзамен на швейцарские права",
+"ru_client": "Ученики-водители кантона Швиц",
+"ru_scarcity": "Дефицит не проверен. Кантон пишет о высоком спросе только на практический экзамен.",
+"ru_blockers": "Нужен личный номер с жёлтого листа, который клиент получает почтой. Запись на cariegov.sz.ch, у нас страница не открылась. Можно записаться и по телефону. С 01.01.2027 до записи, по данным поиска, нужен курс VKU — проверить. О третьих лицах не сказано.",
+"profit": 2,
+"cities": [
+{
+"name": "Schwyz",
+"slug": "schwyz",
+"country": "Швейцария",
+"url": "https://cariegov.sz.ch/ecari-dispoweb/ui/app/init/#/conduite/prive/login"
+},
+{
+"name": "Pfäffikon",
+"slug": "pfaffikon",
+"country": "Швейцария",
+"url": "https://cariegov.sz.ch/ecari-dispoweb/ui/app/init/#/conduite/prive/login"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "goethe-zertifikat-pruefung",
+"lang": "de",
+"h1": "Prüfung zum Goethe-Zertifikat in {city}",
+"place": "Goethe-Prüfungszentrum der ZHAW in {city}",
+"service": "Goethe-Zertifikat Deutschprüfung",
+"release": "Die Anmeldung läuft online und wird für spätere Prüfungstermine etappenweise geöffnet. Sie schliesst rund drei Wochen vor der Prüfung. Laut dem offiziellen Kalender vom September 2026 ist die Zahl der Plätze beschränkt.",
+"portal_url": "https://www.zhaw.ch/de/linguistik/institute-zentren/ilc/dienstleistung/pruefungszentrum-goethe-institut",
+"ru_office": "Экзаменационный центр Гёте-института при университете ZHAW",
+"ru_service": "Экзамен Goethe-Zertifikat (A1–C2, уровни зависят от города и даты)",
+"ru_client": "Иностранцы в Швейцарии, которым нужен сертификат немецкого",
+"ru_scarcity": "Распроданных дат не видели. Центр пишет, что мест мало; 26.12.2026 на каждый показанный экзамен января 2027 оставалось от 1 до 6 мест.",
+"ru_blockers": "Вход и правила о третьих лицах не указаны. Запись открывают частями: конец января 2027 — на июнь–июль, конец февраля — на август и 4 сентября. Проверить форму и способ оплаты.",
+"profit": 2,
+"cities": [
+{
+"name": "Zürich",
+"slug": "zurich",
+"country": "Швейцария",
+"url": "https://www.zhaw.ch/goethe"
+},
+{
+"name": "Winterthur",
+"slug": "winterthur",
+"country": "Швейцария",
+"url": "https://www.zhaw.ch/goethe",
+"fact": "Ende Dezember 2026 zeigte das Prüfungszentrum der ZHAW für jede aufgeführte Prüfung im Januar 2027 nur noch einen bis sechs freie Plätze."
+},
+{
+"name": "Wädenswil",
+"slug": "wadenswil",
+"country": "Швейцария",
+"url": "https://www.zhaw.ch/goethe",
+"fact": "Ende Dezember 2026 zeigte das Prüfungszentrum der ZHAW für jede aufgeführte Prüfung im Januar 2027 nur noch einen bis sechs freie Plätze."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "goethe-zertifikat-pruefung",
+"lang": "de",
+"h1": "Prüfung zum Goethe-Zertifikat in {city}",
+"place": "Sprachenzentrum der Universität in {city}",
+"service": "Goethe-Zertifikat Deutschprüfung",
+"release": "Das Sprachenzentrum veröffentlicht die Termine für B1, B2 und C1 mit einer eigenen Anmeldefrist je Prüfung. Die Anmeldung läuft über ein Online-Formular und gilt erst nach Zahlung der Gebühr.",
+"portal_url": "https://www.unifr.ch/centredelangues/de/tests/goethe/termine.html",
+"ru_office": "Языковой центр Университета Фрибура",
+"ru_service": "Экзамен Goethe-Zertifikat B1, B2 и C1",
+"ru_client": "Иностранцы и студенты в Швейцарии, которым нужен сертификат немецкого",
+"ru_scarcity": "Дефицит не проверен: распроданных дат нет, срок записи на B2 16.01.2027 даже продлён до 05.01.2027.",
+"ru_blockers": "Запись действует только после оплаты сбора. Вход и правила о третьих лицах не указаны. Та же серия страниц, что у ZHAW, но центр и сайт другие.",
+"profit": 2,
+"cities": [
+{
+"name": "Freiburg im Üechtland",
+"slug": "freiburg-im-uechtland",
+"country": "Швейцария",
+"url": "https://www.unifr.ch/centredelangues/de/tests/goethe/termine.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-taxi-mietwagen",
+"lang": "de",
+"h1": "Fachkundeprüfung Taxi und Mietwagen in {city}",
+"place": "Industrie- und Handelskammer (IHK) {city}",
+"service": "Fachkundeprüfung Taxi und Mietwagen",
+"release": "Die Anmeldung zur Prüfung läuft online über das Portal der IHK. Für die einzelnen Prüfungstermine gibt die IHK einen Tag und eine Uhrzeit bekannt, ab denen die Anmeldung öffnet.",
+"portal_url": "https://www.ihk.de/",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на профпригодность для такси и проката с водителем",
+"ru_client": "Будущие предприниматели такси и машин с водителем, которым экзамен нужен для лицензии",
+"ru_scarcity": "Висбаден: экзамены 3 и 10 декабря 2026 отмечены как заполненные, 26.12.2026 форма не показывала свободных дат, хотя срок записи на февраль 2027 не истёк. Бонн: экзамен 16.11.2026 отмечен как заполненный.",
+"ru_blockers": "Бонн: своя регистрация на портале tibros, предпочтение жителям округа палаты, действует принцип места жительства. Висбаден: вход не описан. Запрета записи через других не найдено. Адреса записи у палат разные. До первого заказа проверить округ клиента и какие данные просит форма. Бонн: запись на 08.03.2027 откроется 26.01.2027 в 10:00.",
+"profit": 3,
+"cities": [
+{
+"name": "Wiesbaden",
+"slug": "wiesbaden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/wiesbaden/anmeldung/tax",
+"fact": "Im Dezember 2026 führte die IHK Wiesbaden die Prüfungen vom 3. und 10. Dezember 2026 als ausgebucht; die Anmeldung für die Februartermine 2027 hatte am 19. November 2026 um 9 Uhr geöffnet.",
+"source": "https://www.ihk.de/wiesbaden/bildung/berufszulassung/sachkundepruefungen/ominibus-taxen-mietwagen/informationen-und-termine-3186562"
+},
+{
+"name": "Bonn",
+"slug": "bonn",
+"country": "Германия",
+"url": "https://tibros-online8.de/110/tibrosPP/PP_teilnehmer.jsp",
+"fact": "Im Dezember 2026 führte die IHK Bonn/Rhein-Sieg die Prüfung vom 16. November 2026 als ausgebucht; als Anmeldestart für den 8. März 2027 nannte sie den 26. Januar 2027 um 10 Uhr.",
+"source": "https://www.ihk-bonn.de/ueber-uns/beratung-und-serviceleistungen/verkehrspruefungen/taxi-und-mietwagenverkehr"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "mawid-ziyarat-rawdah",
+"lang": "ar",
+"h1": "حجز موعد زيارة الروضة الشريفة في {city}",
+"place": "الروضة الشريفة في المسجد النبوي، {city}",
+"service": "تصريح زيارة الروضة الشريفة",
+"release": "يصدر تصريح زيارة الروضة الشريفة مجانا عبر موقع نسك أو تطبيقه، ويختار الزائر التاريخ والوقت من المواعيد المتاحة. يسمح بزيارة واحدة في السنة، باستثناء المسار الفوري المخصص للموجودين قرب المسجد النبوي.",
+"portal_url": "https://www.nusuk.sa/service/rawdah-permit/",
+"ru_office": "Рауда в Мечети Пророка, разрешения через Nusuk (Министерство хаджа и умры)",
+"ru_service": "Разрешение на посещение Рауды на дату и время",
+"ru_client": "Паломники умры, жители Саудовской Аравии и приезжие",
+"ru_scarcity": "Только по коммерческим путеводителям: один (руководство 2026 года) пишет, что места уходят за минуты, Wego (09.09.2026) — что популярное время заполняется быстро. Официального подтверждения нет.",
+"ru_blockers": "Нужен личный аккаунт Nusuk с заполненным профилем, возможен одноразовый код; условия — проживание в стране или действующая виза умры. Прямого запрета записи за других нет, но за действия в аккаунте отвечает его владелец. Разрешение раз в год. До первого заказа проверить вход для иностранцев и время открытия мест; есть мгновенный путь для тех, кто рядом с мечетью.",
+"profit": 3,
+"cities": [
+{
+"name": "المدينة المنورة",
+"slug": "madinah",
+"country": "Саудовская Аравия",
+"url": "https://www.nusuk.sa/service/rawdah-permit/",
+"fact": "في سبتمبر 2026 ذكر موقع سفر أن الأوقات الأكثر طلبا لزيارة الروضة الشريفة قد تمتلئ بسرعة. يصدر التصريح مجانا عبر موقع نسك أو تطبيقه، ويسمح بزيارة واحدة في السنة.",
+"source": "https://halalbooking.com/ar/umrah/madinah/rawdah"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "aufenthaltstitel-uebertrag-neuer-pass",
+"lang": "de",
+"h1": "Termin in {city}: Aufenthaltstitel in neuen Pass übertragen",
+"place": "Ausländerbehörde {city}, Servicepoint",
+"service": "Übertrag des Aufenthaltstitels",
+"release": "Termine für den Übertrag eines Aufenthaltstitels in einen neuen Pass werden online gebucht. Neue Termine werden täglich gegen 8 Uhr freigeschaltet, donnerstags gegen 9 Uhr, soweit das Personal es zulässt. Angezeigt werden die nächsten zwei Wochen, und abgesagte Termine werden wieder frei.",
+"portal_url": "https://stuttgart.konsentas.de/form/7/?signup_new=1",
+"ru_office": "Ведомство по делам иностранцев, Servicepoint",
+"ru_service": "Перенос вида на жительство в новый паспорт",
+"ru_client": "Иностранцы с действующим ВНЖ, получившие новый национальный паспорт",
+"ru_scarcity": "Дефицит не проверен: город лишь оговаривает случай, когда онлайн-места исчерпаны. Известен час выкладки — около 8:00, по четвергам около 9:00.",
+"ru_blockers": "Форма записи не открылась при проверке; вход и правила о третьих лицах не указаны. До первого заказа открыть форму и посмотреть календарь в 8:00. Пересекается с нашей общей страницей ведомства в Штутгарте.",
+"profit": 2,
+"cities": [
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://stuttgart.konsentas.de/form/7/?signup_new=1",
+"fact": "Nach Angaben der Stadt Stuttgart (Stand Dezember 2026) kommen neue Online-Termine täglich gegen 8 Uhr und donnerstags gegen 9 Uhr hinzu.",
+"source": "https://www.stuttgart.de/buergerinnen-und-buerger/migranten/informationen-der-auslaenderbehoerde/auslaenderbehoerde-terminvereinbarung"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "trinidad-passport",
+"lang": "en",
+"h1": "Trinidad and Tobago passport appointment in {city}",
+"place": "Immigration Division passport office, {city}",
+"service": "Trinidad and Tobago passport",
+"release": "Passport appointments are booked online on the government eAppointment site, appointments.gov.tt. The applicant needs an account there and chooses one of the Immigration Division's passport offices. The site's terms do not allow account login details to be shared with third parties.",
+"portal_url": "https://appointments.gov.tt/organizations/view/17",
+"ru_office": "Паспортный отдел Иммиграционной службы Тринидада и Тобаго",
+"ru_service": "Паспорт Тринидада и Тобаго внутри страны",
+"ru_client": "Жители Тринидада и Тобаго, которым нужен новый паспорт",
+"ru_scarcity": "Trinidad Guardian, 08.07.2026: дат до конца года нет; 31.05.2026: ближайшая дата 24 ноября в Порт-оф-Спейне, Сангре-Гранде и Чагуанасе. Состояние в декабре 2026 не видели.",
+"ru_blockers": "Нужен аккаунт на appointments.gov.tt; условия запрещают передавать данные входа третьим лицам, прямого запрета записи за других нет. В мае 2026 сотрудник службы жаловался в газете на фирмы, занимающие много мест. До первого заказа посмотреть календарь.",
+"profit": 3,
+"cities": [
+{
+"name": "Port of Spain",
+"slug": "port-of-spain",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/17",
+"fact": "At the end of May 2026 the Trinidad Guardian reported that the earliest passport appointment in Port of Spain was 24 November 2026. The booking site's terms do not allow account login details to be shared with third parties."
+},
+{
+"name": "Chaguanas",
+"slug": "chaguanas",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/17",
+"fact": "At the end of May 2026 the Trinidad Guardian reported that the earliest passport appointment in Chaguanas was 24 November 2026. The booking site's terms do not allow account login details to be shared with third parties."
+},
+{
+"name": "Point Fortin",
+"slug": "point-fortin",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/17"
+},
+{
+"name": "Sangre Grande",
+"slug": "sangre-grande",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/17",
+"fact": "At the end of May 2026 the Trinidad Guardian reported that the earliest passport appointment in Sangre Grande was 24 November 2026. The booking site's terms do not allow account login details to be shared with third parties."
+},
+{
+"name": "Scarborough",
+"slug": "scarborough",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/17"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "birth-registration-appointment",
+"lang": "en",
+"h1": "Birth registration appointment in {city}",
+"place": "Registrar General's Department, {city}",
+"service": "Registration of a birth",
+"release": "Appointments to register a birth are booked online on the government eAppointment site, appointments.gov.tt, with an account. A birth is registered with the district registrar nearest the place of birth, within three months. The site's terms do not allow account login details to be shared with third parties.",
+"portal_url": "https://appointments.gov.tt/organizations/view/3",
+"ru_office": "Департамент генерального регистратора Тринидада и Тобаго",
+"ru_service": "Регистрация рождения",
+"ru_client": "Родители новорождённых в Тринидаде и Тобаго",
+"ru_scarcity": "Дефицит не проверен, сообщений о нехватке мест не найдено.",
+"ru_blockers": "Нужен аккаунт на appointments.gov.tt; условия портала запрещают передавать данные входа третьим лицам. Офис выбирается по месту рождения, срок три месяца. До первого заказа посмотреть календарь.",
+"profit": 2,
+"cities": [
+{
+"name": "Port of Spain",
+"slug": "port-of-spain",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+},
+{
+"name": "San Fernando",
+"slug": "san-fernando",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+},
+{
+"name": "Scarborough",
+"slug": "scarborough",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+},
+{
+"name": "Arima",
+"slug": "arima",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+},
+{
+"name": "Champs Fleurs",
+"slug": "champs-fleurs",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+},
+{
+"name": "Sangre Grande",
+"slug": "sangre-grande",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+},
+{
+"name": "Couva",
+"slug": "couva",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+},
+{
+"name": "Point Fortin",
+"slug": "point-fortin",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+},
+{
+"name": "Rio Claro",
+"slug": "rio-claro",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+},
+{
+"name": "Penal",
+"slug": "penal",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+},
+{
+"name": "Roxborough",
+"slug": "roxborough",
+"country": "Тринидад и Тобаго",
+"url": "https://appointments.gov.tt/organizations/view/3"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ugandan-passport",
+"lang": "en",
+"h1": "Ugandan passport appointment in {city}",
+"place": "Ugandan passport office in {city}",
+"service": "Ugandan e-passport",
+"release": "The passport fee is paid first, then the applicant picks an appointment date on the official Uganda passport portal. The applicant prints the appointment form and goes to the selected passport centre.",
+"portal_url": "https://www.passports.go.ug/",
+"ru_office": "Паспортный центр Уганды (Управление гражданства и иммиграции)",
+"ru_service": "Электронный паспорт Уганды, сдача биометрии",
+"ru_client": "Граждане Уганды в стране и в Канаде",
+"ru_scarcity": "Дефицит не проверен: датированных данных за 2026 год нет, недатированная статья говорит об ожидании в месяц-два.",
+"ru_blockers": "Запись только после оплаты сбора; вход и правила о третьих лицах не описаны. До первого заказа открыть портал и убедиться, что центр есть в списке: Кампала и Джинджа известны по выдержке из газеты, Оттава — по заголовку управления.",
+"profit": 2,
+"cities": [
+{
+"name": "Kampala",
+"slug": "kampala",
+"country": "Уганда",
+"url": "https://www.passports.go.ug/"
+},
+{
+"name": "Jinja",
+"slug": "jinja",
+"country": "Уганда",
+"url": "https://www.passports.go.ug/"
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://www.passports.go.ug/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "mrcs-part-b-osce",
+"lang": "en",
+"h1": "MRCS Part B OSCE exam booking in {city}",
+"place": "MRCS Part B OSCE exam centre, {city}",
+"service": "MRCS Part B OSCE",
+"release": "The Royal College running the exam publishes each sitting with its closing date for applications. Doctors who have passed Part A apply online on the college site.",
+"portal_url": "https://rcpsg.ac.uk/exams/mrcs-part-b",
+"ru_office": "Центр экзамена MRCS Part B (Королевский колледж Глазго; Карачи — колледж Эдинбурга)",
+"ru_service": "Клинический экзамен хирургов MRCS Part B OSCE",
+"ru_client": "Врачи, сдавшие MRCS Part A",
+"ru_scarcity": "Доказан только для Джидды: сессия 19–22 апреля 2027 заполнена до срока закрытия 13 января 2027. По остальным городам признаков нехватки 26.12.2026 не было.",
+"ru_blockers": "Нужен личный кабинет колледжа и сданная Part A; правила о третьих лицах в регламенте MRCS не проверены. Карачи записывают на services.rcsed.ac.uk, а не в Глазго. До первого заказа сверить сроки закрытия: Карачи 4 января, Лахор 7 января 2027.",
+"profit": 2,
+"cities": [
+{
+"name": "Jeddah",
+"slug": "jeddah",
+"country": "Саудовская Аравия",
+"url": "https://rcpsg.ac.uk/exams/mrcs-part-b",
+"fact": "In December 2026 the Glasgow college listed the April 2027 sitting in Jeddah as fully booked, ahead of its closing date of 13 January 2027."
+},
+{
+"name": "Lahore",
+"slug": "lahore",
+"country": "Пакистан",
+"url": "https://rcpsg.ac.uk/exams/mrcs-part-b"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Шри-Ланка",
+"url": "https://rcpsg.ac.uk/exams/mrcs-part-b"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://rcpsg.ac.uk/exams/mrcs-part-b"
+},
+{
+"name": "Glasgow",
+"slug": "glasgow",
+"country": "Великобритания",
+"url": "https://rcpsg.ac.uk/exams/mrcs-part-b"
+},
+{
+"name": "Karachi",
+"slug": "karachi",
+"country": "Пакистан",
+"url": "https://services.rcsed.ac.uk/exams/book-an-exam"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "global-entry-interview",
+"lang": "en",
+"h1": "Global Entry interview appointment in {city}",
+"place": "CBP Global Entry enrollment center, {city}",
+"service": "Global Entry interview",
+"release": "The interview is booked online in the applicant's own Trusted Traveler Programs account, after CBP conditionally approves the application. Enrollment on Arrival is a separate route that needs no appointment.",
+"portal_url": "https://ttp.cbp.dhs.gov/",
+"ru_office": "Центр регистрации Global Entry (таможенно-пограничная служба США)",
+"ru_service": "Собеседование Global Entry",
+"ru_client": "Путешественники с условным одобрением Global Entry",
+"ru_scarcity": "По городам не доказан: сторонний путеводитель (28.06.2026) пишет об ожидании 4–11 месяцев в самых загруженных центрах больших городов, города не называет.",
+"ru_blockers": "Нужен аккаунт TTP самого клиента и условное одобрение; условия TTP о действиях других лиц не прочитаны. Есть замена без записи — оформление по прилёте. До первого заказа прочитать условия и посмотреть календарь центра.",
+"profit": 2,
+"cities": [
+{
+"name": "Austin",
+"slug": "austin",
+"country": "США"
+},
+{
+"name": "Dallas",
+"slug": "dallas",
+"country": "США"
+},
+{
+"name": "El Paso",
+"slug": "el-paso",
+"country": "США"
+},
+{
+"name": "Houston",
+"slug": "houston",
+"country": "США"
+},
+{
+"name": "San Antonio",
+"slug": "san-antonio",
+"country": "США"
+},
+{
+"name": "Los Angeles",
+"slug": "los-angeles",
+"country": "США"
+},
+{
+"name": "Ontario, CA",
+"slug": "ontario-ca",
+"country": "США"
+},
+{
+"name": "San Diego",
+"slug": "san-diego",
+"country": "США"
+},
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "tcf-canada-exam",
+"lang": "en",
+"h1": "TCF Canada exam registration in {city}",
+"place": "L'Alliance New York, {city}",
+"service": "TCF Canada exam",
+"release": "L'Alliance New York publishes its TCF Canada dates in advance and takes registrations online with full payment. Registration closes about two weeks before each exam.",
+"portal_url": "https://lallianceny.org/exams/tcf-canada/",
+"ru_office": "Французский институт L'Alliance New York",
+"ru_service": "Экзамен по французскому TCF Canada",
+"ru_client": "Кандидаты на иммиграцию в Канаду, живущие в районе Нью-Йорка",
+"ru_scarcity": "Дефицит не проверен: отметок о заполненных датах на странице нет.",
+"ru_blockers": "Полная оплата экзамена при записи; вход и правила о третьих лицах не указаны. До первого заказа открыть отдельные сессии и посмотреть остаток мест. В Монтклэре даты 2027 года только до июня.",
+"profit": 2,
+"cities": [
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://anc.apm.activecommunities.com/lallianceny/activity/search?onlineSiteId=0&site_ids=3&activity_keyword=TCF%20Canada&viewMode=list"
+},
+{
+"name": "Montclair",
+"slug": "montclair",
+"country": "США",
+"url": "https://anc.apm.activecommunities.com/lallianceny/activity/search?onlineSiteId=0&site_ids=4&activity_keyword=TCF%20Canada&viewMode=list"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-cesco",
+"lang": "es",
+"h1": "Cita en el CESCO de {city}",
+"place": "Centro de Servicios al Conductor (CESCO) de {city}",
+"service": "Licencias y servicios de CESCO",
+"release": "Las citas para el examen práctico, las licencias y los trámites de vehículos se reservan en línea en el portal de turnos de CESCO. La visita presencial para el permiso de aprendizaje se coordina por teléfono.",
+"portal_url": "https://cesco.turnospr.com/",
+"ru_office": "Центр обслуживания водителей CESCO (Пуэрто-Рико)",
+"ru_service": "Права, практический экзамен и документы на машину",
+"ru_client": "Водители и владельцы машин в Пуэрто-Рико",
+"ru_scarcity": "Дефицит онлайн-мест не проверен. В августе 2026 пресса писала о долгих очередях в самих центрах, не о нехватке дат.",
+"ru_blockers": "Для отмены нужен аккаунт, вероятно и для записи; правила о третьих лицах не найдены. Онлайн-запись была закрыта на Рождество до 28.12.2026 — после открытия посмотреть даты по центрам. Сан-Хуан: объявлен переезд в Plaza Las Américas, сверить адрес.",
+"profit": 2,
+"cities": [
+{
+"name": "Aguadilla",
+"slug": "aguadilla",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Arecibo",
+"slug": "arecibo",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Barranquitas",
+"slug": "barranquitas",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Bayamón",
+"slug": "bayamon",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Caguas",
+"slug": "caguas",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Carolina",
+"slug": "carolina",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Fajardo",
+"slug": "fajardo",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Guayama",
+"slug": "guayama",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Humacao",
+"slug": "humacao",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Manatí",
+"slug": "manati",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Mayagüez",
+"slug": "mayaguez",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Ponce",
+"slug": "ponce",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "San Juan",
+"slug": "san-juan",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+},
+{
+"name": "Utuado",
+"slug": "utuado",
+"country": "Пуэрто-Рико",
+"url": "https://cesco.turnospr.com/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "wi-dmv-road-test",
+"lang": "en",
+"h1": "Wisconsin DMV road test appointment in {city}",
+"place": "Wisconsin DMV customer service center, {city}",
+"service": "Wisconsin DMV road test",
+"release": "Wisconsin road tests are booked online in the DMV scheduler. Most centers open dates about 8 to 11 weeks ahead, and new slots are added during the week. In December 2026 the Wisconsin DMV said on its site that appointments fill up quickly. Online booking is for US citizens; new residents start with a visit to a center.",
+"portal_url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx",
+"ru_office": "Центр обслуживания DMV штата Висконсин",
+"ru_service": "Экзамен по вождению на права категории D",
+"ru_client": "Будущие водители Висконсина и их родители",
+"ru_scarcity": "DMV на своей странице (без даты, прочитана 26.12.2026) пишет, что места быстро заполняются. Датированных данных по отдельным центрам нет.",
+"ru_blockers": "Не подтверждено, какие центры принимают экзамен: список взят с карты DMV. Онлайн-запись — для граждан США, новые жители начинают с визита в центр. 26.12.2026 висело объявление, что запись недоступна. Правила о третьих лицах не указаны. До первого заказа найти центр клиента в расписании.",
+"profit": 3,
+"cities": [
+{
+"name": "Adams",
+"slug": "adams",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Algoma",
+"slug": "algoma",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Alma",
+"slug": "alma",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Amery",
+"slug": "amery",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Antigo",
+"slug": "antigo",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Appleton",
+"slug": "appleton",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Ashland",
+"slug": "ashland",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Baraboo",
+"slug": "baraboo",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Beaver Dam",
+"slug": "beaver-dam",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Beloit",
+"slug": "beloit",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Black River Falls",
+"slug": "black-river-falls",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Chilton",
+"slug": "chilton",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Crandon",
+"slug": "crandon",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Darlington",
+"slug": "darlington",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Dodgeville",
+"slug": "dodgeville",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Durand",
+"slug": "durand",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Eagle River",
+"slug": "eagle-river",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Eau Claire",
+"slug": "eau-claire",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Elkhorn",
+"slug": "elkhorn",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Ellsworth",
+"slug": "ellsworth",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Florence",
+"slug": "florence",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Fond du Lac",
+"slug": "fond-du-lac",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Green Bay",
+"slug": "green-bay",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Greendale",
+"slug": "greendale",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Hayward",
+"slug": "hayward",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Hudson",
+"slug": "hudson",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Hurley",
+"slug": "hurley",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Iron River",
+"slug": "iron-river",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Janesville",
+"slug": "janesville",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Kenosha",
+"slug": "kenosha",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Keshena",
+"slug": "keshena",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Ladysmith",
+"slug": "ladysmith",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Madison",
+"slug": "madison",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Manitowoc",
+"slug": "manitowoc",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Marshfield",
+"slug": "marshfield",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Mauston",
+"slug": "mauston",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Medford",
+"slug": "medford",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Menomonie",
+"slug": "menomonie",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Merrill",
+"slug": "merrill",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Milwaukee",
+"slug": "milwaukee",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Monroe",
+"slug": "monroe",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Neillsville",
+"slug": "neillsville",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Oconto",
+"slug": "oconto",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Onalaska",
+"slug": "onalaska",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Oshkosh",
+"slug": "oshkosh",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Park Falls",
+"slug": "park-falls",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Peshtigo",
+"slug": "peshtigo",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Pewaukee",
+"slug": "pewaukee",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Platteville",
+"slug": "platteville",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Portage",
+"slug": "portage",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Prairie du Chien",
+"slug": "prairie-du-chien",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Rhinelander",
+"slug": "rhinelander",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Rice Lake",
+"slug": "rice-lake",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Richland Center",
+"slug": "richland-center",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Saukville",
+"slug": "saukville",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Shawano",
+"slug": "shawano",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Sheboygan",
+"slug": "sheboygan",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Siren",
+"slug": "siren",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "South Milwaukee",
+"slug": "south-milwaukee",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Spooner",
+"slug": "spooner",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Stevens Point",
+"slug": "stevens-point",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Sturgeon Bay",
+"slug": "sturgeon-bay",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Sturtevant",
+"slug": "sturtevant",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Superior",
+"slug": "superior",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Tomah",
+"slug": "tomah",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Viroqua",
+"slug": "viroqua",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Watertown",
+"slug": "watertown",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Waupaca",
+"slug": "waupaca",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Wausau",
+"slug": "wausau",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Wautoma",
+"slug": "wautoma",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "West Bend",
+"slug": "west-bend",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Westfield",
+"slug": "westfield",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Whitehall",
+"slug": "whitehall",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+},
+{
+"name": "Wisconsin Rapids",
+"slug": "wisconsin-rapids",
+"country": "США",
+"url": "https://wisconsindot.gov/pages/online-srvcs/sch-road-test/schedule.aspx"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "agenda-licencia-de-conducir-uruguay",
+"lang": "es",
+"h1": "Agenda para licencia de conducir en {city}",
+"place": "Intendencia departamental, licencias de conducir, {city}",
+"service": "Licencia de conducir uruguaya",
+"release": "El día y la hora para la licencia de conducir se reservan en línea en la agenda electrónica de la intendencia. Cada intendencia administra su propia agenda.",
+"portal_url": "https://www.gub.uy/tramites/",
+"ru_office": "Департаментская интендантура Уругвая, отдел водительских прав",
+"ru_service": "Водительские права Уругвая: получение и продление",
+"ru_client": "Жители департаментов Уругвая, получающие или продлевающие права",
+"ru_scarcity": "Только Пайсанду: 26.12.2026 во всех 9 проверенных очередях мест не было, обещали скоро добавить (возможно, пауза на праздники). По другим городам дефицит не проверен.",
+"ru_blockers": "Вход не требуется на первом шаге; Пайсанду просит номер документа, почту и телефон. Правила о третьих лицах не указаны. В Мальдонадо, Пайсанду и Мело можно записаться и лично или по телефону. У каждой интендантуры свой адрес записи. До первого заказа проверить календарь после праздников.",
+"profit": 2,
+"cities": [
+{
+"name": "Maldonado",
+"slug": "maldonado",
+"country": "Уругвай",
+"url": "https://agenda.maldonado.gub.uy/sae/agendarReserva/Paso1.xhtml?e=2&a=2"
+},
+{
+"name": "Rivera",
+"slug": "rivera",
+"country": "Уругвай",
+"url": "https://sae.rivera.gub.uy/sae/agendarReserva/Paso1.xhtml?e=2&a=7"
+},
+{
+"name": "Melo",
+"slug": "melo",
+"country": "Уругвай",
+"url": "https://agenda.cerrolargo.gub.uy:8443/sae/agendarReserva/Paso1.xhtml?e=4&a=1&r=1"
+},
+{
+"name": "Treinta y Tres",
+"slug": "treinta-y-tres",
+"country": "Уругвай",
+"url": "https://agenda.treintaytres.gub.uy/sae/agendarReserva/Paso1.xhtml?e=37&a=1&r=1"
+},
+{
+"name": "Paysandú",
+"slug": "paysandu",
+"country": "Уругвай",
+"url": "https://sae.paysandu.gub.uy/sae/agendarReserva/Paso1.xhtml?e=38&a=3&r=18",
+"fact": "A fines de diciembre de 2026, la agenda en línea de la Intendencia de Paysandú no tenía cupos para licencias de conducir y avisaba que se agregarían más."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "akteneinsicht-bauakten",
+"lang": "de",
+"h1": "Termin zur Einsicht in archivierte Bauakten in {city}",
+"place": "Stadt {city}, Zentrales Aktendepot",
+"service": "Einsicht in archivierte Bauakten",
+"release": "Termine zur Einsicht in archivierte Bauakten werden online im Kalender der Stadt gebucht. Die Stadt schaltet Termine tagesaktuell und je nach Verfügbarkeit frei.",
+"portal_url": "https://termine.stadt-koeln.de/m/zentrale-dienste/extern/calendar/?uid=a0d8813c-5aca-496e-b58b-02d7539baf0f",
+"ru_office": "Город Кёльн, центральное хранилище дел",
+"ru_service": "Просмотр архивных строительных дел",
+"ru_client": "Владельцы и покупатели недвижимости, архитекторы, маклеры",
+"ru_scarcity": "Долгое ожидание, но места есть: 26.12.2026 первая свободная дата — 10 марта 2027, дальше много свободного до 24 июня.",
+"ru_blockers": "Вход и правила о третьих лицах не указаны. Ценность только в более ранней дате; до первого заказа проверить, появляются ли отменённые места и кто вправе смотреть дело.",
+"profit": 2,
+"cities": [
+{
+"name": "Köln",
+"slug": "koln",
+"country": "Германия",
+"url": "https://termine.stadt-koeln.de/m/zentrale-dienste/extern/calendar/?uid=a0d8813c-5aca-496e-b58b-02d7539baf0f",
+"fact": "Ende Dezember 2026 zeigte der Online-Kalender der Stadt Köln den 10. März 2027 als ersten freien Tag.",
+"source": "https://www.stadt-koeln.de/artikel/06415/index.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sabarimala-virtual-queue",
+"lang": "en",
+"h1": "{city} virtual queue booking for darshan",
+"place": "{city} Ayyappa temple, Travancore Devaswom Board",
+"service": "Virtual queue darshan slot",
+"release": "Dated darshan slots for the pilgrimage season are booked online through the virtual queue. The Travancore Devaswom Board opens them in batches on days it announces. Cancelled slots return to the system after an eight-hour gap.",
+"portal_url": "https://sabarimalaonline.org/",
+"ru_office": "Храм Айяппы в Сабаримале, совет Travancore Devaswom Board",
+"ru_service": "Место в виртуальной очереди на даршан",
+"ru_client": "Паломники сезона Мандала-Макаравилакку, в том числе из-за границы",
+"ru_scarcity": "Gulf News (20.11.2026): все дни до 9 января заполнены. Onmanorama (23.12.2026): на 31 декабря — 9 января занято по 66 000 мест в день, добавляли ещё 24 000 в день.",
+"ru_blockers": "Прямого запрета записи за других не найдено, но массовые брони турагентств отслеживают, проверяют IP-адреса. По словам полиции, запись по Aadhaar. Сайт закрыт проверкой на человека, вход и условия не прочитаны, адрес взят из прессы — сверить до первого заказа. Дело сезонное: ноябрь — январь; вторая половина 10–14 января открывается 04.01.2027 в 10:00.",
+"profit": 3,
+"cities": [
+{
+"name": "Sabarimala",
+"slug": "sabarimala",
+"country": "Индия",
+"url": "https://sabarimalaonline.org/",
+"source": "https://www.onmanorama.com/news/kerala/2026/12/23/sabarimala-rush-emergency-measures-thousands-stranded-traffic.amp.html"
+}
+],
+"since": "27.12.2026"
+}
+]

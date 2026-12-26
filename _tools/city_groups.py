@@ -132,7 +132,7 @@ def build(taken, page, links, row, step1, today):
                         goal="visa_page", group=re.sub(r"[^a-z0-9]+", "_", f"{lang}_{f['part']}_{c['slug']}"), variant=f"other-{lang}", portal=re.sub(r"^https?://([^/?#]+).*", r"\1", url), portal_url=url, step1=steps[lang],
                         release=f"{text} {ending(f['part'], lang, text)}")
             pages.append((path, page(head, links(lang, [(x, h1[x]) for x in near]))))
-            rows.append(row(c["country"], f"{f['ru_office']}, {c['name']}", f["ru_service"], f["ru_client"], f["ru_scarcity"], f["ru_blockers"], "адрес и услуга — из поиска 26.12.2026, часть сайтов не открывали; выгода — оценка до замера спроса",
-                            f"страница для органики slotcatch.app/{path}/ с {today}; рекламы и ловли нет", " · ".join(dict.fromkeys(x for x in (url, c.get("source"), f.get("source")) if x)), f["profit"]))
+            rows.append(row(c["country"], f"{f['ru_office']}, {c['name']}", f["ru_service"], f["ru_client"], f["ru_scarcity"], f["ru_blockers"], f"адрес и услуга — из поиска {f.get('since', today)}, часть сайтов не открывали; выгода — оценка до замера спроса",
+                            f"страница для органики slotcatch.app/{path}/ с {f.get('since', today)}; рекламы и ловли нет", " · ".join(dict.fromkeys(x for x in (url, c.get("source"), f.get("source")) if x)), f["profit"]))
     print("адрес занят прежней страницей:", len(skipped), skipped[:8])
     return pages, rows

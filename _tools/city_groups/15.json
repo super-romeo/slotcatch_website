@@ -1,280 +1,5 @@
 [
 {
-"part": "mawid-jawaz-sudani",
-"lang": "ar",
-"h1": "حجز موعد الجواز السوداني في {city}",
-"place": "مكتب الجوازات في {city}",
-"service": "جواز السفر السوداني",
-"release": "يُحجز الموعد إلكترونياً عبر المنصة الرسمية لحجز مواعيد الجوازات السودانية، ويصل تأكيد الموعد عبر واتساب. وتحظر شروط المنصة الاستخدام التجاري وحجز المواعيد للمواطنين مقابل أجر.",
-"portal_url": "https://queue.passports.gov.sd",
-"ru_office": "Паспортный отдел в Судане",
-"ru_service": "Паспорт гражданина Судана",
-"ru_client": "Граждане Судана внутри страны",
-"ru_scarcity": "Дефицит не проверен.",
-"ru_blockers": "ВАЖНО: правила портала прямо запрещают коммерческое использование и платную запись граждан — решить до первого заказа, берёмся ли вообще. Учётная запись не нужна, подтверждение приходит в WhatsApp клиента. Форму не открывали. В Порт-Судане два отдела, главный и для живущих за границей, — уточнять у клиента.",
-"profit": 1,
-"cities": [
-{
-"name": "بورتسودان",
-"slug": "port-sudan",
-"country": "Судан",
-"url": "https://queue.passports.gov.sd/app/first/othagzbif/confirm"
-},
-{
-"name": "الأبيض",
-"slug": "el-obeid",
-"country": "Судан",
-"url": "https://queue.passports.gov.sd/app/first/yoehujazd/confirm"
-},
-{
-"name": "مروي",
-"slug": "merowe",
-"country": "Судан",
-"url": "https://queue.passports.gov.sd/app/first/ny4tzbhfu/confirm"
-},
-{
-"name": "القضارف",
-"slug": "gedaref",
-"country": "Судан",
-"url": "https://queue.passports.gov.sd/app/first/87yyai6ic/confirm"
-},
-{
-"name": "سنار",
-"slug": "sennar",
-"country": "Судан",
-"url": "https://queue.passports.gov.sd/app/first/wsw7bka65/confirm"
-},
-{
-"name": "كوستي",
-"slug": "kosti",
-"country": "Судан",
-"url": "https://queue.passports.gov.sd/app/first/jontowp5t/confirm"
-},
-{
-"name": "شندي",
-"slug": "shendi",
-"country": "Судан",
-"url": "https://queue.passports.gov.sd/app/first/wnpfy7muy/confirm"
-},
-{
-"name": "دنقلا",
-"slug": "dongola",
-"country": "Судан",
-"url": "https://queue.passports.gov.sd/app/first/93cjftdhh/confirm"
-},
-{
-"name": "ود مدني",
-"slug": "wad-madani",
-"country": "Судан",
-"url": "https://queue.passports.gov.sd/app/first/wz5kptfyb/confirm"
-}
-]
-},
-{
-"part": "swedish-passport",
-"lang": "en",
-"h1": "Swedish passport appointment in {city}",
-"place": "Embassy of Sweden in {city}",
-"service": "Swedish passport and ID card",
-"release": "Appointments to apply for a Swedish passport or national ID card are booked online. Swedish embassies use the visit booking system of the Swedish Migration Agency.",
-"portal_url": "https://www.swedenabroad.se/",
-"ru_office": "Посольство Швеции",
-"ru_service": "Шведский паспорт и национальное удостоверение личности",
-"ru_client": "Граждане Швеции за рубежом",
-"ru_scarcity": "Дефицит не проверен. Брюссель советует часто проверять: новые окна раз в месяц, отменённые возвращаются.",
-"ru_blockers": "Вход на первой странице не нужен; Брюссель требует шведский личный или координационный номер. Правила о третьих лицах не найдено. Брюссель принимает заявления с 12.01.2027, до этого только выдача. Для Афин прямой ссылки на запись не нашли, адрес у каждого посольства свой (Брюссель — enhet=U0275, Сараево — U0965).",
-"profit": 2,
-"cities": [
-{
-"name": "Brussels",
-"slug": "brussels",
-"country": "Бельгия",
-"url": "https://www.migrationsverket.se/ansokanbokning/valjtyp?enhet=U0275&sprak=sv",
-"fact": "In December 2026 the embassy's website said that new times are published every month, cancelled times return to the calendar, and passport and ID applications are accepted from 12 January 2027."
-},
-{
-"name": "Athens",
-"slug": "athens",
-"country": "Греция",
-"url": "https://www.swedenabroad.se/sv/utlandsmyndigheter/grekland-athen/"
-}
-]
-},
-{
-"part": "schweizer-pass",
-"lang": "de",
-"h1": "Termin für den Schweizer Pass in {city}",
-"place": "Ausweisstelle / Passbüro {city}",
-"service": "Schweizer Pass und Identitätskarte",
-"release": "Zuerst wird der Antrag für den Schweizer Pass gestellt, online über schweizerpass.ch. Danach folgt der Termin für die Erfassung der biometrischen Daten bei der Ausweisstelle.",
-"portal_url": "https://www.schweizerpass.ch",
-"ru_office": "Кантональное паспортное бюро Швейцарии",
-"ru_service": "Швейцарский паспорт (и ID-карта) внутри страны: запись на снятие биометрии",
-"ru_client": "Граждане Швейцарии, живущие в немецкоязычных кантонах",
-"ru_scarcity": "Только Базель: на странице кантона от 5 ноября 2026 — ожидание биометрии несколько недель, прежде всего перед школьными каникулами. По остальным городам дефицит не проверен.",
-"ru_blockers": "Сперва заявление, потом выбор времени. Форма заявления не открывалась: нужен ли вход, не известно. Правил о записи третьими лицами не найдено. Страницы Тургау, Санкт-Галлена, Берна и Люцерна не ответили; перед первым заказом проверить, как город выдаёт время.",
-"profit": 2,
-"cities": [
-{
-"name": "Basel",
-"slug": "basel",
-"country": "Швейцария",
-"url": "https://www.bs.ch/themen/persoenliches-und-wohnen/pass-identitaetskarte-einbuergerung-und-beglaubigungen/ich-brauche-einen-neuen-pass-eine-neue-identitaetskarte",
-"fact": "Im November 2026 wies der Kanton Basel-Stadt auf mehrwöchige Wartezeiten für biometrische Termine hin, vor allem vor den Schulferien."
-},
-{
-"name": "Zürich",
-"slug": "zurich",
-"country": "Швейцария",
-"url": "https://www.zh.ch/pass"
-},
-{
-"name": "Bern",
-"slug": "bern",
-"country": "Швейцария",
-"url": "https://www.pass-id.sid.be.ch/de/start.html"
-},
-{
-"name": "Biel",
-"slug": "biel",
-"country": "Швейцария",
-"url": "https://www.pass-id.sid.be.ch/de/start.html"
-},
-{
-"name": "Interlaken",
-"slug": "interlaken",
-"country": "Швейцария",
-"url": "https://www.pass-id.sid.be.ch/de/start.html"
-},
-{
-"name": "Langenthal",
-"slug": "langenthal",
-"country": "Швейцария",
-"url": "https://www.pass-id.sid.be.ch/de/start.html"
-},
-{
-"name": "Langnau",
-"slug": "langnau",
-"country": "Швейцария",
-"url": "https://www.pass-id.sid.be.ch/de/start.html"
-},
-{
-"name": "Thun",
-"slug": "thun",
-"country": "Швейцария",
-"url": "https://www.pass-id.sid.be.ch/de/start.html"
-},
-{
-"name": "Aarau",
-"slug": "aarau",
-"country": "Швейцария"
-},
-{
-"name": "Appenzell",
-"slug": "appenzell",
-"country": "Швейцария"
-},
-{
-"name": "Herisau",
-"slug": "herisau",
-"country": "Швейцария"
-},
-{
-"name": "Liestal",
-"slug": "liestal",
-"country": "Швейцария"
-},
-{
-"name": "Glarus",
-"slug": "glarus",
-"country": "Швейцария"
-},
-{
-"name": "Chur",
-"slug": "chur",
-"country": "Швейцария"
-},
-{
-"name": "Zernez",
-"slug": "zernez",
-"country": "Швейцария"
-},
-{
-"name": "Luzern",
-"slug": "luzern",
-"country": "Швейцария"
-},
-{
-"name": "Stans",
-"slug": "stans",
-"country": "Швейцария"
-},
-{
-"name": "Sarnen",
-"slug": "sarnen",
-"country": "Швейцария",
-"url": "https://www.ow.ch/fachbereiche/1631"
-},
-{
-"name": "St. Gallen",
-"slug": "st-gallen",
-"country": "Швейцария",
-"url": "https://www.sg.ch/sicherheit/schweizer-pass-id.html"
-},
-{
-"name": "Sargans",
-"slug": "sargans",
-"country": "Швейцария",
-"url": "https://www.sg.ch/sicherheit/schweizer-pass-id.html"
-},
-{
-"name": "Schaffhausen",
-"slug": "schaffhausen",
-"country": "Швейцария",
-"url": "https://sh.ch/CMS/Webseite/Kanton-Schaffhausen/Beh-rde/Verwaltung/Departement-des-Innern/Migrationsamt-und-Passb-ro/Passb-ro-399540-DE.html"
-},
-{
-"name": "Solothurn",
-"slug": "solothurn",
-"country": "Швейцария"
-},
-{
-"name": "Schwyz",
-"slug": "schwyz",
-"country": "Швейцария",
-"url": "https://www.sz.ch/passb%C3%BCro"
-},
-{
-"name": "Frauenfeld",
-"slug": "frauenfeld",
-"country": "Швейцария",
-"url": "https://passbuero.tg.ch/"
-},
-{
-"name": "Weinfelden",
-"slug": "weinfelden",
-"country": "Швейцария",
-"url": "https://passbuero.tg.ch/"
-},
-{
-"name": "Altdorf",
-"slug": "altdorf",
-"country": "Швейцария",
-"url": "https://www.ur.ch/dienstleistungen/3036"
-},
-{
-"name": "Visp",
-"slug": "visp",
-"country": "Швейцария"
-},
-{
-"name": "Zug",
-"slug": "zug",
-"country": "Швейцария"
-}
-]
-},
-{
 "part": "passeport-suisse",
 "lang": "fr",
 "h1": "Rendez-vous pour le passeport suisse à {city}",
@@ -1110,5 +835,3804 @@
 "source": "https://www.meitetsu-hospital.jp/department/yobousesshu02/"
 }
 ]
+},
+{
+"part": "vaterschaftsanerkennung-termin",
+"lang": "de",
+"h1": "Termin zur Vaterschaftsanerkennung in {city}",
+"place": "Standesamt {city}",
+"service": "Vaterschaftsanerkennung beim Standesamt",
+"release": "Das Standesamt vergibt die Termine online. Neue Termine werden jeden Abend um 20 Uhr freigeschaltet, bis zu 30 Tage im Voraus. Wer mehrere Termine bucht, behält nur den ersten; die übrigen werden ohne Hinweis gelöscht.",
+"portal_url": "https://tempus-termine.com/termine/index.php?anlagennr=58",
+"ru_office": "Загс (Standesamt)",
+"ru_service": "Признание отцовства или материнства, имя ребёнка, документы для записи о рождении, запись о рождении за границей",
+"ru_client": "Неженатые пары с ребёнком или ожидающие ребёнка, родители детей, рождённых за границей",
+"ru_scarcity": "На странице записи постоянное объявление без даты на случай, если сегодня свободных мест нет (прочитано 26.12.2026); новые места каждый вечер в 20:00 на 30 дней вперёд. Других подтверждений дефицита нет.",
+"ru_blockers": "Вход на первом шаге не нужен. Запрета на запись другим лицом не видно. Из нескольких записей остаётся только первая, остальные удаляют, поэтому дублей не делать. До первого заказа пройти форму до последнего шага.",
+"profit": 3,
+"cities": [
+{
+"name": "Bielefeld",
+"slug": "bielefeld",
+"country": "Германия",
+"url": "https://tempus-termine.com/termine/index.php?anlagennr=58",
+"fact": "Laut Standesamt Bielefeld (Stand Dezember 2026) werden neue Termine jeden Abend um 20 Uhr für bis zu 30 Tage im Voraus freigeschaltet.",
+"source": "https://tempus-termine.com/termine/index.php?anlagennr=58"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ausbildereignungspruefung",
+"lang": "de",
+"h1": "Termin zur Ausbildereignungsprüfung (AEVO) in {city}",
+"place": "IHK {city}",
+"service": "Ausbildereignungsprüfung (AEVO)",
+"release": "Die IHK veröffentlicht die Prüfungstermine im Voraus, die Anmeldung läuft online. Für jeden Termin gibt es einen Anmeldeschluss, der vor dem Prüfungstag liegt.",
+"portal_url": "https://www.ihk.de/",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на право обучать учеников (AEVO)",
+"ru_client": "Мастера, руководители и работники, которым нужно право обучать учеников на производстве",
+"ru_scarcity": "Ахен: палата сама пишет, что экзамен может заполниться за короткое время, освободившиеся места возвращаются в систему (прочитано 26.12.2026). Фрайбург: полными были отмечены только январь и февраль 2026 из восьми месяцев. Берлин: дефицит не проверен, но дни открытия записи известны (10:00).",
+"ru_blockers": "У каждой палаты своя система и своя ссылка. Берлин: своя регистрация на портале и только как частное лицо, учётные записи фирм не принимают. Ахен: учётная запись Fortbildungs-Infocenter заранее; кандидат должен жить, работать или учиться в округе палаты. Фрайбург: часть письменных экзаменов проходит в Оффенбурге, форма записи не открывалась. Прямого запрета на помощь других не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://apps.ihk-berlin.de/tibrosPP/PP_teilnehmer.jsp",
+"fact": "Laut IHK Berlin (Stand Dezember 2026) öffnet die Anmeldung jeweils um 10 Uhr: für März 2027 am 25. Januar, für April am 15. Februar, für Mai am 22. März und für Juni am 19. April 2027.",
+"source": "https://www.ihk.de/berlin/fachkraefte/aevo-ausbildereignungspruefung-index-2263098"
+},
+{
+"name": "Aachen",
+"slug": "aachen",
+"country": "Германия",
+"url": "https://www.ihk.de/aachen/bildung/pruefungen/ausbildereignungspruefung-607074",
+"fact": "Laut IHK Aachen (Stand Dezember 2026) kann die Prüfung innerhalb kurzer Zeit ausgebucht sein; die Anmeldung für den 2. März 2027 öffnet am 12. Januar 2027, die für den 6. April am 10. Februar, jeweils um 10 Uhr.",
+"source": "https://www.ihk.de/aachen/bildung/pruefungen/ausbildereignungspruefung-607074"
+},
+{
+"name": "Freiburg",
+"slug": "freiburg",
+"country": "Германия",
+"url": "https://www.ihk.de/freiburg/fachkraefte-entwickeln/weiterbildung/weiterbildungspruefungen-a-z/ausbildereignungspruefung-6804280",
+"fact": "Im Prüfungskalender der IHK für 2026 waren im Dezember 2026 die Termine vom Januar und Februar 2026 als ausgebucht gekennzeichnet.",
+"source": "https://www.ihk.de/freiburg/fachkraefte-entwickeln/weiterbildung/weiterbildungspruefungen-a-z/termine-fortbildungspruefungen-6845504"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "rendez-vous-carte-de-sejour-commune",
+"lang": "fr",
+"h1": "Rendez-vous pour une carte de séjour à {city}",
+"place": "Administration communale, {city}",
+"service": "Carte de séjour à la commune",
+"release": "Les rendez-vous pour les cartes de séjour se prennent en ligne, sur le site officiel de la commune.",
+"portal_url": "https://www.ixelles.be/site/871-Rendez-vous",
+"ru_office": "Коммуна Брюсселя, отдел по делам иностранцев",
+"ru_service": "Карта проживания иностранца (выдача, продление)",
+"ru_client": "Иностранцы, живущие в коммунах Брюсселя",
+"ru_scarcity": "Иксель: 26.12.2026 в открытом календаре была одна свободная дата, 24.03.2027 (наше чтение календаря). По Сен-Жилю, Эттербеку и городу Брюсселю дефицит не проверен; о Брюсселе есть только сообщение BX1 за июнь 2022.",
+"ru_blockers": "У каждой коммуны своя система и ссылка, общая ссылка семейства ведёт на Иксель. Календари Икселя и Сен-Жиля открываются без входа, последний шаг не открывали; вход в Эттербеке не проверен. Город Брюссель: портал MyBXL, сайт у нас не открылся, проверить, нужен ли eID или itsme. Правил о третьих лицах не найдено. Клиент должен жить в этой коммуне.",
+"profit": 3,
+"cities": [
+{
+"name": "Ixelles",
+"slug": "ixelles",
+"country": "Бельгия",
+"url": "https://rdv-afs.ixelles.be/qmaticwebbooking/",
+"fact": "Fin décembre 2026, le calendrier en ligne de la commune d'Ixelles n'affichait qu'une seule date libre pour une demande de titre de séjour, le 24 mars 2027.",
+"source": "https://rdv-afs.ixelles.be/qmaticwebbooking/rest/schedule/branches/2a94f84c6d99376986e4fc91342dad52dd69ec2b1fffb14fef79a1c50738e3db/dates;servicePublicId=21b59b2bbbbdc01547bb693e0b815f5e49fd14d96734bbc79331422f285f7ad9;customSlotLength=10"
+},
+{
+"name": "Saint-Gilles",
+"slug": "saint-gilles",
+"country": "Бельгия",
+"url": "https://saintgilles.qmatic.io/booking/singlebooking/serviceselection"
+},
+{
+"name": "Etterbeek",
+"slug": "etterbeek",
+"country": "Бельгия",
+"url": "https://www.etterbeek.brussels/fr/rdv/services"
+},
+{
+"name": "Bruxelles",
+"slug": "bruxelles",
+"country": "Бельгия",
+"url": "https://www.bruxelles.be/prendre-rendez-vous",
+"source": "https://www.bruxelles.be/prendre-rendez-vous"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "turno-matrimonio-civil",
+"lang": "es",
+"h1": "Turno para matrimonio civil en {city}",
+"place": "Registro de las Personas, delegación {city}",
+"service": "Matrimonio civil y unión convivencial",
+"release": "El turno es obligatorio y se pide en línea en el sitio oficial del Registro de las Personas de la Provincia de Buenos Aires. El registro pide solicitarlo con 20 días hábiles de anticipación. La delegación debe corresponder al domicilio de uno de los contrayentes.",
+"portal_url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio",
+"ru_office": "Загс провинции Буэнос-Айрес (Registro de las Personas)",
+"ru_service": "Гражданский брак и регистрация сожительства",
+"ru_client": "Пары, живущие в провинции Буэнос-Айрес",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке мест не найдено.",
+"ru_blockers": "Входа нет: открытая форма с округом, отделением и кодом с картинки. Портал пишет, что запись бесплатна и посредники не нужны; это не запрет. Отделение — только по адресу одного из пары. Проверить, что город есть в списке самой формы: города взяты из официального списка отделений.",
+"profit": 2,
+"cities": [
+{
+"name": "Carhué",
+"slug": "carhue",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Adolfo Gonzales Chaves",
+"slug": "adolfo-gonzales-chaves",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Alberti",
+"slug": "alberti",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Adrogué",
+"slug": "adrogue",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Avellaneda",
+"slug": "avellaneda",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Ayacucho",
+"slug": "ayacucho",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Azul",
+"slug": "azul",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Bahía Blanca",
+"slug": "bahia-blanca",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Balcarce",
+"slug": "balcarce",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Benito Juárez",
+"slug": "benito-juarez",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Berazategui",
+"slug": "berazategui",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Berisso",
+"slug": "berisso",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Bolívar",
+"slug": "bolivar",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Bragado",
+"slug": "bragado",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Campana",
+"slug": "campana",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Cañuelas",
+"slug": "canuelas",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Capitán Sarmiento",
+"slug": "capitan-sarmiento",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Carlos Casares",
+"slug": "carlos-casares",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Carlos Tejedor",
+"slug": "carlos-tejedor",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Carmen de Areco",
+"slug": "carmen-de-areco",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Carmen de Patagones",
+"slug": "carmen-de-patagones",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Castelli",
+"slug": "castelli",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Chacabuco",
+"slug": "chacabuco",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Chascomús",
+"slug": "chascomus",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Chivilcoy",
+"slug": "chivilcoy",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Colón",
+"slug": "colon",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Coronel Brandsen",
+"slug": "coronel-brandsen",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Coronel Dorrego",
+"slug": "coronel-dorrego",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Coronel Pringles",
+"slug": "coronel-pringles",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Punta Alta",
+"slug": "punta-alta",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Coronel Suárez",
+"slug": "coronel-suarez",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Daireaux",
+"slug": "daireaux",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Mar de Ajó",
+"slug": "mar-de-ajo",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Dolores",
+"slug": "dolores",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Ensenada",
+"slug": "ensenada",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Belén de Escobar",
+"slug": "belen-de-escobar",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Monte Grande",
+"slug": "monte-grande",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Capilla del Señor",
+"slug": "capilla-del-senor",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Ezeiza",
+"slug": "ezeiza",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Florencio Varela",
+"slug": "florencio-varela",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Florentino Ameghino",
+"slug": "florentino-ameghino",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Miramar",
+"slug": "miramar",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Alvear",
+"slug": "general-alvear",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Arenales",
+"slug": "general-arenales",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Belgrano",
+"slug": "general-belgrano",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Guido",
+"slug": "general-guido",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Lamadrid",
+"slug": "general-lamadrid",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Las Heras",
+"slug": "general-las-heras",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Lavalle",
+"slug": "general-lavalle",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Madariaga",
+"slug": "general-madariaga",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Ranchos",
+"slug": "ranchos",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Pinto",
+"slug": "general-pinto",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Mar del Plata",
+"slug": "mar-del-plata",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Rodríguez",
+"slug": "general-rodriguez",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General San Martín",
+"slug": "general-san-martin",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Los Toldos",
+"slug": "los-toldos",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Villegas",
+"slug": "general-villegas",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Guaminí",
+"slug": "guamini",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Henderson",
+"slug": "henderson",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Hurlingham",
+"slug": "hurlingham",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Ituzaingó",
+"slug": "ituzaingo",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "José C. Paz",
+"slug": "jose-c-paz",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Junín",
+"slug": "junin",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Justo",
+"slug": "san-justo",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "La Plata",
+"slug": "la-plata",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Lanús",
+"slug": "lanus",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Laprida",
+"slug": "laprida",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Las Flores",
+"slug": "las-flores",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Vedia",
+"slug": "vedia",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Lezama",
+"slug": "lezama",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Lincoln",
+"slug": "lincoln",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Lobería",
+"slug": "loberia",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Lobos",
+"slug": "lobos",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Lomas de Zamora",
+"slug": "lomas-de-zamora",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Luján",
+"slug": "lujan",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Magdalena",
+"slug": "magdalena",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Maipú",
+"slug": "maipu",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Los Polvorines",
+"slug": "los-polvorines",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Coronel Vidal",
+"slug": "coronel-vidal",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Marcos Paz",
+"slug": "marcos-paz",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Mercedes",
+"slug": "mercedes",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Merlo",
+"slug": "merlo",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Miguel del Monte",
+"slug": "san-miguel-del-monte",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Monte Hermoso",
+"slug": "monte-hermoso",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Moreno",
+"slug": "moreno",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Morón",
+"slug": "moron",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Navarro",
+"slug": "navarro",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Necochea",
+"slug": "necochea",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Nueve de Julio",
+"slug": "nueve-de-julio",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Olavarría",
+"slug": "olavarria",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Pehuajó",
+"slug": "pehuajo",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Pellegrini",
+"slug": "pellegrini",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Pergamino",
+"slug": "pergamino",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Pila",
+"slug": "pila",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Pilar",
+"slug": "pilar",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Pinamar",
+"slug": "pinamar",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Guernica",
+"slug": "guernica",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Puan",
+"slug": "puan",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Verónica",
+"slug": "veronica",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Quilmes",
+"slug": "quilmes",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Ramallo",
+"slug": "ramallo",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Rauch",
+"slug": "rauch",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "América",
+"slug": "america",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Rojas",
+"slug": "rojas",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Roque Pérez",
+"slug": "roque-perez",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Pigüé",
+"slug": "pigue",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Saladillo",
+"slug": "saladillo",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Salliqueló",
+"slug": "salliquelo",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Salto",
+"slug": "salto",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Andrés de Giles",
+"slug": "san-andres-de-giles",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Antonio de Areco",
+"slug": "san-antonio-de-areco",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Cayetano",
+"slug": "san-cayetano",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Fernando",
+"slug": "san-fernando",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Isidro",
+"slug": "san-isidro",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Miguel",
+"slug": "san-miguel",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Nicolás",
+"slug": "san-nicolas",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Pedro",
+"slug": "san-pedro",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "San Vicente",
+"slug": "san-vicente",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Suipacha",
+"slug": "suipacha",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Tandil",
+"slug": "tandil",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Tapalqué",
+"slug": "tapalque",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Tigre",
+"slug": "tigre",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "General Conesa",
+"slug": "general-conesa",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Tornquist",
+"slug": "tornquist",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Trenque Lauquen",
+"slug": "trenque-lauquen",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Tres Arroyos",
+"slug": "tres-arroyos",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Caseros",
+"slug": "caseros",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Tres Lomas",
+"slug": "tres-lomas",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Veinticinco de Mayo",
+"slug": "veinticinco-de-mayo",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Olivos",
+"slug": "olivos",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Villa Gesell",
+"slug": "villa-gesell",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Médanos",
+"slug": "medanos",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+},
+{
+"name": "Zárate",
+"slug": "zarate",
+"country": "Аргентина",
+"url": "https://turnos-tramites.rpp.gba.gob.ar/index.php?id=matrimonio"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "turno-vtv",
+"lang": "es",
+"h1": "Turno para la VTV en {city}",
+"place": "Planta de VTV de {city}",
+"service": "Verificación Técnica Vehicular (VTV)",
+"release": "Los turnos para la VTV de la Provincia de Buenos Aires se piden en línea en el sitio oficial, con una cuenta de usuario.",
+"portal_url": "https://vtv.gba.gob.ar/",
+"ru_office": "Станция техосмотра провинции Буэнос-Айрес (VTV)",
+"ru_service": "Обязательный техосмотр автомобиля",
+"ru_client": "Владельцы машин в провинции Буэнос-Айрес",
+"ru_scarcity": "Дефицит не проверен: за 2026 год сообщений нет. В октябре 2023 газета La Capital писала, что в Мар-дель-Плате мест не было до конца года.",
+"ru_blockers": "Нужна учётная запись на portal.vtv.gba.gob.ar; шаги после входа не видели. По сообщениям прессы, с апреля 2026 сбор платят при записи (кроме Чивилькоя и Хунина почти все станции с предоплатой): решить, кто платит. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "González Catán",
+"slug": "gonzalez-catan",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "San Justo",
+"slug": "san-justo",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Ramos Mejía",
+"slug": "ramos-mejia",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Lanús",
+"slug": "lanus",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Llavallol",
+"slug": "llavallol",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "La Plata",
+"slug": "la-plata",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Berisso",
+"slug": "berisso",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Lisandro Olmos",
+"slug": "lisandro-olmos",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Pergamino",
+"slug": "pergamino",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "San Nicolás",
+"slug": "san-nicolas",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Baradero",
+"slug": "baradero",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Munro",
+"slug": "munro",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "General San Martín",
+"slug": "general-san-martin",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Villa Lynch",
+"slug": "villa-lynch",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Boulogne",
+"slug": "boulogne",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Zárate",
+"slug": "zarate",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Tigre",
+"slug": "tigre",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Escobar",
+"slug": "escobar",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Chivilcoy",
+"slug": "chivilcoy",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Junín",
+"slug": "junin",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Berazategui",
+"slug": "berazategui",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Avellaneda",
+"slug": "avellaneda",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Bernal",
+"slug": "bernal",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "San Francisco Solano",
+"slug": "san-francisco-solano",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Castelli",
+"slug": "castelli",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Santa Teresita",
+"slug": "santa-teresita",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Saladillo",
+"slug": "saladillo",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Villa Gesell",
+"slug": "villa-gesell",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Ituzaingó",
+"slug": "ituzaingo",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Morón",
+"slug": "moron",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Pontevedra",
+"slug": "pontevedra",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Hurlingham",
+"slug": "hurlingham",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Malvinas Argentinas",
+"slug": "malvinas-argentinas",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Loma Hermosa",
+"slug": "loma-hermosa",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Ciudadela",
+"slug": "ciudadela",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Pilar",
+"slug": "pilar",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "San Miguel",
+"slug": "san-miguel",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Bahía Blanca",
+"slug": "bahia-blanca",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Tres Arroyos",
+"slug": "tres-arroyos",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Olavarría",
+"slug": "olavarria",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Azul",
+"slug": "azul",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Carmen de Patagones",
+"slug": "carmen-de-patagones",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Punta Alta",
+"slug": "punta-alta",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Tandil",
+"slug": "tandil",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Batán",
+"slug": "batan",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Mar del Plata",
+"slug": "mar-del-plata",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Necochea",
+"slug": "necochea",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Balcarce",
+"slug": "balcarce",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Lobos",
+"slug": "lobos",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Luján",
+"slug": "lujan",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Mercedes",
+"slug": "mercedes",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "San Andrés de Giles",
+"slug": "san-andres-de-giles",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Marcos Paz",
+"slug": "marcos-paz",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Moreno",
+"slug": "moreno",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "General Rodríguez",
+"slug": "general-rodriguez",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Esteban Echeverría",
+"slug": "esteban-echeverria",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Longchamps",
+"slug": "longchamps",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Burzaco",
+"slug": "burzaco",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Florencio Varela",
+"slug": "florencio-varela",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Zeballos",
+"slug": "zeballos",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "San Vicente",
+"slug": "san-vicente",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Ezeiza",
+"slug": "ezeiza",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Cañuelas",
+"slug": "canuelas",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Pehuajó",
+"slug": "pehuajo",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Lincoln",
+"slug": "lincoln",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Trenque Lauquen",
+"slug": "trenque-lauquen",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+},
+{
+"name": "Bolívar",
+"slug": "bolivar",
+"country": "Аргентина",
+"url": "https://vtv.gba.gob.ar/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "taxilenkerpruefung",
+"lang": "de",
+"h1": "Anmeldung zur Taxilenkerprüfung in {city}",
+"place": "Wirtschaftskammer (WKO), Prüfungsort {city}",
+"service": "Taxilenkerprüfung",
+"release": "Die Prüfung nimmt die Wirtschaftskammer des Bundeslandes ab. Die Anmeldung läuft online über die offizielle Seite.",
+"portal_url": "https://www.wko.at/stmk/transport-verkehr/befoerderungsgewerbe-personenkraftwagen/termine-taxilenkerpruefung",
+"ru_office": "Экономическая палата земли (WKO)",
+"ru_service": "Экзамен на водителя такси",
+"ru_client": "Будущие водители такси в Австрии, в том числе иностранцы",
+"ru_scarcity": "Дефицит не проверен. Единственный признак: в Лицене и Вайце по одной дате на первое полугодие 2027, в Граце семь.",
+"ru_blockers": "Штирия и Вена: вход по почте и паролю, регистрация своя. Тироль: отдельная форма на wko.at, списка дат не видно. У каждой земли своя ссылка. В Штирии нужны подтверждение курса и оплаты сбора. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Graz",
+"slug": "graz",
+"country": "Австрия",
+"url": "https://stmk.taxilenkerpruefung.at/login"
+},
+{
+"name": "Liezen",
+"slug": "liezen",
+"country": "Австрия",
+"url": "https://stmk.taxilenkerpruefung.at/login",
+"fact": "Laut Terminliste der WKO Steiermark (Stand Dezember 2026) gibt es in Liezen im ersten Halbjahr 2027 nur einen Prüfungstermin, am 30. März."
+},
+{
+"name": "Weiz",
+"slug": "weiz",
+"country": "Австрия",
+"url": "https://stmk.taxilenkerpruefung.at/login",
+"fact": "Laut Terminliste der WKO Steiermark (Stand Dezember 2026) gibt es in Weiz im ersten Halbjahr 2027 nur einen Prüfungstermin, am 7. Juni."
+},
+{
+"name": "Wien",
+"slug": "wien",
+"country": "Австрия",
+"url": "https://wien.taxilenkerpruefung.at"
+},
+{
+"name": "Innsbruck",
+"slug": "innsbruck",
+"country": "Австрия",
+"url": "https://www.wko.at/tirol/transport-verkehr/befoerderungsgewerbe-personenkraftwagen/anmeldung-zur-taxilenkerpruefung-tirol"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "reisepass-personalausweis-oesterreich",
+"lang": "de",
+"h1": "Termin für Reisepass und Personalausweis in {city}",
+"place": "Passservice der Stadt {city}",
+"service": "Reisepass und Personalausweis",
+"release": "Für einen Passantrag ist vorab eine Online-Terminreservierung auf der offiziellen Seite der Stadt nötig.",
+"portal_url": "https://stadt-salzburg.at/formulare/behoerdengaenge-nach-themen/gesellschaft-und-soziales/persoenliche-dokumente-personenstandsangelegenheiten/online-terminreservierung-pass-service",
+"ru_office": "Паспортная служба города",
+"ru_service": "Австрийский паспорт и удостоверение личности",
+"ru_client": "Граждане Австрии, живущие в Зальцбурге и рядом",
+"ru_scarcity": "Дефицит не проверен: сообщения о неделях без мест в Зальцбурге без даты, за 2026 год ничего не найдено.",
+"ru_blockers": "Страница города у нас не открылась, сведения из выдачи поиска: проверить календарь, вход и правила о третьих лицах. Паспорт можно оформить и в другом ведомстве Австрии, это снижает спрос.",
+"profit": 2,
+"cities": [
+{
+"name": "Salzburg",
+"slug": "salzburg",
+"country": "Австрия",
+"url": "https://stadt-salzburg.at/formulare/behoerdengaenge-nach-themen/gesellschaft-und-soziales/persoenliche-dokumente-personenstandsangelegenheiten/online-terminreservierung-pass-service"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "bezirkshauptmannschaft-termin",
+"lang": "de",
+"h1": "Termin bei der Bezirkshauptmannschaft {city}",
+"place": "Bezirkshauptmannschaft {city}",
+"service": "Termin bei der Bezirkshauptmannschaft",
+"release": "Termine bei der Bezirkshauptmannschaft werden online über die offizielle Terminbuchung des Landes Niederösterreich vergeben.",
+"portal_url": "https://www.noe.gv.at/terminbuchung",
+"ru_office": "Окружное управление Нижней Австрии (Bezirkshauptmannschaft)",
+"ru_service": "Приём в окружном управлении; перечень дел у каждого управления свой",
+"ru_client": "Жители округов Нижней Австрии",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке мест не найдено.",
+"ru_blockers": "Перечень дел внутри календарей не прочитан: паспорт, права, оружие, промысел проверять по каждому управлению. На странице eTermin есть вход и заявка на учётную запись, обязательны ли они, не установлено. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Amstetten",
+"slug": "amstetten",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Amstetten"
+},
+{
+"name": "Baden",
+"slug": "baden",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Baden"
+},
+{
+"name": "Bruck an der Leitha",
+"slug": "bruck-an-der-leitha",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Bruck_an_der_Leitha"
+},
+{
+"name": "Gänserndorf",
+"slug": "ganserndorf",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Gaenserndorf"
+},
+{
+"name": "Gmünd",
+"slug": "gmund",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Gmuend"
+},
+{
+"name": "Hollabrunn",
+"slug": "hollabrunn",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Hollabrunn"
+},
+{
+"name": "Horn",
+"slug": "horn",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Horn"
+},
+{
+"name": "Korneuburg",
+"slug": "korneuburg",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Korneuburg"
+},
+{
+"name": "Krems",
+"slug": "krems",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Krems"
+},
+{
+"name": "Lilienfeld",
+"slug": "lilienfeld",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Lilienfeld"
+},
+{
+"name": "Melk",
+"slug": "melk",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Melk"
+},
+{
+"name": "Mistelbach",
+"slug": "mistelbach",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Mistelbach"
+},
+{
+"name": "Mödling",
+"slug": "modling",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Moedling"
+},
+{
+"name": "Neunkirchen",
+"slug": "neunkirchen",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Neunkirchen"
+},
+{
+"name": "Scheibbs",
+"slug": "scheibbs",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Scheibbs"
+},
+{
+"name": "St. Pölten",
+"slug": "st-polten",
+"country": "Австрия"
+},
+{
+"name": "Tulln",
+"slug": "tulln",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Tulln"
+},
+{
+"name": "Waidhofen an der Thaya",
+"slug": "waidhofen-an-der-thaya",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Waidhofen_an_der_Thaya"
+},
+{
+"name": "Wiener Neustadt",
+"slug": "wiener-neustadt",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Wiener_Neustadt"
+},
+{
+"name": "Zwettl",
+"slug": "zwettl",
+"country": "Австрия",
+"url": "https://www.etermin.net/Bezirkshauptmannschaft_Zwettl"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "bezirkshauptmannschaft-termin",
+"lang": "de",
+"h1": "Termin bei der Bezirkshauptmannschaft {city}",
+"place": "Bezirkshauptmannschaft {city}",
+"service": "Führerschein, Reisepass, Personalausweis",
+"release": "Termine für Führerschein, Reisepass und Personalausweis lassen sich online über die offizielle Seite der Bezirkshauptmannschaft buchen.",
+"portal_url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_210000.htm",
+"ru_office": "Окружное управление Верхней Австрии (Bezirkshauptmannschaft)",
+"ru_service": "Права, паспорт, удостоверение личности; в Урфар-Умгебунг отдельный календарь прививок",
+"ru_client": "Жители округов вокруг Линца",
+"ru_scarcity": "Дефицит не проверен. Линц-Ланд лишь предупреждает, что при наплыве без записи могут не принять (страница без даты, прочитана 26.12.2026).",
+"ru_blockers": "Вход на страницах не упомянут. На каждого человека нужно отдельное место. Документы можно оформить в любом окружном управлении Австрии, это снижает спрос. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Linz-Land",
+"slug": "linz-land",
+"country": "Австрия",
+"url": "https://www.bh-linz-land.gv.at/onlineterminvereinbarung_210000.htm"
+},
+{
+"name": "Urfahr-Umgebung",
+"slug": "urfahr-umgebung",
+"country": "Австрия",
+"url": "https://www.bh-urfahr-umgebung.gv.at/onlineterminvereinbarung_216000.htm"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "afspraak-keuring-tweedehandswagen",
+"lang": "nl",
+"h1": "Afspraak keuring tweedehandswagen in {city}",
+"place": "Keuringsstation Autoveiligheid {city}",
+"service": "Keuring tweedehandswagen",
+"release": "Voor de keuring van een tweedehandswagen is een afspraak verplicht. Die maak je online via de officiële site van Autoveiligheid.",
+"portal_url": "https://autokeuring.autoveiligheid.be/",
+"ru_office": "Станция техосмотра Autoveiligheid",
+"ru_service": "Осмотр подержанной машины перед продажей",
+"ru_client": "Продавцы и покупатели подержанных машин во Фландрии",
+"ru_scarcity": "Дефицит не проверен; реформа сентября 2026 сделала осмотры реже. На обычный осмотр принимают без записи.",
+"ru_blockers": "Сайт записи не пускает посетителей из-за рубежа: нужен бельгийский адрес. Вид входа не проверен; если требуется itsme, от станций отказаться. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Antwerpen",
+"slug": "antwerpen",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-antwerpen-noorderlaan"
+},
+{
+"name": "Brasschaat",
+"slug": "brasschaat",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-brasschaat"
+},
+{
+"name": "Deurne",
+"slug": "deurne",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-deurne"
+},
+{
+"name": "Geel",
+"slug": "geel",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-geel"
+},
+{
+"name": "Heist-op-den-Berg",
+"slug": "heist-op-den-berg",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-heist-op-den-berg"
+},
+{
+"name": "Hoboken",
+"slug": "hoboken",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-hoboken"
+},
+{
+"name": "Kontich",
+"slug": "kontich",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-kontich"
+},
+{
+"name": "Malle",
+"slug": "malle",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-malle"
+},
+{
+"name": "Mechelen",
+"slug": "mechelen",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-mechelen"
+},
+{
+"name": "Turnhout",
+"slug": "turnhout",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-turnhout"
+},
+{
+"name": "Willebroek",
+"slug": "willebroek",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-antwerpen/keuringsstation-willebroek"
+},
+{
+"name": "Alken",
+"slug": "alken",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-limburg/keuringsstation-alken"
+},
+{
+"name": "As",
+"slug": "as",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-limburg/keuringsstation"
+},
+{
+"name": "Hechtel-Eksel",
+"slug": "hechtel-eksel",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-limburg/keuringsstation-hechtel-eksel"
+},
+{
+"name": "Heers",
+"slug": "heers",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-limburg/keuringsstation-heers"
+},
+{
+"name": "Diest",
+"slug": "diest",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-vlaams-brabant/keuringsstation-diest"
+},
+{
+"name": "Rotselaar",
+"slug": "rotselaar",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-vlaams-brabant/keuringsstation-rotselaar"
+},
+{
+"name": "Tienen",
+"slug": "tienen",
+"country": "Бельгия",
+"url": "https://www.autoveiligheid.be/autokeuring/kies-een-keuringsstation-provincie-vlaams-brabant/keuringsstation-tienen"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "afspraak-keuring-tweedehandswagen",
+"lang": "nl",
+"h1": "Afspraak keuring tweedehandswagen in {city}",
+"place": "AIBV-keuringsstation {city}",
+"service": "Keuring tweedehandswagen",
+"release": "Afspraken voor de keuring worden online gemaakt via de officiële site van AIBV, met een eigen account.",
+"portal_url": "https://planning.aibv.be/Login.aspx?ReturnUrl=%2fIndex.aspx%3flang%3dnl",
+"ru_office": "Станция техосмотра AIBV",
+"ru_service": "Осмотр подержанной машины перед продажей; в Зеллике и Моллеме по записи и обычный осмотр",
+"ru_client": "Продавцы и покупатели подержанных машин, водители к западу и северу от Брюсселя",
+"ru_scarcity": "Дефицит не проверен; реформа сентября 2026 сделала осмотры реже.",
+"ru_blockers": "Вход по почте и паролю, регистрация открыта, itsme не нужен. Халле и Земст на обычный осмотр принимают без записи. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Halle",
+"slug": "halle",
+"country": "Бельгия",
+"url": "https://www.aibv.be/nl/station-van-halle"
+},
+{
+"name": "Londerzeel",
+"slug": "londerzeel",
+"country": "Бельгия",
+"url": "https://www.aibv.be/nl/station-van-londerzeel"
+},
+{
+"name": "Mollem",
+"slug": "mollem",
+"country": "Бельгия",
+"url": "https://www.aibv.be/nl/station-van-asse-mollem"
+},
+{
+"name": "Zellik",
+"slug": "zellik",
+"country": "Бельгия",
+"url": "https://www.aibv.be/nl/station-van-zellik"
+},
+{
+"name": "Zemst",
+"slug": "zemst",
+"country": "Бельгия",
+"url": "https://www.aibv.be/nl/station-van-zemst"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "afspraak-keuring-tweedehandswagen",
+"lang": "nl",
+"h1": "Afspraak keuring tweedehandswagen in {city}",
+"place": "SBAT-keuringsstation {city}",
+"service": "Keuring tweedehandswagen",
+"release": "Afspraken voor de keuring worden online gemaakt via de officiële site van SBAT, met een eigen account.",
+"portal_url": "https://planning.sbat.be/",
+"ru_office": "Станция техосмотра SBAT",
+"ru_service": "Осмотр подержанной машины перед продажей; в Бракеле по записи и обычный осмотр",
+"ru_client": "Продавцы и покупатели подержанных машин в Восточной Фландрии",
+"ru_scarcity": "Дефицит не проверен: есть одна жалоба на полные окна за июль 2025; за более ранним осмотром перед продажей SBAT просит звонить.",
+"ru_blockers": "Вход через учётную запись сайта; itsme на первом шаге не видно, дальше не проверяли (на экзаменах по вождению SBAT его требует). Большинство станций принимает легковые машины без записи, кроме Бракела и, по объявлению 2022 года, Звейнарде. Правил о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Brakel",
+"slug": "brakel",
+"country": "Бельгия",
+"url": "https://www.sbat.be/autokeuring/centra/brakel"
+},
+{
+"name": "Dendermonde",
+"slug": "dendermonde",
+"country": "Бельгия",
+"url": "https://www.sbat.be/autokeuring/centra/dendermonde"
+},
+{
+"name": "Eeklo",
+"slug": "eeklo",
+"country": "Бельгия",
+"url": "https://www.sbat.be/autokeuring/centra/eeklo"
+},
+{
+"name": "Erembodegem",
+"slug": "erembodegem",
+"country": "Бельгия",
+"url": "https://www.sbat.be/autokeuring/centra/erembodegem"
+},
+{
+"name": "Nazareth",
+"slug": "nazareth",
+"country": "Бельгия",
+"url": "https://www.sbat.be/autokeuring/centra/nazareth"
+},
+{
+"name": "Sint-Denijs-Westrem",
+"slug": "sint-denijs-westrem",
+"country": "Бельгия",
+"url": "https://www.sbat.be/autokeuring/centra/sint-denijs-westrem"
+},
+{
+"name": "Sint-Niklaas",
+"slug": "sint-niklaas",
+"country": "Бельгия",
+"url": "https://www.sbat.be/autokeuring/centra/sint-niklaas"
+},
+{
+"name": "Stekene",
+"slug": "stekene",
+"country": "Бельгия",
+"url": "https://www.sbat.be/autokeuring/centra/stekene"
+},
+{
+"name": "Wondelgem",
+"slug": "wondelgem",
+"country": "Бельгия",
+"url": "https://www.sbat.be/autokeuring/centra/wondelgem"
+},
+{
+"name": "Zwijnaarde",
+"slug": "zwijnaarde",
+"country": "Бельгия",
+"url": "https://www.sbat.be/autokeuring/centra/zwijnaarde"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "carteira-de-identidade",
+"lang": "pt",
+"h1": "Agendar carteira de identidade (CIN) em {city}",
+"place": "Posto de Identificação de {city}",
+"service": "Carteira de Identidade Nacional (CIN)",
+"release": "O agendamento é feito pela internet, no portal de serviços da Sejusp de Mato Grosso do Sul. Segundo a imprensa local, novas vagas são abertas no fim de cada mês, geralmente por volta do dia 30.",
+"portal_url": "https://servicos.sejusp.ms.gov.br",
+"ru_office": "Пункт удостоверений личности штата Мату-Гросу-ду-Сул (Sejusp)",
+"ru_service": "Национальное удостоверение личности Бразилии (CIN, новый RG)",
+"ru_client": "Жители штата Мату-Гросу-ду-Сул",
+"ru_scarcity": "Дефицит не проверен: 30.01.2026 на февраль оставалось много свободных мест. Места открывают в конце месяца, около 30-го числа (пресса, май 2025 и январь 2026).",
+"ru_blockers": "Портал у нас не открылся (нет ответа): проверить вход, список пунктов и правила о третьих лицах. Города взяты из числа муниципалитетов (93 пункта в 79), а не из списка портала: наличие города проверить до заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Água Clara",
+"slug": "agua-clara",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Alcinópolis",
+"slug": "alcinopolis",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Amambai",
+"slug": "amambai",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Anastácio",
+"slug": "anastacio",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Anaurilândia",
+"slug": "anaurilandia",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Angélica",
+"slug": "angelica",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Antônio João",
+"slug": "antonio-joao",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Aparecida do Taboado",
+"slug": "aparecida-do-taboado",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Aquidauana",
+"slug": "aquidauana",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Aral Moreira",
+"slug": "aral-moreira",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Bandeirantes",
+"slug": "bandeirantes",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Bataguassu",
+"slug": "bataguassu",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Batayporã",
+"slug": "bataypora",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Bela Vista",
+"slug": "bela-vista",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Bodoquena",
+"slug": "bodoquena",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Bonito",
+"slug": "bonito",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Brasilândia",
+"slug": "brasilandia",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Caarapó",
+"slug": "caarapo",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Camapuã",
+"slug": "camapua",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Campo Grande",
+"slug": "campo-grande",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br",
+"fact": "Em janeiro de 2026, a imprensa local informou que a abertura de vagas do dia 30 daquele mês era para atendimentos em março."
+},
+{
+"name": "Caracol",
+"slug": "caracol",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Cassilândia",
+"slug": "cassilandia",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Chapadão do Sul",
+"slug": "chapadao-do-sul",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Corguinho",
+"slug": "corguinho",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Coronel Sapucaia",
+"slug": "coronel-sapucaia",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Corumbá",
+"slug": "corumba",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Costa Rica",
+"slug": "costa-rica",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Coxim",
+"slug": "coxim",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Deodápolis",
+"slug": "deodapolis",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Dois Irmãos do Buriti",
+"slug": "dois-irmaos-do-buriti",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Douradina",
+"slug": "douradina",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Dourados",
+"slug": "dourados",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Eldorado",
+"slug": "eldorado",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Fátima do Sul",
+"slug": "fatima-do-sul",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Figueirão",
+"slug": "figueirao",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Glória de Dourados",
+"slug": "gloria-de-dourados",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Guia Lopes da Laguna",
+"slug": "guia-lopes-da-laguna",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Iguatemi",
+"slug": "iguatemi",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Inocência",
+"slug": "inocencia",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Itaporã",
+"slug": "itapora",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Itaquiraí",
+"slug": "itaquirai",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Ivinhema",
+"slug": "ivinhema",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Japorã",
+"slug": "japora",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Jaraguari",
+"slug": "jaraguari",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Jardim",
+"slug": "jardim",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Jateí",
+"slug": "jatei",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Juti",
+"slug": "juti",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Ladário",
+"slug": "ladario",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Laguna Carapã",
+"slug": "laguna-carapa",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Maracaju",
+"slug": "maracaju",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Miranda",
+"slug": "miranda",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Mundo Novo",
+"slug": "mundo-novo",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Naviraí",
+"slug": "navirai",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Nioaque",
+"slug": "nioaque",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Nova Alvorada do Sul",
+"slug": "nova-alvorada-do-sul",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Nova Andradina",
+"slug": "nova-andradina",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Novo Horizonte do Sul",
+"slug": "novo-horizonte-do-sul",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Paraíso das Águas",
+"slug": "paraiso-das-aguas",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Paranaíba",
+"slug": "paranaiba",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Paranhos",
+"slug": "paranhos",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Pedro Gomes",
+"slug": "pedro-gomes",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Ponta Porã",
+"slug": "ponta-pora",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Porto Murtinho",
+"slug": "porto-murtinho",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Ribas do Rio Pardo",
+"slug": "ribas-do-rio-pardo",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Rio Brilhante",
+"slug": "rio-brilhante",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Rio Negro",
+"slug": "rio-negro",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Rio Verde de Mato Grosso",
+"slug": "rio-verde-de-mato-grosso",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Rochedo",
+"slug": "rochedo",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Santa Rita do Pardo",
+"slug": "santa-rita-do-pardo",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "São Gabriel do Oeste",
+"slug": "sao-gabriel-do-oeste",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Sete Quedas",
+"slug": "sete-quedas",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Selvíria",
+"slug": "selviria",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Sidrolândia",
+"slug": "sidrolandia",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Sonora",
+"slug": "sonora",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Tacuru",
+"slug": "tacuru",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Taquarussu",
+"slug": "taquarussu",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Terenos",
+"slug": "terenos",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Três Lagoas",
+"slug": "tres-lagoas",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+},
+{
+"name": "Vicentina",
+"slug": "vicentina",
+"country": "Бразилия",
+"url": "https://servicos.sejusp.ms.gov.br"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "road-test-alberta",
+"lang": "en",
+"h1": "Class 5 Road Test in {city}, Alberta",
+"place": "Alberta registry agent in {city}",
+"service": "Class 5 or 6 road test",
+"release": "Class 5 (car) and class 6 (motorcycle) road tests in Alberta are booked online through a registry agent, on the province's official road test scheduler. The government page asks for the 9-digit MVID number from the Alberta driver's licence, and outstanding government fines must be paid first.",
+"portal_url": "https://www.alberta.ca/lookup/book-passenger-vehicle-road-test.aspx",
+"ru_office": "Регистрационные агентства Альберты (registry agents), расписание albertadriverexaminer.ca",
+"ru_service": "Практический экзамен на права: легковая машина (класс 5) и мотоцикл (класс 6)",
+"ru_client": "Жители Альберты, сдающие на права, в том числе приезжие с иностранными правами",
+"ru_scarcity": "Дефицит не проверен: за 2026 год сообщений нет, известия о долгом ожидании относятся к 2019-2021 годам.",
+"ru_blockers": "Нужен номер MVID из прав клиента; штрафы должны быть уплачены заранее. Нужна ли учётная запись, не указано; правил о третьих лицах не найдено. Скидка для водителей от 65 лет и бесплатный медицинский экзамен онлайн не оформляются. В больших городах агентств несколько, ссылка дана на одно. До первого заказа проверить, тому ли городу принадлежит номер агентства в ссылке (подтверждён только Red Deer) и есть ли нехватка.",
+"profit": 2,
+"cities": [
+{
+"name": "Calgary",
+"slug": "calgary",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=233"
+},
+{
+"name": "Edmonton",
+"slug": "edmonton",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=166"
+},
+{
+"name": "Grande Prairie",
+"slug": "grande-prairie",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=334"
+},
+{
+"name": "Three Hills",
+"slug": "three-hills",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=427"
+},
+{
+"name": "Airdrie",
+"slug": "airdrie",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=411"
+},
+{
+"name": "Camrose",
+"slug": "camrose",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=423"
+},
+{
+"name": "Fort McMurray",
+"slug": "fort-mcmurray",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=332"
+},
+{
+"name": "Lethbridge",
+"slug": "lethbridge",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=536"
+},
+{
+"name": "Medicine Hat",
+"slug": "medicine-hat",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=552"
+},
+{
+"name": "Red Deer",
+"slug": "red-deer",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=467"
+},
+{
+"name": "Sherwood Park",
+"slug": "sherwood-park",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=142"
+},
+{
+"name": "St. Albert",
+"slug": "st-albert",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=132"
+},
+{
+"name": "Alix",
+"slug": "alix",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=415"
+},
+{
+"name": "Okotoks",
+"slug": "okotoks",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=545"
+},
+{
+"name": "Athabasca",
+"slug": "athabasca",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=364"
+},
+{
+"name": "Barrhead",
+"slug": "barrhead",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=340"
+},
+{
+"name": "Bashaw",
+"slug": "bashaw",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=611"
+},
+{
+"name": "Wainwright",
+"slug": "wainwright",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=491"
+},
+{
+"name": "Beaumont",
+"slug": "beaumont",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=124"
+},
+{
+"name": "Beaverlodge",
+"slug": "beaverlodge",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=327"
+},
+{
+"name": "Beiseker",
+"slug": "beiseker",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=574"
+},
+{
+"name": "Bentley",
+"slug": "bentley",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=417"
+},
+{
+"name": "Thorhild",
+"slug": "thorhild",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=348"
+},
+{
+"name": "Bonnyville",
+"slug": "bonnyville",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=633"
+},
+{
+"name": "Bow Island",
+"slug": "bow-island",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=522"
+},
+{
+"name": "Boyle",
+"slug": "boyle",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=349"
+},
+{
+"name": "Canmore",
+"slug": "canmore",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=455"
+},
+{
+"name": "Hinton",
+"slug": "hinton",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=336"
+},
+{
+"name": "Caroline",
+"slug": "caroline",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=425"
+},
+{
+"name": "Carstairs",
+"slug": "carstairs",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=472"
+},
+{
+"name": "Cardston",
+"slug": "cardston",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=573"
+},
+{
+"name": "Chestermere",
+"slug": "chestermere",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=270"
+},
+{
+"name": "Claresholm",
+"slug": "claresholm",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=565"
+},
+{
+"name": "Cochrane",
+"slug": "cochrane",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=428"
+},
+{
+"name": "Crossfield",
+"slug": "crossfield",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=413"
+},
+{
+"name": "Blairmore",
+"slug": "blairmore",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=538"
+},
+{
+"name": "Devon",
+"slug": "devon",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=616"
+},
+{
+"name": "Turner Valley",
+"slug": "turner-valley",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=557"
+},
+{
+"name": "Didsbury",
+"slug": "didsbury",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=458"
+},
+{
+"name": "Morinville",
+"slug": "morinville",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=350"
+},
+{
+"name": "Westlock",
+"slug": "westlock",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=373"
+},
+{
+"name": "Spruce Grove",
+"slug": "spruce-grove",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=121"
+},
+{
+"name": "Drumheller",
+"slug": "drumheller",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=528"
+},
+{
+"name": "Eckville",
+"slug": "eckville",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=482"
+},
+{
+"name": "Rimbey",
+"slug": "rimbey",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=432"
+},
+{
+"name": "Entwistle",
+"slug": "entwistle",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=331"
+},
+{
+"name": "Fairview",
+"slug": "fairview",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=378"
+},
+{
+"name": "Falher",
+"slug": "falher",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=382"
+},
+{
+"name": "Fort Saskatchewan",
+"slug": "fort-saskatchewan",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=113"
+},
+{
+"name": "Forestburg",
+"slug": "forestburg",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=621"
+},
+{
+"name": "Fort Macleod",
+"slug": "fort-macleod",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=532"
+},
+{
+"name": "Fox Creek",
+"slug": "fox-creek",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=388"
+},
+{
+"name": "Innisfail",
+"slug": "innisfail",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=489"
+},
+{
+"name": "Milk River",
+"slug": "milk-river",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=541"
+},
+{
+"name": "Gibbons",
+"slug": "gibbons",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=337"
+},
+{
+"name": "Strathmore",
+"slug": "strathmore",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=567"
+},
+{
+"name": "Brooks",
+"slug": "brooks",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=566"
+},
+{
+"name": "Grimshaw",
+"slug": "grimshaw",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=347"
+},
+{
+"name": "Hanna",
+"slug": "hanna",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=534"
+},
+{
+"name": "Marwayne",
+"slug": "marwayne",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=323"
+},
+{
+"name": "High Level",
+"slug": "high-level",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=361"
+},
+{
+"name": "High Prairie",
+"slug": "high-prairie",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=338"
+},
+{
+"name": "La Crete",
+"slug": "la-crete",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=351"
+},
+{
+"name": "Jasper",
+"slug": "jasper",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=376"
+},
+{
+"name": "Lac La Biche",
+"slug": "lac-la-biche",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=326"
+},
+{
+"name": "Lacombe",
+"slug": "lacombe",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=453"
+},
+{
+"name": "Leduc",
+"slug": "leduc",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=321"
+},
+{
+"name": "Manning",
+"slug": "manning",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=346"
+},
+{
+"name": "Mayerthorpe",
+"slug": "mayerthorpe",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=383"
+},
+{
+"name": "Millet",
+"slug": "millet",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=322"
+},
+{
+"name": "Drayton Valley",
+"slug": "drayton-valley",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=618"
+},
+{
+"name": "Mundare",
+"slug": "mundare",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=355"
+},
+{
+"name": "Whitecourt",
+"slug": "whitecourt",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=374"
+},
+{
+"name": "Nanton",
+"slug": "nanton",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=525"
+},
+{
+"name": "Olds",
+"slug": "olds",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=486"
+},
+{
+"name": "Onoway",
+"slug": "onoway",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=389"
+},
+{
+"name": "Peace River",
+"slug": "peace-river",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=632"
+},
+{
+"name": "Picture Butte",
+"slug": "picture-butte",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=547"
+},
+{
+"name": "Pincher Creek",
+"slug": "pincher-creek",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=548"
+},
+{
+"name": "Ponoka",
+"slug": "ponoka",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=625"
+},
+{
+"name": "Provost",
+"slug": "provost",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=419"
+},
+{
+"name": "High River",
+"slug": "high-river",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=535"
+},
+{
+"name": "Redwater",
+"slug": "redwater",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=352"
+},
+{
+"name": "Magrath",
+"slug": "magrath",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=518"
+},
+{
+"name": "Raymond",
+"slug": "raymond",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=554"
+},
+{
+"name": "Rocky Mountain House",
+"slug": "rocky-mountain-house",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=433"
+},
+{
+"name": "Hardisty",
+"slug": "hardisty",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=470"
+},
+{
+"name": "Killam",
+"slug": "killam",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=623"
+},
+{
+"name": "Slave Lake",
+"slug": "slave-lake",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=342"
+},
+{
+"name": "Lamont",
+"slug": "lamont",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=345"
+},
+{
+"name": "Spirit River",
+"slug": "spirit-river",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=381"
+},
+{
+"name": "St. Paul",
+"slug": "st-paul",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=379"
+},
+{
+"name": "Stettler",
+"slug": "stettler",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=474"
+},
+{
+"name": "Stony Plain",
+"slug": "stony-plain",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=123"
+},
+{
+"name": "Sundre",
+"slug": "sundre",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=475"
+},
+{
+"name": "Sylvan Lake",
+"slug": "sylvan-lake",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=430"
+},
+{
+"name": "Taber",
+"slug": "taber",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=568"
+},
+{
+"name": "Banff",
+"slug": "banff",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=416"
+},
+{
+"name": "Smoky Lake",
+"slug": "smoky-lake",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=635"
+},
+{
+"name": "Tofield",
+"slug": "tofield",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=627"
+},
+{
+"name": "Thorsby",
+"slug": "thorsby",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=354"
+},
+{
+"name": "Cold Lake",
+"slug": "cold-lake",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=343"
+},
+{
+"name": "Two Hills",
+"slug": "two-hills",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=344"
+},
+{
+"name": "Valleyview",
+"slug": "valleyview",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=368"
+},
+{
+"name": "Vegreville",
+"slug": "vegreville",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=387"
+},
+{
+"name": "Vermilion",
+"slug": "vermilion",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=371"
+},
+{
+"name": "Viking",
+"slug": "viking",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=478"
+},
+{
+"name": "Vulcan",
+"slug": "vulcan",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=563"
+},
+{
+"name": "Lloydminster",
+"slug": "lloydminster",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=399"
+},
+{
+"name": "Vauxhall",
+"slug": "vauxhall",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=571"
+},
+{
+"name": "Coaldale",
+"slug": "coaldale",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=526"
+},
+{
+"name": "Wetaskiwin",
+"slug": "wetaskiwin",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=629"
+},
+{
+"name": "Edson",
+"slug": "edson",
+"country": "Канада",
+"url": "https://www.albertadriverexaminer.ca?registry=312"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "road-test-saskatchewan",
+"lang": "en",
+"h1": "SGI Road Test in {city}",
+"place": "SGI driver examination office in {city}",
+"service": "Class 5 or motorcycle road test",
+"release": "Class 5 and motorcycle road tests with SGI can be booked online through MySGI, by phone or at a motor licence issuer.",
+"portal_url": "https://sgi.sk.ca/mysgi",
+"ru_office": "SGI (Saskatchewan Government Insurance), экзаменационный отдел",
+"ru_service": "Практический экзамен на права: легковая машина (класс 5) и мотоцикл",
+"ru_client": "Жители Саскачевана, сдающие на права",
+"ru_scarcity": "Дефицит не проверен: ожидание 12-13 недель относится к 2020 году, за 2026 год данных нет.",
+"ru_blockers": "Нужен вход в MySGI; какие данные он спрашивает, не проверено. Правил о третьих лицах не найдено. По старым сведениям запись открыта на 60 дней вперёд и есть лист ожидания; проверить до первого заказа. Теоретический экзамен в обоих городах принимают без записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Regina",
+"slug": "regina",
+"country": "Канада",
+"url": "https://sgi.sk.ca/mysgi"
+},
+{
+"name": "Saskatoon",
+"slug": "saskatoon",
+"country": "Канада",
+"url": "https://sgi.sk.ca/mysgi"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "civil-marriage-ceremony-appointment",
+"lang": "en",
+"h1": "Civil Marriage Ceremony at {city} City Hall",
+"place": "{city} City Hall",
+"service": "Civil marriage ceremony",
+"release": "Civil marriage ceremonies are held on weekdays by appointment only, with up to 12 people. They are booked online or in person, and the city's fee is paid in full by credit card at booking. A marriage licence is presented or bought at that time.",
+"portal_url": "https://reservation.frontdesksuite.ca/brampton/reopening",
+"ru_office": "Мэрия (City Clerk's Office)",
+"ru_service": "Гражданская церемония брака в мэрии",
+"ru_client": "Пары, которые женятся в мэрии Брамптона",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Сбор города платится целиком картой при записи: нужна карта клиента. Нужна лицензия на брак; её по будням с 8:30 до 15:00 выдают и без записи. Правил о третьих лицах и сведений о входе не найдено. До первого заказа посмотреть, есть ли нехватка дат.",
+"profit": 2,
+"cities": [
+{
+"name": "Brampton",
+"slug": "brampton",
+"country": "Канада",
+"url": "https://www.brampton.ca/EN/Online-Services/Skip-the-line/Pages/appointment-booking.aspx"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "reisen-mit-betaeubungsmitteln",
+"lang": "de",
+"h1": "Termin für Reisen mit Betäubungsmitteln in {city}",
+"place": "Gesundheitsamt {city}",
+"service": "Beglaubigung der Betäubungsmittel-Bescheinigung",
+"release": "Termine werden online über das Buchungssystem der Stadt vergeben. Die Stadt schaltet sie tagesaktuell und je nach Verfügbarkeit frei und empfiehlt, regelmäßig nachzusehen.",
+"portal_url": "https://termine.stadt-koeln.de/m/gesundheitsamt/extern/calendar/?uid=0a28ed23-1e88-4949-ab97-14f05554cb69",
+"ru_office": "Управление здравоохранения (Gesundheitsamt)",
+"ru_service": "Заверение справки для поездки с наркотическими лекарствами",
+"ru_client": "Пациенты, которые едут за границу с сильнодействующими лекарствами",
+"ru_scarcity": "Дефицит не проверен: город общей фразой советует чаще смотреть календарь, про эту услугу отдельно не сказано.",
+"ru_blockers": "Вход и правила о третьих лицах не указаны. До первого заказа посмотреть календарь несколько дней подряд.",
+"profit": 2,
+"cities": [
+{
+"name": "Köln",
+"slug": "koln",
+"country": "Германия",
+"url": "https://termine.stadt-koeln.de/m/gesundheitsamt/extern/calendar/?uid=0a28ed23-1e88-4949-ab97-14f05554cb69",
+"source": "https://www.stadt-koeln.de/artikel/06415/index.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "termin-standesamt",
+"lang": "de",
+"h1": "Termin beim Standesamt {city} für Urkunden",
+"place": "Standesamt {city}, Urkundenservice",
+"service": "Urkunden und Personenstandsregister",
+"release": "Termine werden online über das Buchungssystem der Stadt vergeben. Die Stadt schaltet sie tagesaktuell und je nach Verfügbarkeit frei und empfiehlt, regelmäßig und zu verschiedenen Uhrzeiten nachzusehen.",
+"portal_url": "https://termine.stadt-koeln.de/m/standesamt/extern/calendar/?uid=6094f4a8-387a-46ab-9826-249a688e8c2a",
+"ru_office": "ЗАГС (Standesamt), служба свидетельств",
+"ru_service": "Свидетельства о гражданском состоянии и внесение изменений в реестр",
+"ru_client": "Жители Кёльна и те, кому нужны кёльнские свидетельства",
+"ru_scarcity": "Дефицит не проверен: город общей фразой советует чаще смотреть календарь.",
+"ru_blockers": "Вход и правила о третьих лицах не указаны. Список вопросов на странице записи не прочитан: до первого заказа открыть календарь и проверить, что нужное дело там есть. Адрес совпадает с уже существующей серией termin-standesamt.",
+"profit": 2,
+"cities": [
+{
+"name": "Köln",
+"slug": "koln",
+"country": "Германия",
+"url": "https://termine.stadt-koeln.de/m/standesamt/extern/calendar/?uid=6094f4a8-387a-46ab-9826-249a688e8c2a",
+"source": "https://www.stadt-koeln.de/artikel/06415/index.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "buergeramt",
+"lang": "de",
+"h1": "Termin im Bürgerbüro {city}",
+"place": "Bürgerbüro {city}",
+"service": "Ausweis, Reisepass und Ummeldung",
+"release": "Termine werden online gebucht und decken in der Regel die nächsten zwei Wochen ab. Zusätzlich schaltet die Stadt täglich und wöchentlich neue Termine frei und empfiehlt, regelmäßig nachzusehen.",
+"portal_url": "https://dtms.wiesbaden.de/DTMSTerminWeb/",
+"ru_office": "Бюро обслуживания граждан (Bürgerbüro) и районные управления",
+"ru_service": "Удостоверение личности, паспорт, регистрация по адресу",
+"ru_client": "Жители Висбадена",
+"ru_scarcity": "Дефицит не проверен: город советует чаще смотреть календарь, но не пишет, что мест нет.",
+"ru_blockers": "Сайт записи от нас не открылся (истекло время ожидания): проверить доступ с немецкого адреса. Вход и правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Wiesbaden",
+"slug": "wiesbaden",
+"country": "Германия",
+"url": "https://dtms.wiesbaden.de/DTMSTerminWeb/",
+"source": "https://www.wiesbaden.de/vv/produkte/31/141010100000057129.php"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "hora-servicio-nacional-migraciones",
+"lang": "es",
+"h1": "Reservar hora en Migraciones en {city}",
+"place": "Servicio Nacional de Migraciones en {city}",
+"service": "Atención presencial para extranjeros",
+"release": "La atención presencial en las oficinas regionales requiere una hora reservada en el sitio oficial. La reserva es gratuita, se hace con la cuenta del portal de trámites del servicio y cada persona puede tener una sola hora a la vez.",
+"portal_url": "https://reservatuhora.serviciomigraciones.cl/",
+"ru_office": "Национальная миграционная служба Чили (SERMIG), региональное отделение",
+"ru_service": "Личный приём по миграционным вопросам",
+"ru_client": "Иностранцы, живущие в Чили",
+"ru_scarcity": "Дефицит не проверен: за 2026 год сообщений о полных календарях не найдено.",
+"ru_blockers": "Нужен вход в портал SERMIG (почта и пароль клиента). Одна запись на человека. Служба просит пользоваться только её официальными каналами; прямого запрета третьим лицам не найдено. Выбор отделения за входом не виден: проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Arica",
+"slug": "arica",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Iquique",
+"slug": "iquique",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Antofagasta",
+"slug": "antofagasta",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Calama",
+"slug": "calama",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Copiapó",
+"slug": "copiapo",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "La Serena",
+"slug": "la-serena",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Valparaíso",
+"slug": "valparaiso",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "San Felipe",
+"slug": "san-felipe",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Rancagua",
+"slug": "rancagua",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Talca",
+"slug": "talca",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Chillán",
+"slug": "chillan",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Concepción",
+"slug": "concepcion",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Temuco",
+"slug": "temuco",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Valdivia",
+"slug": "valdivia",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Puerto Montt",
+"slug": "puerto-montt",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Coyhaique",
+"slug": "coyhaique",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+},
+{
+"name": "Punta Arenas",
+"slug": "punta-arenas",
+"country": "Чили",
+"url": "https://reservatuhora.serviciomigraciones.cl/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-previa-itv",
+"lang": "es",
+"h1": "Cita para la revisión técnica DEKRA en {city}",
+"place": "Estación DEKRA de {city}",
+"service": "Inspección técnica vehicular",
+"release": "La cita para la inspección técnica vehicular se reserva en línea en el sitio oficial de DEKRA. Según DEKRA, la demanda sube en ciertas fechas, horas y estaciones, y a veces se abren sesiones adicionales. DEKRA aconseja no recurrir a intermediarios. En agosto de 2026 el diario El Observador informó de quejas en el país por la falta de citas.",
+"portal_url": "https://www.dekra.cr/",
+"ru_office": "Станция техосмотра DEKRA (Коста-Рика)",
+"ru_service": "Технический осмотр автомобиля (бывший Riteve)",
+"ru_client": "Владельцы машин в Коста-Рике",
+"ru_scarcity": "По стране жалобы на нехватку записей и перепродажу мест (El Observador, 24.08.2026); нехватка в конце месяца (Diario Extra, дата страницы 25.12.2026, спорная). Против: в январе 2026 Delfino писал о записи день в день на всех 16 станциях. Нехватка то есть, то нет; какие станции страдают, не названо.",
+"ru_blockers": "DEKRA советует не пользоваться посредниками; её правила позволяют отказать при посредничестве с обещанием успешного осмотра. Совет Cosevi обсуждает оплату при записи против перепродажи. Прямого запрета записывать другого не прочитано. Форма записи не прочитана: проверить, какие данные нужны (номер машины, почта). Адрес страницы общий с испанской серией ITV. Три станции передвижные (Pocosol, Parrita, Sabalito): сверить, где они стоят.",
+"profit": 3,
+"cities": [
+{
+"name": "Alajuela",
+"slug": "alajuela",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-alajuela/"
+},
+{
+"name": "San Carlos",
+"slug": "san-carlos",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-san-carlos/"
+},
+{
+"name": "Cartago",
+"slug": "cartago",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/cartago/"
+},
+{
+"name": "Cañas",
+"slug": "canas",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-canas/"
+},
+{
+"name": "Liberia",
+"slug": "liberia",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-liberia/"
+},
+{
+"name": "Nicoya",
+"slug": "nicoya",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-nicoya/"
+},
+{
+"name": "Santo Domingo de Heredia",
+"slug": "santo-domingo-de-heredia",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-santo-domingo/"
+},
+{
+"name": "Heredia",
+"slug": "heredia",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-heredia/"
+},
+{
+"name": "Guápiles",
+"slug": "guapiles",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-guapiles/"
+},
+{
+"name": "Limón",
+"slug": "limon",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-limon/"
+},
+{
+"name": "Puntarenas",
+"slug": "puntarenas",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-puntarenas/"
+},
+{
+"name": "San José",
+"slug": "san-jose",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-alajuelita/"
+},
+{
+"name": "Pérez Zeledón",
+"slug": "perez-zeledon",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/estacion-perez-zeledon/"
+},
+{
+"name": "Pocosol",
+"slug": "pocosol",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/movil-norte/"
+},
+{
+"name": "Parrita",
+"slug": "parrita",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/movil-central/"
+},
+{
+"name": "Sabalito",
+"slug": "sabalito",
+"country": "Коста-Рика",
+"url": "https://www.dekra.cr/es/movil-sur/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-long-term-visa",
+"lang": "en",
+"h1": "Czech Long-Term Visa Appointment in {city}",
+"place": "Czech Embassy in {city}",
+"service": "Czech long-term visa application",
+"release": "The embassy takes registrations for a long-term visa appointment by email, not through an online calendar. The rules for sending the email are published on the embassy's website.",
+"portal_url": "https://mzv.gov.cz/",
+"ru_office": "Посольство Чехии",
+"ru_service": "Чешская долгосрочная виза (учёба, семья, прочие цели): регистрация на подачу",
+"ru_client": "Студенты, члены семей и другие, кто едет в Чехию дольше чем на 90 дней",
+"ru_scarcity": "Подтверждена малыми квотами: Улан-Батор 20, 6 и 3 заявления в неделю, остальным автоматический отказ (05.10.2026); Ханой 30-50 за квартал по жребию; Исламабад ежемесячный жребий (02.12.2026); Нью-Дели годовые квоты 2026, например 12 на бизнес. Пекин: только ожидание 2-4 недели. Абуджа и Абу-Даби (прочие цели): дефицит не проверен.",
+"ru_blockers": "Запись письмом, не календарь. Ханой и Исламабад: жребий, скорость не помогает; Нью-Дели, Пекин и Абу-Даби: порядок прихода писем. Письма ботов, скриптов и рассылок исключаются: слать вручную, одно на человека. Исламабад не сотрудничает с продавцами записи; Ханой настойчиво не советует платных посредников и пишет, что плата не даёт преимущества. Не гражданам страны обычно нужно два года проживания. До первого заказа прочитать правила для цели клиента; у Абуджи подробная страница правил не открыта, окно 15.12.2026 прошло.",
+"profit": 3,
+"cities": [
+{
+"name": "Ulaanbaatar",
+"slug": "ulaanbaatar",
+"country": "Монголия",
+"url": "https://mzv.gov.cz/ulaanbaatar/cz/konzularni_informace/vizove_informace_pro_cizince_1/novy_registracni_system_pro_podavani.html",
+"fact": "In October 2026 the embassy stated that registration opens on Fridays at 8:30 Mongolian time for the following week, with 20 family applications, 6 for study outside the Student Regime and 3 for other purposes a week, and that emails above the limit are refused automatically.",
+"source": "https://mzv.gov.cz/ulaanbaatar/cz/konzularni_informace/vizove_informace_pro_cizince_1/novy_registracni_system_pro_podavani.html"
+},
+{
+"name": "Abu Dhabi",
+"slug": "abu-dhabi",
+"country": "ОАЭ",
+"url": "https://mzv.gov.cz/abudhabi/cz/viza_a_konzularni_informace/viza/objednat_se/index.html"
+},
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://mzv.gov.cz/newdelhi/cz/ko/kratkodoba_viza_do_90_dnu/dlouhodoba_viza_pobyty_a_zamestnanecke/objednani_terminu_pro_podani_zadosti_o_9.html",
+"fact": "For 2026 the embassy set yearly caps by purpose of stay, for example 12 applications for business, and handled emails in order of arrival."
+},
+{
+"name": "Beijing",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://mzv.gov.cz/beijing/cz/konzularni_informace/viza_1/objednat_se/objednavani_na_podani_zadosti_o.html",
+"fact": "In December 2026 the embassy's website gave a capacity of about 30 applications a week and a wait of two to four weeks, or four to eight weeks in summer."
+},
+{
+"name": "Abuja",
+"slug": "abuja",
+"country": "Нигерия",
+"url": "https://mzv.gov.cz/abuja/en/news_events/registration_for_visa_appointment_for_13.html",
+"fact": "In December 2026 the embassy accepted registration emails only on 15 December, 08:00 to 14:00 CET."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-id-card",
+"lang": "en",
+"h1": "Czech ID Card Appointment in {city}",
+"place": "Municipal office in {city}",
+"service": "Czech ID card and documents",
+"release": "Visits to the documents counter are booked online on the municipal office's official booking page. You choose the matter, the date and the time, then enter your identification details.",
+"portal_url": "https://v4.kadlecelektro.cz/obj/index.php?id=1040",
+"ru_office": "Городское управление (Magistrát, Úřad městské části)",
+"ru_service": "Удостоверение личности и другие документы",
+"ru_client": "Жители города",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Вход, похоже, не нужен, но запись до конца не проходили. Запрета третьим лицам не найдено. У Праги 7 в календаре отдел документов и учёта жителей: проверить, что удостоверение оформляют там. До первого заказа посмотреть, есть ли нехватка.",
+"profit": 2,
+"cities": [
+{
+"name": "Jihlava",
+"slug": "jihlava",
+"country": "Чехия",
+"url": "https://v4.kadlecelektro.cz/obj/index.php?id=1040"
+},
+{
+"name": "Prague 7",
+"slug": "prague-7",
+"country": "Чехия",
+"url": "https://rezervace.praha7.cz/obj/?id=1095"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-driving-licence",
+"lang": "en",
+"h1": "Czech Driving Licence Appointment in {city}",
+"place": "Driver and vehicle registry in {city}",
+"service": "Czech driving licence",
+"release": "Visits to the driver and vehicle registry are booked online on the city's official booking page. New dates open one month ahead, always from 06:00, and one booking covers one matter.",
+"portal_url": "https://v4.kadlecelektro.cz/obj/index.php?id=1103",
+"ru_office": "Городское управление, регистр водителей и машин",
+"ru_service": "Заявление на водительские права и их получение",
+"ru_client": "Жители Оломоуца, в том числе иностранцы, меняющие права",
+"ru_scarcity": "Дефицит не проверен. Новые даты открываются за месяц в 06:00; свободные окна отдают пришедшим без записи.",
+"ru_blockers": "Вход, похоже, не нужен, но запись до конца не проходили. Запрета третьим лицам не найдено. Одна запись на одно дело. До первого заказа посмотреть, есть ли нехватка.",
+"profit": 2,
+"cities": [
+{
+"name": "Olomouc",
+"slug": "olomouc",
+"country": "Чехия",
+"url": "https://v4.kadlecelektro.cz/obj/index.php?id=1103"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-vehicle-registration",
+"lang": "en",
+"h1": "Vehicle Registration Appointment in {city}",
+"place": "Vehicle and driver registry in {city}",
+"service": "Vehicle registration",
+"release": "Visits to the vehicle and driver registry can be booked online through the city's electronic reservation system, which is in Czech only.",
+"portal_url": "https://www.brno.cz/w/online-objednani-orvr",
+"ru_office": "Городское управление, регистр машин и водителей",
+"ru_service": "Регистрация новой, купленной или ввезённой машины",
+"ru_client": "Владельцы машин в Брно, в том числе иностранцы",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Сам календарь не виден: проверить вход, список дел и нехватку до первого заказа. Идти за владельца можно по письменной доверенности; запрета записывать другого не найдено. Кроме регистра город так же записывает в отделы торговых лицензий, транспорта и административных дел.",
+"profit": 2,
+"cities": [
+{
+"name": "Brno",
+"slug": "brno",
+"country": "Чехия",
+"url": "https://www.brno.cz/w/online-objednani-orvr"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "borgerservice-appointment",
+"lang": "en",
+"h1": "Borgerservice Appointment in {city}",
+"place": "Borgerservice in {city}",
+"service": "Danish citizen service visit",
+"release": "Visits to Borgerservice are booked online on the municipality's official website. The booking covers matters such as passports, driving licences, MitID and moving to Denmark.",
+"portal_url": "https://www.kk.dk/bestiltid",
+"ru_office": "Центр обслуживания граждан (Borgerservice)",
+"ru_service": "Паспорт, водительские права, MitID, регистрация при переезде в Данию",
+"ru_client": "Жители Дании и новоприбывшие",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Начало записи открыто без входа; дальнейшие шаги не смотрели, может понадобиться MitID. Орхус пишет, что жители записываются сами; отдельного запрета третьим лицам не найдено. До первого заказа пройти запись до выбора времени и посмотреть, есть ли нехватка.",
+"profit": 2,
+"cities": [
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://www.kk.dk/bestiltid"
+},
+{
+"name": "Aarhus",
+"slug": "aarhus",
+"country": "Дания",
+"url": "https://aarhus.dk/borger/borgerservice/bestil-tid-i-borgerservice"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "driving-licence-test-slot",
+"lang": "en",
+"h1": "Driving licence test slot booking in {city}",
+"place": "Regional Transport Office (RTO), {city}",
+"service": "driving licence test slot",
+"release": "Driving test slots are booked online through the national Sarathi portal, after the learner's licence has been issued.",
+"portal_url": "https://sarathi.parivahan.gov.in/",
+"ru_office": "Региональное транспортное управление (RTO), Индия",
+"ru_service": "Слот на практический экзамен по вождению",
+"ru_client": "Жители Индии с ученическими правами, которым нужен экзамен на постоянные права",
+"ru_scarcity": "Доказан только в Коттаяме: газета Kerala Kaumudi 22.01.2026 — ожидание слота до шести месяцев; в июле 2026 число экзаменов в день подняли с 40 до 50 с целью 30 дней, дефицит мог ослабнуть. Дели, Мумбаи, Бангалор, Ченнаи — слабо: лишь неофициальное руководство без источников (июнь 2026). Ананд и Чхота-Удепур: собственный дефицит не проверен, они принимают поток из Вадодары (там 25–45 дней ожидания, декабрь 2026).",
+"ru_blockers": "Вход на портал Sarathi по данным заявления; шаг выбора слота не видели. Правил о записи третьими лицами не нашли, но циркуляр Кералы (июль 2026) не допускает посредников к делам ведомства, о записи слотов в нём не сказано. С 21.09.2026 Керала вводила код Aadhaar для ряда услуг. До первого заказа проверить: нужен ли код на телефон клиента, оплату сбора и сам календарь. Выдача по понедельникам утром официально не подтверждена.",
+"profit": 2,
+"cities": [
+{
+"name": "Kottayam",
+"slug": "kottayam",
+"country": "Индия",
+"url": "https://sarathi.parivahan.gov.in/",
+"fact": "In January 2026 the newspaper Kerala Kaumudi reported that getting a test slot in Kottayam after the learner's licence could take up to six months.",
+"source": "https://keralakaumudi.com/lifestyle/auto/auto-1686018"
+},
+{
+"name": "Anand",
+"slug": "anand",
+"country": "Индия",
+"url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+"source": "https://deshgujarat.com/2026/12/22/vadodara-rto-allows-driving-tests-in-anand-chhota-udepur-to-cut-waiting-period/"
+},
+{
+"name": "Chhota Udepur",
+"slug": "chhota-udepur",
+"country": "Индия",
+"url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+"source": "https://deshgujarat.com/2026/12/22/vadodara-rto-allows-driving-tests-in-anand-chhota-udepur-to-cut-waiting-period/"
+},
+{
+"name": "Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+"source": "https://www.citizennest.com/guide/driving-licence-slot-not-available-fix"
+},
+{
+"name": "Mumbai",
+"slug": "mumbai",
+"country": "Индия",
+"url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+"source": "https://www.citizennest.com/guide/driving-licence-slot-not-available-fix"
+},
+{
+"name": "Bengaluru",
+"slug": "bengaluru",
+"country": "Индия",
+"url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+"source": "https://www.citizennest.com/guide/driving-licence-slot-not-available-fix"
+},
+{
+"name": "Chennai",
+"slug": "chennai",
+"country": "Индия",
+"url": "https://sarathi.parivahan.gov.in/sarathiservice/stateSelection.do",
+"source": "https://www.citizennest.com/guide/driving-licence-slot-not-available-fix"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "naturalisation-appointment",
+"lang": "en",
+"h1": "Naturalisation appointment in {city}",
+"place": "Municipality of {city}, city office (Stadskantoor)",
+"service": "Dutch naturalisation or option application",
+"release": "Appointments to apply for Dutch citizenship at the desk are booked online through the municipality's website. In December 2026 the city's website said that demand was high and staff were short, and that extra places were added daily when possible.",
+"portal_url": "https://loket.digitaal.utrecht.nl/nl/producten/nederlander-worden-door-naturalisatie-of-optie",
+"ru_office": "Муниципалитет, городской офис (Stadskantoor), Нидерланды",
+"ru_service": "Подача на гражданство Нидерландов (натурализация или опция) у стойки",
+"ru_client": "Иностранцы, зарегистрированные в Утрехте, которые подают на гражданство",
+"ru_scarcity": "Подтверждён: город пишет о высоком спросе и нехватке сотрудников; 26.12.2026 первая свободная дата — 17.03.2027, через 81 день.",
+"ru_blockers": "Входа для записи у стойки не нужно; онлайн-путь через IND требует DigiD. Только для зарегистрированных в Утрехте. Правил о записи третьими лицами на прочитанных страницах нет. Проверить последний шаг формы.",
+"profit": 3,
+"cities": [
+{
+"name": "Utrecht",
+"slug": "utrecht",
+"country": "Нидерланды",
+"url": "https://utrecht.qmatic.io/booking/singlebooking?selectedService=e378abc2-c448-47f5-bda0-674d7708d161",
+"fact": "In late December 2026 the city's booking calendar showed 17 March 2027 as the first free date for a citizenship application.",
+"source": "https://loket.digitaal.utrecht.nl/nl/producten/nederlander-worden-door-naturalisatie-of-optie"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "brp-registration",
+"lang": "en",
+"h1": "Registration from abroad (BSN) appointment in {city}",
+"place": "Municipality of {city}",
+"service": "BRP registration from abroad",
+"release": "Appointments for a first registration after moving from abroad are booked online on the municipality's website.",
+"portal_url": "https://loket.digitaal.utrecht.nl/nl/producten/inschrijven-vanuit-het-buitenland",
+"ru_office": "Муниципалитет, Нидерланды",
+"ru_service": "Первая регистрация после приезда из-за границы (BRP, номер BSN)",
+"ru_client": "Приехавшие жить в Нидерланды: работники, студенты, семьи",
+"ru_scarcity": "Утрехт — подтверждён: город пишет о нехватке сотрудников и ежедневном добавлении мест; 26.12.2026 первая дата — 08.02.2027, через 44 дня, хотя записаться просят в течение 5 дней после переезда. Делфт — дефицит не проверен: есть лишь общая строка, что отменённые места возвращаются каждый день.",
+"ru_blockers": "Вход не нужен. Делфт просит не пользоваться платными посредниками и не работает с ними; прямого запрета и отмены записей нет. В Делфте форма просит имя, дату рождения, почту и телефон, календарь не видели; высококвалифицированные мигранты идут в международный центр Гааги.",
+"profit": 3,
+"cities": [
+{
+"name": "Utrecht",
+"slug": "utrecht",
+"country": "Нидерланды",
+"url": "https://utrecht.qmatic.io/booking/singlebooking?selectedService=71e9db2f-6b2b-4e30-86e9-c53558115d07",
+"fact": "In late December 2026 the city's website said it was busy and short of staff, and its booking calendar showed 8 February 2027 as the first free date for registration from abroad.",
+"source": "https://loket.digitaal.utrecht.nl/nl/producten/inschrijven-vanuit-het-buitenland"
+},
+{
+"name": "Delft",
+"slug": "delft",
+"country": "Нидерланды",
+"url": "https://www.delft.nl/idd/afspraak-geenbsn",
+"source": "https://www.delft.nl/afspraak-maken-annuleren",
+"fact": "Appointments for a first registration after moving from abroad are booked online on the municipality's website. The municipality asks people not to use paid intermediaries and does not work with them."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "zapis-grazhdanstvo-estonii",
+"lang": "ru",
+"h1": "Запись на гражданство Эстонии — {city}",
+"place": "Департамент полиции и погранохраны Эстонии (PPA), бюро обслуживания — {city}",
+"service": "приём по вопросам гражданства",
+"release": "Визит по вопросам гражданства бронируют онлайн в официальном календаре Департамента полиции и погранохраны Эстонии. Календарь открывается без входа в учётную запись.",
+"portal_url": "https://broneering.politsei.ee/",
+"ru_office": "Департамент полиции и погранохраны Эстонии (PPA), бюро обслуживания",
+"ru_service": "Визит по вопросам гражданства Эстонии (Kodakondsus)",
+"ru_client": "Жители Эстонии без её гражданства, в основном русскоязычные, которые подают на гражданство",
+"ru_scarcity": "По нашему чтению календаря 26.12.2026: Таллин — ни одной даты; Нарва и Йыхви — по две даты в конце марта 2027; Тарту — четыре, первая 15.03.2027; Пярну — шесть, первая 05.03.2027. Письменного объявления ведомства о нехватке мест нет.",
+"ru_blockers": "Вход не нужен, стоит капча; последний шаг не открывали. Правил о третьих лицах не видели. Проверить, какие данные просит форма и когда открываются новые дни: календарь, похоже, идёт примерно на три месяца вперёд.",
+"profit": 3,
+"cities": [
+{
+"name": "Таллин",
+"slug": "tallin",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/",
+"fact": "В конце декабря 2026 года официальный календарь полиции не показывал в Таллине ни одной свободной даты для визита по вопросам гражданства.",
+"source": "https://broneering.politsei.ee/qmaticwebbooking/rest/schedule/branches/89f89ac30f7f6329397e447102ce1ed13e5459eaa5a630c071d0577bdae6600a/dates;servicePublicId=56d56a7e5bb147b3f7336fcfbf51e051fd8544d4dbb3932425284ea71d6d4fc6;customSlotLength=60"
+},
+{
+"name": "Нарва",
+"slug": "narva",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/",
+"fact": "В конце декабря 2026 года официальный календарь полиции показывал в Нарве только две свободные даты по вопросам гражданства: 22 и 24 марта 2027 года.",
+"source": "https://broneering.politsei.ee/qmaticwebbooking/rest/schedule/branches/9f9a45d6e00fbaa0191af2ba26bde6d4aac666f045d3ef99fa3c4cc06cd557a6/dates;servicePublicId=56d56a7e5bb147b3f7336fcfbf51e051fd8544d4dbb3932425284ea71d6d4fc6;customSlotLength=60"
+},
+{
+"name": "Йыхви",
+"slug": "yyhvi",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/",
+"fact": "В конце декабря 2026 года официальный календарь полиции показывал в Йыхви только две свободные даты по вопросам гражданства: 22 и 23 марта 2027 года.",
+"source": "https://broneering.politsei.ee/qmaticwebbooking/rest/schedule/branches/a109dfb325ff0fb78d217aa76de53a6722a572fac190f3e4f3ab6ca64c886ba7/dates;servicePublicId=56d56a7e5bb147b3f7336fcfbf51e051fd8544d4dbb3932425284ea71d6d4fc6;customSlotLength=60"
+},
+{
+"name": "Тарту",
+"slug": "tartu",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/",
+"fact": "В конце декабря 2026 года официальный календарь полиции показывал в Тарту только четыре свободные даты по вопросам гражданства, первая — 15 марта 2027 года.",
+"source": "https://broneering.politsei.ee/qmaticwebbooking/rest/schedule/branches/7eddbbbfe3cacf5100f4fcf0c8c7b156ca80749142abefb3e7909873bd396011/dates;servicePublicId=56d56a7e5bb147b3f7336fcfbf51e051fd8544d4dbb3932425284ea71d6d4fc6;customSlotLength=60"
+},
+{
+"name": "Пярну",
+"slug": "pyarnu",
+"country": "Эстония",
+"url": "https://broneering.politsei.ee/",
+"fact": "В конце декабря 2026 года официальный календарь полиции показывал в Пярну только шесть свободных дат по вопросам гражданства, первая — 5 марта 2027 года.",
+"source": "https://broneering.politsei.ee/qmaticwebbooking/rest/schedule/branches/bdfdc72ede1f3a9aafa54ac48ddbdd0658ca07677d34b3e0665ba69baab406d8/dates;servicePublicId=56d56a7e5bb147b3f7336fcfbf51e051fd8544d4dbb3932425284ea71d6d4fc6;customSlotLength=60"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "rendez-vous-regroupement-familial",
+"lang": "fr",
+"h1": "Rendez-vous regroupement familial à {city}",
+"place": "Commune d'{city}, bureau Étrangers",
+"service": "regroupement familial hors UE",
+"release": "Les rendez-vous pour le regroupement familial avec un citoyen non membre de l'UE se prennent en ligne, dans le calendrier officiel de la commune. Le calendrier s'ouvre sans connexion à un compte.",
+"portal_url": "https://rdv-afs.ixelles.be/qmaticwebbooking/",
+"ru_office": "Коммуна, отдел по делам иностранцев (Bureau Etrangers), Бельгия",
+"ru_service": "Воссоединение семьи с гражданином страны вне ЕС",
+"ru_client": "Родственники иностранцев, живущих в коммуне Иксель (Брюссель)",
+"ru_scarcity": "По нашему чтению календаря 26.12.2026 — единственная свободная дата 24.03.2027. Письменного объявления коммуны нет.",
+"ru_blockers": "Вход не нужен; последний шаг не открывали. Правил о третьих лицах не нашли. Проверить поля формы и нужен ли адрес в коммуне.",
+"profit": 3,
+"cities": [
+{
+"name": "Ixelles",
+"slug": "ixelles",
+"country": "Бельгия",
+"url": "https://rdv-afs.ixelles.be/qmaticwebbooking/",
+"fact": "Fin décembre 2026, le calendrier officiel de la commune d'Ixelles n'affichait qu'une seule date libre pour le regroupement familial : le 24 mars 2027.",
+"source": "https://rdv-afs.ixelles.be/qmaticwebbooking/rest/schedule/branches/2a94f84c6d99376986e4fc91342dad52dd69ec2b1fffb14fef79a1c50738e3db/dates;servicePublicId=ea6f81777b0072f90e4462b127f8083f1200e5b87657590f78c2d757cecba051;customSlotLength=15"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "eu-citizen-registration",
+"lang": "en",
+"h1": "EU citizen registration appointment in {city}",
+"place": "Commune of {city}, foreigners' office",
+"service": "first registration of EU citizens",
+"release": "Appointments for the first registration of an EU citizen are booked online in the commune's official calendar. The calendar opens without an account.",
+"portal_url": "https://rdv-afs.ixelles.be/qmaticwebbooking/",
+"ru_office": "Коммуна, отдел по делам иностранцев (Bureau Etrangers), Бельгия",
+"ru_service": "Первая регистрация гражданина ЕС",
+"ru_client": "Граждане ЕС, переехавшие в коммуну Иксель (Брюссель)",
+"ru_scarcity": "По нашему чтению календаря 26.12.2026 — единственная свободная дата 24.03.2027. Письменного объявления коммуны нет.",
+"ru_blockers": "Вход не нужен; последний шаг не открывали. Правил о третьих лицах не нашли. Проверить поля формы и нужен ли адрес в коммуне.",
+"profit": 3,
+"cities": [
+{
+"name": "Ixelles",
+"slug": "ixelles",
+"country": "Бельгия",
+"url": "https://rdv-afs.ixelles.be/qmaticwebbooking/",
+"fact": "In late December 2026 the commune's official calendar showed only one free date in Ixelles for the first registration of an EU citizen: 24 March 2027.",
+"source": "https://rdv-afs.ixelles.be/qmaticwebbooking/rest/schedule/branches/2a94f84c6d99376986e4fc91342dad52dd69ec2b1fffb14fef79a1c50738e3db/dates;servicePublicId=7a02d11de0e9544a514ead7ce60d801ac4093ed4b18e293725b3f8971cd13a89;customSlotLength=15"
+}
+],
+"since": "27.12.2026"
 }
 ]
