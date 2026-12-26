@@ -310,6 +310,17 @@ inca|Испания|Inca|Инка|Инке|||
 goslar|Германия|Goslar|Гослар|Госларе|||
 bad-ems|Германия|Bad Ems|Бад-Эмс|Бад-Эмсе|||
 cologne|Германия|Cologne|Кёльн|Кёльне|Köln||
+campinas|Бразилия|Campinas|Кампинас|Кампинасе|||
+cascavel|Бразилия|Cascavel|Каскавел|Каскавеле|||
+bauru|Бразилия|Bauru|Бауру|Бауру|||
+londrina|Бразилия|Londrina|Лондрина|Лондрине|||
+sorocaba|Бразилия|Sorocaba|Сорокаба|Сорокабе|||
+santo-angelo|Бразилия|Santo Ângelo|Санту-Анжелу|Санту-Анжелу|||
+foz-do-iguacu|Бразилия|Foz do Iguaçu|Фос-ду-Игуасу|Фос-ду-Игуасу|||
+caxias-do-sul|Бразилия|Caxias do Sul|Кашиас-ду-Сул|Кашиас-ду-Сул|||
+santos|Бразилия|Santos|Сантус|Сантусе|||
+uberlandia|Бразилия|Uberlândia|Уберландия|Уберландии|||
+sao-jose-dos-campos|Бразилия|São José dos Campos|Сан-Жозе-дус-Кампус|Сан-Жозе-дус-Кампус|||
 vienna|Австрия|Vienna|Вена|Вене|Wien|Viena|
 vientiane|Лаос|Vientiane|Вьентьян|Вьентьяне|||
 vigo|Испания|Vigo|Виго|Виго|||
