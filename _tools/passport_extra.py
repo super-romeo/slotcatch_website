@@ -360,6 +360,10 @@ EXTRA = [
 ]
 
 NO_PAGE = [
+    ('Италия', 'Квестура Падуи', 'Прошение об убежище', 'Ждать оформления месяцами (26.11.2026, прочитан только заголовок)', 'сайта записи не нашли, люди ждут у входа', 'https://www.padovaoggi.it/attualita/padova-open-gates-richiedenti-asilo-26-novembre-2026.html'),
+    ('Италия', 'Врачебная комиссия по водительским правам, ASL Roma 5 (Тиволи, Коллеферро)', 'Медкомиссия для прав по здоровью', 'Места на март 2027 кончились за 11 дней, 14.12.2026', 'записывают только в окне; другому человеку — с подписанной доверенностью', 'https://www.aslroma5.it/appuntamenti-per-la-commissione-medica-patenti-speciali-per-il-mese-di-novembre-2026/'),
+    ('Италия', 'Врачебная комиссия по водительским правам, Эболи', 'Медкомиссия для прав по здоровью', 'Ждать до восьми месяцев (04.11.2026)', 'сайт и порядок записи не нашли', 'https://cronachesalerno.it/patenti-caos-rinnovi-alla-commissione-medica-di-eboli-celano-interroga-la-regione/'),
+    ('Великобритания', 'Мэрия Тьюксбери', 'Лицензия таксиста', 'Записывают на 8–9 месяцев вперёд (2026)', 'время назначает мэрия по письму, ловить нечего', 'https://tewkesbury.gov.uk/services/licensing-and-permits/taxi-and-private-hire/new-driver-licence/'),
     ('Турция', 'Консульство Германии в Стамбуле', 'Шенгенская виза', 'Ждать почти год (30.06.2026)', 'в Турции задерживают за скупку визовой записи', 'https://www.france24.com/en/live-news/20260630-waiting-like-torture-turks-despair-as-schengen-visa-delays-mount'),
     ('Казахстан', 'Спеццоны: Алматы, Астана, Шымкент', 'Экзамен на водительские права', 'Места разбирают быстро (23.12.2026)', 'запись в приложении с проверкой лица самого заявителя', 'https://kz.kursiv.media/2026-12-23/rlzh-sboev-ne-bylo-kazahstanczam-otvetili-na-zhaloby-na-zapis-v-speczczony/'),
     ('Польша', 'Паспортный сервис Украины, Варшава', 'Паспорт Украины', 'Места уходят за минуты (12.10.2026)', 'вход только по украинской электронной подписи', 'https://nashy-w.pl/guides/taloni-na-dp-dokument-polshcha'),
