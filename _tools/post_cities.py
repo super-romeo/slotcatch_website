@@ -300,6 +300,7 @@ longueuil|Канада|Longueuil|Лонгёй|Лонгёе|||
 manaus|Бразилия|Manaus|Манаус|Манаусе|||
 vitoria-es|Бразилия|Vitória|Витория|Витории|||
 ancona|Италия|Ancona|Анкона|Анконе|||
+lublin|Польша|Lublin|Люблин|Люблине|||
 vienna|Австрия|Vienna|Вена|Вене|Wien|Viena|
 vientiane|Лаос|Vientiane|Вьентьян|Вьентьяне|||
 vigo|Испания|Vigo|Виго|Виго|||
