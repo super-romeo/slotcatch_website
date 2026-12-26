@@ -168,6 +168,10 @@ RANK = {
 }
 
 
+# дату назначает центр по очереди: текст страниц правлен руками, сборщик их не трогает
+QUEUE = {"en/london/france-visa", "en/london/germany-visa"}
+
+
 def main():
     con = sqlite3.connect(":memory:")
     con.row_factory = sqlite3.Row
@@ -198,7 +202,7 @@ def main():
     for d in data:
         if d["rate"] is not None and d["country"] not in LAW and not (d in live):
             in_city[d["country"], d["city"]].append(d)  # в таблице города — и те, у кого страницы нет
-    mine = {p for p in W.rglob("index.html") if ".git" not in p.parts and "\nmass: true\n" in p.read_text(encoding="utf-8")}
+    mine = {p for p in W.rglob("index.html") if ".git" not in p.parts and "\nmass: true\n" in (t := p.read_text(encoding="utf-8")) and "\ntool: passport\n" not in t and p.relative_to(W).parent.as_posix() not in QUEUE}
     seen, n, kept, made = {}, 0, 0, {}
     for d in live:
         portal = DEST[d["state"]][1]
