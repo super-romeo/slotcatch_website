@@ -453,6 +453,7 @@ def main():
     rows += [row(*r) for r in ROWS]
     known = {(r["country"], r["consulate"], r["service"]) for r in rows}
     rows += [r for r in group_rows if (r["country"], r["consulate"], r["service"]) not in known]
+    made = {p: t for p, t in made.items() if not p.exists() or "\ntool: lang\n" not in p.read_text(encoding="utf-8")}  # поправлены или переведены руками
     clash = [p for p in made if p.exists() and p not in mine]
     assert not clash, clash[:5]
     keys = [(r["country"], r["consulate"], r["service"]) for r in rows]

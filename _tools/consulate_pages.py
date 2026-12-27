@@ -261,6 +261,7 @@ def main():
     made[hub] = ("---\nlayout: base\nlang: en\ngroup: schengen_hub\ntitle: \"Schengen visa appointments by city — SlotCatch\"\n"
                    f"description: \"Schengen visa appointments at {len(live)} consulates in {len(order)} countries: applications and refusals in 2025, booking help.\"\nh1: \"Schengen visa appointments by city\"\nmass: true\n---\n"
                    f"<h1>Schengen visa appointments by city</h1>\n<p>{len(live)} consulates in {len(order)} countries. Each page shows how many applications the consulate received in 2025 and how many it refused.</p>\n{body}")
+    made = {p: t for p, t in made.items() if not p.exists() or "\ntool: lang\n" not in p.read_text(encoding="utf-8")}  # поправлены руками
     for p in mine - set(made):
         p.unlink()
         for x in (p.parent, p.parent.parent):
