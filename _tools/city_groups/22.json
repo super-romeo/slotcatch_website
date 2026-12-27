@@ -1,0 +1,1008 @@
+[
+{
+"part": "fachkundepruefung-taxi-mietwagen",
+"lang": "de",
+"h1": "Fachkundeprüfung Taxi und Mietwagen in {city}",
+"place": "IHK {city}",
+"service": "Fachkundeprüfung Taxi und Mietwagen",
+"release": "Die Anmeldung läuft online über das Portal der Kammer. Für jede Prüfung öffnet sie an einem vorher angekündigten Tag um 10 Uhr, meist rund zwei Monate vor dem Termin. Zugelassen sind nur Personen mit Wohnsitz in Köln, Leverkusen, im Rhein-Erft-Kreis, im Rheinisch-Bergischen Kreis oder im Oberbergischen Kreis.",
+"portal_url": "https://tibros.ihk-koeln.de/tibrosPP/PP_teilnehmer.jsp",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен предпринимателя такси и проката с водителем",
+"ru_client": "Будущие владельцы такси и Mietwagen из Кёльна и соседних округов",
+"ru_scarcity": "Подтверждён 27.12.2026: экзамены 11 января и 1 февраля 2027 заполнены. Открытия записи известны: 5 марта — 4 января в 10:00; 7 апреля — 3 февраля; 3 мая — 3 марта; 7 июня — 5 апреля; 1 июля — 5 мая; 6 сентября — 7 июля; 15 октября — 28 июля; 15 ноября — 15 сентября; 1 декабря — 4 октября.",
+"ru_blockers": "Только жители названных округов. Нужна регистрация на портале палаты tibros (BundID и ELSTER — по желанию). Запрета на запись другими нет, за правильность отвечает сам кандидат.",
+"profit": 3,
+"cities": [
+{
+"name": "Köln",
+"slug": "koln",
+"country": "Германия",
+"url": "https://tibros.ihk-koeln.de/tibrosPP/PP_teilnehmer.jsp",
+"fact": "Ende Dezember 2026 meldete die IHK Köln die Prüfungen am 11. Januar und 1. Februar 2027 als ausgebucht; als Anmeldestart für den 5. März 2027 nannte sie den 4. Januar 2027 um 10 Uhr.",
+"source": "https://www.ihk.de/koeln/hauptnavigation/weiterbildung/fortbildungspruefungen/fachkundepruefung-taxi-und-mietwagenverkehr-6741296"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-taxi-mietwagen",
+"lang": "de",
+"h1": "Fachkundeprüfung Taxi und Mietwagen in {city}",
+"place": "IHK zu {city}",
+"service": "Fachkundeprüfung Taxi und Mietwagen",
+"release": "Die Anmeldung läuft über das Online-Formular der Kammer. Den Anmeldestart gibt die Kammer dort mit Tag und Uhrzeit bekannt.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dortmund/anmeldung/tax",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен предпринимателя такси и проката с водителем",
+"ru_client": "Будущие владельцы такси и Mietwagen в округе Дортмунда",
+"ru_scarcity": "Вероятен, но не доказан: запись на 11 и 13 января 2027 открывалась 18.12.2026 в 15:00, 27.12.2026 форма дат не показывала; возможно, просто истёк срок записи.",
+"ru_blockers": "Учётной записи не нужно. Сбор палаты 200 евро — в течение недели, предупредить клиента. Форма упоминает запись третьими лицами, запрета не видели. Проверить условие о месте жительства.",
+"profit": 3,
+"cities": [
+{
+"name": "Dortmund",
+"slug": "dortmund",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dortmund/anmeldung/tax",
+"fact": "Für die Prüfung im Januar 2027 kündigte die IHK zu Dortmund den Anmeldestart für den 18. Dezember 2026 um 15 Uhr an; Ende Dezember 2026 zeigte das Formular keine Termine.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/dortmund/anmeldung/tax"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-taxi-mietwagen",
+"lang": "de",
+"h1": "Fachkundeprüfung Taxi und Mietwagen in {city}",
+"place": "IHK Lippe zu {city}",
+"service": "Fachkundeprüfung Taxi und Mietwagen",
+"release": "Die Anmeldung zu den Prüfungsterminen läuft online über das offizielle Anmeldeportal der Kammer.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/lippe-zu-detmold/anmeldung/tax",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен предпринимателя такси и проката с водителем",
+"ru_client": "Будущие владельцы такси и Mietwagen в округе Липпе",
+"ru_scarcity": "Дефицит не доказан: 27.12.2026 на 26 января 2027 оставалось 1 место из 6, на 20 апреля — 5 из 6 свободны, дальше пусто. Группы маленькие, экзамены редкие.",
+"ru_blockers": "Учётной записи не нужно. Правил о записи другими не найдено; проверить условие о месте жительства.",
+"profit": 2,
+"cities": [
+{
+"name": "Detmold",
+"slug": "detmold",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/lippe-zu-detmold/anmeldung/tax",
+"fact": "Ende Dezember 2026 war im Anmeldeportal der IHK für die Prüfung am 26. Januar 2027 noch einer von sechs Plätzen frei, der nächste Termin lag erst im April.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/lippe-zu-detmold/anmeldung/tax"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-taxi-mietwagen",
+"lang": "de",
+"h1": "Fachkundeprüfung Taxi und Mietwagen in {city}",
+"place": "IHK Würzburg-Schweinfurt, Prüfungsort {city}",
+"service": "Fachkundeprüfung Taxi und Mietwagen",
+"release": "Die Anmeldung zu den Prüfungsterminen läuft online über das offizielle Anmeldeportal der Kammer. Wer sich von einer anderen Person anmelden lässt, muss eine unterschriebene Vollmacht hochladen.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/wurzburg-schweinfurt/anmeldung/tax",
+"ru_office": "Торгово-промышленная палата (IHK) Вюрцбург-Швайнфурт",
+"ru_service": "Экзамен предпринимателя такси и проката с водителем",
+"ru_client": "Будущие владельцы такси и Mietwagen в округе Вюрцбурга",
+"ru_scarcity": "Дефицит не доказан: 27.12.2026 на 22 февраля 2027 оставалось 1 место из 12, на 13 апреля и позже все свободны.",
+"ru_blockers": "Запись другим лицом разрешена, но нужна подписанная клиентом доверенность — взять её заранее. Учётная запись по желанию.",
+"profit": 2,
+"cities": [
+{
+"name": "Würzburg",
+"slug": "wurzburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/wurzburg-schweinfurt/anmeldung/tax",
+"fact": "Ende Dezember 2026 war im Anmeldeportal der IHK für die Prüfung am 22. Februar 2027 noch einer von zwölf Plätzen frei, für die Termine ab April waren alle Plätze frei. Wer sich von einer anderen Person anmelden lässt, muss eine unterschriebene Vollmacht hochladen.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/wurzburg-schweinfurt/anmeldung/tax"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ausbildereignungspruefung",
+"lang": "de",
+"h1": "AEVO-Prüfung (Ausbilderschein) in {city}",
+"place": "IHK {city}",
+"service": "Ausbildereignungsprüfung (AEVO)",
+"release": "Die Kammer prüft etwa monatlich, die Anmeldung läuft online über ihr Portal. Anmeldeschluss ist fünf Wochen vor der Prüfung oder sobald die höchste Teilnehmerzahl erreicht ist. Nach Angaben der Kammer vom Dezember 2026 ist sie oft schon deutlich vor dem Anmeldeschluss erreicht.",
+"portal_url": "https://tibros.ihk-koeln.de/tibrosPP/PP_teilnehmer.jsp",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на право обучать учеников (AEVO)",
+"ru_client": "Мастера и сотрудники фирм, которым нужен Ausbilderschein",
+"ru_scarcity": "Подтверждён общими словами палаты (страница прочитана 27.12.2026): места часто кончаются задолго до срока. Ни одна дата заполненной не отмечена.",
+"ru_blockers": "Нужна учётная запись на портале палаты tibros, календарь за входом не видели. Палата советует записываться за полгода. Правил о записи другими не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Köln",
+"slug": "koln",
+"country": "Германия",
+"url": "https://tibros.ihk-koeln.de/tibrosPP/PP_teilnehmer.jsp",
+"fact": "Im Dezember 2026 wies die IHK Köln darauf hin, dass die höchste Teilnehmerzahl häufig schon deutlich vor dem Anmeldeschluss erreicht ist.",
+"source": "https://www.ihk.de/koeln/hauptnavigation/weiterbildung/fortbildungspruefungen/ausbildungseignungspruefung-aevo--4992822"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ausbildereignungspruefung",
+"lang": "de",
+"h1": "AEVO-Prüfung (Ausbilderschein) in {city}",
+"place": "IHK Flensburg, Prüfungsort {city}",
+"service": "Ausbildereignungsprüfung (AEVO)",
+"release": "Neue AEVO-Termine gibt die Kammer am ersten Werktag jedes Monats in ihrem Bildungsportal frei. Die Anmeldung läuft online über ein Konto in diesem Portal. Die Kammer wies im Dezember 2026 darauf hin, dass Termine schon längere Zeit vor dem Anmeldeschluss ausgebucht sein können.",
+"portal_url": "https://bildung.ihk-flensburg.de/tibrosPP/PP_teilnehmer.jsp",
+"ru_office": "Торгово-промышленная палата (IHK) Фленсбурга",
+"ru_service": "Экзамен на право обучать учеников (AEVO)",
+"ru_client": "Мастера и сотрудники фирм на севере Шлезвиг-Гольштейна, которым нужен Ausbilderschein",
+"ru_scarcity": "Подтверждён 27.12.2026: осенние сессии 2026 заполнены в обоих городах (Фленсбург — 12–13 октября и 16 ноября; Хайде — 9 сентября и 18 ноября). Новые даты — в первый рабочий день месяца, час не назван.",
+"ru_blockers": "Нужна учётная запись в портале палаты. Запись на февраль 2027 во Фленсбурге закрылась 09.12.2026; в Хайде на 10 марта — до 08.01.2027. Свободные места за входом не видели. Правил о записи другими не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Flensburg",
+"slug": "flensburg",
+"country": "Германия",
+"url": "https://bildung.ihk-flensburg.de/tibrosPP/PP_teilnehmer.jsp",
+"fact": "Im Dezember 2026 führte die IHK Flensburg beide Herbsttermine in Flensburg, im Oktober und im November 2026, als ausgebucht.",
+"source": "https://www.ihk.de/schleswig-holstein/bildung/weiterbildung/fortbildungspruefungen-az/flensburg-aevo-termine-neu-5020192"
+},
+{
+"name": "Heide",
+"slug": "heide",
+"country": "Германия",
+"url": "https://bildung.ihk-flensburg.de/tibrosPP/PP_teilnehmer.jsp",
+"fact": "Im Dezember 2026 führte die IHK Flensburg die Prüfungen in Heide vom 9. September und 18. November 2026 als ausgebucht.",
+"source": "https://www.ihk.de/schleswig-holstein/bildung/weiterbildung/fortbildungspruefungen-az/flensburg-aevo-termine-neu-5020192"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ausbildereignungspruefung",
+"lang": "de",
+"h1": "AEVO-Prüfung (Ausbilderschein) in {city}",
+"place": "Handelskammer {city}",
+"service": "Ausbildereignungsprüfung (AEVO)",
+"release": "Die Kammer prüft in den meisten Monaten und nimmt Online-Anmeldungen in der Reihenfolge des Eingangs an, solange Plätze frei sind. Eine Warteliste gibt es nicht. Wohnort, Arbeitsplatz oder Bildungsträger müssen in Hamburg liegen.",
+"portal_url": "https://www.handelskammer-hamburg.de/aus-und-weiterbildung/aus-und-fortbildungspruefungen/aevo-termine-6777304",
+"ru_office": "Торговая палата (Handelskammer)",
+"ru_service": "Экзамен на право обучать учеников (AEVO)",
+"ru_client": "Мастера и сотрудники фирм в Гамбурге, которым нужен Ausbilderschein",
+"ru_scarcity": "Подтверждён 27.12.2026: январь 2027 и все сессии 2026 года заполнены, листа ожидания нет. Февраль был открыт, срок записи — 31.12.2026.",
+"ru_blockers": "Нужна учётная запись Fortbildungs-Infocenter: сперва заявка на допуск, ссылка живёт 24 часа, данные приходят почтой — начинать заранее. Дом, работа или курс — в Гамбурге. Перенос даты считается отказом, сбор 80 евро. Возвращаются ли освободившиеся места в портал и можно ли записывать другого — не сказано.",
+"profit": 3,
+"cities": [
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://www.handelskammer-hamburg.de/aus-und-weiterbildung/aus-und-fortbildungspruefungen/aevo-termine-6777304",
+"fact": "Ende Dezember 2026 meldete die Handelskammer Hamburg die Prüfung im Januar 2027 und alle Prüfungstermine des Jahres 2026 als ausgebucht.",
+"source": "https://www.handelskammer-hamburg.de/aus-und-weiterbildung/aus-und-fortbildungspruefungen/aevo-termine-6777304"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ausbildereignungspruefung",
+"lang": "de",
+"h1": "AEVO-Prüfung (Ausbilderschein) in {city}",
+"place": "IHK {city}",
+"service": "Ausbildereignungsprüfung (AEVO)",
+"release": "Die Kammer prüft in den meisten Monaten, die Anmeldung läuft online über ihr Portal. Sie bleibt bis zum Anmeldeschluss offen oder bis der Termin voll ist.",
+"portal_url": "https://www.ihk.de/darmstadt/produktmarken/pruefungen/pruefungeninderweiterbildung/alle-pruefungen-inkl-intranet/ausbilder-pruefung-aevo-2551800",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на право обучать учеников (AEVO)",
+"ru_client": "Мастера и сотрудники фирм в районе Дармштадта, которым нужен Ausbilderschein",
+"ru_scarcity": "Подтверждён 27.12.2026: ближайшая сессия 4 февраля 2027 заполнена; следующая 2 марта, запись до 1 января.",
+"ru_blockers": "Нужна учётная запись на портале палаты (fobi.gfi.ihk.de), создаётся при первой записи. Правил о месте жительства и о записи другими не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Darmstadt",
+"slug": "darmstadt",
+"country": "Германия",
+"url": "https://www.ihk.de/darmstadt/produktmarken/pruefungen/pruefungeninderweiterbildung/alle-pruefungen-inkl-intranet/ausbilder-pruefung-aevo-2551800",
+"fact": "Ende Dezember 2026 meldete die IHK Darmstadt, dass für die Prüfung am 4. Februar 2027 keine Plätze mehr frei sind.",
+"source": "https://www.ihk.de/darmstadt/produktmarken/pruefungen/pruefungeninderweiterbildung/alle-pruefungen-inkl-intranet/ausbilder-pruefung-aevo-2551800"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sexual-health-clinic",
+"lang": "en",
+"h1": "Sexual health clinic appointment in {city}",
+"place": "Berkshire Healthcare NHS sexual health clinic in {city}",
+"service": "sexual health clinic appointment",
+"release": "Appointments are booked online through the trust's Lilie Hub, after registering or logging in. New slots open every day at 9am for that day and the next two days. For coil and implant fitting, a new week opens every Monday at 9am, with four weeks shown at a time.",
+"portal_url": "https://berkshire.liliehub.health/Lilie-BHFT/IMS-HUB/Public/Account/Login",
+"ru_office": "Клиники сексуального здоровья фонда Berkshire Healthcare NHS",
+"ru_service": "Приём в клинике сексуального здоровья, в том числе установка спирали и импланта",
+"ru_client": "Жители Беркшира, которым нужен осмотр, анализы, спираль или имплант",
+"ru_scarcity": "Дефицит не доказан: сообщений о занятых датах нет. Известен точный час выкладки: ежедневно в 9:00 на сегодня и два дня вперёд; спираль и имплант — по понедельникам в 9:00.",
+"ru_blockers": "Похоже, нужна учётная запись Lilie Hub. Правил о записи третьими лицами не найдено. Услуга бесплатная, в Слау есть приём без записи. Данные о здоровье — чувствительные. До первого заказа проверить, какие клиники можно выбрать онлайн и как быстро уходят места в 9:00.",
+"profit": 2,
+"cities": [
+{
+"name": "Slough",
+"slug": "slough",
+"country": "Великобритания",
+"url": "https://berkshire.liliehub.health/Lilie-BHFT/Hub/home"
+},
+{
+"name": "Bracknell",
+"slug": "bracknell",
+"country": "Великобритания",
+"url": "https://berkshire.liliehub.health/Lilie-BHFT/Hub/home"
+},
+{
+"name": "Maidenhead",
+"slug": "maidenhead",
+"country": "Великобритания",
+"url": "https://berkshire.liliehub.health/Lilie-BHFT/Hub/home"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sexual-health-clinic",
+"lang": "en",
+"h1": "Sexual health clinic appointment in {city}",
+"place": "CNWL NHS sexual health clinic in {city}",
+"service": "sexual health clinic appointment",
+"release": "Appointments are booked online on the website of Central and North West London NHS Foundation Trust. The trust says new appointments are released every day and asks people who find nothing free to check back regularly.",
+"portal_url": "https://sexualhealth.cnwl.nhs.uk/ncl-book-an-appointment",
+"ru_office": "Клиники сексуального здоровья фонда Central and North West London NHS (CNWL)",
+"ru_service": "Приём в клинике сексуального здоровья, проверка без симптомов",
+"ru_client": "Жители северного и центрального Лондона",
+"ru_scarcity": "Дефицит не доказан: на странице постоянное объявление «нет мест — проверяйте, новые выкладывают каждый день» (прочитано 27.12.2026). Час выкладки не назван, календари не открывали.",
+"ru_blockers": "Вход на странице не замечен, шаги записи до конца не пройдены. Правил о третьих лицах не найдено. Услуга бесплатная, есть домашние тесты и срочный приём без записи. Данные о здоровье — чувствительные. До первого заказа открыть календари и узнать час выкладки.",
+"profit": 2,
+"cities": [
+{
+"name": "Camden",
+"slug": "camden",
+"country": "Великобритания",
+"url": "https://sexualhealthbookings.cnwl.nhs.uk/fm_service_intro.php?unitSeq=1&appSeq=2&serviceSeq=13&locationSeq=1"
+},
+{
+"name": "Archway",
+"slug": "archway",
+"country": "Великобритания",
+"url": "https://sexualhealthbookings.cnwl.nhs.uk/fm_service_intro.php?unitSeq=1&appSeq=2&serviceSeq=10&locationSeq=2"
+},
+{
+"name": "Edgware",
+"slug": "edgware",
+"country": "Великобритания",
+"url": "https://sexualhealthbookings.cnwl.nhs.uk/fm_service_intro.php?unitSeq=1&appSeq=2&serviceSeq=10&locationSeq=3"
+},
+{
+"name": "Barnet",
+"slug": "barnet",
+"country": "Великобритания",
+"url": "https://sexualhealthbookings.cnwl.nhs.uk/fm_service_intro.php?unitSeq=1&appSeq=2&serviceSeq=10&locationSeq=6"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "motorcycle-module-1-test",
+"lang": "en",
+"h1": "Motorcycle Module 1 test booking in {city}",
+"place": "DVSA motorcycle test centre in {city}",
+"service": "motorcycle Module 1 test",
+"release": "Motorcycle tests in Great Britain are booked online on GOV.UK. In its 2026 to 2027 plan, the Driver and Vehicle Standards Agency says waits are significantly higher in some parts of the country.",
+"portal_url": "https://www.gov.uk/book-driving-test",
+"ru_office": "Агентство DVSA, центр мотоциклетных экзаменов",
+"ru_service": "Практический экзамен на мотоцикл, модуль 1 (площадка)",
+"ru_client": "Ученики на мотоциклетные права в Великобритании",
+"ru_scarcity": "Дефицит не доказан. В плане DVSA на 2026–27 сказано об отдельных районах с заметно большим ожиданием, цель — до 6 недель к марту 2027. Среднее ожидание модуля 1 — 3,4 недели (по выдержке из поиска). По городам данных нет.",
+"ru_blockers": "Правило «записаться должен сам ученик» и запрет записывать другого на gov.uk стоят в разделе об автомобильном экзамене; о мотоциклах там не сказано. Форму записи не открывали. Список городов взят из таблицы DRT222A и отдельно не сверен. До первого заказа проверить правила для мотоциклов, данные для входа и сроки в нужном центре.",
+"profit": 2,
+"cities": [
+{
+"name": "Aberdeen",
+"slug": "aberdeen",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Atherton",
+"slug": "atherton",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Ayr",
+"slug": "ayr",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Bangor",
+"slug": "bangor",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Basildon",
+"slug": "basildon",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Birmingham",
+"slug": "birmingham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Blackburn",
+"slug": "blackburn",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Bredbury",
+"slug": "bredbury",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Bristol",
+"slug": "bristol",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Burgess Hill",
+"slug": "burgess-hill",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Burton on Trent",
+"slug": "burton-on-trent",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Camborne",
+"slug": "camborne",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Cambridge",
+"slug": "cambridge",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Carlisle",
+"slug": "carlisle",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Darlington",
+"slug": "darlington",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Dundee",
+"slug": "dundee",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Edinburgh",
+"slug": "edinburgh",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Enfield",
+"slug": "enfield",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Erith",
+"slug": "erith",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Exeter",
+"slug": "exeter",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Farnborough",
+"slug": "farnborough",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Gateshead",
+"slug": "gateshead",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Gillingham",
+"slug": "gillingham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Glasgow",
+"slug": "glasgow",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Gloucester",
+"slug": "gloucester",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Greenham",
+"slug": "greenham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Hastings",
+"slug": "hastings",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Herne Bay",
+"slug": "herne-bay",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Hull",
+"slug": "hull",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Inverness",
+"slug": "inverness",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Ipswich",
+"slug": "ipswich",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Kettering",
+"slug": "kettering",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "King's Lynn",
+"slug": "kings-lynn",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Kirkcaldy",
+"slug": "kirkcaldy",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Kirkham",
+"slug": "kirkham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Lee-on-the-Solent",
+"slug": "lee-on-the-solent",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Leicester",
+"slug": "leicester",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Leighton Buzzard",
+"slug": "leighton-buzzard",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Lincoln",
+"slug": "lincoln",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Livingston",
+"slug": "livingston",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Mitcham",
+"slug": "mitcham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Newport",
+"slug": "newport",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Norwich",
+"slug": "norwich",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Nottingham",
+"slug": "nottingham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Oxford",
+"slug": "oxford",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Peterborough",
+"slug": "peterborough",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Plymouth",
+"slug": "plymouth",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Poole",
+"slug": "poole",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Rotherham",
+"slug": "rotherham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Scunthorpe",
+"slug": "scunthorpe",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Shrewsbury",
+"slug": "shrewsbury",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "St Helens",
+"slug": "st-helens",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Steeton",
+"slug": "steeton",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Stornoway",
+"slug": "stornoway",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Swansea",
+"slug": "swansea",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Swindon",
+"slug": "swindon",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Taunton",
+"slug": "taunton",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Uxbridge",
+"slug": "uxbridge",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Wakefield",
+"slug": "wakefield",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Walton",
+"slug": "walton",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Wick",
+"slug": "wick",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Wolverhampton",
+"slug": "wolverhampton",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+},
+{
+"name": "Wrexham",
+"slug": "wrexham",
+"country": "Великобритания",
+"url": "https://www.gov.uk/book-driving-test"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "birth-registration-appointment",
+"lang": "en",
+"h1": "Birth registration appointment in {city}",
+"place": "{city} register office",
+"service": "birth registration appointment",
+"release": "The council requires an appointment to register a birth, and it is booked online. Merrion House has the most appointments. The council says its five smaller offices, in Armley, Moor Allerton, Morley, Middleton and Seacroft, have reduced availability.",
+"portal_url": "https://www.leeds.gov.uk/births-deaths-and-marriages/register-a-birth",
+"ru_office": "Бюро регистрации актов при городском совете",
+"ru_service": "Регистрация рождения по записи",
+"ru_client": "Родители детей, родившихся в Лидсе",
+"ru_scarcity": "Дефицит не проверен: сообщений о занятых датах за 2026 год нет. Совет пишет только, что в пяти малых бюро мест меньше.",
+"ru_blockers": "Вход на странице не упомянут, правил о третьих лицах нет. Календарь не открывали. До первого заказа посмотреть свободные даты и какие данные спрашивает форма.",
+"profit": 2,
+"cities": [
+{
+"name": "Leeds",
+"slug": "leeds",
+"country": "Великобритания",
+"url": "https://leeds.sishost.co.uk/Agenda/NewOnlineBookings/appointment.html?pg=6d8d00ab-1412-4938-b57d-7fab5ccc90d5"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "nmc-osce-exam",
+"lang": "en",
+"h1": "NMC OSCE exam booking in {city}",
+"place": "Ulster University NMC Competence Test Centre in {city}",
+"service": "NMC OSCE exam",
+"release": "Candidates first send the test centre a booking enquiry with their NMC candidate ID. Once eligibility is confirmed, they get a link to an online booking system where dates are marked open, full or closed, and booking closes 14 days ahead. The Nursing and Midwifery Council says two other centres closed in 2026, which leaves three in the UK.",
+"portal_url": "https://www.ulster.ac.uk/nmc-competence-test-centre/booking-enquiry",
+"ru_office": "Экзаменационный центр NMC при Ольстерском университете",
+"ru_service": "Экзамен OSCE, вторая часть проверки NMC для медсестёр и акушерок",
+"ru_client": "Медсёстры и акушерки с зарубежным дипломом, которые регистрируются в Великобритании",
+"ru_scarcity": "Дефицит не доказан: сообщений о занятых датах нет. Мощность упала: в 2026 году закрылись центры в Ньюкасле (19 февраля) и Оксфорде (31 июля), осталось три.",
+"ru_blockers": "Сначала анкета с номером кандидата NMC и подтверждение допуска, потом ссылка на онлайн-запись. Групповые записи от больниц и агентств принимают, запрета на третьих лиц не найдено. Если на сайте есть страницы Оксфорда и Ньюкасла — снять. До первого заказа попросить у клиента ссылку на запись и посмотреть даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Derry",
+"slug": "derry",
+"country": "Великобритания",
+"url": "https://www.ulster.ac.uk/nmc-competence-test-centre/booking-enquiry"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "south-dakota-driver-license",
+"lang": "en",
+"h1": "South Dakota driver license appointment in {city}",
+"place": "South Dakota driver exam station in {city}",
+"service": "driver license and driving test",
+"release": "Appointments at South Dakota driver exam stations are booked online through the state's scheduling page. Knowledge and drive tests require an appointment. The state says that some stations may be booked several weeks ahead.",
+"portal_url": "https://432201.waitwell.us/locations",
+"ru_office": "Экзаменационная станция водителей Южной Дакоты (Department of Public Safety)",
+"ru_service": "Водительское удостоверение или карта ID, теоретический и практический экзамены",
+"ru_client": "Жители Южной Дакоты: новые водители, переехавшие из других штатов, продлевающие права",
+"ru_scarcity": "Долгое ожидание подтверждено местным телевидением 25.02.2026: 24 февраля ближайшая дата на востоке штата была 19 марта. Штат сам пишет, что на части станций занято на несколько недель вперёд. Данных свежее февраля нет.",
+"ru_blockers": "Вход на списке станций не замечен; номер подтверждения приходит письмом или SMS. Правил о третьих лицах не найдено. Часть услуг доступна без записи (кроме экзаменов и станции Sioux Falls Express). Календари не загрузились. Madison, Milbank и Webster временно закрыты. До первого заказа проверить свободные даты на станции.",
+"profit": 3,
+"cities": [
+{
+"name": "Aberdeen",
+"slug": "aberdeen",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Armour",
+"slug": "armour",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Belle Fourche",
+"slug": "belle-fourche",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Brookings",
+"slug": "brookings",
+"country": "США",
+"url": "https://432201.waitwell.us/locations",
+"fact": "In February 2026 the local TV station Dakota News Now reported that the soonest appointment in eastern South Dakota was more than three weeks away."
+},
+{
+"name": "Chamberlain",
+"slug": "chamberlain",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Custer",
+"slug": "custer",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Elk Point",
+"slug": "elk-point",
+"country": "США",
+"url": "https://432201.waitwell.us/locations",
+"fact": "In February 2026 the local TV station Dakota News Now reported that the soonest appointment in eastern South Dakota was more than three weeks away."
+},
+{
+"name": "Hot Springs",
+"slug": "hot-springs",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Huron",
+"slug": "huron",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Martin",
+"slug": "martin",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Mitchell",
+"slug": "mitchell",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Mobridge",
+"slug": "mobridge",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "North Sioux City",
+"slug": "north-sioux-city",
+"country": "США",
+"url": "https://432201.waitwell.us/locations",
+"fact": "In February 2026 the local TV station Dakota News Now reported that the soonest appointment in eastern South Dakota was more than three weeks away."
+},
+{
+"name": "Pierre",
+"slug": "pierre",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Pine Ridge",
+"slug": "pine-ridge",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Rapid City",
+"slug": "rapid-city",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Rosebud",
+"slug": "rosebud",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Sioux Falls",
+"slug": "sioux-falls",
+"country": "США",
+"url": "https://432201.waitwell.us/locations",
+"fact": "In February 2026 the local TV station Dakota News Now reported that the soonest appointment in eastern South Dakota was more than three weeks away."
+},
+{
+"name": "Sisseton",
+"slug": "sisseton",
+"country": "США",
+"url": "https://432201.waitwell.us/locations",
+"fact": "In February 2026 the local TV station Dakota News Now reported that the soonest appointment in eastern South Dakota was more than three weeks away."
+},
+{
+"name": "Spearfish",
+"slug": "spearfish",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Sturgis",
+"slug": "sturgis",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Vermillion",
+"slug": "vermillion",
+"country": "США",
+"url": "https://432201.waitwell.us/locations",
+"fact": "In February 2026 the local TV station Dakota News Now reported that the soonest appointment in eastern South Dakota was more than three weeks away."
+},
+{
+"name": "Wagner",
+"slug": "wagner",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Watertown",
+"slug": "watertown",
+"country": "США",
+"url": "https://432201.waitwell.us/locations",
+"fact": "In February 2026 the local TV station Dakota News Now reported that the soonest appointment in eastern South Dakota was more than three weeks away."
+},
+{
+"name": "Winner",
+"slug": "winner",
+"country": "США",
+"url": "https://432201.waitwell.us/locations"
+},
+{
+"name": "Yankton",
+"slug": "yankton",
+"country": "США",
+"url": "https://432201.waitwell.us/locations",
+"fact": "In February 2026 the local TV station Dakota News Now reported that the soonest appointment in eastern South Dakota was more than three weeks away."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "turno-registro-automotor",
+"lang": "es",
+"h1": "Turno en el Registro Automotor de {city}",
+"place": "Registro Seccional de la Propiedad del Automotor de {city}",
+"service": "trámites del Registro Automotor",
+"release": "Los turnos se piden por internet en el sitio oficial de la DNRPA. El día y la hora se eligen al iniciar el trámite en línea.",
+"portal_url": "https://www2.jus.gov.ar/dnrpa-site/#!/",
+"ru_office": "Секционный реестр автомобильной собственности (DNRPA)",
+"ru_service": "Переоформление, регистрация и другие дела по автомобилю или мотоциклу",
+"ru_client": "Покупатели и продавцы машин и мотоциклов в Неукене",
+"ru_scarcity": "Нехватка мест не доказана. 22.10.2026 местное издание писало о людях, бравших запись примерно за два месяца; о полном отсутствии мест не сказано.",
+"ru_blockers": "Вход, похоже, не нужен; на странице reCAPTCHA; шаги записи не пройдены. Для доверенных агентов отдельный вход, прямого запрета нет; представителю, по статье 2021 года, нужны полномочия. Реестр № 3 теперь ведёт только мотоциклы, остальное перенесено на San Juan 833. По статье 18.12.2026 переоформление станет полностью онлайн — спрос может упасть. До первого заказа проверить адрес реестра и ближайшие даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Neuquén",
+"slug": "neuquen",
+"country": "Аргентина",
+"url": "https://www2.jus.gov.ar/dnrpa-site/#!/",
+"fact": "En octubre de 2026 un medio local informó de usuarios que habían pedido su turno con unos dos meses de anticipación.",
+"source": "https://www.noticiasnqn.com.ar/noticias/2026/10/22/357766-problemas-con-los-turnos-en-los-registros-del-automotor-trasladan-tramites-y-no-esta-la-documentacion"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "turno-revision-tecnica-vehicular",
+"lang": "es",
+"h1": "Turno para la revisión técnica vehicular en {city}",
+"place": "Agencia Metropolitana de Tránsito (AMT) de {city}",
+"service": "revisión técnica vehicular",
+"release": "El turno se agenda por internet en el sitio de la AMT, después de pagar los valores pendientes, y se elige el centro de revisión. Cada mes corresponde a un dígito de la placa, y diciembre queda para los vehículos atrasados.",
+"portal_url": "https://web.amt.gob.ec/web/citaPrevia/#/home",
+"ru_office": "Городское транспортное агентство (AMT), центры техосмотра",
+"ru_service": "Технический осмотр автомобиля и ежегодная регистрация",
+"ru_client": "Владельцы машин в Кито, особенно опоздавшие со своим месяцем",
+"ru_scarcity": "Нехватка мест не доказана. 01.12.2026 Primicias писала, что в декабре обслуживание ограничено; в сентябре 2026 записи переносили из-за сбоев системы. Жалобы на отсутствие мест есть, но без даты.",
+"ru_blockers": "До выбора времени нужно оплатить штрафы и осмотр. Форма просит центр, номер машины и номер шасси или DUI. Учётная запись не упомянута. На осмотр можно послать другого человека с простой доверенностью; о том, кто записывает, не сказано. Сайт AMT от нас не открылся — до первого заказа проверить доступ из Эквадора и свободные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор",
+"url": "https://web.amt.gob.ec/web/citaPrevia/#/home",
+"fact": "En diciembre de 2026 el medio Primicias informó de que la atención para la revisión vehicular era limitada ese mes.",
+"source": "https://www.primicias.ec/quito/multas-revision-tecnica-vehicular-diciembre-2026-cita-matriculacion-138435/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-registro-visa-migracion-colombia",
+"lang": "es",
+"h1": "Cita para registro de visa en {city}",
+"place": "Centro Facilitador de Servicios Migratorios de Migración Colombia en {city}",
+"service": "registro de visa colombiana",
+"release": "La cita se agenda por internet en el sistema de Migración Colombia, con cuenta propia y el formulario FUT completado antes. Según la prensa colombiana, en abril de 2026 las citas se abrían de domingo a jueves desde las 17:00 para el siguiente día hábil. Migración Colombia indica que la cita es personal e intransferible y que los datos del titular deben coincidir con sus documentos.",
+"portal_url": "https://apps.migracioncolombia.gov.co/citas",
+"ru_office": "Миграционная служба Колумбии, центр миграционных услуг (CFSM)",
+"ru_service": "Регистрация колумбийской визы",
+"ru_client": "Иностранцы, получившие колумбийскую визу",
+"ru_scarcity": "Дефицит подтверждён официальным отчётом за июль 2026: занято 98,73 % мест в Медельине и 98,61 % в Боготе. Цифра — по всем миграционным делам центра. В графе cédula de extranjería занято всё: 945 из 945 и 2 100 из 2 100; что регистрация визы берёт те же места — предположение.",
+"ru_blockers": "Нужны учётная запись клиента и заранее заполненная анкета FUT. Запись личная и не передаётся, данные должны совпадать с документами; о записи посредником не сказано. Час выкладки (17:00, воскресенье — четверг) — по прессе за апрель 2026, на официальной странице не подтверждён. Близко к уже имеющимся страницам про cédula de extranjería. До первого заказа войти под записью клиента и проверить выбор города и услуги.",
+"profit": 4,
+"cities": [
+{
+"name": "Medellín",
+"slug": "medellin",
+"country": "Колумбия",
+"url": "https://apps.migracioncolombia.gov.co/citas",
+"fact": "En julio de 2026 se ocupó cerca del 99 % de las citas del centro de Medellín para todos sus trámites, según el informe oficial de Migración Colombia. La entidad indica que la cita es personal e intransferible y que los datos del titular deben coincidir con sus documentos.",
+"source": "https://www.migracioncolombia.gov.co/fileadmin/user_upload/Informe_de_agendamiento_julio_2026.pdf"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://apps.migracioncolombia.gov.co/citas",
+"fact": "En julio de 2026 se ocupó cerca del 99 % de las citas del centro de Bogotá para todos sus trámites, según el informe oficial de Migración Colombia. La entidad indica que la cita es personal e intransferible y que los datos del titular deben coincidir con sus documentos.",
+"source": "https://www.migracioncolombia.gov.co/fileadmin/user_upload/Informe_de_agendamiento_julio_2026.pdf"
+}
+],
+"since": "27.12.2026"
+}
+]

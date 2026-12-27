@@ -68,18 +68,31 @@ BETWEEN = {
     "ru": "Между открытиями возвращаются отменённые места, поэтому после вашей заявки мы проверяем сайт весь день.",
 }
 EXAM = {
-    "en": "Seats usually go on the opening day, so write to us before it: we follow the opening and register you as soon as it starts.",
-    "es": "Las plazas suelen agotarse el día de apertura, por eso escríbanos antes: seguimos la apertura y le inscribimos en cuanto empiece.",
-    "pt": "As vagas costumam acabar no dia da abertura, por isso escreva antes: acompanhamos a abertura e fazemos a inscrição assim que começar.",
-    "fr": "Les places partent souvent le jour de l'ouverture : écrivez-nous avant, nous suivons l'ouverture et vous inscrivons dès qu'elle commence.",
-    "de": "Plätze sind oft am Eröffnungstag vergeben. Schreiben Sie uns deshalb vorher: Wir verfolgen den Start und melden Sie an, sobald die Anmeldung öffnet.",
-    "it": "I posti finiscono spesso il giorno dell'apertura: ci scriva prima, seguiamo l'apertura e La iscriviamo appena comincia.",
-    "ru": "Места часто уходят в день открытия, поэтому напишите нам до него: мы следим за открытием и записываем вас, как только оно начнётся.",
-    "ar": "غالبًا ما تنفد المقاعد في يوم فتح التسجيل، لذلك راسلنا قبله: نتابع موعد الفتح ونسجلك فور بدئه.",
-    "zh": "名额往往在开放报名当天就满，请提前联系我们：我们会关注开放时间，一开始就为您报名。",
+    "en": "Registration opens on a set day, so write to us before it: we follow the opening and register you as soon as it starts.",
+    "es": "La inscripción se abre un día fijo, por eso escríbanos antes: seguimos la apertura y le inscribimos en cuanto empiece.",
+    "pt": "A inscrição abre num dia marcado, por isso escreva antes: acompanhamos a abertura e fazemos a inscrição assim que começar.",
+    "fr": "Les inscriptions ouvrent à une date fixée : écrivez-nous avant, nous suivons l'ouverture et vous inscrivons dès qu'elle commence.",
+    "de": "Die Anmeldung öffnet an einem festen Tag. Schreiben Sie uns deshalb vorher: Wir verfolgen den Start und melden Sie an, sobald sie öffnet.",
+    "it": "Le iscrizioni aprono in un giorno stabilito: ci scriva prima, seguiamo l'apertura e La iscriviamo appena comincia.",
+    "ru": "Запись открывается в назначенный день, поэтому напишите нам до него: мы следим за открытием и записываем вас, как только оно начнётся.",
+    "ar": "يفتح التسجيل في يوم محدد، لذلك راسلنا قبله: نتابع موعد الفتح ونسجلك فور بدئه.",
+    "zh": "报名在指定日期开放，请提前联系我们：我们会关注开放时间，一开始就为您报名。",
 }
 IS_EXAM = re.compile(r"jlpt|goethe|tcf|tef|celpip|ciple|esame|gosekzamen|einbuergerungstest")
 AT_HOUR = re.compile(r"\d{1,2}[:.]\d{2}|\b(?:às|a las|alle|à|um|at) \d{1,2}\s?(?:h|Uhr|am|pm|a\.m\.|p\.m\.)?\b|\b\dh\b")
+
+# предложения о запрете и отмене чужой записи: их нельзя потерять, когда вместо общего текста стоит факт города
+BAN = re.compile(r"intermedia|third part|someone else|anyone else|another person|themselves|themself|resale|resell|agents|cancel(?:s|led)? .*(?:made|booked|obtained)|terceros|otra persona|gestores|tramitadores|personal e intransferible|outra pessoa|terceiros|"
+                 r"tierce|autre personne|revente|Dritte|Vermittler|Zwischenhändler|nur sich selbst|persönliche Anmeldung|andere gebucht|terzi|altra persona|tussenpersoon|посредник|другого человек|друг(?:ому|им) (?:человеку|лицом)|через других|аннулир|сам заявитель|"
+                 r"中介|他人|第三方|本人|وسطاء|شخص آخر", re.I)
+
+
+def warned(fact, release):
+    """Факт города и те предложения общего текста, где сказано о запрете, — если сам факт о нём молчит."""
+    if BAN.search(fact):
+        return fact
+    lost = [s for s in re.split(r"(?<=[.!?。])\s*", release) if s and BAN.search(s)]
+    return " ".join([fact, *lost])
 
 
 def ending(part, lang, text):
@@ -127,7 +140,7 @@ def build(taken, page, links, row, step1, today):
             k = home.index(path)
             near = home[k + 1:] + home[:k]
             near = (near + [x for x in order[i + 1:] + order[:i] if x not in near][:10])[:10]
-            h, url, text = h1[path], c.get("url") or f["portal_url"], c.get("fact") or f["release"]
+            h, url, text = h1[path], c.get("url") or f["portal_url"], warned(c["fact"], f["release"]) if c.get("fact") else f["release"]
             head = dict(layout="direction", lang="pt-BR" if lang == "pt" and c["country"] == "Бразилия" else lang, title=title.format(h=h), description=desc.format(h=h), place=put(f["place"], c["name"], lang), service=f["service"], h1=h,
                         goal="visa_page", group=re.sub(r"[^a-z0-9]+", "_", f"{lang}_{f['part']}_{c['slug']}"), variant=f"other-{lang}", portal=re.sub(r"^https?://([^/?#]+).*", r"\1", url), portal_url=url, step1=steps[lang],
                         release=f"{text} {ending(f['part'], lang, text)}")

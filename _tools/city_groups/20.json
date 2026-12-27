@@ -1,0 +1,3907 @@
+[
+{
+"part": "inscricao-celpe-bras",
+"lang": "pt",
+"h1": "Inscrição no exame Celpe-Bras: {city}",
+"place": "Posto aplicador do Celpe-Bras: {city}",
+"service": "Exame Celpe-Bras de português",
+"release": "As inscrições para o Celpe-Bras abrem duas vezes por ano, por um período curto, no site oficial do Inep. Cada posto aplicador tem um limite de vagas, e o sistema bloqueia novas inscrições quando esse limite é atingido.",
+"portal_url": "https://celpebras.inep.gov.br",
+"ru_office": "Экзаменационный центр Celpe-Bras (экзамен проводит Inep)",
+"ru_service": "Государственный экзамен по бразильскому португальскому Celpe-Bras",
+"ru_client": "Иностранцы, поступающие в вузы Бразилии или подтверждающие португальский",
+"ru_scarcity": "Дефицит не проверен: по правилам 2026/1 заполненный центр закрывается, но сообщений о полных центрах нет.",
+"ru_blockers": "Пароль участника по правилам личный и непередаваемый; запрета регистрации другим лицом не найдено. Регистрация по паспорту, CPF не обязателен, почта — не использованная в прошлых сессиях. Готовую регистрацию нельзя отменить или перенести в другой центр. Окно 22.02–05.03.2027 — только из выдачи поиска, сверить на сайте Inep; час открытия неизвестен. Центры IBRACO в Колумбии, кроме Боготы и Медельина, указаны с адресом в Боготе — уточнить место экзамена. Списки части регионов не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "Belo Horizonte",
+"slug": "belo-horizonte",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "São João del-Rei",
+"slug": "sao-joao-del-rei",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Uberlândia",
+"slug": "uberlandia",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Uberaba",
+"slug": "uberaba",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Itajubá",
+"slug": "itajuba",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Juiz de Fora",
+"slug": "juiz-de-fora",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Lavras",
+"slug": "lavras",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Mariana",
+"slug": "mariana",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Viçosa",
+"slug": "vicosa",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Campinas",
+"slug": "campinas",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Niterói",
+"slug": "niteroi",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Vitória",
+"slug": "vitoria",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sudeste"
+},
+{
+"name": "Londrina",
+"slug": "londrina",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Maringá",
+"slug": "maringa",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Foz do Iguaçu",
+"slug": "foz-do-iguacu",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Curitiba",
+"slug": "curitiba",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Chapecó",
+"slug": "chapeco",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Florianópolis",
+"slug": "florianopolis",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Itajaí",
+"slug": "itajai",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Porto Alegre",
+"slug": "porto-alegre",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Pelotas",
+"slug": "pelotas",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Bagé",
+"slug": "bage",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Rio Grande",
+"slug": "rio-grande",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Erechim",
+"slug": "erechim",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Ijuí",
+"slug": "ijui",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Santa Cruz do Sul",
+"slug": "santa-cruz-do-sul",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Lajeado",
+"slug": "lajeado",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/sul"
+},
+{
+"name": "Fortaleza",
+"slug": "fortaleza",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/nordeste"
+},
+{
+"name": "Natal",
+"slug": "natal",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/nordeste"
+},
+{
+"name": "São Luís",
+"slug": "sao-luis",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/nordeste"
+},
+{
+"name": "Salvador",
+"slug": "salvador",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/nordeste"
+},
+{
+"name": "João Pessoa",
+"slug": "joao-pessoa",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/nordeste"
+},
+{
+"name": "Recife",
+"slug": "recife",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/nordeste"
+},
+{
+"name": "São Cristóvão",
+"slug": "sao-cristovao",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/nordeste"
+},
+{
+"name": "Teresina",
+"slug": "teresina",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/nordeste"
+},
+{
+"name": "Porto Velho",
+"slug": "porto-velho",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/norte"
+},
+{
+"name": "Boa Vista",
+"slug": "boa-vista",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/norte"
+},
+{
+"name": "Rio Branco",
+"slug": "rio-branco",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/norte"
+},
+{
+"name": "Macapá",
+"slug": "macapa",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/norte"
+},
+{
+"name": "Manaus",
+"slug": "manaus",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/norte"
+},
+{
+"name": "Belém",
+"slug": "belem",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/norte"
+},
+{
+"name": "Palmas",
+"slug": "palmas",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/norte"
+},
+{
+"name": "Campo Grande",
+"slug": "campo-grande",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/centro-oeste"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/centro-oeste"
+},
+{
+"name": "Jataí",
+"slug": "jatai",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/centro-oeste"
+},
+{
+"name": "Rondonópolis",
+"slug": "rondonopolis",
+"country": "Бразилия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/brasil/centro-oeste"
+},
+{
+"name": "Montevidéu",
+"slug": "montevideu",
+"country": "Уругвай",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Arequipa",
+"slug": "arequipa",
+"country": "Перу",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Mendoza",
+"slug": "mendoza",
+"country": "Аргентина",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Resistencia",
+"slug": "resistencia",
+"country": "Аргентина",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "San Salvador de Jujuy",
+"slug": "san-salvador-de-jujuy",
+"country": "Аргентина",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "La Matanza",
+"slug": "la-matanza",
+"country": "Аргентина",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Posadas",
+"slug": "posadas",
+"country": "Аргентина",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Córdoba",
+"slug": "cordoba",
+"country": "Аргентина",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Santa Fe",
+"slug": "santa-fe",
+"country": "Аргентина",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Armenia",
+"slug": "armenia",
+"country": "Колумбия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Manizales",
+"slug": "manizales",
+"country": "Колумбия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Montería",
+"slug": "monteria",
+"country": "Колумбия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Yopal",
+"slug": "yopal",
+"country": "Колумбия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Bogotá",
+"slug": "bogota",
+"country": "Колумбия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Leticia",
+"slug": "leticia",
+"country": "Колумбия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Medellín",
+"slug": "medellin",
+"country": "Колумбия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Barranquilla",
+"slug": "barranquilla",
+"country": "Колумбия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Assunção",
+"slug": "assuncao",
+"country": "Парагвай",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "San Lorenzo",
+"slug": "san-lorenzo",
+"country": "Парагвай",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Santiago",
+"slug": "santiago",
+"country": "Чили",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Quito",
+"slug": "quito",
+"country": "Эквадор",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "La Paz",
+"slug": "la-paz",
+"country": "Боливия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Santa Cruz de la Sierra",
+"slug": "santa-cruz-de-la-sierra",
+"country": "Боливия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Paramaribo",
+"slug": "paramaribo",
+"country": "Суринам",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-sul"
+},
+{
+"name": "Cidade do México",
+"slug": "cidade-do-mexico",
+"country": "Мексика",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-norte"
+},
+{
+"name": "Monterrey",
+"slug": "monterrey",
+"country": "Мексика",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-norte"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Мексика",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-norte"
+},
+{
+"name": "Miami",
+"slug": "miami",
+"country": "США",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-norte"
+},
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-norte"
+},
+{
+"name": "Columbus",
+"slug": "columbus",
+"country": "США",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-norte"
+},
+{
+"name": "Orem",
+"slug": "orem",
+"country": "США",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/america-do-norte"
+},
+{
+"name": "Madri",
+"slug": "madri",
+"country": "Испания",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Salamanca",
+"slug": "salamanca",
+"country": "Испания",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Granada",
+"slug": "granada",
+"country": "Испания",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Florença",
+"slug": "florenca",
+"country": "Италия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Roma",
+"slug": "roma",
+"country": "Италия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Lecce",
+"slug": "lecce",
+"country": "Италия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Oslo",
+"slug": "oslo",
+"country": "Норвегия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Jena",
+"slug": "jena",
+"country": "Германия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Berlim",
+"slug": "berlim",
+"country": "Германия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Heidelberg",
+"slug": "heidelberg",
+"country": "Германия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Helsinque",
+"slug": "helsinque",
+"country": "Финляндия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Moscou",
+"slug": "moscou",
+"country": "Россия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Clermont-Ferrand",
+"slug": "clermont-ferrand",
+"country": "Франция",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Montpellier",
+"slug": "montpellier",
+"country": "Франция",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Budapeste",
+"slug": "budapeste",
+"country": "Венгрия",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/europa"
+},
+{
+"name": "Busan",
+"slug": "busan",
+"country": "Южная Корея",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/asia"
+},
+{
+"name": "Beirute",
+"slug": "beirute",
+"country": "Ливан",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/asia"
+},
+{
+"name": "Tel Aviv",
+"slug": "tel-aviv",
+"country": "Израиль",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/asia"
+},
+{
+"name": "Quioto",
+"slug": "quioto",
+"country": "Япония",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/asia"
+},
+{
+"name": "Macau",
+"slug": "macau",
+"country": "Макао",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/asia"
+},
+{
+"name": "Pretória",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/africa"
+},
+{
+"name": "Praia",
+"slug": "praia",
+"country": "Кабо-Верде",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/africa"
+},
+{
+"name": "São Tomé",
+"slug": "sao-tome",
+"country": "Сан-Томе и Принсипи",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/africa"
+},
+{
+"name": "Luanda",
+"slug": "luanda",
+"country": "Ангола",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/africa"
+},
+{
+"name": "Maputo",
+"slug": "maputo",
+"country": "Мозамбик",
+"url": "https://www.gov.br/inep/pt-br/areas-de-atuacao/avaliacao-e-exames-educacionais/celpe-bras/postos-aplicadores/exterior/africa"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "carteira-de-identidade",
+"lang": "pt",
+"h1": "Agendamento da Carteira de Identidade (CIN) em {city}",
+"place": "Vapt Vupt em {city}",
+"service": "Carteira de Identidade Nacional (CIN)",
+"release": "O atendimento no Vapt Vupt é agendado online no portal do Estado de Goiás, com escolha da unidade, da data e do horário. Novas vagas são liberadas todos os dias a partir das 9h; se nenhuma aparecer, elas já foram preenchidas e é preciso tentar no dia seguinte. O agendamento em nome de terceiros não é permitido, e só é atendida a pessoa cujo nome e CPF constam do agendamento.",
+"portal_url": "https://www.go.gov.br/servicos/servico/agendar-atendimento-presencial-no-vapt-vupt",
+"ru_office": "Центр госуслуг Vapt Vupt (штат Гояс)",
+"ru_service": "Бразильское удостоверение личности CIN",
+"ru_client": "Жители штата Гояс",
+"ru_scarcity": "Места открываются ежедневно с 9:00 и бывают разобраны (страница записи, 04.12.2026). По Гоянии штат 18.11.2026 писал: раньше ждали 60 дней и больше, теперь места находятся за 72 часа. По другим городам данных нет.",
+"ru_blockers": "Правила запрещают запись от имени третьих лиц: обслуживают только того, чьи имя и CPF в записи. Вход необязателен (gov.br, ID Goiás или без входа). Проверить по каждому центру, принимает ли он на CIN: список центров услуг не называет.",
+"profit": 2,
+"cities": [
+{
+"name": "Goiânia",
+"slug": "goiania",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/araguaia-shopping",
+"fact": "Em novembro de 2026, o governo de Goiás informou que a unidade Araguaia Shopping recebia cerca de 150 pedidos por dia e que a espera, antes de 60 dias ou mais, havia caído para até 72 horas. O agendamento em nome de terceiros não é permitido, e só é atendida a pessoa cujo nome e CPF constam do agendamento."
+},
+{
+"name": "Aparecida de Goiânia",
+"slug": "aparecida-de-goiania",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/aparecida-shopping"
+},
+{
+"name": "Anápolis",
+"slug": "anapolis",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/anapolis--anashopping"
+},
+{
+"name": "Águas Lindas de Goiás",
+"slug": "aguas-lindas-de-goias",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/aguas-lindas-de-goias"
+},
+{
+"name": "Alexânia",
+"slug": "alexania",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/alexania"
+},
+{
+"name": "Alvorada do Norte",
+"slug": "alvorada-do-norte",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/alvorada-do-norte"
+},
+{
+"name": "Anicuns",
+"slug": "anicuns",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/anicuns"
+},
+{
+"name": "Bela Vista de Goiás",
+"slug": "bela-vista-de-goias",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/bela-vista-de-goias"
+},
+{
+"name": "Bom Jesus de Goiás",
+"slug": "bom-jesus-de-goias",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/bom-jesus-de-goias"
+},
+{
+"name": "Buriti Alegre",
+"slug": "buriti-alegre",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/buriti-alegre"
+},
+{
+"name": "Caldas Novas",
+"slug": "caldas-novas",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/caldas-novas"
+},
+{
+"name": "Campos Belos",
+"slug": "campos-belos",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/campos-belos"
+},
+{
+"name": "Catalão",
+"slug": "catalao",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/catalao"
+},
+{
+"name": "Ceres",
+"slug": "ceres",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/ceres"
+},
+{
+"name": "Cidade de Goiás",
+"slug": "cidade-de-goias",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/cidade-de-goias"
+},
+{
+"name": "Cristalina",
+"slug": "cristalina",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/cristalina"
+},
+{
+"name": "Crixás",
+"slug": "crixas",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/crixas"
+},
+{
+"name": "Formosa",
+"slug": "formosa",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/formosa"
+},
+{
+"name": "Goianésia",
+"slug": "goianesia",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/goianesia"
+},
+{
+"name": "Goianira",
+"slug": "goianira",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/goianira"
+},
+{
+"name": "Goiatuba",
+"slug": "goiatuba",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/goiatuba"
+},
+{
+"name": "Hidrolândia",
+"slug": "hidrolandia",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/hidrolandia"
+},
+{
+"name": "Inhumas",
+"slug": "inhumas",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/inhumas"
+},
+{
+"name": "Ipameri",
+"slug": "ipameri",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/ipameri"
+},
+{
+"name": "Iporá",
+"slug": "ipora",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/ipora"
+},
+{
+"name": "Itaberaí",
+"slug": "itaberai",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/itaberai"
+},
+{
+"name": "Itapaci",
+"slug": "itapaci",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/itapaci"
+},
+{
+"name": "Itapuranga",
+"slug": "itapuranga",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/itapuranga--junior-bento"
+},
+{
+"name": "Itauçu",
+"slug": "itaucu",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/itaucu"
+},
+{
+"name": "Itumbiara",
+"slug": "itumbiara",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/itumbiara"
+},
+{
+"name": "Jaraguá",
+"slug": "jaragua",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/jaragua"
+},
+{
+"name": "Jataí",
+"slug": "jatai",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/jatai"
+},
+{
+"name": "Jussara",
+"slug": "jussara",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/jussara"
+},
+{
+"name": "Luziânia",
+"slug": "luziania",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/luziania"
+},
+{
+"name": "Mara Rosa",
+"slug": "mara-rosa",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/mara-rosa"
+},
+{
+"name": "Minaçu",
+"slug": "minacu",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/minacu"
+},
+{
+"name": "Mineiros",
+"slug": "mineiros",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/mineiros"
+},
+{
+"name": "Morrinhos",
+"slug": "morrinhos",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/morrinhos"
+},
+{
+"name": "Mozarlândia",
+"slug": "mozarlandia",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/mozarlandia"
+},
+{
+"name": "Nerópolis",
+"slug": "neropolis",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/neropolis"
+},
+{
+"name": "Novo Gama",
+"slug": "novo-gama",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/novo-gama"
+},
+{
+"name": "Padre Bernardo",
+"slug": "padre-bernardo",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/padre-bernardo"
+},
+{
+"name": "Palmeiras de Goiás",
+"slug": "palmeiras-de-goias",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/palmeiras-de-goias"
+},
+{
+"name": "Paraúna",
+"slug": "parauna",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/parauna"
+},
+{
+"name": "Piracanjuba",
+"slug": "piracanjuba",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/piracanjuba"
+},
+{
+"name": "Pirenópolis",
+"slug": "pirenopolis",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/pirenopolis"
+},
+{
+"name": "Pires do Rio",
+"slug": "pires-do-rio",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/pires-do-rio"
+},
+{
+"name": "Planaltina de Goiás",
+"slug": "planaltina-de-goias",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/planaltina"
+},
+{
+"name": "Porangatu",
+"slug": "porangatu",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/porangatu"
+},
+{
+"name": "Posse",
+"slug": "posse",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/posse"
+},
+{
+"name": "Quirinópolis",
+"slug": "quirinopolis",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/quirinopolis"
+},
+{
+"name": "Rialma",
+"slug": "rialma",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/rialma"
+},
+{
+"name": "Rio Verde",
+"slug": "rio-verde",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/rio-verde"
+},
+{
+"name": "Rubiataba",
+"slug": "rubiataba",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/rubiataba"
+},
+{
+"name": "Santa Helena de Goiás",
+"slug": "santa-helena-de-goias",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/santa-helena-de-goias"
+},
+{
+"name": "Santo Antônio do Descoberto",
+"slug": "santo-antonio-do-descoberto",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/santo-antonio-do-descoberto"
+},
+{
+"name": "São Luís de Montes Belos",
+"slug": "sao-luis-de-montes-belos",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/sao-luis-de-montes-belos"
+},
+{
+"name": "São Miguel do Araguaia",
+"slug": "sao-miguel-do-araguaia",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/sao-miguel-do-araguaia"
+},
+{
+"name": "Senador Canedo",
+"slug": "senador-canedo",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/senador-canedo"
+},
+{
+"name": "Trindade",
+"slug": "trindade",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/trindade"
+},
+{
+"name": "Valparaíso de Goiás",
+"slug": "valparaiso-de-goias",
+"country": "Бразилия",
+"url": "https://vaptvupt.go.gov.br/unidade/valparaiso-de-goias"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "carteira-de-identidade",
+"lang": "pt",
+"h1": "Agendamento da Carteira de Identidade (CIN) em {city}",
+"place": "Posto de identificação da Polícia Civil em {city}",
+"service": "Carteira de Identidade Nacional (CIN)",
+"release": "O atendimento é feito somente com agendamento, marcado online no portal do Governo de Pernambuco. Novos horários abrem todos os dias a partir das 8h10, para o sétimo dia à frente.",
+"portal_url": "https://www.pe.gov.br/app/catalog/carta-de-servicos/adquirir-1a-via-da-carteira-de-identidade-nacional-cin-703",
+"ru_office": "Пост идентификации гражданской полиции Пернамбуку, Shopping Guararapes",
+"ru_service": "Бразильское удостоверение личности CIN",
+"ru_client": "Жители Жабоатан-дус-Гуарарапис и окрестностей Ресифи",
+"ru_scarcity": "Folha de Pernambuco 10.07.2026: пользователи не находят свободных дат по всему штату. Это до открытия поста (14.09.2026); о самом посте жалоб нет, он принимает 250 человек в день.",
+"ru_blockers": "Запись требует входа, на портале видна только кнопка gov.br — вероятно, нужна личная учётная запись клиента; проверить руками до заказа. Есть ли пост в списке портала, не проверено. Правил о третьих лицах не найдено.",
+"profit": 3,
+"cities": [
+{
+"name": "Jaboatão dos Guararapes",
+"slug": "jaboatao-dos-guararapes",
+"country": "Бразилия",
+"url": "https://www.pe.gov.br/app/catalog/carta-de-servicos/adquirir-1a-via-da-carteira-de-identidade-nacional-cin-703",
+"fact": "Em julho de 2026, a Folha de Pernambuco relatou queixas de usuários que não encontravam horários livres no sistema estadual de agendamento.",
+"source": "https://www.folhape.com.br/noticias/usuarios-reclamam-dificuldades-agendar-carteira-identidade/499571/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-omnibusverkehr",
+"lang": "de",
+"h1": "Fachkundeprüfung Omnibusverkehr in {city}",
+"place": "SIHK zu {city}",
+"service": "Fachkundeprüfung Omnibusverkehr",
+"release": "Die Anmeldung läuft online über das Portal der Kammer. Der nächste Termin wird am Tag nach dem mündlichen Teil der vorherigen Prüfung freigeschaltet, eine Warteliste gibt es nicht. Wird kein Termin angezeigt, ist die anstehende Prüfung laut Kammer bereits ausgebucht.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hagen/anmeldung/bus",
+"ru_office": "Торгово-промышленная палата SIHK",
+"ru_service": "Экзамен перевозчика: автобусы (Fachkundeprüfung Omnibusverkehr)",
+"ru_client": "Будущие владельцы и руководители автобусных фирм",
+"ru_scarcity": "27.12.2026 на портале нет ни одной даты; палата пишет, что это значит «ближайший экзамен заполнен». Следующий экзамен — 15 и 17.03.2027 (даты не проверены).",
+"ru_blockers": "Только для жителей Хагена, Ennepe-Ruhr-Kreis (без Хаттингена и Виттена) и Märkischer Kreis. Аккаунт не нужен, запись подтверждается ссылкой из письма за 24 часа. Правил о третьих лицах не найдено. Аудитория мала.",
+"profit": 3,
+"cities": [
+{
+"name": "Hagen",
+"slug": "hagen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hagen/anmeldung/bus",
+"fact": "Ende Dezember 2026 zeigte das Anmeldeportal der Kammer keinen freien Termin an, die nächste Prüfung war damit ausgebucht. Zugelassen werden nur Personen aus Hagen, dem Märkischen Kreis und dem Ennepe-Ruhr-Kreis ohne Hattingen und Witten.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/hagen/anmeldung/bus"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "passeport-camerounais",
+"lang": "fr",
+"h1": "Rendez-vous pour le passeport camerounais à {city}",
+"place": "Centre d'enrôlement PassCam à {city}",
+"service": "Passeport biométrique camerounais",
+"release": "Le rendez-vous se prend en ligne sur le portail PassCam pendant le pré-enrôlement. Le demandeur y choisit son centre et un créneau libre dans le calendrier, puis se présente pour les empreintes, la photo et les documents originaux.",
+"portal_url": "https://portal.passcam.cm/",
+"ru_office": "Центр приёма на паспорт PassCam (полиция DGSN)",
+"ru_service": "Биометрический паспорт Камеруна, внутри страны",
+"ru_client": "Граждане Камеруна, живущие в стране",
+"ru_scarcity": "Яунде и Дуала: неофициальный справочник (09.05.2026) пишет, что места уходят быстро, записываться за 1–3 недели. По остальным восьми городам дефицит не проверен.",
+"ru_blockers": "Портал ответил 403 (защита от ботов): календарь, список центров и официальные правила не видели, всё из двух неофициальных справочников. Нужен личный кабинет по почте или телефону. Сбор не возвращается, перенос один раз и не позже чем за 24 часа. Размер сбора в источниках расходится (75 000 и 110 000 FCFA). До заказа открыть портал руками и прочитать правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Yaoundé",
+"slug": "yaounde",
+"country": "Камерун",
+"url": "https://portal.passcam.cm/",
+"fact": "En mai 2026, un guide pratique camerounais indiquait que les créneaux à Yaoundé se remplissaient vite et conseillait de réserver une à trois semaines à l'avance."
+},
+{
+"name": "Douala",
+"slug": "douala",
+"country": "Камерун",
+"url": "https://portal.passcam.cm/",
+"fact": "En mai 2026, un guide pratique camerounais indiquait que les créneaux à Douala se remplissaient vite et conseillait de réserver une à trois semaines à l'avance."
+},
+{
+"name": "Bafoussam",
+"slug": "bafoussam",
+"country": "Камерун",
+"url": "https://portal.passcam.cm/"
+},
+{
+"name": "Bamenda",
+"slug": "bamenda",
+"country": "Камерун",
+"url": "https://portal.passcam.cm/"
+},
+{
+"name": "Buea",
+"slug": "buea",
+"country": "Камерун",
+"url": "https://portal.passcam.cm/"
+},
+{
+"name": "Garoua",
+"slug": "garoua",
+"country": "Камерун",
+"url": "https://portal.passcam.cm/"
+},
+{
+"name": "Maroua",
+"slug": "maroua",
+"country": "Камерун",
+"url": "https://portal.passcam.cm/"
+},
+{
+"name": "Ngaoundéré",
+"slug": "ngaoundere",
+"country": "Камерун",
+"url": "https://portal.passcam.cm/"
+},
+{
+"name": "Bertoua",
+"slug": "bertoua",
+"country": "Камерун",
+"url": "https://portal.passcam.cm/"
+},
+{
+"name": "Ebolowa",
+"slug": "ebolowa",
+"country": "Камерун",
+"url": "https://portal.passcam.cm/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-language-exam",
+"lang": "en",
+"h1": "Czech language exam (CCE) in {city}",
+"place": "ÚJOP, Charles University, {city}",
+"service": "CCE Czech language exam",
+"release": "Charles University publishes the registration opening dates in advance, and registration always opens at 8:00. Each session has a limited number of places, and the application form is filled in online.",
+"portal_url": "https://ujop.cuni.cz/UJOP-371.html?ujopcmsid=4:certifikovana-zkouska-z-cestiny-pro-cizince-cce",
+"ru_office": "ÚJOP Карлова университета, центр Praha-Krystal",
+"ru_service": "Сертифицированный экзамен по чешскому языку CCE (A1–C1)",
+"ru_client": "Иностранцы, которым нужен сертификат чешского для учёбы или работы",
+"ru_scarcity": "27.12.2026 счётчик страницы: 0 мест на A2 17.01, A2 06.02 и B2 7–8.02.2027, 1 место на B1 07.02; на A1 — 13, на C1 — 32. Приём заявок на февраль открыт до 23–24.01.",
+"ru_blockers": "Это не экзамен на гражданство и не A2 для ПМЖ. Вход не требуется, оплата переводом за 3 дня; запрета третьим лицам не видели. Ближайшие открытия в 8:00: 04.01.2027 (A2 6.03 — 90 мест, B1 7.03 — 60, B2 7–8.03 — 60) и 05.01.2027 (A2 21.03 — 120).",
+"profit": 3,
+"cities": [
+{
+"name": "Prague",
+"slug": "prague",
+"country": "Чехия",
+"url": "https://ujop.cuni.cz/UJOP-371.html?ujopcmsid=4:certifikovana-zkouska-z-cestiny-pro-cizince-cce",
+"fact": "In late December 2026 the university's own counter showed no places left for the A2 sessions of 17 January and 6 February 2027 or the B2 session of 7-8 February, and one place for B1 on 7 February.",
+"source": "https://ujop.cuni.cz/UJOP-371.html?ujopcmsid=4:certifikovana-zkouska-z-cestiny-pro-cizince-cce"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "pruefung-zertifizierter-verwalter",
+"lang": "de",
+"h1": "Prüfung zertifizierter Verwalter (WEG) in {city}",
+"place": "IHK bzw. Handelskammer {city}",
+"service": "Prüfung zertifizierter Verwalter (WEG)",
+"release": "Die Anmeldung zur Prüfung läuft online über das Anmeldeportal der Kammer. Jeder Prüfungstermin hat eine begrenzte Teilnehmerzahl.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hamburg/anmeldung/weg",
+"ru_office": "Торгово-промышленная палата (IHK, в Гамбурге Handelskammer)",
+"ru_service": "Экзамен сертифицированного управляющего жильём (§ 26a WEG)",
+"ru_client": "Управляющие многоквартирными домами",
+"ru_scarcity": "27.12.2026 в данных порталов ближайшие даты почти полны: Гамбург 01.03.2027 — 1 из 10, Ганновер 15.02 — 3 из 20, Франкфурт 10.02 — 3 из 45. Следующие даты свободны, полного отсутствия мест не видели.",
+"ru_blockers": "Во Франкфурте аккаунт обязателен, в Гамбурге и Ганновере по желанию. Правил о третьих лицах не найдено. До заказа проверить остаток мест.",
+"profit": 2,
+"cities": [
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/frankfurt-am-main/anmeldung/weg",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für den Termin am 10. Februar 2027 noch 3 von 45 Plätzen frei.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/frankfurt-am-main/anmeldung/weg"
+},
+{
+"name": "Hannover",
+"slug": "hannover",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hannover/anmeldung/weg",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für den Termin am 15. Februar 2027 noch 3 von 20 Plätzen frei.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/hannover/anmeldung/weg"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hamburg/anmeldung/weg",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der Handelskammer für den Termin am 1. März 2027 noch einer von zehn Plätzen frei.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/hamburg/anmeldung/weg"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "pasaporte-colombia-gobernacion",
+"lang": "es",
+"h1": "Cita para el pasaporte en {city}",
+"place": "Oficina de Pasaportes de la Gobernación de Nariño, {city}",
+"service": "Pasaporte colombiano",
+"release": "La cita se agenda en la sede digital de la Gobernación de Nariño, de lunes a viernes entre las 7:00 y las 21:00. La fecha se elige después del registro previo y del pago del impuesto departamental.",
+"portal_url": "https://sededigital.narino.gov.co/pasaporte/cita/datos-usuario/",
+"ru_office": "Паспортный отдел губернаторства Нариньо",
+"ru_service": "Паспорт Колумбии, обычный и срочный",
+"ru_client": "Жители департамента Нариньо",
+"ru_scarcity": "Дефицит не проверен; в бюллетене губернаторства от 26.05.2026 посетитель говорил, что запись дали быстро.",
+"ru_blockers": "Нужны данные владельца паспорта и оплата налога до выбора даты; платежи 2026 года сгорают в последний рабочий день декабря 2026. Готовый паспорт получают лично по отпечатку, без доверенного лица; о записи другим лицом правил нет. Саму форму не видели (в воскресенье закрыта).",
+"profit": 1,
+"cities": [
+{
+"name": "Pasto",
+"slug": "pasto",
+"country": "Колумбия",
+"url": "https://sededigital.narino.gov.co/pasaporte/cita/datos-usuario/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sachkenntnispruefung-freiverkaeufliche-arzneimittel",
+"lang": "de",
+"h1": "Prüfung freiverkäufliche Arzneimittel in {city}",
+"place": "IHK Südlicher Oberrhein, Prüfungsort {city}",
+"service": "Sachkenntnisprüfung freiverkäufliche Arzneimittel",
+"release": "Die Anmeldung zur Prüfung läuft online über das Anmeldeportal der IHK. Jeder Prüfungstermin hat eine begrenzte Teilnehmerzahl.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/sudlicher-oberrhein/anmeldung/amp",
+"ru_office": "Торгово-промышленная палата IHK Südlicher Oberrhein",
+"ru_service": "Экзамен на продажу безрецептурных лекарств",
+"ru_client": "Работники аптечных магазинов, супермаркетов, интернет-торговли",
+"ru_scarcity": "27.12.2026 в данных портала на 29.01.2027 — 4 места из 69; 12.03 — 57 из 81 свободно, дальше почти пусто.",
+"ru_blockers": "Экзамен проходит в Оффенбурге, не во Фрайбурге. Аккаунт не нужен, правил о третьих лицах не найдено. До заказа проверить остаток мест.",
+"profit": 2,
+"cities": [
+{
+"name": "Offenburg",
+"slug": "offenburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/sudlicher-oberrhein/anmeldung/amp",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für den Termin am 29. Januar 2027 in Offenburg noch 4 von 69 Plätzen frei.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/sudlicher-oberrhein/anmeldung/amp"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sachkenntnispruefung-freiverkaeufliche-arzneimittel",
+"lang": "de",
+"h1": "Sachkundeprüfung freiverkäufliche Arzneimittel in {city}",
+"place": "IHK {city}",
+"service": "Sachkundeprüfung freiverkäufliche Arzneimittel",
+"release": "Die IHK bietet feste Prüfungstermine an, und die Anmeldung läuft online über das Anmeldeportal, ohne Benutzerkonto. Für jeden Termin gibt es eine festgelegte Zahl von Plätzen.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/munchen/anmeldung/amp",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на право продажи безрецептурных лекарств",
+"ru_client": "Сотрудники и владельцы магазинов, дрогерий и заправок, которым нужно право продавать безрецептурные лекарства",
+"ru_scarcity": "27.12.2026 по данным портала на ближайшую дату оставалось 1 место: Мюнхен 28.01.2027 (1 из 90), Ганновер 19.01.2027 (1 из 30). Следующие даты свободны: Мюнхен 25.03 — 88 из 90, Ганновер 07.04 — 17 из 30. Полностью занятых дат не видели.",
+"ru_blockers": "Учётная запись не нужна. В тексте о данных у Мюнхена упомянута регистрация третьими лицами, запрета не видели. Перед первым заказом проверить срок записи (на 28.01 в Мюнхене — до 29.12.2026) и остаток мест.",
+"profit": 2,
+"cities": [
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/munchen/anmeldung/amp",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der IHK für die Prüfung am 28. Januar 2027 nur noch einer von 90 Plätzen frei.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/munchen/anmeldung/amp"
+},
+{
+"name": "Hannover",
+"slug": "hannover",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hannover/anmeldung/amp",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der IHK für die Prüfung am 19. Januar 2027 nur noch einer von 30 Plätzen frei.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/hannover/anmeldung/amp"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-vehicle-registration",
+"lang": "en",
+"h1": "Vehicle registration appointment in {city}",
+"place": "{city} City Hall, vehicle registry",
+"service": "Czech vehicle registration",
+"release": "Visits to the vehicle registry are booked online through the city's official booking system. Each booking covers one matter only.",
+"portal_url": "https://uradbezcekani.cz/",
+"ru_office": "Городское управление, регистр машин",
+"ru_service": "Регистрация машины, смена владельца, номера",
+"ru_client": "Жители города и иностранцы, купившие машину",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке за 2026 год нет.",
+"ru_blockers": "Принимают и без записи (в Простеёве по пятницам — только по записи), спрос на помощь сомнителен. Запись подтверждается по почте: в Пльзене ссылкой за 30 минут, в Простеёве кодом. Правил о третьих лицах не нашли. Свободные даты не смотрели.",
+"profit": 1,
+"cities": [
+{
+"name": "Olomouc",
+"slug": "olomouc",
+"country": "Чехия",
+"url": "https://olomouc.eu/obcan/rezervace-na-prepazky",
+"fact": "In December 2026 the city's booking page said that new dates open one month ahead, from 06:00."
+},
+{
+"name": "Plzeň",
+"slug": "plzen",
+"country": "Чехия",
+"url": "https://klientrs.plzen.eu/office/3"
+},
+{
+"name": "Prostějov",
+"slug": "prostejov",
+"country": "Чехия",
+"url": "https://www.prostejov.eu/cs/obcan/objednavani-na-urad/",
+"fact": "In December 2026 the city hall said that slots open 90 days ahead and that a new day is added after midnight each working day."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-driving-licence",
+"lang": "en",
+"h1": "Czech driving licence appointment in {city}",
+"place": "{city} City Hall, driver registry",
+"service": "Czech driving licence",
+"release": "Visits to the driver registry are booked online through the city's official booking system. Each booking covers one matter only.",
+"portal_url": "https://uradbezcekani.cz/",
+"ru_office": "Городское управление, регистр водителей",
+"ru_service": "Водительские права: заявление, обмен, получение",
+"ru_client": "Жители города и иностранцы, которым нужны чешские права",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке за 2026 год нет.",
+"ru_blockers": "Принимают и без записи (в Простеёве по пятницам — только по записи). Запись подтверждается по почте. Правил о третьих лицах не нашли. Свободные даты не смотрели.",
+"profit": 1,
+"cities": [
+{
+"name": "Plzeň",
+"slug": "plzen",
+"country": "Чехия",
+"url": "https://klientrs.plzen.eu/office/3"
+},
+{
+"name": "Prostějov",
+"slug": "prostejov",
+"country": "Чехия",
+"url": "https://www.prostejov.eu/cs/obcan/objednavani-na-urad/",
+"fact": "In December 2026 the city hall said that slots open 90 days ahead and that a new day is added after midnight each working day."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-id-card",
+"lang": "en",
+"h1": "Czech ID card appointment in {city}",
+"place": "{city} City Hall, identity documents",
+"service": "Czech identity card",
+"release": "Visits for an identity card are booked online through the city's official booking system. Each booking covers one request only.",
+"portal_url": "https://uradbezcekani.cz/",
+"ru_office": "Городское управление, удостоверения личности",
+"ru_service": "Чешское удостоверение личности (občanský průkaz)",
+"ru_client": "Граждане Чехии, живущие в городе или рядом",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке за 2026 год нет.",
+"ru_blockers": "Одна запись — один документ; в Пльзене есть отдельная услуга для семьи из 2–4 человек. Подтверждение по почте (Пльзень — ссылка за 30 минут). Правил о третьих лицах не нашли. Свободные даты не смотрели.",
+"profit": 1,
+"cities": [
+{
+"name": "Plzeň",
+"slug": "plzen",
+"country": "Чехия",
+"url": "https://klientrs.plzen.eu/office/5"
+},
+{
+"name": "Prostějov",
+"slug": "prostejov",
+"country": "Чехия",
+"url": "https://www.prostejov.eu/cs/obcan/objednavani-na-urad/",
+"fact": "In December 2026 the city hall said that slots open 90 days ahead and that a new day is added after midnight each working day."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-passport-in-czechia",
+"lang": "en",
+"h1": "Czech passport appointment in {city}",
+"place": "{city} City Hall, travel documents",
+"service": "Czech passport",
+"release": "Visits for a travel passport are booked online through the city's official booking system. Each booking covers one request only.",
+"portal_url": "https://uradbezcekani.cz/",
+"ru_office": "Городское управление, загранпаспорта",
+"ru_service": "Чешский паспорт внутри страны: подача и получение",
+"ru_client": "Граждане Чехии, которым нужен паспорт к поездке",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке за 2026 год нет.",
+"ru_blockers": "В Оломоуце и Простеёве принимают и без записи. Подтверждение по почте (Пльзень — ссылка за 30 минут). Правил о третьих лицах не нашли. Свободные даты не смотрели.",
+"profit": 1,
+"cities": [
+{
+"name": "Olomouc",
+"slug": "olomouc",
+"country": "Чехия",
+"url": "https://olomouc.eu/obcan/rezervace-na-prepazky",
+"fact": "In December 2026 the city's booking page said that new dates open one month ahead, from 06:00."
+},
+{
+"name": "Plzeň",
+"slug": "plzen",
+"country": "Чехия",
+"url": "https://klientrs.plzen.eu/office/5"
+},
+{
+"name": "Prostějov",
+"slug": "prostejov",
+"country": "Чехия",
+"url": "https://www.prostejov.eu/cs/obcan/objednavani-na-urad/",
+"fact": "In December 2026 the city hall said that slots open 90 days ahead and that a new day is added after midnight each working day."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-trade-licence",
+"lang": "en",
+"h1": "Czech trade licence appointment in {city}",
+"place": "{city} Trade Licensing Office",
+"service": "Czech trade licence",
+"release": "Visits to the trade licensing office are booked online through the city's official booking system. Each booking covers one matter only.",
+"portal_url": "https://uradbezcekani.cz/",
+"ru_office": "Живностенский (торговый) отдел городского управления",
+"ru_service": "Торговая лицензия (živnost): подача и получение",
+"ru_client": "Предприниматели, в том числе иностранцы, открывающие живность",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке за 2026 год нет.",
+"ru_blockers": "Пльзень: без учётной записи, подтвердить по ссылке из письма за 30 минут. Простеёв принимает и без записи. Правил о третьих лицах не нашли. Свободные даты не смотрели.",
+"profit": 1,
+"cities": [
+{
+"name": "Plzeň",
+"slug": "plzen",
+"country": "Чехия",
+"url": "https://klientrs.plzen.eu/office/2"
+},
+{
+"name": "Prostějov",
+"slug": "prostejov",
+"country": "Чехия",
+"url": "https://www.prostejov.eu/cs/obcan/objednavani-na-urad/",
+"fact": "In December 2026 the city hall said that trade office slots open 30 days ahead and that a new day is added after midnight each working day."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-language-exam",
+"lang": "en",
+"h1": "Czech language exam (CCE) in {city}",
+"place": "Charles University ÚJOP, CCE exam in {city}",
+"service": "Czech language exam CCE",
+"release": "The CCE exam is held on fixed dates, and candidates register online on the website of ÚJOP, Charles University. Each level has its own exam date.",
+"portal_url": "https://ujop.cuni.cz/UJOP-371.html?ujopcmsid=4:certifikovana-zkouska-z-cestiny-pro-cizince-cce",
+"ru_office": "ÚJOP Карлова университета",
+"ru_service": "Экзамен по чешскому языку CCE (A2, B2)",
+"ru_client": "Иностранцы, которым нужен сертификат чешского для учёбы, работы или документов",
+"ru_scarcity": "В этом городе полной даты не видели. Мест мало: 30 на B2 и 45 на A2 (февраль 2027). В Праге тот же экзамен заполнялся за недели до срока.",
+"ru_blockers": "Открытие записи 05.01.2027 и число мест проверяющий сам не увидел — сверить на странице. Час 8:00 написан под датами Праги. Оплата переводом за 3 дня. Вход и правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Hradec Králové",
+"slug": "hradec-kralove",
+"country": "Чехия",
+"url": "https://ujop.cuni.cz/UJOP-371.html?ujopcmsid=4:certifikovana-zkouska-z-cestiny-pro-cizince-cce",
+"fact": "In December 2026 the university listed 5 January 2027 as the day registration opens for the February 2027 exams in this city."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "kedarnath-helicopter-booking",
+"lang": "en",
+"h1": "Kedarnath helicopter booking from {city}",
+"place": "IRCTC HeliYatra, {city} departure point",
+"service": "Kedarnath helicopter ticket",
+"release": "In 2026 seats were released in phases on the IRCTC HeliYatra portal, each at an hour announced in advance. The news agency UNI reported in October 2026 that the last phase sold out right after booking opened. The portal's terms allow personal, non-commercial use only and forbid booking for resale or profit, and every passenger must be named and registered for the yatra.",
+"portal_url": "https://heliyatra.irctc.co.in/",
+"ru_office": "Портал IRCTC HeliYatra, вертолёт в Кедарнатх",
+"ru_service": "Место на вертолёт к храму Кедарнатх",
+"ru_client": "Паломники из Индии и индийцы, живущие за границей",
+"ru_scarcity": "Доказан для трёх точек вылета вместе: 15.04.2026 места (31 450) ушли примерно за 90 минут (Telangana Today, 25.04.2026); 09.10.2026 места на 16.10–09.11 проданы сразу после открытия (UNI).",
+"ru_blockers": "Сезон 2026 закрыт, даты 2027 не объявлены — сейчас бронировать нечего. Условия портала: только личное некоммерческое пользование, запрет брони ради перепродажи и прибыли и запрет роботов, которые следят за страницами, — платная или автоматическая услуга условиям противоречит; решить до первого заказа. В вопросах портала агент считается обычным пользователем. Нужны учётная запись с кодами на телефон и почту и номер регистрации Char Dham Yatra; не больше 2 броней по 6 человек; имена сверяют с документом.",
+"profit": 4,
+"cities": [
+{
+"name": "Guptkashi",
+"slug": "guptkashi",
+"country": "Индия",
+"url": "https://heliyatra.irctc.co.in/",
+"fact": "In April 2026 the newspaper Telangana Today reported that all 31,450 seats from the three departure points, this one included, were gone in about 90 minutes. The portal's terms allow personal, non-commercial use only and forbid booking for resale or profit.",
+"source": "https://www.uniindia.com/north-india/religion-utknd-chardham-heli-services-09dr55/208680"
+},
+{
+"name": "Phata",
+"slug": "phata",
+"country": "Индия",
+"url": "https://heliyatra.irctc.co.in/",
+"fact": "In April 2026 the newspaper Telangana Today reported that all 31,450 seats from the three departure points, this one included, were gone in about 90 minutes. The portal's terms allow personal, non-commercial use only and forbid booking for resale or profit.",
+"source": "https://www.uniindia.com/north-india/religion-utknd-chardham-heli-services-09dr55/208680"
+},
+{
+"name": "Sirsi",
+"slug": "sirsi",
+"country": "Индия",
+"url": "https://heliyatra.irctc.co.in/",
+"fact": "In April 2026 the newspaper Telangana Today reported that all 31,450 seats from the three departure points, this one included, were gone in about 90 minutes. The portal's terms allow personal, non-commercial use only and forbid booking for resale or profit.",
+"source": "https://www.uniindia.com/north-india/religion-utknd-chardham-heli-services-09dr55/208680"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "estonia-driving-licence-appointment",
+"lang": "en",
+"h1": "Estonian driving licence appointment in {city}",
+"place": "Transport Administration, {city} service bureau",
+"service": "Estonian driving licence and vehicle documents",
+"release": "Visits to the service bureaus of the Estonian Transport Administration are booked online by choosing the service, the bureau and the time. The office says that people with a booking are served first and that those without one may wait a long time.",
+"portal_url": "https://broneering.transpordiamet.ee/",
+"ru_office": "Транспортный департамент Эстонии (Transpordiamet)",
+"ru_service": "Водительские права и документы на машину (без осмотра)",
+"ru_client": "Жители Эстонии, меняющие права или оформляющие машину",
+"ru_scarcity": "Дефицит не проверен: о полных календарях не сообщали; ведомство лишь пишет, что без записи можно долго ждать.",
+"ru_blockers": "Какие из 17 бюро дают запись именно на эти услуги, не проверено — открыть календарь каждого. На первом шаге вход не нужен, следующие шаги не открывали (возможна электронная личность). Правил о третьих лицах не нашли.",
+"profit": 2,
+"cities": [
+{
+"name": "Haapsalu",
+"slug": "haapsalu",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Jõgeva",
+"slug": "jogeva",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Jõhvi",
+"slug": "johvi",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Kuressaare",
+"slug": "kuressaare",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Kärdla",
+"slug": "kardla",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Narva",
+"slug": "narva",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Paide",
+"slug": "paide",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Põlva",
+"slug": "polva",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Pärnu",
+"slug": "parnu",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Rakvere",
+"slug": "rakvere",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Rapla",
+"slug": "rapla",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Saue",
+"slug": "saue",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Tallinn",
+"slug": "tallinn",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Tartu",
+"slug": "tartu",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Valga",
+"slug": "valga",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Viljandi",
+"slug": "viljandi",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+},
+{
+"name": "Võru",
+"slug": "voru",
+"country": "Эстония",
+"url": "https://broneering.transpordiamet.ee/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "finland-residence-permit",
+"lang": "en",
+"h1": "Finland residence permit appointment in {city}",
+"place": "Finland visa application centre (VFS Global), {city}",
+"service": "Finnish residence permit",
+"release": "The application is filed first in the Enter Finland service, and the visit to the application centre is then booked online with VFS Global. The applicant must attend in person to prove identity and give biometrics.",
+"portal_url": "https://finlandabroad.fi/web/ind/residence-permits-to-finland",
+"ru_office": "Визовый центр VFS Global для Финляндии",
+"ru_service": "ВНЖ Финляндии: подтверждение личности и биометрия",
+"ru_client": "Студенты, работники и члены семей, подавшие заявление в Enter Finland",
+"ru_scarcity": "По этим городам дефицит не проверен. Летом 2026 миссии отдавали места прежде всего студентам — подтверждено только для Абуджи.",
+"ru_blockers": "Заявление человек подаёт сам; запрета на помощь с записью не нашли. Доха: запись VFS есть (visa.vfsglobal.com/qat/en/frp/book-an-appointment), но по объявлению миссии от 02.07.2026 пакистанцы сейчас не могут туда приехать из-за катарских виз. Нью-Дели: адрес записи VFS не найден — найти до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "New Delhi",
+"slug": "delhi",
+"country": "Индия",
+"url": "https://finlandabroad.fi/web/ind/mission"
+},
+{
+"name": "Doha",
+"slug": "doha",
+"country": "Катар",
+"url": "https://visa.vfsglobal.com/qat/en/frp/book-an-appointment"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fuehrerscheinstelle",
+"lang": "de",
+"h1": "Termin bei der Führerscheinstelle in {city}",
+"place": "Führerscheinstelle {city}",
+"service": "Führerschein",
+"release": "Termine für Führerscheinangelegenheiten werden online über den Terminkalender der Stadt gebucht.",
+"portal_url": "https://tevis.ekom21.de/kas/select2?md=4",
+"ru_office": "Ведомство водительских прав города (Führerscheinstelle)",
+"ru_service": "Водительские права: выдача, обмен, расширение",
+"ru_client": "Жители города; в Касселе — также те, кто меняет иностранные права",
+"ru_scarcity": "Кассель: город пишет о высоком спросе и долгом ожидании (страница без даты, читана 27.12.2026). Галле: дефицит не проверен.",
+"ru_blockers": "Кассель принимает только жителей города. Свободные даты не смотрели. Запрета на запись третьими лицами не видели.",
+"profit": 2,
+"cities": [
+{
+"name": "Kassel",
+"slug": "kassel",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/kas/select2?md=4",
+"fact": "Im Dezember 2026 wies die Stadt auf ihrer Internetseite auf eine hohe Nachfrage und mögliche längere Wartezeiten bei der Fahrerlaubnisbehörde hin. Zuständig ist die Stelle nur für Einwohner der Stadt.",
+"source": "https://www.kassel.de/service/media/online-services/terminvereinbarungen/terminvereinbarung-fuer-die-fahrerlaubnisbehoerde.php"
+},
+{
+"name": "Halle",
+"slug": "halle",
+"country": "Германия",
+"url": "https://halle.de/serviceportal/online-terminvergabe"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "kfz-zulassung",
+"lang": "de",
+"h1": "Kfz-Zulassung in {city}: Termin",
+"place": "Kfz-Zulassungsstelle {city}",
+"service": "Kfz-Zulassung",
+"release": "Termine für die Kfz-Zulassung werden online über den Terminkalender der Stadt gebucht.",
+"portal_url": "https://halle.de/serviceportal/online-terminvergabe",
+"ru_office": "Регистрация машин города",
+"ru_service": "Регистрация машины",
+"ru_client": "Жители города, купившие или снимающие с учёта машину",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Календарь открывается, свободные даты не смотрели. Ограничений для третьих лиц на общей странице не нашли.",
+"profit": 2,
+"cities": [
+{
+"name": "Halle",
+"slug": "halle",
+"country": "Германия",
+"url": "https://halle.de/serviceportal/online-terminvergabe"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "buergeramt",
+"lang": "de",
+"h1": "Bürgeramt-Termin in {city}",
+"place": "Bürgerservice {city}",
+"service": "Termin beim Bürgeramt",
+"release": "Termine beim Bürgerservice werden online über den Terminkalender der Stadt gebucht.",
+"portal_url": "https://halle.de/serviceportal/online-terminvergabe",
+"ru_office": "Бюргерамт (Bürgerservice), три отделения",
+"ru_service": "Прописка, удостоверение, паспорт",
+"ru_client": "Жители города и приехавшие, которым нужна прописка",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Календарь открывается, свободные даты не смотрели. Ограничений для третьих лиц на общей странице не нашли.",
+"profit": 2,
+"cities": [
+{
+"name": "Halle",
+"slug": "halle",
+"country": "Германия",
+"url": "https://halle.de/serviceportal/online-terminvergabe"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gesundheitszeugnis-termin",
+"lang": "de",
+"h1": "Gesundheitszeugnis in {city}: Termin",
+"place": "Gesundheitsamt {city}",
+"service": "Belehrung nach § 43 IfSG",
+"release": "Termine für die Belehrung nach § 43 Infektionsschutzgesetz werden online über die Terminseite der Stadt gebucht.",
+"portal_url": "https://halle.de/serviceportal/online-terminvergabe",
+"ru_office": "Ведомство здравоохранения города (Gesundheitsamt)",
+"ru_service": "Инструктаж для работы с едой (§ 43 IfSG)",
+"ru_client": "Работники общепита и торговли едой",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Календарь встроен в страницу ведомства, свободные даты не смотрели. Проверить, нет ли онлайн-инструктажа вместо визита.",
+"profit": 2,
+"cities": [
+{
+"name": "Halle",
+"slug": "halle",
+"country": "Германия",
+"url": "https://halle.de/serviceportal/online-terminvergabe/onine-terminvereinbarung-fachbereich-gesundheit"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gelbfieberimpfung-termin",
+"lang": "de",
+"h1": "Gelbfieberimpfung in {city}: Termin",
+"place": "Gesundheitsamt {city}",
+"service": "Gelbfieberimpfung und Reiseberatung",
+"release": "Termine für die Gelbfieberimpfung und die reisemedizinische Beratung werden online über die Terminseite der Stadt gebucht.",
+"portal_url": "https://halle.de/serviceportal/online-terminvergabe",
+"ru_office": "Ведомство здравоохранения города (Gesundheitsamt)",
+"ru_service": "Прививка от жёлтой лихорадки и консультация перед поездкой",
+"ru_client": "Едущие в страны, где нужна прививка",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Свободные даты не смотрели. Прививку могут делать и частные врачи — проверить спрос.",
+"profit": 1,
+"cities": [
+{
+"name": "Halle",
+"slug": "halle",
+"country": "Германия",
+"url": "https://halle.de/serviceportal/online-terminvergabe/onine-terminvereinbarung-fachbereich-gesundheit"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "einbuergerung",
+"lang": "de",
+"h1": "Einbürgerung in {city}: Termin zur Antragstellung",
+"place": "Einbürgerungsbehörde {city}",
+"service": "Einbürgerung, Antragstellung",
+"release": "Der Termin zur Antragstellung wird online gebucht, nachdem die Behörde per E-Mail beraten hat. Neue und abgesagte Termine werden laufend freigegeben, höchstens neun Monate im Voraus. Nach Angaben der Stadt vom Dezember 2026 ist die Nachfrage sehr hoch, und freie Termine sind in kurzer Zeit vergeben.",
+"portal_url": "https://halle.de/serviceportal/online-terminvergabe/online-terminvereinbarung-einbuergerungsbehoerde-standesamt",
+"ru_office": "Ведомство по гражданству города",
+"ru_service": "Гражданство Германии: подача заявления",
+"ru_client": "Иностранцы, готовые подать на гражданство и живущие в городе",
+"ru_scarcity": "Подтверждён самим городом: очень высокий спрос, все места быстро разбирают (страница без даты, читана 27.12.2026).",
+"ru_blockers": "До записи обязательна консультация по почте (staatsangehoerigkeit@halle.de) — спросить клиента, прошёл ли её. Сам календарь не видели, вход не известен. Запрета на запись третьими лицами не нашли.",
+"profit": 4,
+"cities": [
+{
+"name": "Halle",
+"slug": "halle",
+"country": "Германия",
+"url": "https://halle.de/serviceportal/online-terminvergabe/online-terminvereinbarung-einbuergerungsbehoerde-standesamt",
+"fact": "Im Dezember 2026 schrieb die Stadt auf ihrer Terminseite, dass die Termine zur Einbürgerung in kurzer Zeit ausgebucht sind. Vor der Buchung muss die Behörde per E-Mail beraten haben.",
+"source": "https://halle.de/serviceportal/online-terminvergabe"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "wohngeld-termin",
+"lang": "de",
+"h1": "Wohngeld in {city}: Termin",
+"place": "Wohngeldstelle {city}",
+"service": "Wohngeld",
+"release": "Termine bei der Wohngeldstelle werden online über den Terminkalender der Stadt gebucht.",
+"portal_url": "https://www.leipzig.de/service-portal/aemtertermine-online",
+"ru_office": "Отдел жилищных пособий города",
+"ru_service": "Жилищное пособие (Wohngeld)",
+"ru_client": "Жители с небольшим доходом, подающие на пособие",
+"ru_scarcity": "Дефицит не проверен. В Лейпциге в сентябре 2026 писали о долгом рассмотрении заявлений, но не о нехватке записи.",
+"ru_blockers": "Дортмунд: без учётной записи, подтверждение ссылкой из письма. Свободные даты не смотрели. Правил о третьих лицах не нашли. Клиенты небогатые.",
+"profit": 1,
+"cities": [
+{
+"name": "Dortmund",
+"slug": "dortmund",
+"country": "Германия",
+"url": "https://dortmund.termine-reservieren.de/"
+},
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://www.leipzig.de/service-portal/aemtertermine-online"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gewerbeanmeldung-termin",
+"lang": "de",
+"h1": "Gewerbeanmeldung in {city}: Termin",
+"place": "Gewerbeamt {city}",
+"service": "Gewerbeanmeldung",
+"release": "Termine beim Gewerbeamt werden online über den Terminkalender der Stadt gebucht.",
+"portal_url": "https://www.leipzig.de/service-portal/aemtertermine-online",
+"ru_office": "Торговое ведомство города (Gewerbeamt)",
+"ru_service": "Регистрация предпринимательской деятельности",
+"ru_client": "Открывающие своё дело, в том числе иностранцы",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Дортмунд: без учётной записи, подтверждение ссылкой из письма. Свободные даты не смотрели. Проверить, нельзя ли зарегистрироваться без визита.",
+"profit": 2,
+"cities": [
+{
+"name": "Dortmund",
+"slug": "dortmund",
+"country": "Германия",
+"url": "https://dortmund.termine-reservieren.de/"
+},
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://www.leipzig.de/service-portal/aemtertermine-online"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gesundheitsberatung-prostschg-termin",
+"lang": "de",
+"h1": "Gesundheitsberatung nach ProstSchG in {city}: Termin",
+"place": "Gesundheitsamt {city}",
+"service": "Gesundheitsberatung nach ProstSchG",
+"release": "Termine für die gesundheitliche Beratung nach dem Prostituiertenschutzgesetz werden online über den Terminkalender der Stadt gebucht. Die Buchung wird über einen Link in einer E-Mail bestätigt.",
+"portal_url": "https://dortmund.termine-reservieren.de/",
+"ru_office": "Ведомство здравоохранения города (Gesundheitsamt)",
+"ru_service": "Обязательная медицинская консультация по закону ProstSchG",
+"ru_client": "Работающие в сфере, где консультация обязательна по закону",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Без учётной записи, подтверждение ссылкой из письма. Свободные даты не смотрели. Данные клиента особо чувствительны.",
+"profit": 2,
+"cities": [
+{
+"name": "Dortmund",
+"slug": "dortmund",
+"country": "Германия",
+"url": "https://dortmund.termine-reservieren.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sti-test-termin",
+"lang": "de",
+"h1": "STI-Test beim Gesundheitsamt in {city}",
+"place": "Gesundheitsamt {city}",
+"service": "STI-Test und Beratung",
+"release": "Termine für STI-Tests und die Beratung dazu werden online über den Terminkalender der Stadt gebucht. Die Buchung wird über einen Link in einer E-Mail bestätigt.",
+"portal_url": "https://dortmund.termine-reservieren.de/",
+"ru_office": "Ведомство здравоохранения города (Gesundheitsamt)",
+"ru_service": "Анализ на половые инфекции и консультация",
+"ru_client": "Жители, которым нужен анализ в городском ведомстве",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Без учётной записи, подтверждение ссылкой из письма. Свободные даты не смотрели. Данные клиента особо чувствительны; проверить, не анонимна ли запись.",
+"profit": 1,
+"cities": [
+{
+"name": "Dortmund",
+"slug": "dortmund",
+"country": "Германия",
+"url": "https://dortmund.termine-reservieren.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "anmeldung-eu-buerger-termin",
+"lang": "de",
+"h1": "Erstanmeldung für EU-Bürger in {city}: Termin",
+"place": "Stadt {city}, Anmeldung EU- und EWR-Bürger",
+"service": "Erstanmeldung für EU-Bürger",
+"release": "Termine für die erste Anmeldung von Bürgern aus EU- und EWR-Staaten werden online über den Terminkalender der Stadt gebucht. Die Buchung wird über einen Link in einer E-Mail bestätigt.",
+"portal_url": "https://dortmund.termine-reservieren.de/",
+"ru_office": "Город, отдел первой регистрации граждан ЕС и ЕЭЗ",
+"ru_service": "Первая прописка гражданина ЕС",
+"ru_client": "Граждане ЕС и ЕЭЗ, впервые приехавшие жить в город",
+"ru_scarcity": "Дефицит не проверен; о нехватке мест город пишет только про бюргерамты.",
+"ru_blockers": "Без учётной записи, подтверждение ссылкой из письма. Свободные даты не смотрели. Правил о третьих лицах не нашли.",
+"profit": 2,
+"cities": [
+{
+"name": "Dortmund",
+"slug": "dortmund",
+"country": "Германия",
+"url": "https://dortmund.termine-reservieren.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "elterngeldstelle-termin",
+"lang": "de",
+"h1": "Elterngeld in {city}: Termin",
+"place": "Elterngeldstelle {city}",
+"service": "Elterngeld",
+"release": "Termine bei der Elterngeldstelle werden online über den Terminkalender der Stadt gebucht.",
+"portal_url": "https://www.leipzig.de/service-portal/aemtertermine-online",
+"ru_office": "Отдел родительских пособий города",
+"ru_service": "Родительское пособие (Elterngeld)",
+"ru_client": "Молодые родители",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Календарь открывается, свободные даты не смотрели. Вход и правила о третьих лицах не указаны.",
+"profit": 1,
+"cities": [
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://www.leipzig.de/service-portal/aemtertermine-online"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "bafoeg-termin",
+"lang": "de",
+"h1": "BAföG in {city}: Termin",
+"place": "Amt für Ausbildungsförderung {city}",
+"service": "BAföG",
+"release": "Termine zur Ausbildungsförderung nach dem BAföG für Schülerinnen und Schüler werden online über den Terminkalender der Stadt gebucht. Für Studierende ist das Studentenwerk zuständig.",
+"portal_url": "https://www.leipzig.de/service-portal/aemtertermine-online",
+"ru_office": "Отдел учебных пособий города",
+"ru_service": "Учебное пособие (BAföG)",
+"ru_client": "Учащиеся, подающие на пособие",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Календарь открывается, свободные даты не смотрели. Городской отдел, вероятно, обслуживает школьников, а не студентов вузов — проверить.",
+"profit": 1,
+"cities": [
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://www.leipzig.de/service-portal/aemtertermine-online"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "jagdschein-waffenbesitzkarte-termin",
+"lang": "de",
+"h1": "Jagdschein und Waffenbesitzkarte in {city}: Termin",
+"place": "Waffen- und Jagdbehörde {city}",
+"service": "Jagdschein und Waffenbesitzkarte",
+"release": "Termine für Jagd- und Waffenangelegenheiten werden online über den Terminkalender der Stadt gebucht.",
+"portal_url": "https://www.leipzig.de/service-portal/aemtertermine-online",
+"ru_office": "Ведомство оружия и охоты города (Gefahrenabwehrbehörde)",
+"ru_service": "Охотничий билет и разрешение на оружие",
+"ru_client": "Охотники и спортивные стрелки",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Календарь открывается, свободные даты не смотрели. Вход и правила о третьих лицах не указаны.",
+"profit": 1,
+"cities": [
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://www.leipzig.de/service-portal/aemtertermine-online"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "termin-standesamt",
+"lang": "de",
+"h1": "Termin beim Standesamt in {city}",
+"place": "Standesamt {city}",
+"service": "Termin beim Standesamt",
+"release": "Termine beim Standesamt werden online über den Terminkalender der Stadt gebucht.",
+"portal_url": "https://www.leipzig.de/service-portal/aemtertermine-online",
+"ru_office": "ЗАГС города (Standesamt)",
+"ru_service": "Свадьба, документы ЗАГСа",
+"ru_client": "Пары, которые женятся, и те, кому нужны документы ЗАГСа",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Открывали только календарь свадеб, свободные даты не смотрели. Вход и правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://www.leipzig.de/service-portal/aemtertermine-online"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sachkundepruefung-34d",
+"lang": "de",
+"h1": "Sachkundeprüfung § 34d Versicherung in {city}",
+"place": "IHK {city}",
+"service": "Sachkundeprüfung Versicherungsvermittlung § 34d",
+"release": "Die IHK gibt feste Prüfungstermine für die schriftliche und die praktische Prüfung frei, jeweils mit einem begrenzten Kontingent. Die Anmeldung läuft online über das gemeinsame Prüfungsportal der Kammern und braucht ein Benutzerkonto.",
+"portal_url": "https://www.versicherungsfachmann-ihk.de/",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен страхового посредника (§ 34d GewO)",
+"ru_client": "Будущие страховые агенты и маклеры",
+"ru_scarcity": "27.12.2026 портал показывал квоту на 04.03.2027 занятой в 16 из 26 городов; в шести из них занято и 08.04.2027. В Пассау мест мало. В Галле, Мангейме, Вуппертале и Штутгарте запись ещё не открыта, в Гамбурге видна только закрытая дата, в Касселе дат нет.",
+"ru_blockers": "Нужна учётная запись портала, пароль приходит письмом. Запись закрывается примерно за месяц. Часть палат ограничивает кандидатов из других округов — сверять по палате. Мангейм проводит экзамен в Вислохе. Правил о записи третьими лицами на прочитанных страницах нет.",
+"profit": 4,
+"cities": [
+{
+"name": "Bielefeld",
+"slug": "bielefeld",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Bielefeld",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK das Kontingent für den Termin am 4. März 2027 als belegt."
+},
+{
+"name": "Braunschweig",
+"slug": "braunschweig",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Braunschweig",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK das Kontingent für den Termin am 4. März 2027 als belegt."
+},
+{
+"name": "Bayreuth",
+"slug": "bayreuth",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Bayreuth",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK die Kontingente für den 4. März und den 8. April 2027 als belegt."
+},
+{
+"name": "Coburg",
+"slug": "coburg",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Coburg",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK die Kontingente für den 4. März und den 8. April 2027 als belegt."
+},
+{
+"name": "Dortmund",
+"slug": "dortmund",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Dortmund",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK die Kontingente für den 4. März und den 8. April 2027 als belegt."
+},
+{
+"name": "Erfurt",
+"slug": "erfurt",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Erfurt",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK das Kontingent für den Termin am 4. März 2027 als belegt."
+},
+{
+"name": "Hannover",
+"slug": "hannover",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Hannover",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK die Kontingente für den 4. März und den 8. April 2027 als belegt."
+},
+{
+"name": "Halle",
+"slug": "halle",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Halle"
+},
+{
+"name": "Bremen",
+"slug": "bremen",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Bremen",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK das Kontingent für den Termin am 4. März 2027 als belegt."
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Hamburg"
+},
+{
+"name": "Heilbronn",
+"slug": "heilbronn",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Heilbronn",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK die Kontingente für den 4. März und den 8. April 2027 als belegt."
+},
+{
+"name": "Rostock",
+"slug": "rostock",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Rostock",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK das Kontingent für den 4. März 2027 als belegt und nannte als weiteren Anmeldestart den 8. Januar 2027 um 8 Uhr."
+},
+{
+"name": "Köln",
+"slug": "koln",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Koeln",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK das Kontingent für den 4. März 2027 als belegt und nannte als weiteren Anmeldestart den 8. Januar 2027 um 10 Uhr."
+},
+{
+"name": "Kiel",
+"slug": "kiel",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Kiel",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK das Kontingent für den Termin am 4. März 2027 als belegt."
+},
+{
+"name": "Koblenz",
+"slug": "koblenz",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Koblenz",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK die Kontingente für den 4. März und den 8. April 2027 als belegt."
+},
+{
+"name": "Kassel",
+"slug": "kassel",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Kassel"
+},
+{
+"name": "Mannheim",
+"slug": "mannheim",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Mannheim",
+"fact": "Im Dezember 2026 nannte das Prüfungsportal der IHK den 7. Januar 2027 um 9 Uhr als Beginn der Anmeldung. Die Prüfung findet in Wiesloch statt."
+},
+{
+"name": "Münster",
+"slug": "munster",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Muenster",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK das Kontingent für den Termin am 4. März 2027 als belegt."
+},
+{
+"name": "Osnabrück",
+"slug": "osnabruck",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Osnabrueck",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK das Kontingent für den 4. März 2027 als belegt und nannte als weiteren Anmeldestart den 8. Januar 2027 um 8 Uhr."
+},
+{
+"name": "Passau",
+"slug": "passau",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Passau",
+"fact": "Ende Dezember 2026 meldete das Prüfungsportal der IHK für den Termin am 4. März 2027 nur noch wenige freie Plätze."
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Stuttgart",
+"fact": "Im Dezember 2026 kündigte die IHK an, die Anmeldung für die Prüfung am 4. und 5. März 2027 etwa Mitte Januar 2027 zu öffnen."
+},
+{
+"name": "Wuppertal",
+"slug": "wuppertal",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Wuppertal",
+"fact": "Im Dezember 2026 nannte das Prüfungsportal der IHK den 7. Januar 2027 um 10 Uhr als Beginn der Anmeldung."
+},
+{
+"name": "Würzburg",
+"slug": "wurzburg",
+"country": "Германия",
+"url": "https://www.versicherungsfachmann-ihk.de/IHK/Wuerzburg",
+"fact": "Ende Dezember 2026 zeigte das Prüfungsportal der IHK das Kontingent für den Termin am 4. März 2027 als belegt."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sachkundepruefung-34a",
+"lang": "de",
+"h1": "Sachkundeprüfung § 34a in {city}",
+"place": "IHK {city}",
+"service": "Sachkundeprüfung Bewachungsgewerbe § 34a",
+"release": "Die IHK veröffentlicht feste Prüfungstermine für das Jahr, und die Anmeldung läuft online bis etwa einen Monat vor der Prüfung. Zugelassen werden nur Personen aus dem Bezirk der jeweiligen IHK.",
+"portal_url": "https://ihk-bonn.de/berufsbildung-und-fachkraeftesicherung/weiterbildung/sachkundepruefung-im-bewachungsgewerbe-nach-34-a-1-1",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен охранника (§ 34a GewO)",
+"ru_client": "Будущие охранники, живущие или работающие в округе палаты",
+"ru_scarcity": "Полных дат не видели. Бонн ограничивает приём своим округом из-за высокого спроса, Шверин — из-за нехватки мощности (страницы читаны в декабре 2026).",
+"ru_blockers": "Берут только людей из округа палаты — проверить адрес клиента до заказа. Вход не указан, остаток мест на портале не виден. Правил о записи третьими лицами не нашли.",
+"profit": 2,
+"cities": [
+{
+"name": "Bonn",
+"slug": "bonn",
+"country": "Германия",
+"url": "https://tibros-online8.de/110/tibrosPP/PP_teilnehmer.jsp",
+"fact": "Im Dezember 2026 schrieb die IHK, dass sie wegen der hohen Nachfrage nur Teilnehmer aus dem eigenen Bezirk zulässt."
+},
+{
+"name": "Schwerin",
+"slug": "schwerin",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/schwerin/anmeldung/bgp",
+"fact": "Im Dezember 2026 schrieb die IHK, dass sie wegen begrenzter Kapazitäten nur Teilnehmer aus dem eigenen Bezirk zulässt."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gefahrgutbeauftragtenpruefung",
+"lang": "de",
+"h1": "Gefahrgutbeauftragtenprüfung in {city}",
+"place": "IHK {city}",
+"service": "Prüfung für Gefahrgutbeauftragte",
+"release": "Die IHK veröffentlicht feste Prüfungstermine für das Jahr, und die Anmeldung läuft online.",
+"portal_url": "https://www.ihk.de/koeln/hauptnavigation/weiterbildung/fortbildungspruefungen/gefahrgutbeauftragte-5029546",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен уполномоченного по опасным грузам",
+"ru_client": "Сотрудники логистики и промышленности, которым нужен или кончается сертификат",
+"ru_scarcity": "Дефицит не проверен: полных дат на 2027 год не видели; Кёльн предупреждает, что даты могут заполниться до срока, в Берлине все шесть дат 27.12.2026 были открыты.",
+"ru_blockers": "Дюссельдорф прямо запрещает регистрировать другого человека: клиент записывается сам. Берлин — только как частное лицо со своей почтой, учётная запись IHK. Дюссельдорф: ссылку из письма открыть за 24 часа. Кёльн: места по порядку записи, срок около шести недель до экзамена.",
+"profit": 2,
+"cities": [
+{
+"name": "Köln",
+"slug": "koln",
+"country": "Германия",
+"url": "https://www.ihk.de/koeln/hauptnavigation/weiterbildung/fortbildungspruefungen/anmeldung-zur-gefahrgutbeauftragtenpruefung-5403964",
+"fact": "Im Dezember 2026 wies die IHK darauf hin, dass die Plätze begrenzt sind und Termine schon vor Anmeldeschluss ausgebucht sein können."
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/berlin/anmeldung/gbp?luxAppHeader=none"
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dusseldorf",
+"fact": "Die IHK veröffentlicht feste Prüfungstermine für das Jahr, und die Anmeldung läuft online. Die IHK Düsseldorf erlaubt es nicht, eine andere Person anzumelden: Jeder Teilnehmer muss sich über das Anmeldeportal selbst anmelden."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fischerpruefung",
+"lang": "de",
+"h1": "Fischerprüfung in {city}",
+"place": "Untere Fischereibehörde {city}",
+"service": "Fischerprüfung",
+"release": "Für jede Prüfung gibt es einen festen Anmeldezeitraum, und die Anmeldung läuft über das Online-Formular der Stadt. Einwohner der Stadt haben Vorrang; andere Bewerber aus Nordrhein-Westfalen brauchen eine Ausnahmegenehmigung und erhalten nur Restplätze.",
+"portal_url": "https://www.stadt-koeln.de/service/produkte/00309/index.html",
+"ru_office": "Рыболовное ведомство города",
+"ru_service": "Экзамен рыболова",
+"ru_client": "Жители Кёльна, которым нужны рыболовные права",
+"ru_scarcity": "Экзамен 1–3 декабря 2026 был заполнен (сайт города, по выдержке поиска; на живой странице строки уже нет). На 2027 год полных дат не отмечено.",
+"ru_blockers": "Экзамены 21–24.06.2027 (запись до 24.05) и 06–09.12.2027 (запись 01.07–08.11). Форма не открылась программе — проверить, нужен ли вход. Не жителям Кёльна нужно исключение. Правил о третьих лицах не нашли.",
+"profit": 3,
+"cities": [
+{
+"name": "Köln",
+"slug": "koln",
+"country": "Германия",
+"url": "https://formular-server.de/Koeln_FS/findform?shortname=67-F02AnmFischerPr&formtecid=3&areashortname=koeln_html",
+"fact": "Die Prüfung Anfang Dezember 2026 war nach Angaben der Stadt ausgebucht. Einwohner der Stadt haben Vorrang; andere Bewerber aus Nordrhein-Westfalen brauchen eine Ausnahmegenehmigung und erhalten nur Restplätze.",
+"source": "https://www.stadt-koeln.de/service/produkte/00309/index.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "schulanmeldung-weiterfuehrende-schule",
+"lang": "de",
+"h1": "Schulanmeldung weiterführende Schule {city} Termin",
+"place": "Weiterführende Schulen in {city}",
+"service": "Anmeldung an weiterführender Schule",
+"release": "Die Anmeldung findet vom 8. bis 11. März 2027 persönlich an der gewählten Schule statt, an der Geschwister-Scholl-Schule am 8. und 9. März. Laut Stadt werden die Zeitfenster über die Website der jeweiligen Schule vergeben.",
+"portal_url": "https://www.heidelberg.de/termine",
+"ru_office": "Гимназии и общие школы города (Bunsen, Hölderlin, Helmholtz, Kurfürst-Friedrich, IGH, Waldparkschule, Geschwister-Scholl)",
+"ru_service": "Время для личной подачи ребёнка в среднюю школу",
+"ru_client": "Родители четвероклассников",
+"ru_scarcity": "Дефицит не проверен; сезонная запись, 8–11 марта 2027. Время — это только визит, а не место в школе.",
+"ru_blockers": "Календари самих школ не открывались: до первого заказа найти форму на сайте школы, проверить вход и правила о записи другим лицом, уточнить учебный год.",
+"profit": 1,
+"cities": [
+{
+"name": "Heidelberg",
+"slug": "heidelberg",
+"country": "Германия",
+"url": "https://www.heidelberg.de/termine"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-taxi-mietwagen",
+"lang": "de",
+"h1": "Fachkundeprüfung Taxi und Mietwagen {city}",
+"place": "Industrie- und Handelskammer (IHK), {city}",
+"service": "Fachkundeprüfung Taxi und Mietwagen",
+"release": "Die IHK veröffentlicht ihre Prüfungstermine mit der Zahl der freien Plätze im gemeinsamen Online-Anmeldeportal der Kammern. Dort meldet man sich für einen bestimmten Termin an. Viele Kammern prüfen nur Bewerber aus ihrem eigenen Bezirk.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammern",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на право вести такси и прокат машин с водителем",
+"ru_client": "Будущие владельцы такси и фирм по перевозке пассажиров",
+"ru_scarcity": "По данным портала на 27.12.2026 полных дат нет; тесно в Дрездене (4 из 12), Фленсбурге (5 из 15), Франкфурте (8 из 30), Билефельде (13 из 60). В ряде городов первая дата — апрель или май 2027. Нехватка не доказана.",
+"ru_blockers": "Подтверждение по ссылке из письма (в Шверине и Хагене — за 24 часа). Многие палаты берут только жителей округа: Бремен 24 мая — только Бремен и Бремерхафен, Шверину нужна справка от своей палаты. Фрайбург: письменная часть 19 января — в Оффенбурге. Место экзамена сверять с порталом. Правило о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Soest",
+"slug": "soest",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/arnsberg/anmeldung/tax"
+},
+{
+"name": "Aschaffenburg",
+"slug": "aschaffenburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/aschaffenburg/anmeldung/tax"
+},
+{
+"name": "Bielefeld",
+"slug": "bielefeld",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/bielefeld/anmeldung/tax",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 26. Januar 2027 noch 13 von 60 Plätzen frei."
+},
+{
+"name": "Braunschweig",
+"slug": "braunschweig",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/braunschweig/anmeldung/tax"
+},
+{
+"name": "Bremen",
+"slug": "bremen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/bremen/anmeldung/tax",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der IHK vor April 2027 kein Termin buchbar."
+},
+{
+"name": "Chemnitz",
+"slug": "chemnitz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/chemnitz/anmeldung/tax",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der IHK vor April 2027 kein Termin buchbar."
+},
+{
+"name": "Flensburg",
+"slug": "flensburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/flensburg/anmeldung/tax",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 20. Januar 2027 noch 5 von 15 Plätzen frei."
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/frankfurt-am-main/anmeldung/tax",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 16. März 2027 noch 8 von 30 Plätzen frei."
+},
+{
+"name": "Freiburg",
+"slug": "freiburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/sudlicher-oberrhein/anmeldung/tax"
+},
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dresden/anmeldung/tax",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 14. Januar 2027 noch 4 von 12 Plätzen frei."
+},
+{
+"name": "Erfurt",
+"slug": "erfurt",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/erfurt/anmeldung/tax"
+},
+{
+"name": "Lüneburg",
+"slug": "luneburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/luneburg-wolfsburg/anmeldung/tax",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der IHK der erste buchbare Termin erst am 20. Mai 2027, mit nur 6 Plätzen insgesamt."
+},
+{
+"name": "Mainz",
+"slug": "mainz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/rheinhessen/anmeldung/tax",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der IHK vor April 2027 kein Termin buchbar."
+},
+{
+"name": "Gera",
+"slug": "gera",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/gera/anmeldung/tax"
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/munchen/anmeldung/tax"
+},
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/leipzig/anmeldung/tax"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/region-stuttgart/anmeldung/tax",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der IHK vor April 2027 kein Termin buchbar."
+},
+{
+"name": "Schwerin",
+"slug": "schwerin",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/schwerin/anmeldung/tax"
+},
+{
+"name": "Suhl",
+"slug": "suhl",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/suhl/anmeldung/tax"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-gueterkraftverkehr",
+"lang": "de",
+"h1": "Fachkundeprüfung Güterkraftverkehr {city}",
+"place": "Industrie- und Handelskammer (IHK), {city}",
+"service": "Fachkundeprüfung Güterkraftverkehr",
+"release": "Die IHK veröffentlicht ihre Prüfungstermine mit der Zahl der freien Plätze im gemeinsamen Online-Anmeldeportal der Kammern. Dort meldet man sich für einen bestimmten Termin an.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammern",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на право вести фирму грузоперевозок",
+"ru_client": "Будущие владельцы и управляющие фирм грузоперевозок",
+"ru_scarcity": "По данным портала на 27.12.2026 на ближайшие даты мало мест: Карлсруэ 2 из 12, Люнебург 2 из 10, Гера 2 из 8, Зуль 2 из 5, Хемниц 2 из 6, Бохум 3 из 13, Ройтлинген 3 из 8. Полных дат не видели, следующие почти пустые.",
+"ru_blockers": "Учётная запись портала нужна в Билефельде, Лейпциге и Регенсбурге. Карлсруэ: заполнить может другой человек, но нужна почта самого экзаменуемого и подтверждение за 24 часа, иностранные адреса не берут, только жители округа. Вюрцбург: загрузить подписанную доверенность. Место экзамена сверять с порталом.",
+"profit": 2,
+"cities": [
+{
+"name": "Aschaffenburg",
+"slug": "aschaffenburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/aschaffenburg/anmeldung/gkv"
+},
+{
+"name": "Bielefeld",
+"slug": "bielefeld",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/bielefeld/anmeldung/gkv"
+},
+{
+"name": "Bochum",
+"slug": "bochum",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/bochum/anmeldung/gkv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 26. Februar 2027 noch 3 von 13 Plätzen frei."
+},
+{
+"name": "Braunschweig",
+"slug": "braunschweig",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/braunschweig/anmeldung/gkv"
+},
+{
+"name": "Bremen",
+"slug": "bremen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/bremen/anmeldung/gkv"
+},
+{
+"name": "Detmold",
+"slug": "detmold",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/lippe-zu-detmold/anmeldung/gkv"
+},
+{
+"name": "Chemnitz",
+"slug": "chemnitz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/chemnitz/anmeldung/gkv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 8. April 2027 noch 2 von 6 Plätzen frei."
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/frankfurt-am-main/anmeldung/gkv"
+},
+{
+"name": "Freiburg",
+"slug": "freiburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/sudlicher-oberrhein/anmeldung/gkv"
+},
+{
+"name": "Gießen",
+"slug": "giessen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/giessen-friedberg/anmeldung/gkv"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hamburg/anmeldung/gkv",
+"fact": "Ende Dezember 2026 war der erste buchbare Termin laut Anmeldeportal der Kammer erst am 16. Juni 2027."
+},
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/karlsruhe/anmeldung/gkv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 23. Februar 2027 noch 2 von 12 Plätzen frei."
+},
+{
+"name": "Lüneburg",
+"slug": "luneburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/luneburg-wolfsburg/anmeldung/gkv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 4. März 2027 noch 2 von 10 Plätzen frei."
+},
+{
+"name": "Mannheim",
+"slug": "mannheim",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/rhein-neckar/anmeldung/gkv"
+},
+{
+"name": "Gera",
+"slug": "gera",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/gera/anmeldung/gkv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 10. Februar 2027 noch 2 von 8 Plätzen frei."
+},
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dresden/anmeldung/gkv"
+},
+{
+"name": "Erfurt",
+"slug": "erfurt",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/erfurt/anmeldung/gkv"
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/munchen/anmeldung/gkv"
+},
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/leipzig/anmeldung/gkv"
+},
+{
+"name": "Passau",
+"slug": "passau",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/passau/anmeldung/gkv"
+},
+{
+"name": "Regensburg",
+"slug": "regensburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/regensburg/anmeldung/gkv"
+},
+{
+"name": "Reutlingen",
+"slug": "reutlingen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/reutlingen/anmeldung/gkv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 4. März 2027 noch 3 von 8 Plätzen frei."
+},
+{
+"name": "Magdeburg",
+"slug": "magdeburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/magdeburg/anmeldung/gkv"
+},
+{
+"name": "Stade",
+"slug": "stade",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/elbe-weser/anmeldung/gkv"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/region-stuttgart/anmeldung/gkv"
+},
+{
+"name": "Würzburg",
+"slug": "wurzburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/wurzburg-schweinfurt/anmeldung/gkv"
+},
+{
+"name": "Schwerin",
+"slug": "schwerin",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/schwerin/anmeldung/gkv"
+},
+{
+"name": "Suhl",
+"slug": "suhl",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/suhl/anmeldung/gkv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 2. März 2027 noch 2 von 5 Plätzen frei."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-omnibusverkehr",
+"lang": "de",
+"h1": "Fachkundeprüfung Omnibusverkehr {city}",
+"place": "Industrie- und Handelskammer (IHK), {city}",
+"service": "Fachkundeprüfung Omnibusverkehr",
+"release": "Die IHK veröffentlicht ihre Prüfungstermine mit der Zahl der freien Plätze im gemeinsamen Online-Anmeldeportal der Kammern. Dort meldet man sich für einen bestimmten Termin an.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammern",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на право вести автобусную фирму",
+"ru_client": "Будущие владельцы и управляющие автобусных фирм",
+"ru_scarcity": "По данным портала на 27.12.2026: Ахен 1 из 3, Гамбург 1 из 3, Штаде 1 из 3, Ганновер 4 из 8. Полных дат не видели; группы крошечные, спрос мал.",
+"ru_blockers": "Учётная запись портала нужна в Берлине, Билефельде и Регенсбурге. Формы Билефельда, Мюнхена и Штутгарта предусматривают запись третьим лицом. Место экзамена и требование жить в округе сверять с порталом.",
+"profit": 2,
+"cities": [
+{
+"name": "Aachen",
+"slug": "aachen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/aachen/anmeldung/bus",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der IHK für die Prüfung am 18. Januar 2027 noch 1 von 3 Plätzen frei."
+},
+{
+"name": "Aschaffenburg",
+"slug": "aschaffenburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/aschaffenburg/anmeldung/bus"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/berlin/anmeldung/bus"
+},
+{
+"name": "Bielefeld",
+"slug": "bielefeld",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/bielefeld/anmeldung/bus"
+},
+{
+"name": "Braunschweig",
+"slug": "braunschweig",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/braunschweig/anmeldung/bus"
+},
+{
+"name": "Detmold",
+"slug": "detmold",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/lippe-zu-detmold/anmeldung/bus"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/frankfurt-am-main/anmeldung/bus"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hamburg/anmeldung/bus",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der Kammer für die Prüfung am 7. April 2027 noch 1 von 3 Plätzen frei."
+},
+{
+"name": "Hannover",
+"slug": "hannover",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hannover/anmeldung/bus",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 10. März 2027 noch 4 von 8 Plätzen frei."
+},
+{
+"name": "Lüneburg",
+"slug": "luneburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/luneburg-wolfsburg/anmeldung/bus"
+},
+{
+"name": "Gera",
+"slug": "gera",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/gera/anmeldung/bus"
+},
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dresden/anmeldung/bus"
+},
+{
+"name": "Erfurt",
+"slug": "erfurt",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/erfurt/anmeldung/bus"
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/munchen/anmeldung/bus"
+},
+{
+"name": "Passau",
+"slug": "passau",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/passau/anmeldung/bus"
+},
+{
+"name": "Regensburg",
+"slug": "regensburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/regensburg/anmeldung/bus"
+},
+{
+"name": "Stade",
+"slug": "stade",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/elbe-weser/anmeldung/bus",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der IHK für die Prüfung am 16. Februar 2027 noch 1 von 3 Plätzen frei."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sachkundepruefung-34a",
+"lang": "de",
+"h1": "Sachkundeprüfung § 34a {city}",
+"place": "Industrie- und Handelskammer (IHK), {city}",
+"service": "Sachkundeprüfung § 34a GewO",
+"release": "Die IHK veröffentlicht ihre Prüfungstermine mit der Zahl der freien Plätze im gemeinsamen Online-Anmeldeportal der Kammern. Dort meldet man sich für einen bestimmten Termin an. Die Prüfung besteht aus einem schriftlichen und einem mündlichen Teil.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammern",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен охранника § 34a GewO (письменный и устный)",
+"ru_client": "Охранники, которым для работы нужен полный экзамен",
+"ru_scarcity": "По данным портала на 27.12.2026 полных дат нет, но первый полный экзамен часто через 2–5 месяцев: Дрезден 28.01 (9 из 50), Штутгарт 05.03 (13 из 60), Мюнхен 18.03, Франкфурт 28.04 (21 из 60), Трир 20.05.",
+"ru_blockers": "Учётная запись портала нужна в Лейпциге и Регенсбурге. Лар: там только устная часть, письменная — в Оффенбурге. Вайден записывается через палату Регенсбурга (нужна запись портала). Правило о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/frankfurt-am-main/anmeldung/bgp",
+"fact": "Ende Dezember 2026 war die erste buchbare vollständige Prüfung laut Anmeldeportal der IHK erst am 28. April 2027, mit 21 von 60 freien Plätzen."
+},
+{
+"name": "Lahr",
+"slug": "lahr",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/sudlicher-oberrhein/anmeldung/bgp",
+"fact": "In Lahr findet nur der mündliche Teil der Prüfung statt, der schriftliche Teil wird in Offenburg abgelegt."
+},
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dresden/anmeldung/bgp",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 28. Januar 2027 noch 9 von 50 Plätzen frei."
+},
+{
+"name": "Erfurt",
+"slug": "erfurt",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/erfurt/anmeldung/bgp"
+},
+{
+"name": "Lüneburg",
+"slug": "luneburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/luneburg-wolfsburg/anmeldung/bgp",
+"fact": "Ende Dezember 2026 war die erste buchbare vollständige Prüfung laut Anmeldeportal der IHK am 18. März 2027, mit 9 von 16 freien Plätzen."
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/munchen/anmeldung/bgp",
+"fact": "Ende Dezember 2026 war die erste buchbare vollständige Prüfung laut Anmeldeportal der IHK am 18. März 2027, mit 39 von 100 freien Plätzen."
+},
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/leipzig/anmeldung/bgp"
+},
+{
+"name": "Regensburg",
+"slug": "regensburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/regensburg/anmeldung/bgp"
+},
+{
+"name": "Weiden in der Oberpfalz",
+"slug": "weiden-in-der-oberpfalz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/regensburg/anmeldung/bgp",
+"fact": "Ende Dezember 2026 war die erste buchbare vollständige Prüfung laut Anmeldeportal der IHK am 11. März 2027, mit 10 von 20 freien Plätzen."
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/region-stuttgart/anmeldung/bgp",
+"fact": "Ende Dezember 2026 war die erste buchbare vollständige Prüfung laut Anmeldeportal der IHK am 5. März 2027, mit 13 von 60 freien Plätzen."
+},
+{
+"name": "Trier",
+"slug": "trier",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/trier/anmeldung/bgp",
+"fact": "Ende Dezember 2026 war die erste buchbare vollständige Prüfung laut Anmeldeportal der IHK erst am 20. Mai 2027."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "unterrichtung-34a",
+"lang": "de",
+"h1": "Unterrichtung § 34a Bewachungsgewerbe {city}",
+"place": "Industrie- und Handelskammer (IHK), {city}",
+"service": "Unterrichtung § 34a GewO",
+"release": "Die IHK veröffentlicht ihre Unterrichtungstermine mit der Zahl der freien Plätze im gemeinsamen Online-Anmeldeportal der Kammern. Dort meldet man sich für einen bestimmten Termin an.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammern",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Обязательный курс охранника § 34a GewO",
+"ru_client": "Те, кто идёт работать в охрану, и охранные фирмы",
+"ru_scarcity": "По данным портала на 27.12.2026 на ближайшие курсы мало мест: Люнебург 2 из 15, Трир 3 из 25, Фрайбург 4 из 20, Пассау 4 из 25; следующие курсы почти пустые. Полных курсов не видели.",
+"ru_blockers": "Учётная запись портала нужна в Лейпциге и Регенсбурге. Формы не открывались: перед первым заказом пройти форму до конца. Правило о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Arnsberg",
+"slug": "arnsberg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/arnsberg/anmeldung/bgu"
+},
+{
+"name": "Dortmund",
+"slug": "dortmund",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dortmund/anmeldung/bgu"
+},
+{
+"name": "Chemnitz",
+"slug": "chemnitz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/chemnitz/anmeldung/bgu"
+},
+{
+"name": "Flensburg",
+"slug": "flensburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/flensburg/anmeldung/bgu"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/frankfurt-am-main/anmeldung/bgu"
+},
+{
+"name": "Freiburg",
+"slug": "freiburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/sudlicher-oberrhein/anmeldung/bgu",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für den Kurs ab 25. Januar 2027 noch 4 von 20 Plätzen frei."
+},
+{
+"name": "Hagen",
+"slug": "hagen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hagen/anmeldung/bgu"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hamburg/anmeldung/bgu"
+},
+{
+"name": "Hannover",
+"slug": "hannover",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hannover/anmeldung/bgu"
+},
+{
+"name": "Heilbronn",
+"slug": "heilbronn",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/heilbronn-franken/anmeldung/bgu"
+},
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dresden/anmeldung/bgu"
+},
+{
+"name": "Lüneburg",
+"slug": "luneburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/luneburg-wolfsburg/anmeldung/bgu",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für den Kurs ab 11. Januar 2027 noch 2 von 15 Plätzen frei."
+},
+{
+"name": "Mannheim",
+"slug": "mannheim",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/rhein-neckar/anmeldung/bgu"
+},
+{
+"name": "Nürnberg",
+"slug": "nurnberg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/nurnberg/anmeldung/bgu"
+},
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/leipzig/anmeldung/bgu"
+},
+{
+"name": "Passau",
+"slug": "passau",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/passau/anmeldung/bgu",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für den Kurs ab 18. Januar 2027 noch 4 von 25 Plätzen frei."
+},
+{
+"name": "Regensburg",
+"slug": "regensburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/regensburg/anmeldung/bgu"
+},
+{
+"name": "Trier",
+"slug": "trier",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/trier/anmeldung/bgu",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für den Kurs ab 18. Februar 2027 noch 3 von 25 Plätzen frei."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "pruefung-zertifizierter-verwalter",
+"lang": "de",
+"h1": "Prüfung zertifizierter Verwalter {city}",
+"place": "Industrie- und Handelskammer (IHK), {city}",
+"service": "Prüfung zertifizierter Verwalter (WEG)",
+"release": "Die IHK veröffentlicht ihre Prüfungstermine mit der Zahl der freien Plätze im gemeinsamen Online-Anmeldeportal der Kammern. Dort meldet man sich für einen bestimmten Termin an.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammern",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен управляющего жилыми домами, § 26a WEG",
+"ru_client": "Управляющие жильём и фирмы по управлению домами",
+"ru_scarcity": "По данным портала на 27.12.2026: Гера 3 из 10, Хайльбронн 7 из 22, Берлин 16 из 50 (единственная дата), Штутгарт 20 из 40. Полных дат не видели.",
+"ru_blockers": "Учётная запись портала нужна в Берлине, Лейпциге и Регенсбурге; подтверждение по ссылке из письма. Место экзамена сверять с порталом. Правило о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/berlin/anmeldung/weg",
+"fact": "Ende Dezember 2026 zeigte das Anmeldeportal der IHK nur einen Termin, den 28. Januar 2027, mit 16 von 50 freien Plätzen."
+},
+{
+"name": "Braunschweig",
+"slug": "braunschweig",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/braunschweig/anmeldung/weg"
+},
+{
+"name": "Bremen",
+"slug": "bremen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/bremen/anmeldung/weg"
+},
+{
+"name": "Freiburg",
+"slug": "freiburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/sudlicher-oberrhein/anmeldung/weg"
+},
+{
+"name": "Heilbronn",
+"slug": "heilbronn",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/heilbronn-franken/anmeldung/weg",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 29. April 2027 noch 7 von 22 Plätzen frei."
+},
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dresden/anmeldung/weg"
+},
+{
+"name": "Gera",
+"slug": "gera",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/gera/anmeldung/weg",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 16. Februar 2027 noch 3 von 10 Plätzen frei."
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/munchen/anmeldung/weg"
+},
+{
+"name": "Leipzig",
+"slug": "leipzig",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/leipzig/anmeldung/weg"
+},
+{
+"name": "Regensburg",
+"slug": "regensburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/regensburg/anmeldung/weg"
+},
+{
+"name": "Magdeburg",
+"slug": "magdeburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/magdeburg/anmeldung/weg"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/region-stuttgart/anmeldung/weg"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sachkenntnispruefung-freiverkaeufliche-arzneimittel",
+"lang": "de",
+"h1": "Prüfung freiverkäufliche Arzneimittel {city}",
+"place": "Industrie- und Handelskammer (IHK), {city}",
+"service": "Sachkenntnisprüfung freiverkäufliche Arzneimittel",
+"release": "Die IHK veröffentlicht ihre Prüfungstermine mit der Zahl der freien Plätze im gemeinsamen Online-Anmeldeportal der Kammern. Dort meldet man sich für einen bestimmten Termin an.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammern",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на продажу безрецептурных лекарств, § 50 AMG",
+"ru_client": "Продавцы и владельцы магазинов, аптечных рынков",
+"ru_scarcity": "По данным портала на 27.12.2026: Регенсбург 10 из 50, Гиссен 10 из 31, Штутгарт 15 из 40, Кобленц 12 из 28. Полных дат не видели, нехватка слабая.",
+"ru_blockers": "Учётная запись портала нужна в Берлине, Лейпциге и Регенсбурге. Правило о третьих лицах не найдено; место экзамена сверять с порталом.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/berlin/anmeldung/amp"
+},
+{
+"name": "Braunschweig",
+"slug": "braunschweig",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/braunschweig/anmeldung/amp"
+},
+{
+"name": "Chemnitz",
+"slug": "chemnitz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/chemnitz/anmeldung/amp"
+},
+{
+"name": "Gießen",
+"slug": "giessen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/giessen-friedberg/anmeldung/amp",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 2. Februar 2027 noch 10 von 31 Plätzen frei."
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hamburg/anmeldung/amp"
+},
+{
+"name": "Koblenz",
+"slug": "koblenz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/koblenz/anmeldung/amp",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 19. Januar 2027 noch 12 von 28 Plätzen frei."
+},
+{
+"name": "Lüneburg",
+"slug": "luneburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/luneburg-wolfsburg/anmeldung/amp"
+},
+{
+"name": "Passau",
+"slug": "passau",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/passau/anmeldung/amp"
+},
+{
+"name": "Regensburg",
+"slug": "regensburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/regensburg/anmeldung/amp",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 24. Februar 2027 noch 10 von 50 Plätzen frei."
+},
+{
+"name": "Reutlingen",
+"slug": "reutlingen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/reutlingen/anmeldung/amp"
+},
+{
+"name": "Magdeburg",
+"slug": "magdeburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/magdeburg/anmeldung/amp"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/region-stuttgart/anmeldung/amp",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 25. Januar 2027 noch 15 von 40 Plätzen frei."
+},
+{
+"name": "Würzburg",
+"slug": "wurzburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/wurzburg-schweinfurt/anmeldung/amp"
+},
+{
+"name": "Neubrandenburg",
+"slug": "neubrandenburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/neubrandenburg/anmeldung/amp"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sachkundepruefung-34i",
+"lang": "de",
+"h1": "Sachkundeprüfung § 34i {city}",
+"place": "Industrie- und Handelskammer (IHK), {city}",
+"service": "Sachkundeprüfung Immobiliardarlehensvermittler § 34i",
+"release": "Die IHK veröffentlicht ihre Prüfungstermine mit der Zahl der freien Plätze im gemeinsamen Online-Anmeldeportal der Kammern. Dort meldet man sich für einen bestimmten Termin an.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammern",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен посредника по ипотеке, § 34i GewO",
+"ru_client": "Посредники по ипотечным кредитам",
+"ru_scarcity": "По данным портала на 27.12.2026 на сессию 09.03.2027: Дюссельдорф 3 из 15, Киль 5 из 14, Берлин 6 из 12, Кобленц 9 из 25. Полных дат не видели.",
+"ru_blockers": "Учётная запись портала нужна в Берлине, Дюссельдорфе, Франкфурте и Регенсбурге. Правило о третьих лицах не найдено; место экзамена сверять с порталом.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/berlin/anmeldung/idv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 9. März 2027 noch 6 von 12 Plätzen frei."
+},
+{
+"name": "Düsseldorf",
+"slug": "dusseldorf",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dusseldorf/anmeldung/idv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 9. März 2027 noch 3 von 15 Plätzen frei."
+},
+{
+"name": "Heilbronn",
+"slug": "heilbronn",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/heilbronn-franken/anmeldung/idv"
+},
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/karlsruhe/anmeldung/idv"
+},
+{
+"name": "Kiel",
+"slug": "kiel",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/kiel/anmeldung/idv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 9. März 2027 noch 5 von 14 Plätzen frei."
+},
+{
+"name": "Koblenz",
+"slug": "koblenz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/koblenz/anmeldung/idv",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 9. März 2027 noch 9 von 25 Plätzen frei."
+},
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dresden/anmeldung/idv"
+},
+{
+"name": "Erfurt",
+"slug": "erfurt",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/erfurt/anmeldung/idv"
+},
+{
+"name": "Reutlingen",
+"slug": "reutlingen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/reutlingen/anmeldung/idv"
+},
+{
+"name": "Wiesbaden",
+"slug": "wiesbaden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/wiesbaden/anmeldung/idv"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sachkundepruefung-34f",
+"lang": "de",
+"h1": "Sachkundeprüfung § 34f {city}",
+"place": "Industrie- und Handelskammer (IHK), {city}",
+"service": "Sachkundeprüfung Finanzanlagenfachmann § 34f",
+"release": "Die IHK veröffentlicht ihre Prüfungstermine mit der Zahl der freien Plätze im gemeinsamen Online-Anmeldeportal der Kammern. Dort meldet man sich für einen bestimmten Termin an.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammern",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен посредника по финансовым вложениям, § 34f GewO",
+"ru_client": "Посредники по вложениям и финансовые консультанты",
+"ru_scarcity": "По данным портала на 27.12.2026: Ройтлинген 4 из 15, Эрфурт 5 из 15, Мюнхен 14 из 45 (единственная дата), Висбаден 9 из 24. В большинстве остальных городов мест много, полных дат нет.",
+"ru_blockers": "Учётная запись портала нужна во Франкфурте и Регенсбурге. Даты Нойбранденбурга не прочитаны. Правило о третьих лицах не найдено; место экзамена сверять с порталом.",
+"profit": 2,
+"cities": [
+{
+"name": "Bielefeld",
+"slug": "bielefeld",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/bielefeld/anmeldung/fav"
+},
+{
+"name": "Chemnitz",
+"slug": "chemnitz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/chemnitz/anmeldung/fav"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/frankfurt-am-main/anmeldung/fav"
+},
+{
+"name": "Hannover",
+"slug": "hannover",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/hannover/anmeldung/fav"
+},
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/karlsruhe/anmeldung/fav"
+},
+{
+"name": "Koblenz",
+"slug": "koblenz",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/koblenz/anmeldung/fav"
+},
+{
+"name": "Erfurt",
+"slug": "erfurt",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/erfurt/anmeldung/fav",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 27. Januar 2027 noch 5 von 15 Plätzen frei."
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/munchen/anmeldung/fav",
+"fact": "Ende Dezember 2026 zeigte das Anmeldeportal der IHK nur einen Termin, den 27. Januar 2027, mit 14 von 45 freien Plätzen."
+},
+{
+"name": "Regensburg",
+"slug": "regensburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/regensburg/anmeldung/fav"
+},
+{
+"name": "Reutlingen",
+"slug": "reutlingen",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/reutlingen/anmeldung/fav",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 17. März 2027 noch 4 von 15 Plätzen frei."
+},
+{
+"name": "Magdeburg",
+"slug": "magdeburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/magdeburg/anmeldung/fav"
+},
+{
+"name": "Stuttgart",
+"slug": "stuttgart",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/region-stuttgart/anmeldung/fav"
+},
+{
+"name": "Wiesbaden",
+"slug": "wiesbaden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/wiesbaden/anmeldung/fav",
+"fact": "Ende Dezember 2026 waren laut Anmeldeportal der IHK für die Prüfung am 17. März 2027 noch 9 von 24 Plätzen frei."
+},
+{
+"name": "Neubrandenburg",
+"slug": "neubrandenburg",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/neubrandenburg/anmeldung/fav"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "wohngeld-termin",
+"lang": "de",
+"h1": "Wohngeld Termin {city}",
+"place": "Wohngeldstelle {city}",
+"service": "Termin bei der Wohngeldstelle",
+"release": "Termine bei der Wohngeldstelle werden online über das Terminsystem der Stadt vergeben, das im Serviceportal Bremen verlinkt ist.",
+"portal_url": "https://www.service.bremen.de/sixcms/detail.php?gsid=bremen134.c.201782.de",
+"ru_office": "Отдел жилищных пособий города (Wohngeld)",
+"ru_service": "Приём по жилищному пособию",
+"ru_client": "Жители с небольшим доходом",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Календарь termin.bremen.de у нас не открылся: проверить вход, свободные даты и правила о записи другим лицом.",
+"profit": 2,
+"cities": [
+{
+"name": "Bremen",
+"slug": "bremen",
+"country": "Германия",
+"url": "https://termin.bremen.de/termine/select2?md=55"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gewerbeanmeldung-termin",
+"lang": "de",
+"h1": "Gewerbeanmeldung Termin {city}",
+"place": "Gewerbemeldestelle {city}",
+"service": "Termin bei der Gewerbemeldestelle",
+"release": "Termine bei der Gewerbemeldestelle werden online über das Terminsystem der Stadt vergeben, das im Serviceportal Bremen verlinkt ist.",
+"portal_url": "https://www.service.bremen.de/sixcms/detail.php?gsid=bremen134.c.201782.de",
+"ru_office": "Отдел регистрации бизнеса (Gewerbemeldestelle)",
+"ru_service": "Приём по регистрации бизнеса",
+"ru_client": "Предприниматели, открывающие или меняющие дело",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Календарь termin.bremen.de у нас не открылся: проверить вход, свободные даты и правила о записи другим лицом.",
+"profit": 2,
+"cities": [
+{
+"name": "Bremen",
+"slug": "bremen",
+"country": "Германия",
+"url": "https://termin.bremen.de/termine/select2?md=16&lang=de_DE"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fuehrerscheinstelle",
+"lang": "de",
+"h1": "Führerscheinstelle {city} Termin",
+"place": "Führerscheinstelle {city}",
+"service": "Termin bei der Führerscheinstelle",
+"release": "Die Führerscheinstelle empfängt nur mit Termin. Gebucht wird online über das Terminsystem der Stadt, auch für die Umschreibung ausländischer Führerscheine.",
+"portal_url": "https://www.service.bremen.de/sixcms/detail.php?gsid=bremen134.c.201782.de",
+"ru_office": "Отдел водительских прав (Führerscheinstelle)",
+"ru_service": "Приём по водительским правам, в том числе обмен иностранных",
+"ru_client": "Водители, в том числе приезжие с иностранными правами",
+"ru_scarcity": "Дефицит не проверен; приём только по записи",
+"ru_blockers": "Календарь termin.bremen.de у нас не открылся: проверить вход, свободные даты и правила о записи другим лицом.",
+"profit": 2,
+"cities": [
+{
+"name": "Bremen",
+"slug": "bremen",
+"country": "Германия",
+"url": "https://termin.bremen.de/termine/select2?md=2&lang=de_DE"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "einbuergerung-infoveranstaltung",
+"lang": "de",
+"h1": "Einbürgerung Infoveranstaltung {city}",
+"place": "Stadt {city}, Einbürgerung",
+"service": "Infoveranstaltung zur Einbürgerung",
+"release": "Die Teilnahme an der Infoveranstaltung wird online über die Terminvergabe der Stadt gebucht. Die Buchung muss über einen Link bestätigt werden, der per E-Mail kommt.",
+"portal_url": "https://termine.stadt-muenster.de/",
+"ru_office": "Городская служба натурализации",
+"ru_service": "Информационная встреча о получении гражданства",
+"ru_client": "Иностранцы, которые готовят заявление на гражданство",
+"ru_scarcity": "Дефицит не проверен; замечание «быстро разбирают» есть только у отдела машин той же системы, без даты",
+"ru_blockers": "Подтверждение по ссылке из письма; учётная запись не упомянута. Проверить свободные даты и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Münster",
+"slug": "munster",
+"country": "Германия",
+"url": "https://termine.stadt-muenster.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gewerbeanmeldung-termin",
+"lang": "de",
+"h1": "Gewerbeanmeldung Termin {city}",
+"place": "Ordnungsamt {city}, Gewerbe",
+"service": "Termin beim Gewerbeamt",
+"release": "Termine im Bereich Gewerbe des Ordnungsamts werden online über die Terminvergabe der Stadt gebucht. Die Buchung muss über einen Link bestätigt werden, der per E-Mail kommt.",
+"portal_url": "https://termine.stadt-muenster.de/",
+"ru_office": "Ведомство порядка, отдел предпринимательства (Ordnungsamt, Gewerbe)",
+"ru_service": "Приём по регистрации бизнеса",
+"ru_client": "Предприниматели, открывающие или меняющие дело",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Подтверждение по ссылке из письма. Список вопросов внутри календаря не открывался: проверить, что регистрация бизнеса там есть; правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Münster",
+"slug": "munster",
+"country": "Германия",
+"url": "https://termine.stadt-muenster.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "rentenberatung-termin",
+"lang": "de",
+"h1": "Rentenberatung Termin {city}",
+"place": "Infobüro Rente der Stadt {city}",
+"service": "Termin beim Infobüro Rente",
+"release": "Termine beim Infobüro Rente werden online über die Terminvergabe der Stadt gebucht. Die Buchung muss über einen Link bestätigt werden, der per E-Mail kommt.",
+"portal_url": "https://termine.stadt-muenster.de/",
+"ru_office": "Городское справочное бюро по пенсиям (Infobüro Rente)",
+"ru_service": "Консультация по пенсии",
+"ru_client": "Будущие пенсионеры и их родные",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Подтверждение по ссылке из письма. Проверить перечень вопросов внутри календаря, свободные даты и правила о третьих лицах.",
+"profit": 1,
+"cities": [
+{
+"name": "Münster",
+"slug": "munster",
+"country": "Германия",
+"url": "https://termine.stadt-muenster.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ausbildereignungspruefung",
+"lang": "de",
+"h1": "Ausbildereignungsprüfung (AEVO) {city}",
+"place": "Industrie- und Handelskammer (IHK), {city}",
+"service": "Ausbildereignungsprüfung (AEVO)",
+"release": "Die schriftliche Prüfung findet in der Regel am ersten Dienstag des Monats statt, 2027 nicht im Januar und August. Die Anmeldung ist nur online möglich. Die IHK wies im Dezember 2026 auf begrenzte Plätze hin; wer im Kammerbezirk wohnt oder arbeitet, kann beim Wunschtermin Vorrang haben.",
+"portal_url": "https://www.frankfurt-main.ihk.de/aus-und-weiterbildung/weiterbildung/weiterbildungspruefungen/pruefungstermine-5186624",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на право обучать учеников (AEVO)",
+"ru_client": "Мастера и сотрудники фирм, которые будут учить учеников",
+"ru_scarcity": "Палата пишет, что мест ограниченно (прочитано 27.12.2026), но ни одна дата не отмечена полной: дефицит не доказан",
+"ru_blockers": "Жителям и работающим в округе палаты возможен приоритет. Учётная запись FoBI — для ведения экзамена. Проверить дату открытия записи; правило о третьих лицах не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://www.frankfurt-main.ihk.de/aus-und-weiterbildung/weiterbildung/weiterbildungspruefungen/fortbildungs-infocenter-fobi--6166248"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "telc-pruefung",
+"lang": "de",
+"h1": "telc Deutsch Prüfung {city}",
+"place": "telc-Prüfungszentrum {city}",
+"service": "telc Deutsch Prüfung",
+"release": "Das Prüfungszentrum veröffentlicht die Prüfungstermine für 2027 auf seiner Website, angemeldet wird online für einen bestimmten Termin. Die Anmeldung schließt etwa zwei bis drei Wochen vor der Prüfung.",
+"portal_url": "https://www.sprachausbildung.tu-dresden.de/en/testzentrum/telc.html",
+"ru_office": "Экзаменационный центр telc (Дрезден — TUDIAS при техническом университете, Мангейм — центр при университете)",
+"ru_service": "Экзамен telc по немецкому языку",
+"ru_client": "Иностранцы: для гражданства, работы, учёбы",
+"ru_scarcity": "Дефицит не проверен: полных дат на страницах не отмечено",
+"ru_blockers": "Два отдельных центра. Дрезден: только B1, B2 и C1 Hochschule, запись закрывается за 3 недели, есть ли места — видно лишь в форме. Мангейм: запись через umsum.kurso.de, страница https://www.daf.uni-mannheim.de/en/?p=2181, закрывается примерно за 2 недели. Проверить вход и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://www.sprachausbildung.tu-dresden.de/en/testzentrum/telc.html"
+},
+{
+"name": "Mannheim",
+"slug": "mannheim",
+"country": "Германия",
+"url": "https://www.daf.uni-mannheim.de/en/?p=2181"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "kfz-zulassung",
+"lang": "de",
+"h1": "Kfz-Zulassung {city} Termin",
+"place": "Kfz-Zulassungsstelle {city}",
+"service": "Termin bei der Kfz-Zulassungsstelle",
+"release": "Termine werden online auf der Website der Stadt gebucht. Die Stadt schaltet mehrmals täglich neue Termine frei. Termine für denselben Tag kommen bei der Zulassungsstelle meist am frühen Morgen hinzu.",
+"portal_url": "https://www.karlsruhe.de/terminvereinbarung",
+"ru_office": "Отдел регистрации автомобилей (Kfz-Zulassungsstelle)",
+"ru_service": "Регистрация автомобиля",
+"ru_client": "Владельцы машин и автосалоны",
+"ru_scarcity": "Дефицит не проверен: страница города лишь советует, что делать, если свободного времени нет",
+"ru_blockers": "Запись из США и России невозможна, из-за границы просят звонить или писать: нужен немецкий адрес сети. Календарь не открывался: проверить вход и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия",
+"url": "https://www.karlsruhe.de/terminvereinbarung"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fuehrerscheinstelle",
+"lang": "de",
+"h1": "Führerscheinstelle {city} Termin",
+"place": "Führerscheinstelle {city}",
+"service": "Termin bei der Führerscheinstelle",
+"release": "Termine werden online auf der Website der Stadt gebucht. Die Stadt schaltet mehrmals täglich neue Termine frei.",
+"portal_url": "https://www.karlsruhe.de/terminvereinbarung",
+"ru_office": "Отдел водительских прав (Führerscheinstelle)",
+"ru_service": "Приём по водительским правам",
+"ru_client": "Водители, в том числе приезжие с иностранными правами",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Запись из США и России невозможна. Календарь не открывался: проверить вход, перечень вопросов и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия",
+"url": "https://www.karlsruhe.de/terminvereinbarung"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "kirchenaustritt-termin",
+"lang": "de",
+"h1": "Kirchenaustritt {city} Termin",
+"place": "Standesamt {city}",
+"service": "Termin zum Kirchenaustritt",
+"release": "Termine werden online auf der Website der Stadt gebucht. Die Stadt schaltet mehrmals täglich neue Termine frei.",
+"portal_url": "https://www.karlsruhe.de/terminvereinbarung",
+"ru_office": "Загс (Standesamt)",
+"ru_service": "Заявление о выходе из церкви",
+"ru_client": "Жители, которые перестают платить церковный налог",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Запись из США и России невозможна. Календарь не открывался: проверить вход и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия",
+"url": "https://www.karlsruhe.de/terminvereinbarung"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "auslaenderbehoerde",
+"lang": "de",
+"h1": "Ausländerbehörde {city} Termin",
+"place": "Ausländerbehörde {city}",
+"service": "Termin bei der Ausländerbehörde",
+"release": "Termine für Biometrie, Bestellung oder Verlust des Aufenthaltstitels werden online auf der Website der Stadt gebucht. Die Stadt schaltet mehrmals täglich neue Termine frei.",
+"portal_url": "https://www.karlsruhe.de/terminvereinbarung",
+"ru_office": "Ведомство по делам иностранцев (Ausländerbehörde)",
+"ru_service": "Биометрия, заказ или утеря карты вида на жительство",
+"ru_client": "Иностранцы с видом на жительство",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Запись из США и России невозможна. Календарь не открывался: проверить вход, нужно ли приглашение, правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия",
+"url": "https://www.karlsruhe.de/terminvereinbarung"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "aufenthaltstitel-abholen",
+"lang": "de",
+"h1": "Aufenthaltstitel abholen {city} Termin",
+"place": "Ausländerbehörde {city}",
+"service": "Abholung des Aufenthaltstitels",
+"release": "Termine zur Abholung werden online auf der Website der Stadt gebucht. Die Stadt schaltet mehrmals täglich neue Termine frei.",
+"portal_url": "https://www.karlsruhe.de/terminvereinbarung",
+"ru_office": "Ведомство по делам иностранцев (Ausländerbehörde)",
+"ru_service": "Получение готовой карты вида на жительство",
+"ru_client": "Иностранцы, чья карта готова",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Запись из США и России невозможна. Календарь не открывался: проверить вход и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Karlsruhe",
+"slug": "karlsruhe",
+"country": "Германия",
+"url": "https://www.karlsruhe.de/terminvereinbarung"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "buergeramt",
+"lang": "de",
+"h1": "Bürgeramt {city} Termin",
+"place": "Bürgeramt {city}",
+"service": "Termin beim Bürgeramt",
+"release": "Termine für An- und Abmeldung, Abholung von Dokumenten und Beglaubigungen werden online über die Terminvergabe der Stadt gebucht.",
+"portal_url": "https://services.fuerth.de/terminvergabe/",
+"ru_office": "Городское бюро для жителей (Bürgeramt)",
+"ru_service": "Прописка, получение документов, заверение копий",
+"ru_client": "Жители города и приезжие",
+"ru_scarcity": "Дефицит не проверен; город пишет о более чем 180 записях в день",
+"ru_blockers": "Календарь не открывался: проверить вход, свободные даты и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Fürth",
+"slug": "furth",
+"country": "Германия",
+"url": "https://services.fuerth.de/terminvergabe/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "aufenthaltstitel-abholen",
+"lang": "de",
+"h1": "Aufenthaltstitel abholen {city} Termin",
+"place": "Ausländerbehörde {city}",
+"service": "Abholung des Aufenthaltstitels",
+"release": "Termine zur Abholung von Aufenthaltstitel oder Reiseausweis werden online über die Terminvergabe der Stadt gebucht.",
+"portal_url": "https://services.fuerth.de/terminvergabe/",
+"ru_office": "Ведомство по делам иностранцев (Ausländerbehörde)",
+"ru_service": "Получение карты вида на жительство или проездного документа",
+"ru_client": "Иностранцы, чей документ готов",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Календарь не открывался: проверить вход, свободные даты и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Fürth",
+"slug": "furth",
+"country": "Германия",
+"url": "https://services.fuerth.de/terminvergabe/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "auslaenderbehoerde",
+"lang": "de",
+"h1": "Ausländerbehörde {city} Termin",
+"place": "Ausländerbehörde {city}",
+"service": "Termin bei der Ausländerbehörde",
+"release": "Termine, zum Beispiel zur Änderung von Nebenbestimmungen des Aufenthaltstitels, werden online über die Terminvergabe der Stadt gebucht.",
+"portal_url": "https://services.fuerth.de/terminvergabe/",
+"ru_office": "Ведомство по делам иностранцев (Ausländerbehörde)",
+"ru_service": "Изменение условий вида на жительство",
+"ru_client": "Иностранцы с видом на жительство",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Прочитаны только 10 из 70 вопросов: проверить, есть ли продление и выдача, вход, свободные даты и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Fürth",
+"slug": "furth",
+"country": "Германия",
+"url": "https://services.fuerth.de/terminvergabe/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "rentenantrag-termin",
+"lang": "de",
+"h1": "Rentenantrag {city} Termin",
+"place": "Stadt {city}, Rentenanträge",
+"service": "Termin für den Rentenantrag",
+"release": "Termine für den Antrag auf Altersrente werden online über die Terminvergabe der Stadt gebucht.",
+"portal_url": "https://services.fuerth.de/terminvergabe/",
+"ru_office": "Городская служба приёма пенсионных заявлений",
+"ru_service": "Заявление на пенсию по возрасту",
+"ru_client": "Будущие пенсионеры и их родные",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Календарь не открывался: проверить вход, свободные даты и правила о третьих лицах.",
+"profit": 2,
+"cities": [
+{
+"name": "Fürth",
+"slug": "furth",
+"country": "Германия",
+"url": "https://services.fuerth.de/terminvergabe/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "bafoeg-termin",
+"lang": "de",
+"h1": "BAföG Termin {city}",
+"place": "Amt für Ausbildungsförderung {city}",
+"service": "Termin für Schüler-BAföG",
+"release": "Termine zum BAföG für Schülerinnen und Schüler werden online über die Terminvergabe der Stadt gebucht.",
+"portal_url": "https://services.fuerth.de/terminvergabe/",
+"ru_office": "Служба пособий на учёбу (BAföG)",
+"ru_service": "Пособие на учёбу для школьников",
+"ru_client": "Школьники и их родители",
+"ru_scarcity": "Дефицит не проверен",
+"ru_blockers": "Только для школьников, не для студентов. Календарь не открывался: проверить вход, свободные даты и правила о третьих лицах.",
+"profit": 1,
+"cities": [
+{
+"name": "Fürth",
+"slug": "furth",
+"country": "Германия",
+"url": "https://services.fuerth.de/terminvergabe/"
+}
+],
+"since": "27.12.2026"
+}
+]

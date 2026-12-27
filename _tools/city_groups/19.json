@@ -3519,5 +3519,439 @@
 }
 ],
 "since": "27.12.2026"
+},
+{
+"part": "fachkundepruefung-notfallrettung-krankentransport",
+"lang": "de",
+"h1": "Fachkundeprüfung Notfallrettung und Krankentransport in {city}",
+"place": "IHK {city}",
+"service": "Fachkundeprüfung Notfallrettung/Krankentransport",
+"release": "Die Anmeldung zur Prüfung läuft online über das Anmeldeportal der IHK. Es gibt wenige Prüfungstermine im Jahr, und jeder Termin hat eine begrenzte Teilnehmerzahl.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dresden/anmeldung/not",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Экзамен на право вести перевозки скорой помощи и больных (Fachkundeprüfung)",
+"ru_client": "Будущие руководители и владельцы фирм медицинских перевозок",
+"ru_scarcity": "27.12.2026 в данных портала на 22.02.2027 — 1 место из 10; 21.06 и 22.11.2027 полностью свободны. Дефицитна только ближайшая дата.",
+"ru_blockers": "Аккаунт не нужен; по описанию запись подтверждается ссылкой из письма за 24 часа (не проверено). Правил о третьих лицах не найдено. Аудитория очень мала. До заказа проверить остаток мест.",
+"profit": 2,
+"cities": [
+{
+"name": "Dresden",
+"slug": "dresden",
+"country": "Германия",
+"url": "https://eoa2.bildung1.gfi.ihk.de/kammer/dresden/anmeldung/not",
+"fact": "Ende Dezember 2026 war laut Anmeldeportal der IHK für den Termin am 22. Februar 2027 noch einer von zehn Plätzen frei; der nächste Termin war erst im Juni 2027.",
+"source": "https://eoa2.bildung1.gfi.ihk.de/kammer/dresden/anmeldung/not"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "turno-registro-propiedad-inmueble",
+"lang": "es",
+"h1": "Turno en el Registro de la Propiedad Inmueble en {city}",
+"place": "Registro de la Propiedad Inmueble de la Capital Federal",
+"service": "Protección de la Vivienda",
+"release": "Para inscribir, modificar o dar de baja la protección de la vivienda hay que sacar un turno previo por internet. El turno también es obligatorio para las consultas externas de Relatoría y se pide en el sistema web oficial del Registro.",
+"portal_url": "https://www2.jus.gov.ar/rpi-sistemadeturnosweb",
+"ru_office": "Реестр недвижимости (Registro de la Propiedad Inmueble)",
+"ru_service": "Защита семейного жилья (Protección de la Vivienda) и консультации Relatoría",
+"ru_client": "Владельцы жилья в городе Буэнос-Айрес, их нотариусы и юристы",
+"ru_scarcity": "Дефицит не проверен: запись обязательна, но календарь не открывали, сообщений 2026 года о нехватке мест нет.",
+"ru_blockers": "Вход на странице не упомянут, правил о третьих лицах не найдено. До первого заказа открыть календарь и посмотреть свободные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Buenos Aires",
+"slug": "buenos-aires",
+"country": "Аргентина",
+"url": "https://www2.jus.gov.ar/rpi-sistemadeturnosweb"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "turno-revision-tecnica-vehicular",
+"lang": "es",
+"h1": "Turno para la ITV en {city}",
+"place": "Plantas de ITV de {city}",
+"service": "Inspección Técnica Vehicular (ITV)",
+"release": "El operador de la ITV atiende siempre con turno, que se saca en su sitio web oficial. Recomienda reservarlo con al menos un mes de anticipación.",
+"portal_url": "https://itvcordoba.com.ar/AppointmentTypeSelector.aspx",
+"ru_office": "Станции техосмотра ITV (Chateau, Circunvalación, Japón)",
+"ru_service": "Обязательный техосмотр автомобиля (ITV)",
+"ru_client": "Владельцы автомобилей, такси и ремисов города Кордова",
+"ru_scarcity": "Дефицит в 2026 году не проверен. Оператор советует записываться не меньше чем за месяц; статья о высоком спросе — январь 2025.",
+"ru_blockers": "Нужен ли вход, не указано; правил о третьих лицах не найдено. До первого заказа открыть календарь.",
+"profit": 2,
+"cities": [
+{
+"name": "Córdoba",
+"slug": "cordoba",
+"country": "Аргентина",
+"url": "https://itvcordoba.com.ar/AppointmentTypeSelector.aspx"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "bezirkshauptmannschaft-termin",
+"lang": "de",
+"h1": "Termin bei der Bezirkshauptmannschaft {city}",
+"place": "Bezirkshauptmannschaft {city}",
+"service": "Bürgerservice der Bezirkshauptmannschaft",
+"release": "Termine beim Bürgerservice werden online über die Terminvereinbarung des Landes Oberösterreich vergeben. Jede Bezirkshauptmannschaft hat dort ihren eigenen Kalender.",
+"portal_url": "https://www.land-oberoesterreich.gv.at/online-terminvereinbarung/217000",
+"ru_office": "Окружное управление (Bezirkshauptmannschaft)",
+"ru_service": "Приём граждан: права, паспорт, удостоверение личности, ID Austria",
+"ru_client": "Жители округов Верхней Австрии",
+"ru_scarcity": "Дефицит не проверен. В Wels-Land запись обязательна, в Фёклабруке её только советуют из-за наплыва (без даты).",
+"ru_blockers": "Свободные даты не видели; вход и правила о третьих лицах не найдены. Кирхдорф и Перг не называют услуги календаря; календарь Перга — land-oberoesterreich.gv.at/555324.htm. Фёклабрук принимает и без записи. Гмунден не называет ID Austria.",
+"profit": 2,
+"cities": [
+{
+"name": "Braunau am Inn",
+"slug": "braunau-am-inn",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/online-terminvereinbarung/204000"
+},
+{
+"name": "Freistadt",
+"slug": "freistadt",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/online-terminvereinbarung/206000"
+},
+{
+"name": "Gmunden",
+"slug": "gmunden",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/online-terminvereinbarung/207000"
+},
+{
+"name": "Perg",
+"slug": "perg",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/online-terminvereinbarung/211000"
+},
+{
+"name": "Ried im Innkreis",
+"slug": "ried-im-innkreis",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/online-terminvereinbarung/212000"
+},
+{
+"name": "Rohrbach-Berg",
+"slug": "rohrbach-berg",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/online-terminvereinbarung/213000"
+},
+{
+"name": "Schärding",
+"slug": "scharding",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/online-terminvereinbarung/214000"
+},
+{
+"name": "Vöcklabruck",
+"slug": "vocklabruck",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/online-terminvereinbarung/217000"
+},
+{
+"name": "Wels-Land",
+"slug": "wels-land",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/online-terminvereinbarung/218000"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "aufenthaltstitel-oesterreich-termin",
+"lang": "de",
+"h1": "Termin für den Aufenthaltstitel in {city}",
+"place": "Bezirkshauptmannschaft {city}, Migration",
+"service": "Aufenthaltstitel in Österreich",
+"release": "Für Anliegen im Bereich Migration führt die Bezirkshauptmannschaft einen eigenen Online-Kalender. Termine werden über die Terminvereinbarung des Landes Oberösterreich gebucht.",
+"portal_url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-217002.htm",
+"ru_office": "Окружное управление, отдел миграции",
+"ru_service": "ВНЖ Австрии: подача и получение карты",
+"ru_client": "Иностранцы, живущие в округах Верхней Австрии",
+"ru_scarcity": "Дефицит не проверен. В Фёклабруке онлайн-запись обязательна и для подачи, и для получения карты.",
+"ru_blockers": "Свободные даты не видели; вход и правила о третьих лицах не найдены. Прямые календари (land-oberoesterreich.gv.at/onlineterminvereinbarung_-…): Фёклабрук 217002, Браунау 204001, Фрайштадт 206003, Гмунден 207002, Рид 212004, Wels-Land 208006. В Риде и Wels-Land назван только раздел «Migration».",
+"profit": 2,
+"cities": [
+{
+"name": "Vöcklabruck",
+"slug": "vocklabruck",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-217002.htm"
+},
+{
+"name": "Braunau am Inn",
+"slug": "braunau-am-inn",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-204001.htm"
+},
+{
+"name": "Freistadt",
+"slug": "freistadt",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-206003.htm"
+},
+{
+"name": "Gmunden",
+"slug": "gmunden",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-207002.htm"
+},
+{
+"name": "Ried im Innkreis",
+"slug": "ried-im-innkreis",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-212004.htm"
+},
+{
+"name": "Wels-Land",
+"slug": "wels-land",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-208006.htm"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "impftermin-gesundheitsamt",
+"lang": "de",
+"h1": "Impftermin bei der Bezirkshauptmannschaft {city}",
+"place": "Sanitätsdienst der Bezirkshauptmannschaft {city}",
+"service": "Impftermin beim Sanitätsdienst",
+"release": "Impftermine beim Sanitätsdienst werden online über die Terminvereinbarung des Landes Oberösterreich vergeben. Dafür gibt es einen eigenen Kalender der Bezirkshauptmannschaft.",
+"portal_url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-209002.htm",
+"ru_office": "Санитарная служба окружного управления",
+"ru_service": "Прививка в санитарной службе округа",
+"ru_client": "Жители округов Верхней Австрии, путешественники, родители",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Свободные даты не видели; вход и правила о третьих лицах не найдены. Wels-Land — только жителям округа; Фёклабрук — только текущие сезонные кампании; календарь Браунау не открывали. Прямые календари (…/onlineterminvereinbarung_-…): Фрайштадт 206001, Кирхдорф 209002, Рид 212001, Шердинг 214001, Steyr-Land 215001, Фёклабрук 217003, Wels-Land 218001; Рорбах /527946.htm, Перг /555325.htm.",
+"profit": 1,
+"cities": [
+{
+"name": "Braunau am Inn",
+"slug": "braunau-am-inn",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/519891.htm"
+},
+{
+"name": "Freistadt",
+"slug": "freistadt",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-206001.htm"
+},
+{
+"name": "Kirchdorf an der Krems",
+"slug": "kirchdorf-an-der-krems",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-209002.htm"
+},
+{
+"name": "Perg",
+"slug": "perg",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/555325.htm"
+},
+{
+"name": "Ried im Innkreis",
+"slug": "ried-im-innkreis",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-212001.htm"
+},
+{
+"name": "Rohrbach-Berg",
+"slug": "rohrbach-berg",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/527946.htm"
+},
+{
+"name": "Schärding",
+"slug": "scharding",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-214001.htm"
+},
+{
+"name": "Steyr-Land",
+"slug": "steyr-land",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-215001.htm"
+},
+{
+"name": "Vöcklabruck",
+"slug": "vocklabruck",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-217003.htm"
+},
+{
+"name": "Wels-Land",
+"slug": "wels-land",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-218001.htm"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "jagdschein-waffenbesitzkarte-termin",
+"lang": "de",
+"h1": "Termin für waffenrechtliche Dokumente in {city}",
+"place": "Bezirkshauptmannschaft {city}, Sicherheit",
+"service": "Waffenrechtliche Dokumente",
+"release": "Für waffenrechtliche Dokumente führt die Bezirkshauptmannschaft einen eigenen Online-Kalender. Termine werden über die Terminvereinbarung des Landes Oberösterreich gebucht.",
+"portal_url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-204004.htm",
+"ru_office": "Окружное управление, отдел безопасности",
+"ru_service": "Оружейные документы: карта владельца оружия, европейский оружейный паспорт",
+"ru_client": "Охотники, спортивные стрелки, владельцы оружия",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Свободные даты не видели; вход и правила о третьих лицах не найдены. В Риде записываются только те, чьё основное место жительства в округе. Прямые календари (…/onlineterminvereinbarung_-…): Браунау 204004, Фрайштадт 206002, Гмунден 207001, Рид 212005, Шердинг 214005; Перг /555327.htm.",
+"profit": 1,
+"cities": [
+{
+"name": "Perg",
+"slug": "perg",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/555327.htm"
+},
+{
+"name": "Ried im Innkreis",
+"slug": "ried-im-innkreis",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-212005.htm"
+},
+{
+"name": "Braunau am Inn",
+"slug": "braunau-am-inn",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-204004.htm"
+},
+{
+"name": "Freistadt",
+"slug": "freistadt",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-206002.htm"
+},
+{
+"name": "Gmunden",
+"slug": "gmunden",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-207001.htm"
+},
+{
+"name": "Schärding",
+"slug": "scharding",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-214005.htm"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "einbuergerung-termin",
+"lang": "de",
+"h1": "Termin für die Staatsbürgerschaft in {city}",
+"place": "Bezirkshauptmannschaft {city}, Staatsbürgerschaft",
+"service": "Österreichische Staatsbürgerschaft",
+"release": "Für die Staatsbürgerschaft führt die Bezirkshauptmannschaft einen eigenen Online-Kalender. Termine werden über die Terminvereinbarung des Landes Oberösterreich gebucht.",
+"portal_url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-217004.htm",
+"ru_office": "Окружное управление, отдел гражданства",
+"ru_service": "Приём по гражданству Австрии",
+"ru_client": "Иностранцы, подающие на гражданство Австрии",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Свободные даты и перечень услуг внутри календаря не прочитаны; вход и правила о третьих лицах не найдены. Wels-Land — …/onlineterminvereinbarung_-208005.htm.",
+"profit": 2,
+"cities": [
+{
+"name": "Vöcklabruck",
+"slug": "vocklabruck",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-217004.htm"
+},
+{
+"name": "Wels-Land",
+"slug": "wels-land",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-208005.htm"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "betriebsanlagensprechtag-termin",
+"lang": "de",
+"h1": "Termin zum Betriebsanlagensprechtag in {city}",
+"place": "Bezirkshauptmannschaft {city}",
+"service": "Beratung zur Betriebsanlage",
+"release": "Für den Sprechtag zu Betriebsanlagen und Projekten führt die Bezirkshauptmannschaft einen eigenen Online-Kalender. Termine werden über die Terminvereinbarung des Landes Oberösterreich gebucht.",
+"portal_url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-204003.htm",
+"ru_office": "Окружное управление (Bezirkshauptmannschaft)",
+"ru_service": "Консультационный день по разрешению на помещение предприятия",
+"ru_client": "Предприниматели, открывающие или меняющие производство, магазин, кафе",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Свободные даты не видели; вход и правила о третьих лицах не найдены. В Риде называется Projektsprechtag (/terminvereinbarung_-212003.htm); Перг — /555326.htm; эти два календаря не открывали. Шердинг — …_-214003.htm, Wels-Land — …_-218003.htm.",
+"profit": 1,
+"cities": [
+{
+"name": "Braunau am Inn",
+"slug": "braunau-am-inn",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-204003.htm"
+},
+{
+"name": "Perg",
+"slug": "perg",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/555326.htm"
+},
+{
+"name": "Ried im Innkreis",
+"slug": "ried-im-innkreis",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/terminvereinbarung_-212003.htm"
+},
+{
+"name": "Schärding",
+"slug": "scharding",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-214003.htm"
+},
+{
+"name": "Wels-Land",
+"slug": "wels-land",
+"country": "Австрия",
+"url": "https://www.land-oberoesterreich.gv.at/onlineterminvereinbarung_-218003.htm"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "afspraak-dienst-migratie",
+"lang": "nl",
+"h1": "Afspraak bij de dienst Migratie in {city}",
+"place": "Dienst Burgerzaken - Migratie, Stad {city}",
+"service": "Verblijfskaart en inschrijving nieuwkomers",
+"release": "Afspraken bij de dienst Migratie worden online gemaakt via de afsprakensite van de stad. Voor een nieuwe registratie en voor de verlenging van een verblijfskaart zijn er aparte afspraken; voor de aanvraag en de afhaling zijn vingerafdrukken nodig, dus u komt zelf langs.",
+"portal_url": "https://gent.mijnafspraakmaken.be/?product=1465",
+"ru_office": "Городская служба миграции (Dienst Burgerzaken - Migratie)",
+"ru_service": "Регистрация приезжих и карта ВНЖ",
+"ru_client": "Иностранцы, переехавшие в Гент или продлевающие карту",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "На первых двух шагах вход не спрашивали, дальше и календарь не открывали. Запрета записывать другого не найдено; отпечатки сдаются лично. Продление — product=1466. Для получения готовой карты запись не нужна.",
+"profit": 2,
+"cities": [
+{
+"name": "Gent",
+"slug": "gent",
+"country": "Бельгия",
+"url": "https://gent.mijnafspraakmaken.be"
+}
+],
+"since": "27.12.2026"
 }
 ]
