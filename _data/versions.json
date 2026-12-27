@@ -609,6 +609,16 @@
 "url": "/it/dakar/visto-schengen/"
 }
 ],
+"de_einbuergerungstest_berlin": [
+{
+"lang": "de",
+"url": "/de/berlin/einbuergerungstest/"
+},
+{
+"lang": "en",
+"url": "/en/berlin/german-citizenship-test/"
+}
+],
 "de_einbuergerungstest_hamburg": [
 {
 "lang": "de",
@@ -619,6 +629,26 @@
 "url": "/en/hamburg/german-citizenship-test/"
 }
 ],
+"de_fuehrerschein_umschreibung_dresden": [
+{
+"lang": "de",
+"url": "/de/dresden/fuehrerschein-umschreibung/"
+},
+{
+"lang": "en",
+"url": "/en/dresden/foreign-driving-licence-exchange/"
+}
+],
+"de_fuehrerscheinstelle_nurnberg": [
+{
+"lang": "de",
+"url": "/de/nurnberg/fuehrerscheinstelle/"
+},
+{
+"lang": "en",
+"url": "/en/nuremberg/driving-licence-office/"
+}
+],
 "de_niederlassungsbewilligung_ohne_erwerbstaetigkeit_wien": [
 {
 "lang": "de",
@@ -627,6 +657,16 @@
 {
 "lang": "en",
 "url": "/en/vienna/austria-settlement-permit-without-employment/"
+}
+],
+"de_sprachtest_einbuergerung_berlin": [
+{
+"lang": "de",
+"url": "/de/berlin/sprachtest-einbuergerung/"
+},
+{
+"lang": "en",
+"url": "/en/berlin/naturalisation-language-test/"
 }
 ],
 "detroit_citizenship": [
@@ -3021,6 +3061,16 @@
 "url": "/en/erbil/poland-visa/"
 }
 ],
+"en_eu_citizen_registration_ixelles": [
+{
+"lang": "en",
+"url": "/en/ixelles/eu-citizen-registration/"
+},
+{
+"lang": "fr",
+"url": "/fr/ixelles/inscription-citoyen-europeen/"
+}
+],
 "en_germany_national_visa_warsaw": [
 {
 "lang": "en",
@@ -3447,6 +3497,16 @@
 {
 "lang": "en",
 "url": "/en/jeddah/italy-visa/"
+}
+],
+"en_jlpt_registration_japan_tokyo": [
+{
+"lang": "en",
+"url": "/en/tokyo/jlpt-registration-japan/"
+},
+{
+"lang": "zh",
+"url": "/zh/tokyo/jlpt-registration-japan/"
 }
 ],
 "en_kaliningrad_lithuania-visa": [
@@ -5549,6 +5609,16 @@
 "url": "/fr/tunis/visa-suisse/"
 }
 ],
+"en_us_visa_interview_milan": [
+{
+"lang": "en",
+"url": "/en/milan/us-visa-interview/"
+},
+{
+"lang": "it",
+"url": "/it/milano/colloquio-visto-usa/"
+}
+],
 "en_us_visa_interview_ottawa": [
 {
 "lang": "en",
@@ -5567,6 +5637,16 @@
 {
 "lang": "fr",
 "url": "/fr/quebec/entretien-visa-etats-unis/"
+}
+],
+"en_us_visa_interview_rome": [
+{
+"lang": "en",
+"url": "/en/rome/us-visa-interview/"
+},
+{
+"lang": "it",
+"url": "/it/roma/colloquio-visto-usa/"
 }
 ],
 "en_us_visa_interview_toronto": [
@@ -5779,6 +5859,26 @@
 "url": "/ru/erevan/viza-slovakiya/"
 }
 ],
+"es_cita_registro_visa_migracion_colombia_bogota": [
+{
+"lang": "en",
+"url": "/en/bogota/colombia-visa-registration/"
+},
+{
+"lang": "es",
+"url": "/es/bogota/cita-registro-visa-migracion-colombia/"
+}
+],
+"es_cita_registro_visa_migracion_colombia_medellin": [
+{
+"lang": "en",
+"url": "/en/medellin/colombia-visa-registration/"
+},
+{
+"lang": "es",
+"url": "/es/medellin/cita-registro-visa-migracion-colombia/"
+}
+],
 "es_mexico_naturalizacion_cita_ciudad_de_mexico": [
 {
 "lang": "en",
@@ -5975,6 +6075,26 @@
 {
 "lang": "ru",
 "url": "/ru/tel-aviv/izrailskiy-pasport/"
+}
+],
+"italian_b1_citizenship_exam_brescia": [
+{
+"lang": "en",
+"url": "/en/brescia/italian-b1-citizenship-exam/"
+},
+{
+"lang": "it",
+"url": "/it/brescia/esame-b1-cittadinanza/"
+}
+],
+"italian_b1_citizenship_exam_turin": [
+{
+"lang": "en",
+"url": "/en/turin/italian-b1-citizenship-exam/"
+},
+{
+"lang": "it",
+"url": "/it/torino/esame-b1-cittadinanza/"
 }
 ],
 "jerusalem_visa": [
@@ -7001,6 +7121,16 @@
 {
 "lang": "pt-BR",
 "url": "/pt/sao-paulo/renovacao-passaporte/"
+}
+],
+"sproochentest_luxembourg": [
+{
+"lang": "en",
+"url": "/en/luxembourg/sproochentest/"
+},
+{
+"lang": "fr",
+"url": "/fr/luxembourg/sproochentest/"
 }
 ],
 "stuttgart_passport": [
