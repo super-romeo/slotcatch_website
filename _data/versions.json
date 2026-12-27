@@ -27,6 +27,48 @@
 "url": "/it/abu-dhabi/visto-studio/"
 }
 ],
+"agendamento_policia_federal_migracao_curitiba": [
+{
+"lang": "en",
+"url": "/en/curitiba/brazil-migrant-card-crnm/"
+},
+{
+"lang": "es",
+"url": "/es/curitiba/cita-crnm-policia-federal/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/curitiba/agendamento-policia-federal-migracao/"
+}
+],
+"agendamento_policia_federal_migracao_rio_de_janeiro": [
+{
+"lang": "en",
+"url": "/en/rio-de-janeiro/brazil-migrant-card-crnm/"
+},
+{
+"lang": "es",
+"url": "/es/rio-de-janeiro/cita-crnm-policia-federal/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/rio-de-janeiro/agendamento-policia-federal-migracao/"
+}
+],
+"agendamento_policia_federal_migracao_sao_paulo": [
+{
+"lang": "en",
+"url": "/en/sao-paulo/brazil-migrant-card-crnm/"
+},
+{
+"lang": "es",
+"url": "/es/sao-paulo/cita-crnm-policia-federal/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/sao-paulo/agendamento-policia-federal-migracao/"
+}
+],
 "ankara_visa": [
 {
 "lang": "en",
@@ -39,6 +81,16 @@
 {
 "lang": "tr",
 "url": "/tr/ankara/vize/"
+}
+],
+"ar_goethe_exam_cairo_cairo": [
+{
+"lang": "ar",
+"url": "/ar/cairo/goethe-exam-cairo/"
+},
+{
+"lang": "en",
+"url": "/en/cairo/goethe-exam/"
 }
 ],
 "ashgabat_visa": [
@@ -411,6 +463,50 @@
 "url": "/it/chicago/passaporto/"
 }
 ],
+"ciple_exam_lisbon": [
+{
+"lang": "en",
+"url": "/en/lisbon/ciple-exam/"
+},
+{
+"lang": "pt",
+"url": "/pt/lisboa/exame-ciple/"
+},
+{
+"lang": "ru",
+"url": "/ru/lissabon/ekzamen-ciple/"
+}
+],
+"cita_empadronamiento_alicante": [
+{
+"lang": "en",
+"url": "/en/alicante/empadronamiento-registration/"
+},
+{
+"lang": "es",
+"url": "/es/alicante/cita-empadronamiento/"
+}
+],
+"cita_empadronamiento_barcelona": [
+{
+"lang": "en",
+"url": "/en/barcelona/empadronamiento-registration/"
+},
+{
+"lang": "es",
+"url": "/es/barcelona/cita-empadronamiento/"
+}
+],
+"cita_empadronamiento_madrid": [
+{
+"lang": "en",
+"url": "/en/madrid/empadronamiento-registration/"
+},
+{
+"lang": "es",
+"url": "/es/madrid/cita-empadronamiento/"
+}
+],
 "colombo_family_visa": [
 {
 "lang": "en",
@@ -511,6 +607,26 @@
 {
 "lang": "it",
 "url": "/it/dakar/visto-schengen/"
+}
+],
+"de_einbuergerungstest_hamburg": [
+{
+"lang": "de",
+"url": "/de/hamburg/einbuergerungstest/"
+},
+{
+"lang": "en",
+"url": "/en/hamburg/german-citizenship-test/"
+}
+],
+"de_niederlassungsbewilligung_ohne_erwerbstaetigkeit_wien": [
+{
+"lang": "de",
+"url": "/de/wien/niederlassungsbewilligung-ohne-erwerbstaetigkeit/"
+},
+{
+"lang": "en",
+"url": "/en/vienna/austria-settlement-permit-without-employment/"
 }
 ],
 "detroit_citizenship": [
@@ -783,6 +899,16 @@
 {
 "lang": "en",
 "url": "/en/abu-dhabi/hungary-visa/"
+}
+],
+"en_abu-dhabi_italy-visa": [
+{
+"lang": "ar",
+"url": "/ar/abu-dhabi/italy-visa/"
+},
+{
+"lang": "en",
+"url": "/en/abu-dhabi/italy-visa/"
 }
 ],
 "en_abu-dhabi_latvia-visa": [
@@ -2895,6 +3021,16 @@
 "url": "/en/erbil/poland-visa/"
 }
 ],
+"en_germany_national_visa_warsaw": [
+{
+"lang": "en",
+"url": "/en/warsaw/germany-national-visa/"
+},
+{
+"lang": "ru",
+"url": "/ru/varshava/nacionalnaya-viza-germaniya/"
+}
+],
 "en_grodno_poland-visa": [
 {
 "lang": "en",
@@ -3203,6 +3339,94 @@
 {
 "lang": "zh",
 "url": "/zh/hong-kong/switzerland-visa/"
+}
+],
+"en_inm_residence_card_appointment_cancun": [
+{
+"lang": "en",
+"url": "/en/cancun/inm-residence-card-appointment/"
+},
+{
+"lang": "es",
+"url": "/es/cancun/cita-tarjeta-residente-inm/"
+}
+],
+"en_inm_residence_card_appointment_guadalajara": [
+{
+"lang": "en",
+"url": "/en/guadalajara/inm-residence-card-appointment/"
+},
+{
+"lang": "es",
+"url": "/es/guadalajara/cita-tarjeta-residente-inm/"
+}
+],
+"en_inm_residence_card_appointment_mexico_city": [
+{
+"lang": "en",
+"url": "/en/mexico-city/inm-residence-card-appointment/"
+},
+{
+"lang": "es",
+"url": "/es/ciudad-de-mexico/cita-tarjeta-residente-inm/"
+}
+],
+"en_inm_residence_card_appointment_monterrey": [
+{
+"lang": "en",
+"url": "/en/monterrey/inm-residence-card-appointment/"
+},
+{
+"lang": "es",
+"url": "/es/monterrey/cita-tarjeta-residente-inm/"
+}
+],
+"en_inm_residence_card_appointment_playa_del_carmen": [
+{
+"lang": "en",
+"url": "/en/playa-del-carmen/inm-residence-card-appointment/"
+},
+{
+"lang": "es",
+"url": "/es/playa-del-carmen/cita-tarjeta-residente-inm/"
+}
+],
+"en_inm_residence_card_appointment_puerto_vallarta": [
+{
+"lang": "en",
+"url": "/en/puerto-vallarta/inm-residence-card-appointment/"
+},
+{
+"lang": "es",
+"url": "/es/puerto-vallarta/cita-tarjeta-residente-inm/"
+}
+],
+"en_israeli_passport_haifa": [
+{
+"lang": "en",
+"url": "/en/haifa/israeli-passport/"
+},
+{
+"lang": "he",
+"url": "/he/haifa/israeli-passport/"
+},
+{
+"lang": "ru",
+"url": "/ru/hayfa/izrailskiy-pasport/"
+}
+],
+"en_israeli_passport_jerusalem": [
+{
+"lang": "en",
+"url": "/en/jerusalem/israeli-passport/"
+},
+{
+"lang": "he",
+"url": "/he/jerusalem/israeli-passport/"
+},
+{
+"lang": "ru",
+"url": "/ru/ierusalim/izrailskiy-pasport/"
 }
 ],
 "en_jeddah_france-visa": [
@@ -3723,6 +3947,36 @@
 {
 "lang": "es",
 "url": "/es/ciudad-de-mexico/visa-espana/"
+}
+],
+"en_migri_residence_permit_helsinki": [
+{
+"lang": "en",
+"url": "/en/helsinki/migri-residence-permit/"
+},
+{
+"lang": "ru",
+"url": "/ru/helsinki/vnzh-finlyandiya-migri/"
+}
+],
+"en_migri_residence_permit_tampere": [
+{
+"lang": "en",
+"url": "/en/tampere/migri-residence-permit/"
+},
+{
+"lang": "ru",
+"url": "/ru/tampere/vnzh-finlyandiya-migri/"
+}
+],
+"en_migri_residence_permit_turku": [
+{
+"lang": "en",
+"url": "/en/turku/migri-residence-permit/"
+},
+{
+"lang": "ru",
+"url": "/ru/turku/vnzh-finlyandiya-migri/"
 }
 ],
 "en_minsk_bulgaria-visa": [
@@ -5045,6 +5299,66 @@
 "url": "/ru/tbilisi/viza-shveycariya/"
 }
 ],
+"en_tef_canada_exam_montreal": [
+{
+"lang": "en",
+"url": "/en/montreal/tef-canada-exam/"
+},
+{
+"lang": "fr",
+"url": "/fr/montreal/tef-canada/"
+}
+],
+"en_tef_canada_exam_toronto": [
+{
+"lang": "en",
+"url": "/en/toronto/tef-canada-exam/"
+},
+{
+"lang": "fr",
+"url": "/fr/toronto/tef-canada/"
+}
+],
+"en_texas_dps_driving_test_austin": [
+{
+"lang": "en",
+"url": "/en/austin/texas-dps-driving-test/"
+},
+{
+"lang": "es",
+"url": "/es/austin/examen-de-manejo-texas/"
+}
+],
+"en_texas_dps_driving_test_dallas": [
+{
+"lang": "en",
+"url": "/en/dallas/texas-dps-driving-test/"
+},
+{
+"lang": "es",
+"url": "/es/dallas/examen-de-manejo-texas/"
+}
+],
+"en_texas_dps_driving_test_san_antonio": [
+{
+"lang": "en",
+"url": "/en/san-antonio/texas-dps-driving-test/"
+},
+{
+"lang": "es",
+"url": "/es/san-antonio/examen-de-manejo-texas/"
+}
+],
+"en_texas_driver_license_san_antonio": [
+{
+"lang": "en",
+"url": "/en/san-antonio/texas-driver-license/"
+},
+{
+"lang": "es",
+"url": "/es/san-antonio/licencia-de-conducir-texas/"
+}
+],
 "en_tripoli_greece-visa": [
 {
 "lang": "ar",
@@ -5233,6 +5547,46 @@
 {
 "lang": "fr",
 "url": "/fr/tunis/visa-suisse/"
+}
+],
+"en_us_visa_interview_ottawa": [
+{
+"lang": "en",
+"url": "/en/ottawa/us-visa-interview/"
+},
+{
+"lang": "fr",
+"url": "/fr/ottawa/entretien-visa-etats-unis/"
+}
+],
+"en_us_visa_interview_quebec_city": [
+{
+"lang": "en",
+"url": "/en/quebec-city/us-visa-interview/"
+},
+{
+"lang": "fr",
+"url": "/fr/quebec/entretien-visa-etats-unis/"
+}
+],
+"en_us_visa_interview_toronto": [
+{
+"lang": "en",
+"url": "/en/toronto/us-visa-interview/"
+},
+{
+"lang": "fr",
+"url": "/fr/toronto/entretien-visa-etats-unis/"
+}
+],
+"en_us_visa_interview_vancouver": [
+{
+"lang": "en",
+"url": "/en/vancouver/us-visa-interview/"
+},
+{
+"lang": "fr",
+"url": "/fr/vancouver/entretien-visa-etats-unis/"
 }
 ],
 "en_vitebsk_latvia-visa": [
@@ -5425,6 +5779,26 @@
 "url": "/ru/erevan/viza-slovakiya/"
 }
 ],
+"es_mexico_naturalizacion_cita_ciudad_de_mexico": [
+{
+"lang": "en",
+"url": "/en/mexico-city/mexican-citizenship/"
+},
+{
+"lang": "es",
+"url": "/es/ciudad-de-mexico/mexico-naturalizacion-cita/"
+}
+],
+"es_visado_larga_duracion_francia_madrid": [
+{
+"lang": "en",
+"url": "/en/madrid/france-long-stay-visa/"
+},
+{
+"lang": "es",
+"url": "/es/madrid/visado-larga-duracion-francia/"
+}
+],
 "frankfurt_national_visa": [
 {
 "lang": "de-DE",
@@ -5469,6 +5843,46 @@
 {
 "lang": "it",
 "url": "/it/ginevra/passaporto/"
+}
+],
+"gosekzamen_polskiy_b1_gdansk": [
+{
+"lang": "en",
+"url": "/en/gdansk/polish-b1-state-exam/"
+},
+{
+"lang": "ru",
+"url": "/ru/gdansk/gosekzamen-polskiy-b1/"
+}
+],
+"gosekzamen_polskiy_b1_krakow": [
+{
+"lang": "en",
+"url": "/en/krakow/polish-b1-state-exam/"
+},
+{
+"lang": "ru",
+"url": "/ru/krakov/gosekzamen-polskiy-b1/"
+}
+],
+"gosekzamen_polskiy_b1_lodz": [
+{
+"lang": "en",
+"url": "/en/lodz/polish-b1-state-exam/"
+},
+{
+"lang": "ru",
+"url": "/ru/lodz/gosekzamen-polskiy-b1/"
+}
+],
+"gosekzamen_polskiy_b1_warsaw": [
+{
+"lang": "en",
+"url": "/en/warsaw/polish-b1-state-exam/"
+},
+{
+"lang": "ru",
+"url": "/ru/varshava/gosekzamen-polskiy-b1/"
 }
 ],
 "hague_passport": [
@@ -5529,6 +5943,40 @@
 "url": "/it/houston/passaporto/"
 }
 ],
+"iraqi_passport_berlin": [
+{
+"lang": "ar",
+"url": "/ar/berlin/mawid-jawaz-iraqi/"
+},
+{
+"lang": "en",
+"url": "/en/berlin/iraqi-passport/"
+}
+],
+"iraqi_passport_frankfurt": [
+{
+"lang": "ar",
+"url": "/ar/frankfurt/mawid-jawaz-iraqi/"
+},
+{
+"lang": "en",
+"url": "/en/frankfurt/iraqi-passport/"
+}
+],
+"israeli_passport_tel_aviv": [
+{
+"lang": "en",
+"url": "/en/tel-aviv/israeli-passport/"
+},
+{
+"lang": "he",
+"url": "/he/tel-aviv/israeli-passport/"
+},
+{
+"lang": "ru",
+"url": "/ru/tel-aviv/izrailskiy-pasport/"
+}
+],
 "jerusalem_visa": [
 {
 "lang": "ar",
@@ -5555,6 +6003,46 @@
 {
 "lang": "it",
 "url": "/it/johannesburg/passaporto/"
+}
+],
+"jura_de_nacionalidad_alicante": [
+{
+"lang": "en",
+"url": "/en/alicante/spanish-citizenship-oath/"
+},
+{
+"lang": "es",
+"url": "/es/alicante/jura-de-nacionalidad/"
+}
+],
+"jura_de_nacionalidad_barcelona": [
+{
+"lang": "en",
+"url": "/en/barcelona/spanish-citizenship-oath/"
+},
+{
+"lang": "es",
+"url": "/es/barcelona/jura-de-nacionalidad/"
+}
+],
+"jura_de_nacionalidad_madrid": [
+{
+"lang": "en",
+"url": "/en/madrid/spanish-citizenship-oath/"
+},
+{
+"lang": "es",
+"url": "/es/madrid/jura-de-nacionalidad/"
+}
+],
+"jura_de_nacionalidad_valencia": [
+{
+"lang": "en",
+"url": "/en/valencia/spanish-citizenship-oath/"
+},
+{
+"lang": "es",
+"url": "/es/valencia/jura-de-nacionalidad/"
 }
 ],
 "koeln_passport": [
@@ -6089,6 +6577,72 @@
 "url": "/zh/nicosia/schengen-visa/"
 }
 ],
+"office_auslaenderbehoerde_bonn": [
+{
+"lang": "de",
+"url": "/de/bonn/auslaenderbehoerde/"
+},
+{
+"lang": "en",
+"url": "/en/bonn/foreigners-office-residence-permit/"
+}
+],
+"office_auslaenderbehoerde_duesseldorf": [
+{
+"lang": "de",
+"url": "/de/duesseldorf/auslaenderbehoerde/"
+},
+{
+"lang": "en",
+"url": "/en/dusseldorf/foreigners-office-residence-permit/"
+},
+{
+"lang": "ru",
+"url": "/ru/dyusseldorf/vnzh-germaniya/"
+}
+],
+"office_auslaenderbehoerde_frankfurt": [
+{
+"lang": "de",
+"url": "/de/frankfurt/auslaenderbehoerde/"
+},
+{
+"lang": "en",
+"url": "/en/frankfurt/foreigners-office-residence-permit/"
+},
+{
+"lang": "ru",
+"url": "/ru/frankfurt/vnzh-germaniya/"
+}
+],
+"office_auslaenderbehoerde_koeln": [
+{
+"lang": "de",
+"url": "/de/koeln/auslaenderbehoerde/"
+},
+{
+"lang": "en",
+"url": "/en/cologne/foreigners-office-residence-permit/"
+},
+{
+"lang": "ru",
+"url": "/ru/keln/vnzh-germaniya/"
+}
+],
+"office_auslaenderbehoerde_stuttgart": [
+{
+"lang": "de",
+"url": "/de/stuttgart/auslaenderbehoerde/"
+},
+{
+"lang": "en",
+"url": "/en/stuttgart/foreigners-office-residence-permit/"
+},
+{
+"lang": "ru",
+"url": "/ru/shtutgart/vnzh-germaniya/"
+}
+],
 "panama_servicios": [
 {
 "lang": "en",
@@ -6157,6 +6711,20 @@
 {
 "lang": "sr-Latn-ME",
 "url": "/sr/podgorica/viza/"
+}
+],
+"pt_agendamento_policia_federal_migracao_brasilia": [
+{
+"lang": "en",
+"url": "/en/brasilia/brazil-migrant-card-crnm/"
+},
+{
+"lang": "es",
+"url": "/es/brasilia/cita-crnm-policia-federal/"
+},
+{
+"lang": "pt-BR",
+"url": "/pt/brasilia/agendamento-policia-federal-migracao/"
 }
 ],
 "quito_visa_familiar": [
@@ -6251,6 +6819,76 @@
 {
 "lang": "it",
 "url": "/it/rosario/passaporto/"
+}
+],
+"ru_gosekzamen_polskiy_b1_poznan": [
+{
+"lang": "en",
+"url": "/en/poznan/polish-b1-state-exam/"
+},
+{
+"lang": "ru",
+"url": "/ru/poznan/gosekzamen-polskiy-b1/"
+}
+],
+"ru_gosekzamen_polskiy_b1_vroclav": [
+{
+"lang": "en",
+"url": "/en/wroclaw/polish-b1-state-exam/"
+},
+{
+"lang": "ru",
+"url": "/ru/vroclav/gosekzamen-polskiy-b1/"
+}
+],
+"ru_zapis_politsiya_inostrancev_vnzh_bratislava": [
+{
+"lang": "en",
+"url": "/en/bratislava/slovakia-foreign-police-residence/"
+},
+{
+"lang": "ru",
+"url": "/ru/bratislava/zapis-politsiya-inostrancev-vnzh/"
+}
+],
+"ru_zapis_politsiya_inostrancev_vnzh_koshice": [
+{
+"lang": "en",
+"url": "/en/kosice/slovakia-foreign-police-residence/"
+},
+{
+"lang": "ru",
+"url": "/ru/koshice/zapis-politsiya-inostrancev-vnzh/"
+}
+],
+"ru_zapis_politsiya_inostrancev_vnzh_nitra": [
+{
+"lang": "en",
+"url": "/en/nitra/slovakia-foreign-police-residence/"
+},
+{
+"lang": "ru",
+"url": "/ru/nitra/zapis-politsiya-inostrancev-vnzh/"
+}
+],
+"ru_zapis_politsiya_inostrancev_vnzh_trnava": [
+{
+"lang": "en",
+"url": "/en/trnava/slovakia-foreign-police-residence/"
+},
+{
+"lang": "ru",
+"url": "/ru/trnava/zapis-politsiya-inostrancev-vnzh/"
+}
+],
+"ru_zapis_politsiya_inostrancev_vnzh_zhilina": [
+{
+"lang": "en",
+"url": "/en/zilina/slovakia-foreign-police-residence/"
+},
+{
+"lang": "ru",
+"url": "/ru/zhilina/zapis-politsiya-inostrancev-vnzh/"
 }
 ],
 "sanfrancisco_citizenship": [
@@ -6459,6 +7097,66 @@
 "url": "/ka/tbilisi/work-visa/"
 }
 ],
+"tcf_canada_exam_calgary": [
+{
+"lang": "en",
+"url": "/en/calgary/tcf-canada-exam/"
+},
+{
+"lang": "fr",
+"url": "/fr/calgary/tcf-canada/"
+}
+],
+"tcf_canada_exam_montreal": [
+{
+"lang": "en",
+"url": "/en/montreal/tcf-canada-exam/"
+},
+{
+"lang": "fr",
+"url": "/fr/montreal/tcf-canada/"
+}
+],
+"tcf_canada_exam_toronto": [
+{
+"lang": "en",
+"url": "/en/toronto/tcf-canada-exam/"
+},
+{
+"lang": "fr",
+"url": "/fr/toronto/tcf-canada/"
+}
+],
+"tcf_canada_exam_vancouver": [
+{
+"lang": "en",
+"url": "/en/vancouver/tcf-canada-exam/"
+},
+{
+"lang": "fr",
+"url": "/fr/vancouver/tcf-canada/"
+}
+],
+"tef_canada_exam_calgary": [
+{
+"lang": "en",
+"url": "/en/calgary/tef-canada-exam/"
+},
+{
+"lang": "fr",
+"url": "/fr/calgary/tef-canada/"
+}
+],
+"tef_canada_exam_vancouver": [
+{
+"lang": "en",
+"url": "/en/vancouver/tef-canada-exam/"
+},
+{
+"lang": "fr",
+"url": "/fr/vancouver/tef-canada/"
+}
+],
 "telaviv_passport": [
 {
 "lang": "en",
@@ -6499,6 +7197,36 @@
 {
 "lang": "it",
 "url": "/it/tel-aviv/visto/"
+}
+],
+"texas_driver_license_austin": [
+{
+"lang": "en",
+"url": "/en/austin/texas-driver-license/"
+},
+{
+"lang": "es",
+"url": "/es/austin/licencia-de-conducir-texas/"
+}
+],
+"texas_driver_license_dallas": [
+{
+"lang": "en",
+"url": "/en/dallas/texas-driver-license/"
+},
+{
+"lang": "es",
+"url": "/es/dallas/licencia-de-conducir-texas/"
+}
+],
+"texas_driver_license_houston": [
+{
+"lang": "en",
+"url": "/en/houston/texas-driver-license/"
+},
+{
+"lang": "es",
+"url": "/es/houston/licencia-de-conducir-texas/"
 }
 ],
 "tirana_national_visa": [
@@ -6623,6 +7351,36 @@
 {
 "lang": "it",
 "url": "/it/vancouver/passaporto/"
+}
+],
+"visa_dubai_hungary": [
+{
+"lang": "ar",
+"url": "/ar/dubai/hungary-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/hungary-visa/"
+}
+],
+"visa_dubai_lithuania": [
+{
+"lang": "ar",
+"url": "/ar/dubai/lithuania-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/lithuania-visa/"
+}
+],
+"visa_dubai_portugal": [
+{
+"lang": "ar",
+"url": "/ar/dubai/portugal-visa/"
+},
+{
+"lang": "en",
+"url": "/en/dubai/portugal-visa/"
 }
 ],
 "vlora_national_visa": [
