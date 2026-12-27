@@ -1,0 +1,3523 @@
+[
+{
+"part": "ssw-automobile-repair-test",
+"lang": "en",
+"h1": "SSW automobile repair test in {city}",
+"place": "Prometric SSW test venue in {city}",
+"service": "SSW automobile repair test",
+"release": "Seats are booked online with a Prometric ID; the current booking period runs to 5 March 2027. The calendar shows the dates and the venues, which differ by test. A date that is already full cannot be booked. Prometric does not allow the ID and password to be passed to third parties.",
+"portal_url": "https://www.prometric-jp.com/ssw/schedule/domestic/",
+"ru_office": "Центр тестирования Prometric (экзамены SSW в Японии)",
+"ru_service": "Экзамен SSW: ремонт автомобилей, внутри Японии",
+"ru_client": "Иностранцы в Японии, переходящие на статус «специальный навык 1» в автосервисе",
+"ru_scarcity": "Дефицит не проверен: только общее предупреждение, что на полную дату записаться нельзя.",
+"ru_blockers": "Prometric ID, один на человека, логин и пароль нельзя передавать третьим лицам. Прямого запрета записи другим лицом нет. До заказа проверить пару «город — экзамен» в календаре.",
+"profit": 2,
+"cities": [
+{
+"name": "Sapporo",
+"slug": "sapporo",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Asahikawa",
+"slug": "asahikawa",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kushiro",
+"slug": "kushiro",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Wakkanai",
+"slug": "wakkanai",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Aomori",
+"slug": "aomori",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hirosaki",
+"slug": "hirosaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hachinohe",
+"slug": "hachinohe",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Morioka",
+"slug": "morioka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kitakami",
+"slug": "kitakami",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Sendai",
+"slug": "sendai",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Ishinomaki",
+"slug": "ishinomaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Osaki",
+"slug": "osaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Akita",
+"slug": "akita",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Yokote",
+"slug": "yokote",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Yamagata",
+"slug": "yamagata",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Koriyama",
+"slug": "koriyama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tsuchiura",
+"slug": "tsuchiura",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Utsunomiya",
+"slug": "utsunomiya",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Maebashi",
+"slug": "maebashi",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Ota",
+"slug": "ota",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Saitama",
+"slug": "saitama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kawagoe",
+"slug": "kawagoe",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kumagaya",
+"slug": "kumagaya",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Koshigaya",
+"slug": "koshigaya",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Chiba",
+"slug": "chiba",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tachikawa",
+"slug": "tachikawa",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Machida",
+"slug": "machida",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Yokohama",
+"slug": "yokohama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Niigata",
+"slug": "niigata",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nagaoka",
+"slug": "nagaoka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Toyama",
+"slug": "toyama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kanazawa",
+"slug": "kanazawa",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nanao",
+"slug": "nanao",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Fukui",
+"slug": "fukui",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nagano",
+"slug": "nagano",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Matsumoto",
+"slug": "matsumoto",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Ina",
+"slug": "ina",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tomi",
+"slug": "tomi",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Shizuoka",
+"slug": "shizuoka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hamamatsu",
+"slug": "hamamatsu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Okazaki",
+"slug": "okazaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nagoya",
+"slug": "nagoya",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kusatsu",
+"slug": "kusatsu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kyoto",
+"slug": "kyoto",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Fukuchiyama",
+"slug": "fukuchiyama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Osaka",
+"slug": "osaka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Sakai",
+"slug": "sakai",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kishiwada",
+"slug": "kishiwada",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kobe",
+"slug": "kobe",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Himeji",
+"slug": "himeji",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Toyooka",
+"slug": "toyooka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nara",
+"slug": "nara",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Wakayama",
+"slug": "wakayama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tanabe",
+"slug": "tanabe",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tottori",
+"slug": "tottori",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Yonago",
+"slug": "yonago",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Matsue",
+"slug": "matsue",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hamada",
+"slug": "hamada",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Okayama",
+"slug": "okayama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tsuyama",
+"slug": "tsuyama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hiroshima",
+"slug": "hiroshima",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Yamaguchi",
+"slug": "yamaguchi",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hofu",
+"slug": "hofu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tokushima",
+"slug": "tokushima",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Takamatsu",
+"slug": "takamatsu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Matsuyama",
+"slug": "matsuyama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Niihama",
+"slug": "niihama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kochi",
+"slug": "kochi",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kitakyushu",
+"slug": "kitakyushu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Fukuoka",
+"slug": "fukuoka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kurume",
+"slug": "kurume",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Saga",
+"slug": "saga",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nagasaki",
+"slug": "nagasaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kumamoto",
+"slug": "kumamoto",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Oita",
+"slug": "oita",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Miyazaki",
+"slug": "miyazaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nobeoka",
+"slug": "nobeoka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kagoshima",
+"slug": "kagoshima",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Amami",
+"slug": "amami",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Naha",
+"slug": "naha",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ssw-hotel-accommodation-test",
+"lang": "en",
+"h1": "SSW hotel and accommodation test in {city}",
+"place": "Prometric SSW test venue in {city}",
+"service": "SSW accommodation test",
+"release": "Seats are booked online with a Prometric ID; the current booking period runs to 5 March 2027. The calendar shows the dates and the venues, which differ by test. A date that is already full cannot be booked. Prometric does not allow the ID and password to be passed to third parties.",
+"portal_url": "https://www.prometric-jp.com/ssw/schedule/domestic/",
+"ru_office": "Центр тестирования Prometric (экзамены SSW в Японии)",
+"ru_service": "Экзамен SSW: гостиничное дело, внутри Японии",
+"ru_client": "Иностранцы в Японии, переходящие на статус «специальный навык 1» в гостиницах",
+"ru_scarcity": "Дефицит не проверен: только общее предупреждение, что на полную дату записаться нельзя.",
+"ru_blockers": "Prometric ID, один на человека, логин и пароль нельзя передавать третьим лицам. Прямого запрета записи другим лицом нет. До заказа проверить пару «город — экзамен» в календаре.",
+"profit": 2,
+"cities": [
+{
+"name": "Sapporo",
+"slug": "sapporo",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Asahikawa",
+"slug": "asahikawa",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kushiro",
+"slug": "kushiro",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Wakkanai",
+"slug": "wakkanai",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Aomori",
+"slug": "aomori",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hirosaki",
+"slug": "hirosaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hachinohe",
+"slug": "hachinohe",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Morioka",
+"slug": "morioka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kitakami",
+"slug": "kitakami",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Sendai",
+"slug": "sendai",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Ishinomaki",
+"slug": "ishinomaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Osaki",
+"slug": "osaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Akita",
+"slug": "akita",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Yokote",
+"slug": "yokote",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Yamagata",
+"slug": "yamagata",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Koriyama",
+"slug": "koriyama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tsuchiura",
+"slug": "tsuchiura",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Utsunomiya",
+"slug": "utsunomiya",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Maebashi",
+"slug": "maebashi",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Ota",
+"slug": "ota",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Saitama",
+"slug": "saitama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kawagoe",
+"slug": "kawagoe",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kumagaya",
+"slug": "kumagaya",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Koshigaya",
+"slug": "koshigaya",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Chiba",
+"slug": "chiba",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tachikawa",
+"slug": "tachikawa",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Machida",
+"slug": "machida",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Yokohama",
+"slug": "yokohama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Niigata",
+"slug": "niigata",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nagaoka",
+"slug": "nagaoka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Toyama",
+"slug": "toyama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kanazawa",
+"slug": "kanazawa",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nanao",
+"slug": "nanao",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Fukui",
+"slug": "fukui",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nagano",
+"slug": "nagano",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Matsumoto",
+"slug": "matsumoto",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Ina",
+"slug": "ina",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tomi",
+"slug": "tomi",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Shizuoka",
+"slug": "shizuoka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hamamatsu",
+"slug": "hamamatsu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Okazaki",
+"slug": "okazaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nagoya",
+"slug": "nagoya",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kusatsu",
+"slug": "kusatsu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kyoto",
+"slug": "kyoto",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Fukuchiyama",
+"slug": "fukuchiyama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Osaka",
+"slug": "osaka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Sakai",
+"slug": "sakai",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kishiwada",
+"slug": "kishiwada",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kobe",
+"slug": "kobe",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Himeji",
+"slug": "himeji",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Toyooka",
+"slug": "toyooka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nara",
+"slug": "nara",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Wakayama",
+"slug": "wakayama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tanabe",
+"slug": "tanabe",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tottori",
+"slug": "tottori",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Yonago",
+"slug": "yonago",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Matsue",
+"slug": "matsue",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hamada",
+"slug": "hamada",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Okayama",
+"slug": "okayama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tsuyama",
+"slug": "tsuyama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hiroshima",
+"slug": "hiroshima",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Yamaguchi",
+"slug": "yamaguchi",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Hofu",
+"slug": "hofu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Tokushima",
+"slug": "tokushima",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Takamatsu",
+"slug": "takamatsu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Matsuyama",
+"slug": "matsuyama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Niihama",
+"slug": "niihama",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kochi",
+"slug": "kochi",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kitakyushu",
+"slug": "kitakyushu",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Fukuoka",
+"slug": "fukuoka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kurume",
+"slug": "kurume",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Saga",
+"slug": "saga",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nagasaki",
+"slug": "nagasaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kumamoto",
+"slug": "kumamoto",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Oita",
+"slug": "oita",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Miyazaki",
+"slug": "miyazaki",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Nobeoka",
+"slug": "nobeoka",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Kagoshima",
+"slug": "kagoshima",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Amami",
+"slug": "amami",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+},
+{
+"name": "Naha",
+"slug": "naha",
+"country": "Япония",
+"url": "https://www.prometric-jp.com/ssw/schedule/domestic/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "yellow-fever-vaccination",
+"lang": "en",
+"h1": "Yellow fever vaccination appointment in {city}",
+"place": "Designated yellow fever vaccination hospital in {city}",
+"service": "yellow fever vaccination and certificate",
+"release": "In Japan the yellow fever vaccination is given only at places on the official list of the quarantine site FORTH. Each hospital on it takes bookings or requests through its own website and sets its own days and deadlines.",
+"portal_url": "https://www.forth.go.jp/useful/yellowfever.html",
+"ru_office": "Больница из списка FORTH (Япония), прививка от жёлтой лихорадки",
+"ru_service": "Прививка от жёлтой лихорадки с международным свидетельством",
+"ru_client": "Путешественники и командированные из Японии в Африку и Южную Америку",
+"ru_scarcity": "Полных дат не видели. Предложение сжимается: больница JCHO в Осаке прекратила прививки в декабре 2026, Хиросима не берёт новых записей, больница университета Фукуоки потеряла статус 30.09.2026.",
+"ru_blockers": "Саппоро: анкета и копия паспорта в течение дня после записи. Цукуба: заявка через сайт, больница подтверждает по телефону. Страница записи Куруме ответила нам отказом (403). О записи другим лицом не сказано.",
+"profit": 2,
+"cities": [
+{
+"name": "Sapporo",
+"slug": "sapporo",
+"country": "Япония",
+"url": "https://web.sapmed.ac.jp/hospital/guide/vull910000000ed2.html",
+"fact": "In December 2026 the official FORTH list showed one session a month in Sapporo, on the second Thursday, with the calendar opening about two months before."
+},
+{
+"name": "Shinjuku, Tokyo",
+"slug": "tokyo-shinjuku",
+"country": "Япония",
+"url": "https://travelclinic.jihs.go.jp/"
+},
+{
+"name": "Kurume",
+"slug": "kurume",
+"country": "Япония",
+"url": "https://ssc3.doctorqube.com/kurume-u-travel-clinic/",
+"fact": "In December 2026 the official FORTH list showed that Kurume takes bookings only online, from one month before the date until three business days before it."
+},
+{
+"name": "Tsukuba",
+"slug": "tsukuba",
+"country": "Япония",
+"url": "https://www.tmch.or.jp/hosp/examination/gairai/yobosesshu.html",
+"fact": "In December 2026 the official FORTH list showed sessions in Tsukuba only on the second and fourth Fridays, with requests due by noon on Friday of the week before."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "zapis-karta-polaka",
+"lang": "ru",
+"h1": "Карта поляка, запись на подачу — {city}",
+"place": "Воеводское управление, отдел по делам иностранцев — {city}",
+"service": "подача на карту поляка для ребёнка, продление или дубликат карты",
+"release": "Время визита бронируют онлайн в календаре воеводского управления. Есть отдельные очереди: заявление на ребёнка и продление, изменение данных или дубликат карты. Новые дни открывают ежедневно после 8:00.",
+"portal_url": "https://uw.bezkolejki.eu/ouw/Reservation",
+"ru_office": "Воеводское управление (Opolski Urząd Wojewódzki), отдел по делам иностранцев",
+"ru_service": "Карта поляка: заявление на ребёнка, продление, изменение данных, дубликат",
+"ru_client": "Держатели карты поляка и их дети, живущие в Польше: белорусы, украинцы",
+"ru_scarcity": "Подтверждён: 27.12.2026 в очереди на ребёнка не было дат с 28.12.2026 по 26.01.2027. Очередь на продление проверяющий отдельно не открывал.",
+"ru_blockers": "Даты видны без входа, сама форма записи не открывалась. О записи другим лицом не сказано. Первой подачи взрослого в календаре нет.",
+"profit": 3,
+"cities": [
+{
+"name": "Ополе",
+"slug": "opole",
+"country": "Польша",
+"url": "https://uw.bezkolejki.eu/ouw/Reservation",
+"fact": "27 декабря 2026 года в календаре воеводского управления не было свободных дат для заявления на ребёнка до 26 января 2027 года включительно. Отдельная очередь есть для продления, изменения данных и дубликата карты; первой подачи для взрослых в этом календаре нет.",
+"source": "https://uw.bezkolejki.eu/ouw/Reservation"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "latvia-driving-test",
+"lang": "en",
+"h1": "Latvian driving test appointment in {city}",
+"place": "CSDD customer centre in {city}",
+"service": "driving and theory test",
+"release": "Driving licence exams at the Latvian road traffic authority CSDD are held only by prior booking. The booking is made online in e-CSDD or by phone.",
+"portal_url": "https://e.csdd.lv",
+"ru_office": "Центр обслуживания CSDD (Латвия)",
+"ru_service": "Экзамены на водительские права: практика и теория",
+"ru_client": "Кандидаты в водители в Латвии",
+"ru_scarcity": "Дефицит не проверен: за 2026 год сведений нет, в 2024 упоминали около трёх недель ожидания летом.",
+"ru_blockers": "Нужна учётная запись e-CSDD: паспорт и права со штрихкодом, латвийский банк, eID, eParaksts либо лично в центре. Новичку без латвийского eID — только лично. О записи другим лицом не сказано; календарь за входом не смотрели.",
+"profit": 2,
+"cities": [
+{
+"name": "Riga",
+"slug": "riga",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/riga-bauskas"
+},
+{
+"name": "Daugavpils",
+"slug": "daugavpils",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/daugavpils"
+},
+{
+"name": "Gulbene",
+"slug": "gulbene",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/gulbene"
+},
+{
+"name": "Jēkabpils",
+"slug": "jekabpils",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/jekabpils"
+},
+{
+"name": "Jelgava",
+"slug": "jelgava",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/jelgava"
+},
+{
+"name": "Liepāja",
+"slug": "liepaja",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/liepaja"
+},
+{
+"name": "Rēzekne",
+"slug": "rezekne",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/rezekne"
+},
+{
+"name": "Talsi",
+"slug": "talsi",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/talsi"
+},
+{
+"name": "Valmiera",
+"slug": "valmiera",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/valmiera"
+},
+{
+"name": "Ventspils",
+"slug": "ventspils",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/ventspils"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "latvia-vehicle-registration",
+"lang": "en",
+"h1": "Vehicle registration appointment in {city}, Latvia",
+"place": "CSDD customer centre in {city}",
+"service": "vehicle registration",
+"release": "At this customer centre of the Latvian road traffic authority CSDD, vehicle registration is served only by prior booking. The booking is made online in e-CSDD or by phone.",
+"portal_url": "https://e.csdd.lv",
+"ru_office": "Центр обслуживания CSDD (Латвия)",
+"ru_service": "Регистрация автомобиля",
+"ru_client": "Владельцы и покупатели машин в малых городах Латвии",
+"ru_scarcity": "Дефицит не проверен: сведений за 2026 год нет.",
+"ru_blockers": "Нужна учётная запись e-CSDD (паспорт и права со штрихкодом, латвийский банк, eID, eParaksts или лично). О записи другим лицом не сказано. В крупных городах запись добровольная.",
+"profit": 2,
+"cities": [
+{
+"name": "Aizkraukle",
+"slug": "aizkraukle",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/aizkraukle"
+},
+{
+"name": "Alūksne",
+"slug": "aluksne",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/aluksne"
+},
+{
+"name": "Balvi",
+"slug": "balvi",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/balvi"
+},
+{
+"name": "Dobele",
+"slug": "dobele",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/dobele"
+},
+{
+"name": "Krāslava",
+"slug": "kraslava",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/kraslava"
+},
+{
+"name": "Limbaži",
+"slug": "limbazi",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/limbazi"
+},
+{
+"name": "Madona",
+"slug": "madona",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/madona"
+},
+{
+"name": "Preiļi",
+"slug": "preili",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/preili"
+},
+{
+"name": "Valka",
+"slug": "valka",
+"country": "Латвия",
+"url": "https://www.csdd.lv/kontakti-un-darba-laiki/valka"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "bron-vremeni-granica-latvii",
+"lang": "ru",
+"h1": "Бронь времени на границе Латвии — {city}",
+"place": "Пункт пропуска на границе Латвии — {city}",
+"service": "время пересечения границы",
+"release": "Время проезда бронируют онлайн на официальном сайте электронной очереди: часовые интервалы открыты не более чем на 30 дней вперёд, живой очереди больше нет. На машину действует одна бронь, после подтверждения дату и время изменить нельзя. Регистрироваться должен водитель, владелец или держатель автомобиля.",
+"portal_url": "https://lvrobeza.lv/en/reserve/",
+"ru_office": "Пункт пропуска на внешней границе Латвии (электронная очередь ERRS)",
+"ru_service": "Бронь времени пересечения границы: легковые, мотоциклы, грузовики",
+"ru_client": "Водители, едущие из Латвии в Россию и Беларусь, грузовые перевозчики",
+"ru_scarcity": "Дефицит не проверен. В ноябре 2025 правила меняли из-за броней ботами; в августе 2026 министерство писало, что очередей грузовиков больше нет.",
+"ru_blockers": "По сайту регистрируется водитель, владелец или держатель машины; правила запрещают программы, ботов и массовые запросы. Сбор 9,30 евро за бронь. Патерниеки: в выдержках поиска — приостановка с 13.08.2026, на официальной странице пункт открыт; проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Терехова",
+"slug": "terehova",
+"country": "Латвия",
+"url": "https://lvrobeza.lv/en/reserve/"
+},
+{
+"name": "Гребнева",
+"slug": "grebneva",
+"country": "Латвия",
+"url": "https://lvrobeza.lv/en/reserve/"
+},
+{
+"name": "Патерниеки",
+"slug": "paternieki",
+"country": "Латвия",
+"url": "https://lvrobeza.lv/en/reserve/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "malta-residence-permit",
+"lang": "en",
+"h1": "Residence card biometrics appointment in {city}, Malta",
+"place": "Identità office in {city}",
+"service": "residence card biometrics",
+"release": "Biometrics appointments for the residence card of non-EU nationals are booked online in the Identità booking system. Each appointment lasts 15 minutes.",
+"portal_url": "https://noneubooking.identita.gov.mt/v2/book/location/2/count/1/provider/any/",
+"ru_office": "Identità, отдел eResidence (Мальта)",
+"ru_service": "Биометрия для карты резидента, граждане не из ЕС",
+"ru_client": "Работники и семьи не из ЕС, живущие на Гоцо",
+"ru_scarcity": "Дефицит не доказан: при проверке в декабре 2026 на показанный день было одно свободное время, другие дни не смотрели.",
+"ru_blockers": "Офис и время видны без входа; что спрашивает шаг с данными клиента, не проверено. О записи другим лицом не сказано. До заказа посмотреть календарь на несколько недель.",
+"profit": 2,
+"cities": [
+{
+"name": "Gozo",
+"slug": "gozo",
+"country": "Мальта",
+"url": "https://noneubooking.identita.gov.mt/v2/book/count/1/provider/any/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-pasaporte-mexicano",
+"lang": "es",
+"h1": "Cita para pasaporte mexicano en {city}",
+"place": "Oficina de Pasaportes de la SRE en {city}",
+"service": "pasaporte mexicano",
+"release": "La cita para tramitar o renovar el pasaporte se reserva en línea en el sitio de citas de la Secretaría de Relaciones Exteriores.",
+"portal_url": "https://citas.sre.gob.mx/",
+"ru_office": "Паспортный офис МИД Мексики (SRE)",
+"ru_service": "Мексиканский паспорт: первый и продление",
+"ru_client": "Граждане Мексики в Монтеррее и окрестностях",
+"ru_scarcity": "Слабое подтверждение: adn40 в марте 2026 писал, что места в главном офисе обычно быстро занимают; в муниципальных офисах рядом мест много.",
+"ru_blockers": "Портал при проверке показал только рамку, вход и ход записи не видели. Запрета записи другим лицом не найдено; пресса предупреждает о платных «гарантированных» записях. Клиенту сперва сказать о соседних офисах.",
+"profit": 2,
+"cities": [
+{
+"name": "Monterrey",
+"slug": "monterrey",
+"country": "Мексика",
+"url": "https://citas.sre.gob.mx/",
+"fact": "En marzo de 2026, el medio adn40 informó de que los lugares en la oficina principal de Monterrey suelen ocuparse con rapidez.",
+"source": "https://www.adn40.mx/mexico/2026-03-03/pasaporte-2026-delegaciones-y-recintos-mas-citas-para-el-tramite-en-monterrey/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "inm-residence-card-appointment",
+"lang": "en",
+"h1": "INM residence card appointment in {city}",
+"place": "National Migration Institute (INM) office in {city}",
+"service": "Mexican residence card",
+"release": "Appointments for residence card procedures are booked online in the appointment system of the National Migration Institute (INM).",
+"portal_url": "https://citas.inm.gob.mx/",
+"ru_office": "Национальный институт миграции Мексики (INM)",
+"ru_service": "Карта резидента: обмен визы, продление, смена статуса, замена",
+"ru_client": "Иностранцы, живущие в Мексике",
+"ru_scarcity": "Для этих городов за 2026 год не подтверждён: неофициальный справочник называет Мехико, Монтеррей, Гвадалахару и Канкун. О Пуэрто-Вальярте — только статья 2025 года, что места быстро занимают.",
+"ru_blockers": "Портал при проверке не открылся. По неофициальному справочнику нужна учётная запись по почте, выбранное время подтверждают за 10 минут. Запрета записи другим лицом не найдено. До заказа проверить город в портале.",
+"profit": 2,
+"cities": [
+{
+"name": "Playa del Carmen",
+"slug": "playa-del-carmen",
+"country": "Мексика",
+"url": "https://citas.inm.gob.mx/"
+},
+{
+"name": "Puerto Vallarta",
+"slug": "puerto-vallarta",
+"country": "Мексика",
+"url": "https://citas.inm.gob.mx/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "mexico-visa",
+"lang": "en",
+"h1": "Mexico visa appointment in {city}",
+"place": "Consulate of Mexico in {city}",
+"service": "Mexican visa",
+"release": "Visa appointments at the consulate are booked through MiConsulado, the appointment system of the Mexican foreign ministry.",
+"portal_url": "https://citas.sre.gob.mx/",
+"ru_office": "Консульство Мексики",
+"ru_service": "Виза в Мексику: гостевая, временный и постоянный резидент, студент",
+"ru_client": "Иностранцы, которым нужна виза или вид на жительство в Мексике",
+"ru_scarcity": "За 2026 год не подтверждён. Франкфурт пишет (без даты): если офиса нет в списке портала, записей сейчас нет.",
+"ru_blockers": "Запись — на имя заявителя (Франкфурт). Страницы Остина и Франкфурта закрыты проверкой на робота, сведения из выдержек поиска; час выкладки в Остине расходится: 18:00 или 12:00. Правил о записи другим лицом не видели.",
+"profit": 2,
+"cities": [
+{
+"name": "Austin",
+"slug": "austin",
+"country": "США",
+"url": "https://consulmex.sre.gob.mx/austin/nonmexicans/visas",
+"fact": "The consulate in Austin says that it adds more visa appointments every Wednesday."
+},
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://consulmex.sre.gob.mx/frankfurt/en/visas-english"
+},
+{
+"name": "San Diego",
+"slug": "san-diego",
+"country": "США",
+"url": "https://consulmex.sre.gob.mx/sandiego/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "visto-mexico",
+"lang": "pt",
+"h1": "Agendamento de visto para o México em {city}",
+"place": "Consulado-Geral do México em {city}",
+"service": "visto para o México",
+"release": "O pedido de visto é agendado apenas no site oficial de agendamentos do Ministério das Relações Exteriores do México. Desde janeiro de 2025, o consulado abre as vagas em blocos, a cada quatro meses. O consulado não reconhece intermediários e pode cancelar sem aviso prévio os agendamentos feitos por meio deles.",
+"portal_url": "https://citas.sre.gob.mx/",
+"ru_office": "Генеральное консульство Мексики",
+"ru_service": "Виза в Мексику",
+"ru_client": "Бразильцы и иностранцы в Бразилии, которым нужна виза в паспорт",
+"ru_scarcity": "Дефицит за 2026 год не подтверждён. Спрос, вероятно, ниже: с 05.02.2026 бразильцам, летящим самолётом, доступна электронная виза.",
+"ru_blockers": "Консульство не признаёт посредников: записи через «gestores» могут отменить без предупреждения. Страницы закрыты проверкой на робота, сведения из выдержек поиска. До заказа узнать даты ближайшего блока.",
+"profit": 1,
+"cities": [
+{
+"name": "São Paulo",
+"slug": "sao-paulo",
+"country": "Бразилия",
+"url": "https://consulmex.sre.gob.mx/saopaulo/index.php/avisos/466-calendario-de-abertura-de-agendamentos-para-tramites-de-vistos"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "einbuergerungstest-termin",
+"lang": "de",
+"h1": "Einbürgerungstest in {city} – Termin zur Anmeldung",
+"place": "Volkshochschule {city}",
+"service": "Anmeldung zum Einbürgerungstest",
+"release": "Für die Anmeldung zum Einbürgerungstest wird online ein Termin bei der Volkshochschule gebucht. Die Anmeldung selbst erfolgt persönlich vor Ort mit Lichtbildausweis.",
+"portal_url": "https://timeacle.com/booking/company/volkshochschule-oldenburg-ggmbh/branch/vhs-oldenburg-ggmbh/queue/anmeldung-einburgerungstest/summary",
+"ru_office": "Народный университет (Volkshochschule)",
+"ru_service": "Визит для записи на тест на гражданство Германии",
+"ru_client": "Иностранцы, подающие на гражданство Германии",
+"ru_scarcity": "Долгое ожидание, но не полный разбор: 27.12.2026 первое свободное время — 18.02.2027, больше семи недель.",
+"ru_blockers": "Свободное время видно без входа, последний шаг не открывали. Записаться на сам тест клиент должен лично, с документом и 25 евро. О брони визита другим лицом не сказано.",
+"profit": 2,
+"cities": [
+{
+"name": "Oldenburg",
+"slug": "oldenburg",
+"country": "Германия",
+"url": "https://timeacle.com/booking/company/volkshochschule-oldenburg-ggmbh/branch/vhs-oldenburg-ggmbh/queue/anmeldung-einburgerungstest/summary",
+"fact": "Ende Dezember 2026 zeigte der Buchungskalender der Volkshochschule Oldenburg den ersten freien Anmeldetermin erst für den 18. Februar 2027.",
+"source": "https://timeacle.com/booking/company/volkshochschule-oldenburg-ggmbh/branch/vhs-oldenburg-ggmbh/queue/anmeldung-einburgerungstest/summary"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "norwegian-citizenship-test",
+"lang": "en",
+"h1": "Norwegian citizenship test in {city}",
+"place": "Municipal test centre in {city}",
+"service": "citizenship and social studies test",
+"release": "Registration for the citizenship test and the social studies test is online and open all year. Each municipality adds its own dates, and where a centre limits the number of seats, the portal shows how many are left in a session. Some centres test only residents of their own municipality.",
+"portal_url": "https://adaptit.enovate.no/adapt-it/PPSamf#/",
+"ru_office": "Муниципальный центр тестирования (Норвегия)",
+"ru_service": "Тест на гражданство (statsborgerprøven) и тест по обществоведению (samfunnskunnskapsprøven)",
+"ru_client": "Иностранцы, подающие на гражданство или постоянное проживание в Норвегии",
+"ru_scarcity": "Частичный: 27.12.2026 отдельные январские сессии полны в Кристиансанне, Хамаре, Аскере, Лиллестрёме, Тронхейме, Конгсберге, а также в Мидт-Телемарке, Глоппене и Эуре; в большинстве других центров места были.",
+"ru_blockers": "Новый кандидат вводит DUF-, D-номер, норвежский номер или паспорт, почту и мобильный; повторный входит по коду из SMS и письма. Запрета записи другим лицом не видели. Запись обязывающая и платная. До заказа проверить, берёт ли центр жителей других коммун.",
+"profit": 3,
+"cities": [
+{
+"name": "Arendal",
+"slug": "arendal",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ce2aea0144cf3512b20307"
+},
+{
+"name": "Kristiansand",
+"slug": "kristiansand",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644b0298e0144b0da09ff090b",
+"fact": "In late December 2026 the official registration portal showed a social studies test session in Kristiansand on 25 January 2027 as full."
+},
+{
+"name": "Lillesand",
+"slug": "lillesand",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a4448ceb7e01448d3139b70009"
+},
+{
+"name": "Lindesnes",
+"slug": "lindesnes",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98a1036f65cf53016f660189690004"
+},
+{
+"name": "Åsnes",
+"slug": "asnes",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644fcfd920144fe3531620ba6"
+},
+{
+"name": "Elverum",
+"slug": "elverum",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a645076782014508530aac07cc"
+},
+{
+"name": "Engerdal",
+"slug": "engerdal",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a7449107420144972f4e15187b"
+},
+{
+"name": "Hamar",
+"slug": "hamar",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f482ed47228f",
+"fact": "In late December 2026 the official registration portal showed the morning sessions of both tests in Hamar on 28 January 2027 as full."
+},
+{
+"name": "Ringsaker",
+"slug": "ringsaker",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644f7cf710144f94be9d30b21"
+},
+{
+"name": "Trysil",
+"slug": "trysil",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644b0298e0144b0c00cea0882"
+},
+{
+"name": "Kragerø",
+"slug": "kragero",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644fcfd92014503a8f76d31a3"
+},
+{
+"name": "Midt-Telemark",
+"slug": "midt-telemark",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a6453e8ffe014540fc4cff0bff",
+"fact": "In late December 2026 the official registration portal showed a full test session in Midt-Telemark."
+},
+{
+"name": "Notodden",
+"slug": "notodden",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a4448ceb7e01448d3fcd6e0115"
+},
+{
+"name": "Porsgrunn",
+"slug": "porsgrunn",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f393681d1810"
+},
+{
+"name": "Seljord",
+"slug": "seljord",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a645974a9d0145aea98e335ec2"
+},
+{
+"name": "Skien",
+"slug": "skien",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f34f745114d2"
+},
+{
+"name": "Tinn",
+"slug": "tinn",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544ce28b70144cfbbb87e0768"
+},
+{
+"name": "Senja",
+"slug": "senja",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544b026f60144b7c1a75a1e71"
+},
+{
+"name": "Ås",
+"slug": "as",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644fcfd920145027998e12085"
+},
+{
+"name": "Asker",
+"slug": "asker",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98a1036f65cf53016f660d4768003b",
+"fact": "In late December 2026 the official registration portal showed a citizenship test session in Asker on 21 January 2027 as full."
+},
+{
+"name": "Bærum",
+"slug": "baerum",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544cbfeb00144cccb7b4001d0"
+},
+{
+"name": "Lørenskog",
+"slug": "lorenskog",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f31d281a1204"
+},
+{
+"name": "Nordre Follo",
+"slug": "nordre-follo",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544cbfeb00144ccc96fe101a5"
+},
+{
+"name": "Lillestrøm",
+"slug": "lillestrom",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a54bbb00c3014be95c61057d91",
+"fact": "In late December 2026 the official registration portal showed a citizenship test session in Lillestrøm on 14 January 2027 as full."
+},
+{
+"name": "Jessheim",
+"slug": "jessheim",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a44490f3a601449125f61f009a"
+},
+{
+"name": "Alver",
+"slug": "alver",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98a1056f63e0d3016f6640ef61023f"
+},
+{
+"name": "Årdal",
+"slug": "ardal",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a54538fdfe01453bdc2d360bab"
+},
+{
+"name": "Askøy",
+"slug": "askoy",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a4448ceb7e01448d33cdcc002f"
+},
+{
+"name": "Austevoll",
+"slug": "austevoll",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644de1b350144df6dd5e10774"
+},
+{
+"name": "Austrheim",
+"slug": "austrheim",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98a105547bf93c01547c7dc533022d"
+},
+{
+"name": "Bømlo",
+"slug": "bomlo",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544ba1f4c0144bb6d94b80923"
+},
+{
+"name": "Førde",
+"slug": "forde",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644d3b1e80144d975804116b9"
+},
+{
+"name": "Gloppen",
+"slug": "gloppen",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a74520ddbf014522406abe0d44",
+"fact": "In late December 2026 the official registration portal showed a full citizenship test session in Gloppen."
+},
+{
+"name": "Høyanger",
+"slug": "hoyanger",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a545974825014598440cd003d3"
+},
+{
+"name": "Florø",
+"slug": "floro",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a54538fdfe01453bdabd590b8d"
+},
+{
+"name": "Måløy",
+"slug": "maloy",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98a1036f65cf53016f660ba0f90027"
+},
+{
+"name": "Osterøy",
+"slug": "osteroy",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a6453e8ffe014541028aa90c8b"
+},
+{
+"name": "Sogndal",
+"slug": "sogndal",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644fcfd920144fd45f48f0044"
+},
+{
+"name": "Stad",
+"slug": "stad",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a54538fdfe01453bfe19da0d18"
+},
+{
+"name": "Stord",
+"slug": "stord",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f391dae917f1"
+},
+{
+"name": "Stryn",
+"slug": "stryn",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a54515543301451849bcff1417"
+},
+{
+"name": "Odda",
+"slug": "odda",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98a1068b6e71f3018b709c58680356"
+},
+{
+"name": "Voss",
+"slug": "voss",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ce2aea0144cf27742b0258"
+},
+{
+"name": "Øygarden",
+"slug": "oygarden",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f34d839214b3"
+},
+{
+"name": "Inderøy",
+"slug": "inderoy",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644f7cf710144f9670fac0bdd"
+},
+{
+"name": "Namsos",
+"slug": "namsos",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f488392b22e4"
+},
+{
+"name": "Trondheim",
+"slug": "trondheim",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644d3b2600144d4e8312310a5",
+"fact": "In late December 2026 the official registration portal showed a social studies test session in Trondheim on 22 January 2027 as full."
+},
+{
+"name": "Verdal",
+"slug": "verdal",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544b026f60144b6165cf217ff"
+},
+{
+"name": "Halden",
+"slug": "halden",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ce2aea0144cf3a10d0033d"
+},
+{
+"name": "Indre Østfold",
+"slug": "indre-ostfold",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f30d171710bf"
+},
+{
+"name": "Moss",
+"slug": "moss",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a64545d6ca01454a8275b41c72"
+},
+{
+"name": "Larvik",
+"slug": "larvik",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a4448ceb7e01448d40ad9e0128"
+},
+{
+"name": "Sandefjord",
+"slug": "sandefjord",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98a1067e4bd006017e4df8f69d090b"
+},
+{
+"name": "Gol",
+"slug": "gol",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a7452b2be001452ba6177703f9"
+},
+{
+"name": "Kongsberg",
+"slug": "kongsberg",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a6453e8ffe0145403534020210",
+"fact": "In late December 2026 the official registration portal showed a social studies test session in Kongsberg on 28 January 2027 as full."
+},
+{
+"name": "Lier",
+"slug": "lier",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a744d3b35e0144d471576006c6"
+},
+{
+"name": "Øvre Eiker",
+"slug": "ovre-eiker",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544cbfeb00144ccd0114e01ff"
+},
+{
+"name": "Alta",
+"slug": "alta",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544b026f60144b7ac00f11de8"
+},
+{
+"name": "Eigersund",
+"slug": "eigersund",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a44490f3a60144912369800087"
+},
+{
+"name": "Haugesund",
+"slug": "haugesund",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644fcfd920145026f41a5206e"
+},
+{
+"name": "Karmøy",
+"slug": "karmoy",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ce2aea0144cf22246e021d"
+},
+{
+"name": "Sandnes",
+"slug": "sandnes",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544d3afc10144d4a2dccc0476"
+},
+{
+"name": "Strand",
+"slug": "strand",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a64545d6ca01454a953e531dff"
+},
+{
+"name": "Tysvær",
+"slug": "tysvaer",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644fcfd920145037e58532ee7"
+},
+{
+"name": "Ålesund",
+"slug": "alesund",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ce2aea0144cf47928103f2"
+},
+{
+"name": "Aure",
+"slug": "aure",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a7455ed56f01455ef245c20016",
+"fact": "In late December 2026 the official registration portal showed a full social studies test session in Aure."
+},
+{
+"name": "Hustadvika",
+"slug": "hustadvika",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644f7cf710144f94a665c0b04"
+},
+{
+"name": "Hareid",
+"slug": "hareid",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a4448ceb7e01448d34d7490042"
+},
+{
+"name": "Kristiansund",
+"slug": "kristiansund",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a4448ceb7e01448d3593280055"
+},
+{
+"name": "Molde",
+"slug": "molde",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a744b02a1f0144b03262d20025"
+},
+{
+"name": "Stranda",
+"slug": "stranda",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644fcfd920145039e19673136"
+},
+{
+"name": "Sunndal",
+"slug": "sunndal",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a64491064101449239ea5b04f9"
+},
+{
+"name": "Sykkylven",
+"slug": "sykkylven",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644b0298e0144b05ebffb0352"
+},
+{
+"name": "Tingvoll",
+"slug": "tingvoll",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f48110dc2270"
+},
+{
+"name": "Volda",
+"slug": "volda",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a4448ceb7e01448d36e17a0068"
+},
+{
+"name": "Ørsta",
+"slug": "orsta",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a4448ceb7e01448d379873007b"
+},
+{
+"name": "Alstahaug",
+"slug": "alstahaug",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f31b1e9811d4"
+},
+{
+"name": "Andøy",
+"slug": "andoy",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a4448ceb7e01448d387a94008e"
+},
+{
+"name": "Bodø",
+"slug": "bodo",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544b026f60144b7e7a481201c"
+},
+{
+"name": "Brønnøy",
+"slug": "bronnoy",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a444ba19480144ba82f9690097"
+},
+{
+"name": "Bø",
+"slug": "bo",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a7449b3ab501449bf0c06203a7"
+},
+{
+"name": "Hadsel",
+"slug": "hadsel",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644e385080144e4a8fcd909e9"
+},
+{
+"name": "Lødingen",
+"slug": "lodingen",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a7453901f701453b31858b0435"
+},
+{
+"name": "Narvik",
+"slug": "narvik",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a544b026f60144b7e699ed2002"
+},
+{
+"name": "Rana",
+"slug": "rana",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ee9d720144f311f22f111a"
+},
+{
+"name": "Vågan",
+"slug": "vagan",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644fcfd920144fe4f865e0cf6"
+},
+{
+"name": "Vefsn",
+"slug": "vefsn",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a64507678201450856788207f6"
+},
+{
+"name": "Vestvågøy",
+"slug": "vestvagoy",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a54515543301451844a61d13d6"
+},
+{
+"name": "Værøy",
+"slug": "vaeroy",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98a1055fec6744015fece7134300af"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-licencia-de-conducir-panama",
+"lang": "es",
+"h1": "Cita para licencia de conducir en {city}",
+"place": "Sucursal de Sertracen en {city}",
+"service": "licencia de conducir panameña",
+"release": "Los trámites de licencia de conducir en Sertracen requieren una cita reservada, que se solicita en línea en el sitio oficial. Las personas con discapacidad, los adultos mayores y los pensionados no necesitan cita.",
+"portal_url": "https://www.licencia.com.pa/",
+"ru_office": "Sertracen (оператор водительских прав Панамы)",
+"ru_service": "Водительские права Панамы: оформление, продление, дубликат, практический экзамен",
+"ru_client": "Жители Панамы, которым нужны права: новые, продление, дубликат",
+"ru_scarcity": "Дефицит не проверен: свидетельств нехватки мест за 2026 год не найдено, известно лишь, что запись обязательна.",
+"ru_blockers": "На сайте записи есть кнопка входа, вероятно, нужна учётная запись; шаги после неё и список филиалов не видели. Правил о записи третьими лицами не нашли. Продление и дубликат можно начать онлайн. В Пенономе временно закрыта площадка практического экзамена; в филиале Хуан-Диас (Панама) только практика.",
+"profit": 2,
+"cities": [
+{
+"name": "Ciudad de Panamá",
+"slug": "ciudad-de-panama",
+"country": "Панама",
+"url": "https://www.licencia.com.pa/"
+},
+{
+"name": "Las Tablas",
+"slug": "las-tablas",
+"country": "Панама",
+"url": "https://www.licencia.com.pa/"
+},
+{
+"name": "La Chorrera",
+"slug": "la-chorrera",
+"country": "Панама",
+"url": "https://www.licencia.com.pa/"
+},
+{
+"name": "David",
+"slug": "david",
+"country": "Панама",
+"url": "https://www.licencia.com.pa/"
+},
+{
+"name": "Colón",
+"slug": "colon",
+"country": "Панама",
+"url": "https://www.licencia.com.pa/"
+},
+{
+"name": "Chitré",
+"slug": "chitre",
+"country": "Панама",
+"url": "https://www.licencia.com.pa/"
+},
+{
+"name": "Changuinola",
+"slug": "changuinola",
+"country": "Панама",
+"url": "https://www.licencia.com.pa/"
+},
+{
+"name": "Penonomé",
+"slug": "penonome",
+"country": "Панама",
+"url": "https://www.licencia.com.pa/"
+},
+{
+"name": "Santiago de Veraguas",
+"slug": "santiago-de-veraguas",
+"country": "Панама",
+"url": "https://www.licencia.com.pa/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-reniec-dni",
+"lang": "es",
+"h1": "Cita RENIEC para DNI en {city}",
+"place": "Oficina del RENIEC en {city}",
+"service": "trámite de DNI con cita",
+"release": "La cita para renovar, duplicar o corregir el DNI se reserva en línea en el Gestor de Citas del RENIEC. Antes de elegir la fecha hay que pagar la tasa del trámite, y la reserva se confirma con un código enviado por correo electrónico.",
+"portal_url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita",
+"ru_office": "RENIEC (национальный реестр Перу)",
+"ru_service": "Удостоверение личности DNI: продление, дубликат, исправление данных",
+"ru_client": "Жители Перу, которым нужно продлить, восстановить или исправить DNI",
+"ru_scarcity": "Дефицит не проверен. Система новая: примерно 22 офиса к октябрю 2026. По газете Gestión (23.09.2026) запись открыта примерно на неделю вперёд; обновление по понедельникам с полудня известно только из поисковой выдержки.",
+"ru_blockers": "Сначала оплачивается пошлина; нужны номер DNI, полное имя, дата рождения и код из письма. Для детей проверяют личность родителя. О третьих лицах источники молчат. Сам портал у нас не открылся: проверить до первого заказа. Для Паско город в источнике не назван. Выдача готового DNI — без записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Lima",
+"slug": "lima",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Abancay",
+"slug": "abancay",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Piura",
+"slug": "piura",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Cusco",
+"slug": "cusco",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Huaraz",
+"slug": "huaraz",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Cajamarca",
+"slug": "cajamarca",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Arequipa",
+"slug": "arequipa",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Ica",
+"slug": "ica",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Huánuco",
+"slug": "huanuco",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Tumbes",
+"slug": "tumbes",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Iquitos",
+"slug": "iquitos",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Tacna",
+"slug": "tacna",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Ayacucho",
+"slug": "ayacucho",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Pucallpa",
+"slug": "pucallpa",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Chachapoyas",
+"slug": "chachapoyas",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+},
+{
+"name": "Pasco",
+"slug": "pasco",
+"country": "Перу",
+"url": "https://citas.reniec.gob.pe/#/modulo-reservas/home-cita"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "polish-passport-in-poland",
+"lang": "en",
+"h1": "Polish passport appointment in {city}",
+"place": "Passport office in {city}",
+"service": "Polish passport application",
+"release": "Passport applications are submitted in person at a passport point, and a visit can be booked online on the official booking page for that point.",
+"portal_url": "https://www.gov.pl/",
+"ru_office": "Паспортный пункт воеводского управления",
+"ru_service": "Польский загранпаспорт для жителей Польши: подача заявления",
+"ru_client": "Граждане Польши, которым нужен паспорт к поездке",
+"ru_scarcity": "По найденному дефицита почти нет: статья Interia (без даты) говорит о сроке до 10 дней в крупных городах, весной и летом хуже. 27.12.2026 свободных дат не было только в краковском пункте Galeria Bronowice.",
+"ru_blockers": "У каждого управления своя страница записи, общей нет (gov.pl — общий портал). Малая Польша: muw.bezkolejki.eu. В Подкарпатье обслуживают только того, чьё имя в записи; запрета записывать за другого не видели. В Жешуве запись не обязательна; в Познани, Калише, Конине, Лешно, Пиле и Щецине принимают и по талону. Не открывались: Познань, Калиш, Конин, Лешно, Пила, Кошалин, Любушское и нижнесилезские пункты; у Олавы и Конты-Вроцлавске, похоже, свои сайты записи.",
+"profit": 1,
+"cities": [
+{
+"name": "Rzeszów",
+"slug": "rzeszow",
+"country": "Польша",
+"url": "https://bezkolejki.eu/puw_rzeszow",
+"fact": "In December 2026 the office's booking page in Rzeszów took bookings up to two weeks ahead, with each new day opening for booking at 7:00."
+},
+{
+"name": "Krosno",
+"slug": "krosno",
+"country": "Польша",
+"url": "https://bezkolejki.eu/puw_krosno",
+"fact": "In December 2026 the office's booking page in Krosno took bookings up to two weeks ahead, with each new day opening for booking at 7:00."
+},
+{
+"name": "Przemyśl",
+"slug": "przemysl",
+"country": "Польша",
+"url": "https://bezkolejki.eu/puw_przemysl"
+},
+{
+"name": "Tarnobrzeg",
+"slug": "tarnobrzeg",
+"country": "Польша",
+"url": "https://bezkolejki.eu/puw_tarnobrzeg"
+},
+{
+"name": "Kraków",
+"slug": "krakow",
+"country": "Польша",
+"url": "https://www.malopolska.uw.gov.pl/default.aspx?page=kolejka_paszporty",
+"fact": "In late December 2026 the voivodeship office's booking page showed no free dates at the Galeria Bronowice passport point in Kraków."
+},
+{
+"name": "Poznań",
+"slug": "poznan",
+"country": "Польша",
+"url": "https://www.poznan.uw.gov.pl/rejestracja/"
+},
+{
+"name": "Kalisz",
+"slug": "kalisz",
+"country": "Польша",
+"url": "https://www.poznan.uw.gov.pl/rejestracja/"
+},
+{
+"name": "Konin",
+"slug": "konin",
+"country": "Польша",
+"url": "https://www.poznan.uw.gov.pl/rejestracja/"
+},
+{
+"name": "Leszno",
+"slug": "leszno",
+"country": "Польша",
+"url": "https://www.poznan.uw.gov.pl/rejestracja/"
+},
+{
+"name": "Piła",
+"slug": "pila",
+"country": "Польша",
+"url": "https://www.poznan.uw.gov.pl/rejestracja/"
+},
+{
+"name": "Szczecin",
+"slug": "szczecin",
+"country": "Польша",
+"url": "https://rezerwacja.zuw.szczecin.pl/"
+},
+{
+"name": "Koszalin",
+"slug": "koszalin",
+"country": "Польша",
+"url": "https://www.gov.pl/web/uw-zachodniopomorski/punkty-paszportowe"
+},
+{
+"name": "Kąty Wrocławskie",
+"slug": "katy-wroclawskie",
+"country": "Польша",
+"url": "https://www.gov.pl/web/dolnoslaski-uw/terenowe-punkty-paszportowe"
+},
+{
+"name": "Oława",
+"slug": "olawa",
+"country": "Польша",
+"url": "https://www.gov.pl/web/dolnoslaski-uw/terenowe-punkty-paszportowe"
+},
+{
+"name": "Środa Śląska",
+"slug": "sroda-slaska",
+"country": "Польша",
+"url": "https://www.gov.pl/web/dolnoslaski-uw/terenowe-punkty-paszportowe"
+},
+{
+"name": "Trzebnica",
+"slug": "trzebnica",
+"country": "Польша",
+"url": "https://www.gov.pl/web/dolnoslaski-uw/terenowe-punkty-paszportowe"
+},
+{
+"name": "Gorzów Wielkopolski",
+"slug": "gorzow-wielkopolski",
+"country": "Польша",
+"url": "https://www.gov.pl/web/uw-lubuski/rezerwacja-wizyt"
+},
+{
+"name": "Zielona Góra",
+"slug": "zielona-gora",
+"country": "Польша",
+"url": "https://www.gov.pl/web/uw-lubuski/rezerwacja-wizyt"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "poland-foreigners-department-appointment",
+"lang": "en",
+"h1": "Foreigners' department appointment in {city}",
+"place": "Voivodeship office, foreigners' department in {city}",
+"service": "residence matters for foreigners",
+"release": "Visits for applications by EU citizens and their families, residence card exchange and invitations are booked online on the office's booking page. Dates for further days are released daily after 8:00.",
+"portal_url": "https://uw.bezkolejki.eu/ouw/Reservation",
+"ru_office": "Воеводское управление, отдел по делам иностранцев",
+"ru_service": "Заявления граждан ЕС и их семей, обмен карты побыту, приглашения, выдача Карты поляка",
+"ru_client": "Иностранцы, живущие в Опольском воеводстве",
+"ru_scarcity": "Слабо: 27.12.2026 ближайшая дата на подачу в Ополе — 12 января, на получение Карты поляка — 29 декабря.",
+"ru_blockers": "Список дел и календарь видны без входа, форма после выбора времени не открывалась. Правил о третьих лицах на прочитанных страницах нет.",
+"profit": 2,
+"cities": [
+{
+"name": "Opole",
+"slug": "opole",
+"country": "Польша",
+"url": "https://uw.bezkolejki.eu/ouw/Reservation",
+"fact": "In December 2026 the voivodeship office's booking page in Opole stated that new dates are released every day after 8:00."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "poluchenie-karty-pobytu",
+"lang": "ru",
+"h1": "Запись на получение карты побыту – {city}",
+"place": "Отдел по делам иностранцев воеводского управления, {city}",
+"service": "получение карты побыту",
+"release": "Готовую карту побыту выдают по предварительной записи. Время визита выбирают онлайн на официальном сайте управления.",
+"portal_url": "https://www.mos.cudzoziemcy.gov.pl/urzedy-wojewodzkie/",
+"ru_office": "Воеводское управление, отдел по делам иностранцев",
+"ru_service": "Получение готовой карты побыту (в Кракове также решения о пребывании)",
+"ru_client": "Иностранцы в Польше, чья карта побыту готова",
+"ru_scarcity": "Дефицит не проверен: свидетельств не найдено, календари не открывались.",
+"ru_blockers": "В Кракове записываются только после SMS управления о готовности карты; решение можно забрать через представителя. О записи третьими лицами ничего не сказано. До первого заказа открыть календари: Краков — okp.muw.pl, Люблин — webqms.lublin.uw.gov.pl.",
+"profit": 2,
+"cities": [
+{
+"name": "Краков",
+"slug": "krakov",
+"country": "Польша",
+"url": "https://okp.muw.pl/"
+},
+{
+"name": "Люблин",
+"slug": "lyublin",
+"country": "Польша",
+"url": "https://cudzoziemcy.lublin.uw.gov.pl/pl/ODBIOR-KARTY-POBYTU"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "poland-vehicle-registration",
+"lang": "en",
+"h1": "Vehicle registration appointment in {city}",
+"place": "City office in {city}",
+"service": "vehicle registration",
+"release": "Vehicle registration visits are booked online on the city's official booking site, which shows slots for the next 14 days.",
+"portal_url": "https://rezerwacje.um.warszawa.pl/",
+"ru_office": "Городское управление, регистрация транспорта",
+"ru_service": "Регистрация автомобиля",
+"ru_client": "Жители Варшавы, купившие или ввёзшие автомобиль",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Сайт записи у нас не открылся, сведения из поисковых выдержек городской базы знаний. При записи спрашивают последние 5 цифр VIN. Вход и правила о третьих лицах неизвестны: проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://rezerwacje.um.warszawa.pl/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "poland-national-visa",
+"lang": "en",
+"h1": "Poland national visa (type D) appointment in {city}",
+"place": "Polish consular section in {city}",
+"service": "Polish national visa (D)",
+"release": "Appointments for national visa applications are booked online through the official e-Konsulat system.",
+"portal_url": "https://secure.e-konsulat.gov.pl/",
+"ru_office": "Консульский отдел посольства Польши",
+"ru_service": "Польская национальная виза (тип D): работа, учёба, семья",
+"ru_client": "Те, кто едет в Польшу дольше чем на 90 дней: работники, студенты, члены семей",
+"ru_scarcity": "По этим городам дефицит не проверен. По системе в целом: депутатский запрос от 07.05.2026 называет самостоятельную запись практически невозможной (прежде всего Беларусь). Страница посольства в Токио советует записываться сильно заранее (ей около года).",
+"ru_blockers": "С 22.04.2026 в e-Konsulat есть видеопроверка личности для виз «работа» и «прочее» (из поисковой выдержки): может помешать записи за другого. Официального запрета не читали. gov.pl не открылся, страницы проверить руками. Бейрут слабее всех: сведениям около шести лет, национальные визы принимали лишь у некоторых категорий. Каракас: рабочая страница — gov.pl/web/venezuela-en/d-type-national-visa.",
+"profit": 2,
+"cities": [
+{
+"name": "Caracas",
+"slug": "caracas",
+"country": "Венесуэла",
+"url": "https://www.gov.pl/web/venezuela-en/d-type-national-visa"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://www.gov.pl/web/liban/wiza-typu-d"
+},
+{
+"name": "Tokyo",
+"slug": "tokyo",
+"country": "Япония",
+"url": "https://www.gov.pl/web/nippon/national-visa-important-information"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "polish-citizenship-application",
+"lang": "en",
+"h1": "Polish citizenship application appointment in {city}",
+"place": "Subcarpathian Voivodeship Office in {city}",
+"service": "Polish citizenship application",
+"release": "Citizenship applications are submitted in person, and booking a visit online is compulsory. Booking for the next day opens at 7:00.",
+"portal_url": "https://bezkolejki.eu/puw_rzeszow2/Reservation",
+"ru_office": "Подкарпатское воеводское управление, кабинет 326",
+"ru_service": "Польское гражданство: предоставление, признание, отказ, подтверждение",
+"ru_client": "Иностранцы и люди с польскими корнями, подающие на гражданство в Подкарпатье",
+"ru_scarcity": "27.12.2026 не было дат на 28 декабря – 3 января, но это праздничная неделя; постоянный дефицит не доказан.",
+"ru_blockers": "Список дел и даты видны без входа, форма записи не открывалась. О третьих лицах не сказано. Перепроверить календарь после праздников.",
+"profit": 2,
+"cities": [
+{
+"name": "Rzeszów",
+"slug": "rzeszow",
+"country": "Польша",
+"url": "https://bezkolejki.eu/puw_rzeszow2/Reservation",
+"fact": "In late December 2026 the office's calendar in Rzeszów had no free dates for citizenship matters for the week of 28 December to 3 January.",
+"source": "https://bezkolejki.eu/puw_rzeszow2/Reservation"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "visto-nacional-portugal",
+"lang": "pt",
+"h1": "Agendamento de visto nacional para Portugal em {city}",
+"place": "Centro de vistos de Portugal (VFS Global) em {city}",
+"service": "visto nacional para Portugal",
+"release": "Em regra, o pedido de visto nacional é entregue no centro da VFS Global, com agendamento em linha no site oficial do centro. Algumas categorias de requerentes seguem um procedimento próprio.",
+"portal_url": "https://visa.vfsglobal.com/",
+"ru_office": "Визовый центр Португалии VFS Global",
+"ru_service": "Национальная виза Португалии: учёба, работа, семья, свыше 90 дней",
+"ru_client": "Жители Гвинеи-Бисау и Сенегала, едущие в Португалию надолго",
+"ru_scarcity": "По этим городам дефицит не доказан. Жалоба на исчерпанные места (22.06.2026) города не называет.",
+"ru_blockers": "Дакар: при записи распознавание лица с паспортом в руках, заявитель участвует сам. Бисау: вход на сайте VFS; студентам из государственных списков даты назначают, рабочие визы принимают только от компании или адвоката; посольство предупреждает о лжепредставителях. Прямого запрета записывать за другого не видели.",
+"profit": 2,
+"cities": [
+{
+"name": "Bissau",
+"slug": "bissau",
+"country": "Гвинея-Бисау",
+"url": "https://visa.vfsglobal.com/gnb/pt/prt/login"
+},
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://visa.vfsglobal.com/sen/en/prt",
+"fact": "Desde novembro de 2026, segundo a Embaixada de Portugal em Dakar, as vagas são abertas todas as semanas à sexta-feira, ou no dia útil seguinte se for feriado, e o agendamento exige o reconhecimento facial do próprio requerente com o passaporte."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "inm-residence-card-appointment",
+"lang": "en",
+"h1": "INM residence card appointment in {city}",
+"place": "National Migration Institute (INM) office in {city}",
+"service": "Mexican residence card",
+"release": "Appointments for residence card matters are booked online on the official INM appointment portal.",
+"portal_url": "https://citas.inm.gob.mx/",
+"ru_office": "Национальный институт миграции Мексики (INM)",
+"ru_service": "Карта резидента: обмен визы на карту, продление, смена статуса, замена",
+"ru_client": "Иностранцы, живущие в Мексике или приехавшие по визе резидента",
+"ru_scarcity": "Слабое свидетельство: неофициальный справочник (12.10.2026) называет Монтеррей, Гвадалахару и Канкун среди городов, где календарь обычно полностью занят. Официальных подтверждений или прессы за 2026 нет.",
+"ru_blockers": "Нужна учётная запись по почте и паролю с активацией по ссылке (из справочника). Портал у нас не открылся: проверить запись по каждому офису до первого заказа. Официального запрета посредников не нашли. Справочник советует ловить возвраты по пятницам 16:00–18:00 и понедельникам в 08:00. Адрес офиса в Канкуне не подтверждён.",
+"profit": 3,
+"cities": [
+{
+"name": "Monterrey",
+"slug": "monterrey",
+"country": "Мексика",
+"url": "https://citas.inm.gob.mx/",
+"fact": "In October 2026 an unofficial guide to Mexican procedures reported that the INM calendar for Monterrey usually showed no available dates.",
+"source": "https://www.tramitecadigital.com/migracion-y-viajes/tramites-inm-para-extranjeros/citas-inm/"
+},
+{
+"name": "Guadalajara",
+"slug": "guadalajara",
+"country": "Мексика",
+"url": "https://citas.inm.gob.mx/",
+"fact": "In October 2026 an unofficial guide to Mexican procedures reported that the INM calendar for Guadalajara usually showed no available dates.",
+"source": "https://www.tramitecadigital.com/migracion-y-viajes/tramites-inm-para-extranjeros/citas-inm/"
+},
+{
+"name": "Cancún",
+"slug": "cancun",
+"country": "Мексика",
+"url": "https://citas.inm.gob.mx/",
+"fact": "In October 2026 an unofficial guide to Mexican procedures reported that the INM calendar for Cancún usually showed no available dates.",
+"source": "https://www.tramitecadigital.com/migracion-y-viajes/tramites-inm-para-extranjeros/citas-inm/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gaststaettenunterrichtung",
+"lang": "de",
+"h1": "Gaststättenunterrichtung in {city}: Termin bei der IHK",
+"place": "IHK {city}",
+"service": "Gaststättenunterrichtung für die Gaststättenerlaubnis",
+"release": "Die Anmeldung läuft ausschließlich online und ist erst mit der Online-Zahlung abgeschlossen. Unterrichtungen mit Dolmetscher für Englisch, Türkisch oder Vietnamesisch finden je Sprache einmal im Quartal statt. Die IHK weist auf ihrer Seite (Stand Dezember 2026) darauf hin, dass bei hoher Nachfrage im Einzelfall Anmeldungen nicht mehr angenommen werden können.",
+"portal_url": "https://www.ihk.de/berlin/pruefungen-lehrgaenge/unterrichtungen/gaststaettenunterrichtung-2265134",
+"ru_office": "Торгово-промышленная палата (IHK)",
+"ru_service": "Инструктаж для ресторанной лицензии: на немецком или с переводчиком",
+"ru_client": "Открывающие кафе или ресторан, в том числе не говорящие по-немецки",
+"ru_scarcity": "Дефицит не проверен: страница IHK предупреждает об отказах при высоком спросе, но в отдельных случаях и без даты.",
+"ru_blockers": "27.12.2026 поиск в портале записи не нашёл ни одного такого курса: сейчас записаться некуда, проверить публикацию дат до первого заказа. Курс оплачивается сразу: 100 € на немецком, 330 € с переводчиком. Даты с переводчиком объявляют, когда набралась группа. О третьих лицах не сказано.",
+"profit": 2,
+"cities": [
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://apps.ihk-berlin.de/tibrosVD/suche.jsp?stichwort=gastst%C3%A4ttenunterrichtung&search=Suche+starten",
+"source": "https://www.ihk.de/berlin/pruefungen-lehrgaenge/unterrichtungen/gaststaettenunterrichtung-2265134"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "zapis-peredacha-sizo",
+"lang": "ru",
+"h1": "Запись на передачу заключённому – {city}",
+"place": "Бюро передач, {city}",
+"service": "запись на передачу",
+"release": "Время в бюро передач бронируют онлайн на сайте Ф.ОКНО не более чем на 22 дня вперёд, а отменённые места появляются снова при обновлении расписания учреждения. Правила сайта запрещают бронировать места для продажи, передачи или обмена, а при передаче очереди другому человеку запись аннулируют. Поэтому запись делают только в личном кабинете самого посетителя и сразу на его имя.",
+"portal_url": "https://f-okno.ru/",
+"ru_office": "Бюро передач СИЗО и колоний (сайт Ф.ОКНО)",
+"ru_service": "Запись на передачу заключённому; в Мурманской области, возможно, и на краткое свидание",
+"ru_client": "Родственники заключённых",
+"ru_scarcity": "Дефицит не проверен: календари за входом. Статья BFM (21.11.2026) — об очередях адвокатов в московских СИЗО, а не о передачах.",
+"ru_blockers": "Правила сайта: место нельзя передать другому (аннулируется), запрещено бронировать для продажи, передачи или обмена, один кабинет на человека. Записывать можно только в кабинете самого посетителя, и риск остаётся. Нужны паспортные данные, почта, телефон. Проверить, что учреждение подключено: в 2023 году часть отключали. Свидания в Мурманской области не подтверждены.",
+"profit": 2,
+"cities": [
+{
+"name": "Москва",
+"slug": "moskva",
+"country": "Россия",
+"url": "https://f-okno.ru/base/moscow/matrosska"
+},
+{
+"name": "Зеленоград, СИЗО-12",
+"slug": "zelenograd-sizo-12",
+"country": "Россия",
+"url": "https://f-okno.ru/base/moscow/si12zelenograd"
+},
+{
+"name": "Колпино, СИЗО-1 «Кресты»",
+"slug": "kolpino-sizo-1-kresty",
+"country": "Россия",
+"url": "https://f-okno.ru/base/spbilo/sizo1kresty"
+},
+{
+"name": "Горелово, СИЗО-6",
+"slug": "gorelovo-sizo-6",
+"country": "Россия",
+"url": "https://f-okno.ru/base/spbilo/sizo6gorelovo"
+},
+{
+"name": "Мурманск, СИЗО-1",
+"slug": "murmansk-sizo-1",
+"country": "Россия",
+"url": "https://f-okno.ru/base/murmansk/si1murmansk"
+},
+{
+"name": "Мурманск, ИК-17",
+"slug": "murmansk-ik-17",
+"country": "Россия",
+"url": "https://f-okno.ru/base/murmansk/ik17murmansk"
+},
+{
+"name": "Мурмаши, ИК-16",
+"slug": "murmashi-ik-16",
+"country": "Россия",
+"url": "https://f-okno.ru/base/murmansk/ik16murmashi"
+},
+{
+"name": "Мурмаши, ИК-18",
+"slug": "murmashi-ik-18",
+"country": "Россия",
+"url": "https://f-okno.ru/base/murmansk/ik18murmashi"
+},
+{
+"name": "Оленегорск, КП-24",
+"slug": "olenegorsk-kp-24",
+"country": "Россия",
+"url": "https://f-okno.ru/base/murmansk/kp24olenegorsk"
+},
+{
+"name": "Апатиты, СИЗО-2",
+"slug": "apatity-sizo-2",
+"country": "Россия",
+"url": "https://f-okno.ru/base/murmansk/si2apatiti"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "rwanda-driving-test",
+"lang": "en",
+"h1": "Rwanda driving test booking in {city}",
+"place": "Driving test centre in {city}",
+"service": "Rwandan driving test",
+"release": "Test slots are booked online on IremboGov, where the number of slots per day is limited and they go on a first come, first served basis, according to Irembo's help page updated in October 2026. A slot is allocated only after payment, and an unpaid billing number expires after 8 hours.",
+"portal_url": "https://www.irembo.gov.rw",
+"ru_office": "Экзаменационный центр полиции Руанды (портал IremboGov)",
+"ru_service": "Экзамен на водительские права Руанды: теория и практика",
+"ru_client": "Жители Руанды, сдающие на права",
+"ru_scarcity": "Мест в день ограниченно, кто первый (справка Irembo, изменена 07.10.2026). Сообщений о распроданных местах за 2026 не найдено.",
+"ru_blockers": "Нужны руандийский национальный ID, номер временных прав и телефон, привязанный к ID; паспорт не принимают. Место закрепляется только после оплаты, на неё 8 часов. Запрета посредников не видели, у Irembo есть справка для агентов. Сам портал не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "Kigali",
+"slug": "kigali",
+"country": "Руанда",
+"url": "https://www.irembo.gov.rw"
+},
+{
+"name": "Musanze",
+"slug": "musanze",
+"country": "Руанда",
+"url": "https://www.irembo.gov.rw"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "norway-social-studies-test",
+"lang": "en",
+"h1": "Norwegian social studies test in {city}",
+"place": "{city} internasjonale skole test centre",
+"service": "Norwegian social studies test",
+"release": "Registration for the test is online, and the test centre adds dates itself throughout the year. The centre serves residents of Fredrikstad, Hvaler and Råde; others must contact it before registering or risk losing the place.",
+"portal_url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ce2aea0144cf2ca0bb02b5",
+"ru_office": "Экзаменационный центр Fredrikstad internasjonale skole",
+"ru_service": "Тест по обществознанию (samfunnskunnskapsprøven)",
+"ru_client": "Иностранцы в Норвегии, которым нужен тест для постоянного проживания",
+"ru_scarcity": "Доказан на 27.12.2026: единственная дата, 11.02.2027, занята полностью.",
+"ru_blockers": "Места видны без входа; для записи нужен номер DUF, D-номер, норвежский личный номер или паспорт, почта и мобильный. Только жители Фредрикстада, Валера и Роде: прочим сперва связаться с центром. Запрета записывать за другого не видели. Дат теста на гражданство нет.",
+"profit": 3,
+"cities": [
+{
+"name": "Fredrikstad",
+"slug": "fredrikstad",
+"country": "Норвегия",
+"url": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ce2aea0144cf2ca0bb02b5",
+"fact": "In late December 2026 the test centre's registration page listed a single session in Fredrikstad, on 11 February 2027, and it had no places left. The centre serves residents of Fredrikstad, Hvaler and Råde; others must contact it before registering or risk losing the place.",
+"source": "https://adaptit.enovate.no/adapt-it/PPSamf#/testcenter/be98b7a644ce2aea0144cf2ca0bb02b5"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "south-africa-visa-renewal",
+"lang": "en",
+"h1": "South African visa renewal appointment in {city}",
+"place": "VFS Global centre for Home Affairs in {city}",
+"service": "temporary residence visa renewal",
+"release": "The appointment is booked online on the VFS Global site for the Department of Home Affairs, with the Home Affairs and VFS fees paid as part of the booking. Renewals should be filed at least 60 days before the current visa expires.",
+"portal_url": "https://visa.vfsglobal.com/zaf/en/dha/apply-visa",
+"ru_office": "Визовый центр VFS Global для МВД ЮАР (Home Affairs)",
+"ru_service": "Продление или смена статуса временной визы внутри ЮАР",
+"ru_client": "Иностранцы, живущие в ЮАР: студенты, работники, члены семей",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "До выбора даты платятся оба сбора: R425 и R1750 (с 22.06.2026). Форму записи не видели. Кейптаун известен только из поисковой выдержки (переезд центра в Клермонт в феврале 2026): проверить на сайте VFS. По поисковой выдержке, VFS предупреждает, что посредники не могут гарантировать раннюю дату; это не запрет.",
+"profit": 2,
+"cities": [
+{
+"name": "Cape Town",
+"slug": "cape-town",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/zaf/en/dha/apply-visa"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "south-africa-driving-licence-test",
+"lang": "en",
+"h1": "Learner's and driving licence test booking in {city}",
+"place": "Driving licence testing centre in {city}",
+"service": "learner's and driving test",
+"release": "Slots for learner's licence and driving licence tests in Gauteng are booked online on the official NaTIS site.",
+"portal_url": "https://online.natis.gov.za/",
+"ru_office": "Центр экзаменов на водительские права (DLTC), Гаутенг",
+"ru_service": "Экзамен на ученические и водительские права",
+"ru_client": "Жители провинции Гаутенг, сдающие на права",
+"ru_scarcity": "Намёк, а не доказательство: Briefly (22.10.2026) называет ограниченное число мест онлайн давней проблемой, но не пишет, что места кончались.",
+"ru_blockers": "Портал NaTIS у нас не открылся. Не подтверждено, что Эденвейл и Марлборо записывают через него: оба участвуют в пилоте новой записи и оплаты, у пилота может быть другой сайт. Проверить до публикации. Вход и правила о третьих лицах неизвестны.",
+"profit": 2,
+"cities": [
+{
+"name": "Edenvale",
+"slug": "edenvale",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/",
+"fact": "In October 2026 the news site Briefly reported that limited online booking slots were a long-standing issue in Gauteng and that the Edenvale centre was piloting an improved booking and payment system."
+},
+{
+"name": "Johannesburg",
+"slug": "johannesburg",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/",
+"fact": "In October 2026 the news site Briefly reported that limited online booking slots were a long-standing issue in Gauteng and that the Marlboro centre was piloting an improved booking and payment system."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-vacunacion-internacional",
+"lang": "es",
+"h1": "Cita de vacunación internacional en {city}",
+"place": "Centro de Vacunación Internacional de Sanidad Exterior en {city}",
+"service": "vacunación internacional",
+"release": "La cita se pide por internet en el sistema del Ministerio de Sanidad. El ministerio aconseja solicitarla entre 4 y 8 semanas antes del viaje. Según el centro, una misma cita sirve para entre uno y tres viajeros.",
+"portal_url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do",
+"ru_office": "Центр международной вакцинации Sanidad Exterior (Минздрав Испании)",
+"ru_service": "Прививки для поездок: жёлтая лихорадка и другие, международное свидетельство",
+"ru_client": "Путешественники в Африку, Латинскую Америку и Азию, живущие в Испании",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке мест за 2026 год не найдено.",
+"ru_blockers": "Вход для новой записи не нужен; изменить или отменить — по номеру записи или сертификату. Правил о записи другими не найдено. Одна запись — на 1–3 человек (Мадрид — не больше 2). Во многих городах есть и другие центры с записью по телефону.",
+"profit": 2,
+"cities": [
+{
+"name": "Almería",
+"slug": "almeria",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Cádiz",
+"slug": "cadiz",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Algeciras",
+"slug": "algeciras",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Huelva",
+"slug": "huelva",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Málaga",
+"slug": "malaga",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Sevilla",
+"slug": "sevilla",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Las Palmas de Gran Canaria",
+"slug": "las-palmas-de-gran-canaria",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Santa Cruz de Tenerife",
+"slug": "santa-cruz-de-tenerife",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Santander",
+"slug": "santander",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Barcelona",
+"slug": "barcelona",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Tarragona",
+"slug": "tarragona",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Pamplona",
+"slug": "pamplona",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Alicante",
+"slug": "alicante",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Castellón de la Plana",
+"slug": "castellon-de-la-plana",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Valencia",
+"slug": "valencia",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Badajoz",
+"slug": "badajoz",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "A Coruña",
+"slug": "a-coruna",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Vigo",
+"slug": "vigo",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Palma",
+"slug": "palma",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Logroño",
+"slug": "logrono",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Bilbao",
+"slug": "bilbao",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "San Sebastián",
+"slug": "san-sebastian",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Vitoria-Gasteiz",
+"slug": "vitoria-gasteiz",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Gijón",
+"slug": "gijon",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Murcia",
+"slug": "murcia",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Cartagena",
+"slug": "cartagena",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Ceuta",
+"slug": "ceuta",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+},
+{
+"name": "Melilla",
+"slug": "melilla",
+"country": "Испания",
+"url": "https://sisaex-vac-cita.mscbs.gob.es/sanitarios/consejos/inicioAction.do"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-vacunacion-internacional",
+"lang": "es",
+"h1": "Cita de vacunación internacional en {city}",
+"place": "Unidad de Vacunación Internacional del ICS en {city}",
+"service": "vacunación internacional",
+"release": "La cita se pide por internet en la web del Institut Català de la Salut. Para entrar hace falta el código CIP de la tarjeta sanitaria catalana. Se puede elegir cualquier unidad, sin importar el lugar de residencia.",
+"portal_url": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx",
+"ru_office": "Отделение международной вакцинации Каталонского института здоровья (ICS)",
+"ru_service": "Прививки и консультация перед поездкой",
+"ru_client": "Жители Каталонии с местной медицинской картой, едущие в тропические страны",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Нужен номер CIP с каталонской медицинской карты клиента. Список отделений за шагом CIP не видели: проверить до первого заказа. Правил о записи другими не найдено.",
+"profit": 2,
+"cities": [
+{
+"name": "Badalona",
+"slug": "badalona",
+"country": "Испания",
+"url": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx"
+},
+{
+"name": "Vic",
+"slug": "vic",
+"country": "Испания",
+"url": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx"
+},
+{
+"name": "Tortosa",
+"slug": "tortosa",
+"country": "Испания",
+"url": "https://ecap.ics.gencat.cat/VacunacioInternacionalInternet/Identificacio.aspx"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "examen-delf-dalf",
+"lang": "es",
+"h1": "Examen DELF y DALF en {city}: inscripción",
+"place": "Institut français de {city}",
+"service": "examen DELF y DALF",
+"release": "La inscripción se hace por internet en la web de exámenes del Institut français, eligiendo una sesión con fecha fija. La fecha de la prueba oral se concreta aparte, después de la inscripción.",
+"portal_url": "https://madrid.extranet-aec.com/examinations/view/all",
+"ru_office": "Французский институт в Испании",
+"ru_service": "Экзамены по французскому DELF и DALF",
+"ru_client": "Студенты, школьники и те, кому нужен диплом по французскому для учёбы или работы",
+"ru_scarcity": "Дефицита не видно: 27.12.2026 ни одна сессия 10–13 февраля 2027 года не была заполнена.",
+"ru_blockers": "Нужен ли вход, не указано; правил о записи другими не найдено. У Бильбао свой сайт: bilbao.extranet-aec.com. Проверить остаток мест и порядок оплаты экзамена.",
+"profit": 2,
+"cities": [
+{
+"name": "Madrid",
+"slug": "madrid",
+"country": "Испания",
+"url": "https://madrid.extranet-aec.com/examinations/view/all"
+},
+{
+"name": "Bilbao",
+"slug": "bilbao",
+"country": "Испания",
+"url": "https://bilbao.extranet-aec.com/examinations/view/all"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sri-lanka-document-attestation",
+"lang": "en",
+"h1": "Document attestation appointment in {city}",
+"place": "Consular Affairs office of the Ministry of Foreign Affairs in {city}",
+"service": "document attestation",
+"release": "Appointments are booked online on the eChannelling page of the Ministry of Foreign Affairs, where each office has its own booking button. One appointment per week is allowed for each NIC and phone number, counted across all offices.",
+"portal_url": "https://echannelling.com/ministry-of-foreign-affairs",
+"ru_office": "Консульский отдел МИД Шри-Ланки",
+"ru_service": "Заверение документов для использования за границей",
+"ru_client": "Ланкийцы, уезжающие на работу или учёбу за границу",
+"ru_scarcity": "Прямого дефицита не доказано. Косвенно: в октябре 2026 года МИД добавил приём по субботам в Баттарамулле для срочных случаев.",
+"ru_blockers": "Одна запись в неделю на номер NIC и телефон — нужны данные клиента. Обязателен ли вход, не установлено. Правил о записи другими не найдено. Проверить свободные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Battaramulla",
+"slug": "battaramulla",
+"country": "Шри-Ланка",
+"url": "https://echannelling.com/ministry-of-foreign-affairs",
+"fact": "In October 2026 the ministry added three Saturday sittings at the Battaramulla office, by advance appointment, for people who urgently needed documents attested."
+},
+{
+"name": "Jaffna",
+"slug": "jaffna",
+"country": "Шри-Ланка",
+"url": "https://echannelling.com/ministry-of-foreign-affairs"
+},
+{
+"name": "Kandy",
+"slug": "kandy",
+"country": "Шри-Ланка",
+"url": "https://echannelling.com/ministry-of-foreign-affairs"
+},
+{
+"name": "Kurunegala",
+"slug": "kurunegala",
+"country": "Шри-Ланка",
+"url": "https://echannelling.com/ministry-of-foreign-affairs"
+},
+{
+"name": "Matara",
+"slug": "matara",
+"country": "Шри-Ланка",
+"url": "https://echannelling.com/ministry-of-foreign-affairs"
+},
+{
+"name": "Trincomalee",
+"slug": "trincomalee",
+"country": "Шри-Ланка",
+"url": "https://echannelling.com/ministry-of-foreign-affairs"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "examen-theorique-de-conduite",
+"lang": "fr",
+"h1": "Examen théorique de conduite à {city}",
+"place": "Service des automobiles et de la navigation à {city}",
+"service": "examen théorique de conduite",
+"release": "Le rendez-vous se prend en ligne sur le portail du canton de Vaud avec les numéros NIP et PID du formulaire d'inscription ou du permis d'élève. Pour la théorie de base, le cours de premiers secours doit être enregistré avant la réservation.",
+"portal_url": "https://vd-idispo.viacar-system.ch/",
+"ru_office": "Автомобильная служба кантона Во (SAN)",
+"ru_service": "Теоретический экзамен на права",
+"ru_client": "Будущие водители в кантоне Во, в том числе водители грузовиков и автобусов",
+"ru_scarcity": "Дефицит не проверен. Служба ждала повышенного спроса в конце 2026 года из-за новых правил с 01.01.2027 и добавила сессии; пик проходит.",
+"ru_blockers": "Нужны номера NIP и PID клиента, его почта и телефон. Правил о записи другими не найдено. Портал при проверке не ответил: открыть до первого заказа. Записаться можно и по почте, телефону, в окне.",
+"profit": 2,
+"cities": [
+{
+"name": "Aigle",
+"slug": "aigle",
+"country": "Швейцария",
+"url": "https://vd-idispo.viacar-system.ch/"
+},
+{
+"name": "Nyon",
+"slug": "nyon",
+"country": "Швейцария",
+"url": "https://vd-idispo.viacar-system.ch/"
+},
+{
+"name": "Yverdon-les-Bains",
+"slug": "yverdon-les-bains",
+"country": "Швейцария",
+"url": "https://vd-idispo.viacar-system.ch/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "tcf-canada-exam",
+"lang": "en",
+"h1": "TCF Canada test registration in {city}",
+"place": "Alliance Française in {city}",
+"service": "TCF Canada French test",
+"release": "The test centre publishes dated sessions on its website, and each session has its own registration window. Registration closes several days before the test.",
+"portal_url": "https://www.afkc.org/af/exam-selector/",
+"ru_office": "Альянс Франсез",
+"ru_service": "Экзамен по французскому TCF Canada",
+"ru_client": "Те, кто подаёт на иммиграцию в Канаду",
+"ru_scarcity": "Доказан в двух городах на 27.12.2026: Канзас-Сити — шесть сессий с 7 января по 4 марта 2027 года распроданы, дальше по 1–3 места; Денвер — распроданы 11 января и 22 февраля, на две другие 2–3 места. Мельбурн — не доказан, открытых сессий TCF Canada не было.",
+"ru_blockers": "Нужен ли вход, не указано; правил о записи другими не найдено. Экзамен оплачивается при записи (360–380 долларов США, в Мельбурне около 714 австралийских). Свои сайты: afdenver.org, afmelbourne.com.au. В Мельбурне другие сессии просят по почте.",
+"profit": 3,
+"cities": [
+{
+"name": "Kansas City",
+"slug": "kansas-city",
+"country": "США",
+"url": "https://www.afkc.org/af/exam-selector/",
+"fact": "In late December 2026 the centre's website showed all six TCF Canada sessions from 7 January to 4 March 2027 as sold out.",
+"source": "https://www.afkc.org/af/exam-selector/"
+},
+{
+"name": "Denver",
+"slug": "denver",
+"country": "США",
+"url": "https://www.afdenver.org/af/exam-selector/",
+"fact": "In late December 2026 the centre's website showed the TCF Canada sessions of 11 January and 22 February 2027 as sold out; registration for them had opened on 19 November 2026 at 9:00.",
+"source": "https://www.afdenver.org/af/exam-selector/"
+},
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://www.afmelbourne.com.au/exams/tcf-tp-canada/",
+"fact": "In late December 2026 the centre's website listed no open TCF Canada session.",
+"source": "https://www.afmelbourne.com.au/exams/tcf-tp-canada/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "tcf-canada-pruefung",
+"lang": "de",
+"h1": "TCF-Canada-Prüfung in {city}: Anmeldung",
+"place": "Institut français {city}",
+"service": "Französischprüfung TCF Canada",
+"release": "Die Anmeldung läuft online über die Prüfungsseite des Institut français. Dort stehen feste Prüfungstermine, meist einer bis drei pro Monat.",
+"portal_url": "https://allemagne.extranet-aec.com/examinations/examination_type_detail?examinationTypeId=62",
+"ru_office": "Французский институт",
+"ru_service": "Экзамен по французскому TCF Canada",
+"ru_client": "Живущие в Германии, кто подаёт на иммиграцию в Канаду",
+"ru_scarcity": "Слабый: на 27.12.2026 заполнена только ближайшая дата, 20 января 2027 года; с 3 февраля места были.",
+"ru_blockers": "На сайте есть вход; обязателен ли он, не проверено. В условиях экзамена запрета записи другими нет. Экзамен оплачивается при записи.",
+"profit": 2,
+"cities": [
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://allemagne.extranet-aec.com/examinations/examination_type_detail?examinationTypeId=62",
+"fact": "Ende Dezember 2026 war die TCF-Canada-Prüfung am 20. Januar 2027 laut Website des Instituts ausgebucht.",
+"source": "https://allemagne.extranet-aec.com/examinations/examination_type_detail?examinationTypeId=62"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "inscription-tcf-canada",
+"lang": "fr",
+"h1": "Inscription au TCF Canada à {city}",
+"place": "Institut français du Sénégal à {city}",
+"service": "test TCF Canada",
+"release": "L'inscription se fait en ligne sur le site des examens de l'Institut français du Sénégal. Les sessions y sont publiées avec leur date, jusqu'à quatre par semaine.",
+"portal_url": "https://ifsenegal.extranet-aec.com/examinations/examination_type_detail?examinationTypeId=42",
+"ru_office": "Французский институт Сенегала",
+"ru_service": "Экзамен по французскому TCF Canada",
+"ru_client": "Сенегальцы, которые подают на иммиграцию в Канаду",
+"ru_scarcity": "Доказан на 27.12.2026: сессия 11 января 2027 года (Дакар) и одиннадцать сессий с 12 января по 3 февраля отмечены заполненными.",
+"ru_blockers": "На сайте есть вход; обязателен ли он, не проверено. Правил о записи другими не найдено. Даты с 4 февраля названы COMPLET, но с кнопкой «в корзину»: проверить, можно ли их купить. У одиннадцати сессий город не подписан. Экзамен оплачивается при записи.",
+"profit": 3,
+"cities": [
+{
+"name": "Dakar",
+"slug": "dakar",
+"country": "Сенегал",
+"url": "https://ifsenegal.extranet-aec.com/examinations/examination_type_detail?examinationTypeId=42",
+"fact": "Fin décembre 2026, le site de l'Institut français affichait complète la session TCF Canada du 11 janvier 2027 à Dakar.",
+"source": "https://ifsenegal.extranet-aec.com/examinations/examination_type_detail?examinationTypeId=42"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "inscription-tef-canada",
+"lang": "fr",
+"h1": "Inscription au TEF Canada à {city}",
+"place": "Institut français du Sénégal à {city}",
+"service": "test TEF Canada",
+"release": "L'inscription se fait en ligne sur le site des examens de l'Institut français du Sénégal. Les sessions y sont publiées avec leur date.",
+"portal_url": "https://ifsenegal.extranet-aec.com/examinations/examination_type_detail?examinationTypeId=38",
+"ru_office": "Французский институт Сенегала",
+"ru_service": "Экзамен по французскому TEF Canada",
+"ru_client": "Сенегальцы, которые подают на иммиграцию в Канаду",
+"ru_scarcity": "Доказан на 27.12.2026: пять сессий TEF Canada 5, 7, 12, 14 и 19 января 2027 года заполнены.",
+"ru_blockers": "На сайте есть вход; обязателен ли он, не проверено. Правил о записи другими не найдено. Даты 21–28 января названы COMPLET, но с кнопкой «в корзину»: проверить, можно ли их купить. TCF Canada в этом городе тоже есть, заполненность не перепроверяли.",
+"profit": 3,
+"cities": [
+{
+"name": "Saint-Louis",
+"slug": "saint-louis",
+"country": "Сенегал",
+"url": "https://ifsenegal.extranet-aec.com/examinations/examination_type_detail?examinationTypeId=38",
+"fact": "Fin décembre 2026, le site de l'Institut français affichait complètes les cinq sessions TEF Canada du 5 au 19 janvier 2027.",
+"source": "https://ifsenegal.extranet-aec.com/examinations/examination_type_detail?examinationTypeId=38"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "inscription-tcf-canada",
+"lang": "fr",
+"h1": "Inscription au TCF Canada à {city}",
+"place": "Institut français de Tunisie à {city}",
+"service": "test TCF Canada",
+"release": "L'Institut français de Tunisie publie un calendrier annuel : chaque centre a ses propres périodes de prise de rendez-vous en ligne. Le rendez-vous réserve le test, puis l'inscription se termine sur place. Les inscriptions sont ouvertes dans la limite des places disponibles.",
+"portal_url": "https://cdl.institutfrancais-tunisie.com/inscription/index.php",
+"ru_office": "Французский институт Туниса, языковой центр",
+"ru_service": "Экзамен по французскому TCF Canada",
+"ru_client": "Тунисцы, которые подают на иммиграцию в Канаду",
+"ru_scarcity": "Дефицит не проверен: короткие окна записи и ограниченное число мест, но заполненных сессий не видели.",
+"ru_blockers": "Нужен ли вход, не указано. Помощь разрешена: на очную запись может прийти представитель с копией удостоверения кандидата. 27.12.2026 в системе не было Эль-Муружа и Набёля, а в Сфаксе был только TCF tout public: проверить по каждому центру.",
+"profit": 3,
+"cities": [
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://www.institutfrancais-tunisie.com/prise-de-rendez-vous-en-ligne/",
+"fact": "Selon le calendrier 2027 de l'Institut français, les rendez-vous en ligne à Tunis pour le test des 28 et 29 janvier 2027 étaient prévus du 28 décembre 2026 au 3 janvier 2027."
+},
+{
+"name": "El Mourouj",
+"slug": "el-mourouj",
+"country": "Тунис",
+"url": "https://www.institutfrancais-tunisie.com/prise-de-rendez-vous-en-ligne/"
+},
+{
+"name": "Nabeul",
+"slug": "nabeul",
+"country": "Тунис",
+"url": "https://www.institutfrancais-tunisie.com/prise-de-rendez-vous-en-ligne/"
+},
+{
+"name": "Béja",
+"slug": "beja",
+"country": "Тунис",
+"url": "https://www.institutfrancais-tunisie.com/prise-de-rendez-vous-en-ligne/"
+},
+{
+"name": "Sousse",
+"slug": "sousse",
+"country": "Тунис",
+"url": "https://www.institutfrancais-tunisie.com/prise-de-rendez-vous-en-ligne/"
+},
+{
+"name": "Sfax",
+"slug": "sfax",
+"country": "Тунис",
+"url": "https://www.institutfrancais-tunisie.com/prise-de-rendez-vous-en-ligne/"
+},
+{
+"name": "Kébili",
+"slug": "kebili",
+"country": "Тунис",
+"url": "https://www.institutfrancais-tunisie.com/prise-de-rendez-vous-en-ligne/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "tef-canada-exam",
+"lang": "en",
+"h1": "TEF Canada test registration in {city}",
+"place": "Alliance Française in {city}",
+"service": "TEF Canada French test",
+"release": "The test centre publishes dated sessions on its website, and places are booked there online. Each session has its own opening and closing date for registration.",
+"portal_url": "https://www.afraleigh.org/af/exam-selector/",
+"ru_office": "Альянс Франсез",
+"ru_service": "Экзамен по французскому TEF Canada",
+"ru_client": "Живущие в США, кто подаёт на иммиграцию в Канаду",
+"ru_scarcity": "Роли: на 27.12.2026 распроданы 4 и 7 января 2027 года, на следующие 13 сессий по 1–2 места. Даллас: распроданных нет, на 22 января оставалось 7 мест.",
+"ru_blockers": "Нужен ли вход, не указано; правил о записи другими на прочитанных страницах нет, отдельную страницу правил Роли не читали. Экзамен оплачивается при записи (в Роли 370 долларов). Сайт Далласа — afdallas.org; там же TEF IRN и TEFAQ, мест ещё меньше.",
+"profit": 3,
+"cities": [
+{
+"name": "Raleigh",
+"slug": "raleigh",
+"country": "США",
+"url": "https://www.afraleigh.org/af/exam-selector/",
+"fact": "In late December 2026 the centre's website showed the TEF Canada sessions of 4 and 7 January 2027 as sold out; registration for the January sessions had opened on 5 November 2026 at 10:00.",
+"source": "https://www.afraleigh.org/af/exam-selector/"
+},
+{
+"name": "Dallas",
+"slug": "dallas",
+"country": "США",
+"url": "https://www.afdallas.org/af/exam-selector/",
+"fact": "In late December 2026 the centre's website showed seven TEF Canada seats left for 22 January 2027; registration for that session had opened on 11 December 2026."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "delf-exam",
+"lang": "en",
+"h1": "DELF exam registration in {city}",
+"place": "Alliance Française in {city}",
+"service": "DELF French exam",
+"release": "The exam centre publishes dated sessions on its website, and places are booked there online. Each session has its own opening and closing date for registration.",
+"portal_url": "https://www.af-neworleans.org/af/exam-selector/",
+"ru_office": "Альянс Франсез",
+"ru_service": "Экзамен по французскому DELF",
+"ru_client": "Студенты и школьники, которым нужен диплом по французскому",
+"ru_scarcity": "Дефицит не доказан: на апрель 2027 года показано одно место на DELF B2, запись ещё не открыта.",
+"ru_blockers": "Нужен ли вход, не указано; правил о записи другими не найдено. Запись на апрель открывается 22.02.2027. Экзамен оплачивается при записи.",
+"profit": 2,
+"cities": [
+{
+"name": "New Orleans",
+"slug": "new-orleans",
+"country": "США",
+"url": "https://www.af-neworleans.org/af/exam-selector/",
+"fact": "According to the centre's website in December 2026, registration for the April 2027 DELF session opens on 22 February 2027, with a single seat listed for level B2."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "karta-pobytu-polsha",
+"lang": "ru",
+"h1": "Запись на карту побыту в Польше — {city}",
+"place": "Люблинское воеводское управление, отделение — {city}",
+"service": "временный вид на жительство",
+"release": "Время визита выбирают онлайн в календаре воеводского управления. Для временного побыта там есть отдельный пункт: донести недостающие документы и явиться лично.",
+"portal_url": "https://bezkolejki.eu/luwbb/Reservation",
+"ru_office": "Люблинское воеводское управление, отделение",
+"ru_service": "Временный побыт: недостающие документы и личная явка",
+"ru_client": "Белорусы, украинцы и другие иностранцы, которые живут на востоке Польши",
+"ru_scarcity": "Ждать около пяти недель: 27.12.2026 первое свободное время было 1 февраля 2027 года. Места не кончились.",
+"ru_blockers": "Календарь виден без входа; саму форму записи не открывали. Правил о записи другими не найдено. В том же календаре — Карта поляка, первое время было 9 февраля 2027 года.",
+"profit": 2,
+"cities": [
+{
+"name": "Бяла-Подляска",
+"slug": "byala-podlyaska",
+"country": "Польша",
+"url": "https://bezkolejki.eu/luwbb/Reservation",
+"fact": "В конце декабря 2026 года календарь управления показывал первое свободное время только на 1 февраля 2027 года. Для временного побыта этот визит нужен, чтобы донести недостающие документы и явиться лично.",
+"source": "https://bezkolejki.eu/luwbb/Reservation"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sqe2-oral-assessment",
+"lang": "en",
+"h1": "SQE2 oral assessment booking in {city}",
+"place": "SQE2 oral assessment venue in {city}",
+"service": "SQE2 oral assessment",
+"release": "Seats are booked online in set booking windows, mainly through a seat reservation form handled in the order forms arrive. If the chosen place is full, the nearest alternative is offered. Not every city is used in every assessment window.",
+"portal_url": "https://sqe.sra.org.uk/booking/booking-sqe-assessments",
+"ru_office": "Площадка устного экзамена SQE2 (Управление по регулированию солиситоров)",
+"ru_service": "Устная часть экзамена SQE2 для солиситоров",
+"ru_client": "Будущие солиситоры Англии и Уэльса, в том числе иностранные юристы",
+"ru_scarcity": "Дефицит за 2026 год не доказан: сайт пишет, что мест ограниченное число; жалобы на очередь — 2022 года.",
+"ru_blockers": "Нужна учётная запись кандидата SQE. По выдержке из условий записать может представитель кандидата, передать запись другому нельзя: прочитать условия целиком. Основной путь — форма заявки по очереди поступления, прямой выбор места доступен немногим.",
+"profit": 2,
+"cities": [
+{
+"name": "London",
+"slug": "london",
+"country": "Великобритания",
+"url": "https://sqe.sra.org.uk/booking/booking-sqe-assessments"
+},
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://sqe.sra.org.uk/booking/booking-sqe-assessments"
+},
+{
+"name": "Birmingham",
+"slug": "birmingham",
+"country": "Великобритания",
+"url": "https://sqe.sra.org.uk/booking/booking-sqe-assessments"
+},
+{
+"name": "Cardiff",
+"slug": "cardiff",
+"country": "Великобритания",
+"url": "https://sqe.sra.org.uk/booking/booking-sqe-assessments"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "global-entry-interview",
+"lang": "en",
+"h1": "Global Entry interview appointment in {city}",
+"place": "CBP Global Entry enrollment center in {city}",
+"service": "Global Entry interview",
+"release": "After conditional approval, the applicant picks an interview time online in their own Trusted Traveler Programs account. The interview takes place at a CBP enrollment center.",
+"portal_url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/enrollment-centers",
+"ru_office": "Центр регистрации Global Entry (погранслужба США, CBP)",
+"ru_service": "Собеседование Global Entry",
+"ru_client": "Часто летающие жители США с предварительным одобрением",
+"ru_scarcity": "По этим городам дефицит не проверен. В общем: сайт о путешествиях в июне 2026 года писал, что в самых загруженных центрах крупных городов ждут 4–11 месяцев; в малых и пограничных места часто есть через недели.",
+"ru_blockers": "Нужны учётная запись клиента в Trusted Traveler Programs и предварительное одобрение. Правил о записи другими на прочитанных страницах нет. Само расписание не открывали. Лучший кандидат — Нью-Йорк, Bowling Green: только по записи.",
+"profit": 3,
+"cities": [
+{
+"name": "New York",
+"slug": "new-york",
+"country": "США",
+"url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/enrollment-centers/new-york"
+},
+{
+"name": "Queens",
+"slug": "queens",
+"country": "США",
+"url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/enrollment-centers/new-york"
+},
+{
+"name": "Niagara Falls",
+"slug": "niagara-falls",
+"country": "США",
+"url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/enrollment-centers/new-york"
+},
+{
+"name": "Champlain",
+"slug": "champlain",
+"country": "США",
+"url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/enrollment-centers/new-york"
+},
+{
+"name": "Alexandria Bay",
+"slug": "alexandria-bay",
+"country": "США",
+"url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/enrollment-centers/new-york"
+},
+{
+"name": "Ogdensburg",
+"slug": "ogdensburg",
+"country": "США",
+"url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/enrollment-centers/new-york"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/enrollment-centers/illinois"
+},
+{
+"name": "Orlando",
+"slug": "orlando",
+"country": "США",
+"url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/enrollment-centers/florida"
+},
+{
+"name": "Tampa",
+"slug": "tampa",
+"country": "США",
+"url": "https://www.cbp.gov/travel/trusted-traveler-programs/global-entry/enrollment-centers/florida"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "massachusetts-road-test",
+"lang": "en",
+"h1": "Massachusetts road test appointment in {city}",
+"place": "RMV road test site in {city}",
+"service": "Class D road test",
+"release": "Class D road tests are booked online with a MyMassGov account and are scheduled up to 60 days ahead. New times are added through each business day. In December 2026 the state's booking page said that tests fill up quickly.",
+"portal_url": "https://www.mass.gov/how-to/schedule-your-road-test",
+"ru_office": "Площадка экзамена по вождению RMV штата Массачусетс",
+"ru_service": "Экзамен по вождению категории D (легковая)",
+"ru_client": "Ученики-водители из района Бостона",
+"ru_scarcity": "Официальная страница на 27.12.2026: места быстро заполняются, новые добавляют в течение рабочего дня. Текст без даты; по другой выдержке ждать 20–30 дней.",
+"ru_blockers": "Нужна личная учётная запись клиента MyMassGov. Правил о записи другими не найдено. Список площадок целиком не открылся: сверить до первого заказа.",
+"profit": 3,
+"cities": [
+{
+"name": "Mattapan",
+"slug": "mattapan",
+"country": "США",
+"url": "https://www.mass.gov/how-to/schedule-your-road-test"
+},
+{
+"name": "Braintree",
+"slug": "braintree",
+"country": "США",
+"url": "https://www.mass.gov/how-to/schedule-your-road-test"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cheliang-dingqi-yanche-yuyue",
+"lang": "zh",
+"h1": "{city}車輛定期檢驗預約（路氹城汽車檢驗中心）",
+"place": "{city}交通事務局路氹城汽車檢驗中心",
+"service": "車輛定期檢驗",
+"release": "定期檢驗須在交通事務局網站預約，可從車輛排定驗車日期前30日起，在10個工作天的範圍內選擇時段，每輛車只可預約一個時段。如該範圍內已額滿，交通事務局可另外提供三個時段選擇。剩餘名額在交通事務局的公開日曆上顯示。",
+"portal_url": "https://vb.dsat.gov.mo/vb/",
+"ru_office": "Транспортное бюро Макао (DSAT), центр техосмотра Котай",
+"ru_service": "Периодический техосмотр автомобиля",
+"ru_client": "Владельцы машин в Макао, которым подошёл срок периодического техосмотра",
+"ru_scarcity": "Дефицит подтверждён календарём ведомства 27.12.2026: периодический осмотр занят на все рабочие дни до 22.01.2027, с 25.01 — 27–58 мест в день. Первичный и особый осмотр и тяжёлые машины заметно свободнее (места с 30.12, 08.01 и 05.01).",
+"ru_blockers": "Вход по номеру шасси или телефону, записанному за машиной в DSAT. Запрета записи за другого не нашли; страница предупреждает лишь о злоупотреблении сервисом. Если окно в 10 рабочих дней занято, ведомство само предлагает три других времени без просрочки — это снижает спрос на нас. До первого заказа проверить категорию машины (данные по мотоциклам не подтверждены) и её срок осмотра.",
+"profit": 3,
+"cities": [
+{
+"name": "澳門",
+"slug": "cotai",
+"country": "Макао",
+"url": "https://vb.dsat.gov.mo/vb/",
+"fact": "2026年12月底，交通事務局的公開日曆顯示，輕型汽車定期檢驗截至2027年1月22日的所有工作天均已額滿。",
+"source": "http://www.dsat.gov.mo/VehicleInspectionReschedule/StatInspQuota_cal.aspx"
+}
+],
+"since": "27.12.2026"
+}
+]

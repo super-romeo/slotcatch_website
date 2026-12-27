@@ -328,7 +328,7 @@
 },
 {
 "name": "Frankfurt (Oder)",
-"slug": "frankfurt",
+"slug": "frankfurt-oder",
 "country": "Германия",
 "url": "https://eoa2.bildung1.gfi.ihk.de/kammer/ostbrandenburg/anmeldung/bgp",
 "fact": "Nach dem Stand vom Dezember 2026 öffnet die IHK Ostbrandenburg die Online-Anmeldung etwa drei Monate vor der Prüfung."
@@ -507,8 +507,8 @@
 "h1": "Fachkundeprüfung Taxi und Mietwagen in {city}",
 "place": "Industrie- und Handelskammer (IHK), {city}",
 "service": "Fachkundeprüfung Taxi und Mietwagen",
-"release": "Zur Fachkundeprüfung meldet man sich online bei der zuständigen IHK an. Dafür ist ein Konto mit der eigenen E-Mail-Adresse nötig.",
-"portal_url": "https://www.ihk.de/elbeweser/aus-und-weiterbildung/pruefungen/sach-und-fachkundepruefungen/gueter-und-personenkraftverkehr/termine-sachkundepruefung-taxen-und-mietwagenverkehr-1701882",
+"release": "Zur Fachkundeprüfung meldet man sich online bei der zuständigen IHK an. Dafür ist ein Konto mit der eigenen E-Mail-Adresse nötig. Die IHK Ostbrandenburg in Frankfurt (Oder) nimmt nur Personen mit Wohnsitz in Brandenburg an.",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/ostbrandenburg/anmeldung/tax",
 "ru_office": "Торгово-промышленная палата (IHK)",
 "ru_service": "Экзамен предпринимателя такси и проката с водителем",
 "ru_client": "Будущие владельцы такси и машин с водителем",
@@ -552,7 +552,7 @@
 },
 {
 "name": "Frankfurt (Oder)",
-"slug": "frankfurt",
+"slug": "frankfurt-oder",
 "country": "Германия",
 "url": "https://eoa2.bildung1.gfi.ihk.de/kammer/ostbrandenburg/anmeldung/tax"
 }
@@ -1279,7 +1279,7 @@
 "place": "Industrie- und Handelskammer (IHK), {city}",
 "service": "Unterrichtung § 34a GewO",
 "release": "Zur 40-stündigen Unterrichtung im Bewachungsgewerbe meldet man sich online bei der IHK an. Die Kurse finden an festen Terminen statt.",
-"portal_url": "https://www.ihk.de/duesseldorf/ausbildung/pruefungen-und-unterweisungen2/sachkundepruefungen/bewachungsgewerbe/bewachungsgewerbe-unterrichtung-3129740",
+"portal_url": "https://eoa2.bildung1.gfi.ihk.de/kammer/ostbrandenburg/anmeldung/bgu",
 "ru_office": "Торгово-промышленная палата (IHK)",
 "ru_service": "40-часовой курс для охранников § 34a",
 "ru_client": "Начинающие охранники, которым не нужен экзамен",
@@ -1309,7 +1309,7 @@
 },
 {
 "name": "Frankfurt (Oder)",
-"slug": "frankfurt",
+"slug": "frankfurt-oder",
 "country": "Германия",
 "url": "https://eoa2.bildung1.gfi.ihk.de/kammer/ostbrandenburg/anmeldung/bgu"
 },
@@ -1743,7 +1743,7 @@
 },
 {
 "name": "Phulbani",
-"slug": "kandhamal",
+"slug": "phulbani",
 "country": "Индия",
 "url": "https://www.igrodisha.gov.in/SlotBookingAllNew.aspx"
 },
@@ -1911,7 +1911,7 @@
 },
 {
 "name": "Baripada",
-"slug": "mayurbhanj",
+"slug": "baripada",
 "country": "Индия",
 "url": "https://www.igrodisha.gov.in/SlotBookingAllNew.aspx"
 },
