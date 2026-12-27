@@ -1,0 +1,3901 @@
+[
+{
+"part": "cita-dimex",
+"lang": "es",
+"h1": "Cita para DIMEX en {city}",
+"place": "Ventanilla Electrónica de Servicios en Correos de Costa Rica, {city}",
+"service": "Documento DIMEX para extranjeros",
+"release": "La cita para el DIMEX en la Ventanilla Electrónica de Servicios se reserva en línea en el sitio Cita Virtual de RACSA. También se puede pedir por teléfono en el 1311.",
+"portal_url": "https://citavirtual.racsa.go.cr/Cita/Main",
+"ru_office": "Электронное окно услуг (VES) в отделении Correos de Costa Rica, запись ведёт RACSA",
+"ru_service": "Карта резидента Коста-Рики DIMEX: продление, дубликат",
+"ru_client": "Иностранцы с видом на жительство в Коста-Рике",
+"ru_scarcity": "Дефицит записи не проверен. Semanario Universidad 20.02.2026: не выдано 20 363 карты — это задержка выдачи, а не нехватка мест на приём.",
+"ru_blockers": "Сайт записи у нас не открылся (тайм-аут), свободных дат не видели. По Delfino (май 2026), вход не нужен. Есть запись по телефону 1311. Пошлины платят за 24 рабочих часа до визита. Проверить, доступна ли онлайн первая выдача: в декабре 2025 называли только продление. Правил о третьих лицах не видели.",
+"profit": 2,
+"cities": [
+{
+"name": "Ciudad Quesada",
+"slug": "ciudad-quesada",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Alajuela",
+"slug": "alajuela",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Grecia",
+"slug": "grecia",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Cartago",
+"slug": "cartago",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "San Marcos de Tarrazú",
+"slug": "san-marcos-de-tarrazu",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Tres Ríos",
+"slug": "tres-rios",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Cañas",
+"slug": "canas",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Nicoya",
+"slug": "nicoya",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Heredia",
+"slug": "heredia",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Guápiles",
+"slug": "guapiles",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Limón",
+"slug": "limon",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Ciudad Neily",
+"slug": "ciudad-neily",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Cóbano",
+"slug": "cobano",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Esparza",
+"slug": "esparza",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Puntarenas",
+"slug": "puntarenas",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Pérez Zeledón",
+"slug": "perez-zeledon",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "San José",
+"slug": "san-jose",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Escazú",
+"slug": "escazu",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Pavas",
+"slug": "pavas",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Santa Ana",
+"slug": "santa-ana",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Tibás",
+"slug": "tibas",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Curridabat",
+"slug": "curridabat",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Guadalupe",
+"slug": "guadalupe",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "San Pedro de Montes de Oca",
+"slug": "san-pedro-de-montes-de-oca",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Zapote",
+"slug": "zapote",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "pasaporte-costarricense-en-costa-rica",
+"lang": "es",
+"h1": "Cita para pasaporte costarricense en {city}",
+"place": "Ventanilla Electrónica de Servicios en Correos de Costa Rica, {city}",
+"service": "Pasaporte costarricense",
+"release": "La cita para el pasaporte en la Ventanilla Electrónica de Servicios se reserva en línea en el sitio Cita Virtual de RACSA. También se puede pedir por teléfono en el 1311.",
+"portal_url": "https://citavirtual.racsa.go.cr/Cita/Main",
+"ru_office": "Электронное окно услуг (VES) в отделении Correos de Costa Rica, запись ведёт RACSA",
+"ru_service": "Паспорт Коста-Рики внутри страны",
+"ru_client": "Граждане Коста-Рики, в том числе родители с детьми",
+"ru_scarcity": "Дефицит не проверен: сообщений о нехватке мест в 2026 году нет, в новостях встречаются упоминания свободных мест.",
+"ru_blockers": "Сайт записи у нас не открылся (тайм-аут). По Delfino (декабрь 2025, май 2026), вход не нужен. Есть запись по телефону 1311. Правил о третьих лицах не видели. До рекламы проверить, заняты ли даты.",
+"profit": 1,
+"cities": [
+{
+"name": "Ciudad Quesada",
+"slug": "ciudad-quesada",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Alajuela",
+"slug": "alajuela",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Grecia",
+"slug": "grecia",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Cartago",
+"slug": "cartago",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "San Marcos de Tarrazú",
+"slug": "san-marcos-de-tarrazu",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Tres Ríos",
+"slug": "tres-rios",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Cañas",
+"slug": "canas",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Nicoya",
+"slug": "nicoya",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Heredia",
+"slug": "heredia",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Guápiles",
+"slug": "guapiles",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Limón",
+"slug": "limon",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Ciudad Neily",
+"slug": "ciudad-neily",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Cóbano",
+"slug": "cobano",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Esparza",
+"slug": "esparza",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Puntarenas",
+"slug": "puntarenas",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Pérez Zeledón",
+"slug": "perez-zeledon",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "San José",
+"slug": "san-jose",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Escazú",
+"slug": "escazu",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Pavas",
+"slug": "pavas",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Santa Ana",
+"slug": "santa-ana",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Tibás",
+"slug": "tibas",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Curridabat",
+"slug": "curridabat",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Guadalupe",
+"slug": "guadalupe",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "San Pedro de Montes de Oca",
+"slug": "san-pedro-de-montes-de-oca",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+},
+{
+"name": "Zapote",
+"slug": "zapote",
+"country": "Коста-Рика",
+"url": "https://citavirtual.racsa.go.cr/Cita/Main"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-driving-licence",
+"lang": "en",
+"h1": "Czech driving licence appointment in {city}",
+"place": "{city} City Hall, driver register",
+"service": "Czech driving licence",
+"release": "Appointments are booked online in the city's own booking system, and their number is limited by the capacity of the waiting rooms. On Friday mornings the department serves only people with a booking; on other days they are served first. The city's rules say a booking cannot be made for another person: the name entered must match the person served.",
+"portal_url": "https://objednavky.ostrava.cz/eobs",
+"ru_office": "Магистрат, отдел транспортных дел, реестр водителей",
+"ru_service": "Водительские права Чехии: выдача, замена, обмен иностранных",
+"ru_client": "Жители города, в том числе иностранцы с правами другой страны",
+"ru_scarcity": "Дефицит не проверен: жалоб 2026 года нет, известно лишь об ограничении по вместимости зала.",
+"ru_blockers": "Правила запрещают запись за другого: имя должно совпадать с именем пришедшего. Вход не нужен: почта, имя, мобильный, капча. Список дел внутри системы не видели, обмен иностранных прав проверить руками. Есть запись по телефону, срочная выдача идёт без записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Ostrava",
+"slug": "ostrava",
+"country": "Чехия",
+"url": "https://objednavky.ostrava.cz/eobs"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-vehicle-registration",
+"lang": "en",
+"h1": "Czech vehicle registration appointment in {city}",
+"place": "{city} City Hall, vehicle register",
+"service": "Czech vehicle registration",
+"release": "Appointments are booked online in the city's own booking system. On Friday mornings the department serves only people with a booking; on other days they are served first. The city's rules say a booking cannot be made for another person: the name entered must match the person served.",
+"portal_url": "https://objednavky.ostrava.cz/eobs",
+"ru_office": "Магистрат, отдел транспортных дел, реестр транспортных средств",
+"ru_service": "Регистрация автомобиля, смена владельца, ввоз и вывоз",
+"ru_client": "Владельцы и покупатели автомобилей, в том числе ввезённых",
+"ru_scarcity": "Дефицит не проверен: жалоб 2026 года нет.",
+"ru_blockers": "Правила запрещают запись за другого: имя должно совпадать с именем пришедшего. Вход не нужен: почта, имя, мобильный, капча. Есть ли в системе дела по автомобилям, не подтверждено, проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Ostrava",
+"slug": "ostrava",
+"country": "Чехия",
+"url": "https://objednavky.ostrava.cz/eobs"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-id-card",
+"lang": "en",
+"h1": "Czech ID card appointment in {city}",
+"place": "{city} City Hall",
+"service": "Czech identity card",
+"release": "Appointments to apply for a Czech identity card are booked online through the booking page of the city hall.",
+"portal_url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad",
+"ru_office": "Магистрат, отдел внутренних дел",
+"ru_service": "Удостоверение личности Чехии (občanský průkaz)",
+"ru_client": "Граждане Чехии",
+"ru_scarcity": "Дефицит не проверен: свободные даты за входом, их не видели.",
+"ru_blockers": "Для записи нужна учётная запись Reservatic. Правила о третьих лицах не указаны. Перед первым заказом посмотреть календарь.",
+"profit": 2,
+"cities": [
+{
+"name": "Havířov",
+"slug": "havirov",
+"country": "Чехия",
+"url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-passport-in-czechia",
+"lang": "en",
+"h1": "Czech passport appointment in {city}",
+"place": "{city} City Hall",
+"service": "Czech passport",
+"release": "Appointments to apply for a Czech passport are booked online through the booking page of the city hall.",
+"portal_url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad",
+"ru_office": "Магистрат, отдел внутренних дел",
+"ru_service": "Загранпаспорт Чехии",
+"ru_client": "Граждане Чехии",
+"ru_scarcity": "Дефицит не проверен: свободные даты за входом, их не видели.",
+"ru_blockers": "Для записи нужна учётная запись Reservatic. Правила о третьих лицах не указаны. Перед первым заказом посмотреть календарь.",
+"profit": 2,
+"cities": [
+{
+"name": "Havířov",
+"slug": "havirov",
+"country": "Чехия",
+"url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-driving-licence",
+"lang": "en",
+"h1": "Czech driving licence appointment in {city}",
+"place": "{city} City Hall",
+"service": "Czech driving licence",
+"release": "Appointments at the driving licence desk are booked online through the booking page of the city hall.",
+"portal_url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad",
+"ru_office": "Магистрат, стол водительских прав",
+"ru_service": "Водительские права Чехии",
+"ru_client": "Жители города, получающие или меняющие права",
+"ru_scarcity": "Дефицит не проверен: даты не видели.",
+"ru_blockers": "По соседнему делу того же учреждения нужна учётная запись Reservatic. Правила о третьих лицах не указаны. Проверить календарь и обмен иностранных прав.",
+"profit": 2,
+"cities": [
+{
+"name": "Havířov",
+"slug": "havirov",
+"country": "Чехия",
+"url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-vehicle-registration",
+"lang": "en",
+"h1": "Czech vehicle registration appointment in {city}",
+"place": "{city} City Hall, vehicle register",
+"service": "Czech vehicle registration",
+"release": "Appointments at the vehicle register are booked online through the booking page of the city hall.",
+"portal_url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad",
+"ru_office": "Магистрат, реестр транспортных средств",
+"ru_service": "Регистрация автомобиля",
+"ru_client": "Владельцы и покупатели автомобилей",
+"ru_scarcity": "Дефицит не проверен: даты не видели.",
+"ru_blockers": "По соседнему делу того же учреждения нужна учётная запись Reservatic. Правила о третьих лицах не указаны. Перед первым заказом посмотреть календарь.",
+"profit": 2,
+"cities": [
+{
+"name": "Havířov",
+"slug": "havirov",
+"country": "Чехия",
+"url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-building-office",
+"lang": "en",
+"h1": "Czech building office appointment in {city}",
+"place": "Building office (stavební úřad) in {city}",
+"service": "Building office consultation",
+"release": "Appointments at the building office are booked online through the booking page of the city hall. A booked visit lasts 60 minutes.",
+"portal_url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad",
+"ru_office": "Строительное управление мэрии (stavební úřad)",
+"ru_service": "Консультация строительного управления",
+"ru_client": "Владельцы домов и участков, застройщики",
+"ru_scarcity": "Дефицит не проверен: свободные даты не открывали.",
+"ru_blockers": "В Петршвальде сперва звонят, чтобы узнать, кто ведёт дело, и записываются к названному сотруднику. В Гавиржове по соседнему делу нужна учётная запись Reservatic. Правила о третьих лицах не указаны.",
+"profit": 1,
+"cities": [
+{
+"name": "Havířov",
+"slug": "havirov",
+"country": "Чехия",
+"url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad"
+},
+{
+"name": "Petřvald",
+"slug": "petrvald",
+"country": "Чехия",
+"url": "https://reservatic.com/cs/public_services/mestsky-urad-petrvald",
+"fact": "In Petřvald, first call the building office to find out which officer handles your case, then book an appointment with that officer online."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "czech-trade-licence",
+"lang": "en",
+"h1": "Czech trade licence appointment in {city}",
+"place": "Trade licensing office in {city}",
+"service": "Czech trade licence",
+"release": "Appointments at the trade licensing office are booked online through the booking page of the city hall. They cover trade notifications, concession applications, changes and the register of farming entrepreneurs, with 60 minutes for each visit.",
+"portal_url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad",
+"ru_office": "Магистрат, управление по делам предпринимателей (živnostenský úřad)",
+"ru_service": "Лицензия предпринимателя, изменения, реестр фермеров",
+"ru_client": "Предприниматели, в том числе иностранцы",
+"ru_scarcity": "Дефицит не проверен: даты не видели.",
+"ru_blockers": "По соседнему делу того же учреждения нужна учётная запись Reservatic. Правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Havířov",
+"slug": "havirov",
+"country": "Чехия",
+"url": "https://reservatic.com/cs/public_services/magistrat-mesta-havirova-odbor-vnitra-a-zivnostensky-urad"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "inscription-delf-dalf",
+"lang": "fr",
+"h1": "Inscription au DELF et au DALF à {city}",
+"place": "Alliance Française à {city}",
+"service": "Examens DELF et DALF",
+"release": "L'inscription se fait uniquement en ligne, avec un compte personnel auprès de l'Alliance Française. Le centre indique que les places sont limitées à tous les niveaux et invite les candidats à revenir sur sa page pour les nouvelles dates.",
+"portal_url": "https://af.ca/ottawa/en/?p=3582",
+"ru_office": "Альянс Франсез",
+"ru_service": "Экзамены DELF и DALF",
+"ru_client": "Изучающие французский: иммиграция, учёба, работа в госслужбе Канады",
+"ru_scarcity": "Дефицит не доказан: центр пишет «места ограничены» у всех уровней, дат сейчас нет; о раскупленных сессиях не сказано (прочитано 27.12.2026).",
+"ru_blockers": "Нужна учётная запись Альянса, оплата только картой. Правила о третьих лицах не указаны. Дата открытия записи не названа.",
+"profit": 2,
+"cities": [
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://afottawa.extranet-aec.com/students/register",
+"source": "https://af.ca/ottawa/en/?p=3582"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "delf-exam",
+"lang": "en",
+"h1": "DELF exam registration in {city}",
+"place": "DELF exam centre in {city}",
+"service": "DELF French exam",
+"release": "The exam centre sets its own session dates and takes registrations through an online form linked on its page. Each session has its own registration deadline.",
+"portal_url": "https://www.france-education-international.fr/",
+"ru_office": "Центр экзамена DELF",
+"ru_service": "Экзамен DELF по французскому",
+"ru_client": "Изучающие французский для учёбы, работы, иммиграции",
+"ru_scarcity": "Дефицит не проверен: ни одна страница не пишет о заполненных сессиях.",
+"ru_blockers": "В Эдмонтоне только DELF B2, ссылка видна лишь в период записи. В Копенгагене форма Google, для DALF и DELF Junior формы отдельные; сроки 15.01 и 12.03.2027. Правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Edmonton",
+"slug": "edmonton",
+"country": "Канада",
+"url": "https://www.ualberta.ca/fr/campus-saint-jean/programmes/apprentissage-et-evaluation-des-langues/centre-d-examen/diplome-d-etudes-en-langue-francaise-b2.html",
+"fact": "The University of Alberta has set registration for the 11 March 2027 DELF B2 session from 11 January to 25 February 2027."
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://institutfrancais.dk/en/courses/delfdalftcf"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "tcf-canada-exam",
+"lang": "en",
+"h1": "TCF Canada exam registration in {city}",
+"place": "TCF Canada exam centre in {city}",
+"service": "TCF Canada exam",
+"release": "Each licensed centre sets its own TCF Canada dates and opens registration itself. Registration is made online through the centre's own form.",
+"portal_url": "https://www.france-education-international.fr/test/tcf-canada",
+"ru_office": "Центр экзамена TCF",
+"ru_service": "Экзамен TCF Canada",
+"ru_client": "Иммигранты в Канаду, которым нужен балл по французскому",
+"ru_scarcity": "В этих городах дефицит не проверен. Заполненные сессии 2026-2027 указаны у других центров Канады (Виктория, Шербрук).",
+"ru_blockers": "Сент-Джонс принимает только жителей Ньюфаундленда и Лабрадора, ссылку обещали в декабре 2026. Копенгаген: экзамен 21.05.2027, запись до 09.04.2027. Правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "St. John's",
+"slug": "st-johns",
+"country": "Канада",
+"url": "https://www.mun.ca/delf/tcf-canada/",
+"fact": "Memorial University announced that the registration link for sessions from February 2027 would appear in December 2026, for residents of Newfoundland and Labrador only."
+},
+{
+"name": "Copenhagen",
+"slug": "copenhagen",
+"country": "Дания",
+"url": "https://institutfrancais.dk/en/courses/delfdalftcf"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "rendez-vous-passeport-carte-identite",
+"lang": "fr",
+"h1": "Rendez-vous passeport et carte d'identité à {city}",
+"place": "Mairies à {city}",
+"service": "Passeport et carte d'identité",
+"release": "Le rendez-vous se prend en ligne sur la plateforme nationale de l'ANTS, avec un numéro de pré-demande. Chaque mairie gère son propre calendrier, et la demande peut être déposée dans toute mairie équipée, quel que soit le domicile.",
+"portal_url": "https://rendezvouspasseport.ants.gouv.fr/villes",
+"ru_office": "Мэрии (платформа ANTS)",
+"ru_service": "Французский паспорт и удостоверение личности",
+"ru_client": "Граждане Франции, живущие в стране",
+"ru_scarcity": "Дефицит сезонный, исчезновение мест не доказано. Статья от 06.03.2026: дольше всего ждут в Париже, Лионе, Марселе и Бордо, в части коммун от 2 недель до 3 месяцев. В декабре 2026 среднее по стране 7 дней (Марсель 6, Ванн 12, Гап 16, по департаментам). По Нанту, Тулузе, Монпелье, Ницце и Ренну данных 2026 года нет.",
+"ru_blockers": "Нужен номер pré-demande из учётной записи ANTS или FranceConnect; при поиске вопрос против роботов. Правила о третьих лицах на портале не нашли. Зимой спрос низкий, ждать весны.",
+"profit": 2,
+"cities": [
+{
+"name": "Lyon",
+"slug": "lyon",
+"country": "Франция",
+"url": "https://rendezvouspasseport.ants.gouv.fr/ville/lyon/69001",
+"fact": "En mars 2026, un article publié en ligne citait Lyon parmi les villes françaises où l'attente pour un rendez-vous était la plus longue."
+},
+{
+"name": "Marseille",
+"slug": "marseille",
+"country": "Франция",
+"url": "https://rendezvouspasseport.ants.gouv.fr/ville/marseille/13001",
+"fact": "En mars 2026, un article publié en ligne citait Marseille parmi les villes françaises où l'attente pour un rendez-vous était la plus longue."
+},
+{
+"name": "Bordeaux",
+"slug": "bordeaux",
+"country": "Франция",
+"url": "https://rendezvouspasseport.ants.gouv.fr/ville/bordeaux/33000",
+"fact": "En mars 2026, un article publié en ligne citait Bordeaux parmi les villes françaises où l'attente pour un rendez-vous était la plus longue."
+},
+{
+"name": "Nantes",
+"slug": "nantes",
+"country": "Франция",
+"url": "https://rendezvouspasseport.ants.gouv.fr/ville/nantes/44000"
+},
+{
+"name": "Toulouse",
+"slug": "toulouse",
+"country": "Франция",
+"url": "https://rendezvouspasseport.ants.gouv.fr/ville/toulouse/31000"
+},
+{
+"name": "Montpellier",
+"slug": "montpellier",
+"country": "Франция",
+"url": "https://rendezvouspasseport.ants.gouv.fr/ville/montpellier/34000"
+},
+{
+"name": "Nice",
+"slug": "nice",
+"country": "Франция",
+"url": "https://rendezvouspasseport.ants.gouv.fr/ville/nice/06000"
+},
+{
+"name": "Rennes",
+"slug": "rennes",
+"country": "Франция",
+"url": "https://rendezvouspasseport.ants.gouv.fr/ville/rennes/35000"
+},
+{
+"name": "Vannes",
+"slug": "vannes",
+"country": "Франция",
+"url": "https://rendezvouspasseport.ants.gouv.fr/ville/vannes/56000"
+},
+{
+"name": "Gap",
+"slug": "gap",
+"country": "Франция",
+"url": "https://rendezvouspasseport.ants.gouv.fr/ville/gap/05000"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "kfz-zulassung-termin",
+"lang": "de",
+"h1": "Termin Kfz-Zulassung {city}",
+"place": "Kfz-Zulassungsstelle {city}",
+"service": "Kfz-Zulassung",
+"release": "Termine bei der Kfz-Zulassungsstelle werden online im offiziellen Terminkalender der Behörde gebucht.",
+"portal_url": "https://tevis-online.mvnet.de/greifswald/",
+"ru_office": "Отдел регистрации автомобилей",
+"ru_service": "Регистрация автомобиля",
+"ru_client": "Владельцы и покупатели автомобилей",
+"ru_scarcity": "Дефицит не проверен: источников 2026 года нет, свободные даты не смотрели.",
+"ru_blockers": "Входа на первой странице нет, личные данные спрашивают позже. Правила о третьих лицах не указаны. У каждого места свой календарь TEVIS. Перед первым заказом посмотреть даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Landkreis Friesland",
+"slug": "landkreis-friesland",
+"country": "Германия",
+"url": "https://onlinetermine.friesland.de/"
+},
+{
+"name": "Greifswald",
+"slug": "greifswald",
+"country": "Германия",
+"url": "https://tevis-online.mvnet.de/greifswald/"
+},
+{
+"name": "Wismar",
+"slug": "wismar",
+"country": "Германия",
+"url": "https://tevis-online.mvnet.de/wismar/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fuehrerscheinstelle",
+"lang": "de",
+"h1": "Termin Führerscheinstelle {city}",
+"place": "Führerscheinstelle {city}",
+"service": "Führerscheinangelegenheiten",
+"release": "Termine bei der Führerscheinstelle werden online im offiziellen Terminkalender der Behörde gebucht. Auch die Umschreibung eines ausländischen Führerscheins steht dort zur Auswahl.",
+"portal_url": "https://terminvergabe.muelheim-ruhr.de/",
+"ru_office": "Отдел водительских прав",
+"ru_service": "Водительские права, в том числе обмен иностранных",
+"ru_client": "Жители, в том числе иностранцы, меняющие права",
+"ru_scarcity": "Дефицит не проверен: источников 2026 года нет, свободные даты не смотрели.",
+"ru_blockers": "Входа на первой странице нет. Правила о третьих лицах не указаны. У каждого места свой календарь TEVIS. Перед первым заказом посмотреть даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Landkreis Friesland",
+"slug": "landkreis-friesland",
+"country": "Германия",
+"url": "https://onlinetermine.friesland.de/"
+},
+{
+"name": "Greifswald",
+"slug": "greifswald",
+"country": "Германия",
+"url": "https://tevis-online.mvnet.de/greifswald/"
+},
+{
+"name": "Mülheim an der Ruhr",
+"slug": "mulheim-an-der-ruhr",
+"country": "Германия",
+"url": "https://terminvergabe.muelheim-ruhr.de/"
+},
+{
+"name": "Wismar",
+"slug": "wismar",
+"country": "Германия",
+"url": "https://tevis-online.mvnet.de/wismar/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "buergeramt",
+"lang": "de",
+"h1": "Termin Bürgeramt {city}",
+"place": "Bürgeramt {city}",
+"service": "Ausweis, Reisepass und Anmeldung",
+"release": "Termine für Personalausweis, Reisepass und Anmeldung des Wohnsitzes werden online im offiziellen Terminkalender der Stadt gebucht.",
+"portal_url": "https://tevis-bs.jena.de/",
+"ru_office": "Бюро обслуживания граждан (Bürgeramt)",
+"ru_service": "Удостоверение личности, паспорт, прописка",
+"ru_client": "Жители города, в том числе приехавшие иностранцы",
+"ru_scarcity": "Дефицит не проверен: источников 2026 года нет, свободные даты не смотрели.",
+"ru_blockers": "Входа на первой странице нет. Правила о третьих лицах не указаны. У каждого города свой календарь TEVIS.",
+"profit": 2,
+"cities": [
+{
+"name": "Greifswald",
+"slug": "greifswald",
+"country": "Германия",
+"url": "https://tevis-online.mvnet.de/greifswald/"
+},
+{
+"name": "Jena",
+"slug": "jena",
+"country": "Германия",
+"url": "https://tevis-bs.jena.de/"
+},
+{
+"name": "Nordhausen",
+"slug": "nordhausen",
+"country": "Германия",
+"url": "https://tevis.svndh.de/"
+},
+{
+"name": "Wismar",
+"slug": "wismar",
+"country": "Германия",
+"url": "https://tevis-online.mvnet.de/wismar/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "anmeldung-eheschliessung-termin",
+"lang": "de",
+"h1": "Termin zur Anmeldung der Eheschließung in {city}",
+"place": "Standesamt {city}",
+"service": "Anmeldung der Eheschließung",
+"release": "Termine zur Anmeldung der Eheschließung werden online im offiziellen Terminkalender der Stadt gebucht.",
+"portal_url": "https://tevis.svndh.de/",
+"ru_office": "ЗАГС (Standesamt)",
+"ru_service": "Подача заявления о браке",
+"ru_client": "Пары, вступающие в брак",
+"ru_scarcity": "Дефицит не проверен: источников 2026 года нет, свободные даты не смотрели.",
+"ru_blockers": "Входа на первой странице нет. Правила о третьих лицах не указаны. В Нордхаузене там же выдача свидетельств.",
+"profit": 2,
+"cities": [
+{
+"name": "Greifswald",
+"slug": "greifswald",
+"country": "Германия",
+"url": "https://tevis-online.mvnet.de/greifswald/"
+},
+{
+"name": "Nordhausen",
+"slug": "nordhausen",
+"country": "Германия",
+"url": "https://tevis.svndh.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "elterngeldstelle-termin",
+"lang": "de",
+"h1": "Termin Elterngeldstelle {city}",
+"place": "Elterngeldstelle {city}",
+"service": "Beratung und Antrag Elterngeld",
+"release": "Termine bei der Elterngeldstelle werden online im offiziellen Terminkalender des Kreises gebucht. Zur Auswahl stehen die Beratung vor der Geburt, der Antrag nach der Geburt und die Abgabe von Unterlagen.",
+"portal_url": "https://terminvergabe.maerkischer-kreis.de/",
+"ru_office": "Отдел родительских пособий округа (Люденшайд)",
+"ru_service": "Родительское пособие: консультация и заявление",
+"ru_client": "Родители новорождённых",
+"ru_scarcity": "Дефицит не проверен, отдельно по пособию не искали.",
+"ru_blockers": "Входа на первой странице нет. Правила о третьих лицах для этого отдела не указаны; в том же календаре по автомобилям несогласованные записи фирм могут отменить.",
+"profit": 2,
+"cities": [
+{
+"name": "Märkischer Kreis",
+"slug": "markischer-kreis",
+"country": "Германия",
+"url": "https://terminvergabe.maerkischer-kreis.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "elterngeldstelle-termin",
+"lang": "de",
+"h1": "Termin Elterngeld in {city}",
+"place": "Familienservice der Stadt {city}",
+"service": "Beratung und Antrag Elterngeld",
+"release": "Termine für Beratung und Antrag zum Elterngeld werden online im offiziellen Terminkalender der Stadt gebucht. Das Angebot gilt nur für Einwohner der Stadt.",
+"portal_url": "https://tevis-bs.jena.de/",
+"ru_office": "Семейная служба города (Familienservice)",
+"ru_service": "Родительское пособие: консультация и заявление",
+"ru_client": "Родители новорождённых, живущие в городе",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Только для жителей города. Входа на первой странице нет. Правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Jena",
+"slug": "jena",
+"country": "Германия",
+"url": "https://tevis-bs.jena.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "jobcenter-termin",
+"lang": "de",
+"h1": "Termin Jobcenter {city}",
+"place": "Jobcenter {city}",
+"service": "Termin beim Jobcenter",
+"release": "Termine beim Jobcenter werden online im offiziellen Terminkalender der Behörde gebucht.",
+"portal_url": "https://terminvergabe.muelheim-ruhr.de/",
+"ru_office": "Центр занятости (Jobcenter)",
+"ru_service": "Приём в центре занятости",
+"ru_client": "Получатели пособия и ищущие работу",
+"ru_scarcity": "Дефицит не проверен, не искали.",
+"ru_blockers": "Видели только первый шаг, список дел и даты не открывали. Правила о третьих лицах не указаны. Клиенты небогаты.",
+"profit": 2,
+"cities": [
+{
+"name": "Mülheim an der Ruhr",
+"slug": "mulheim-an-der-ruhr",
+"country": "Германия",
+"url": "https://terminvergabe.muelheim-ruhr.de/"
+},
+{
+"name": "Landkreis Friesland",
+"slug": "landkreis-friesland",
+"country": "Германия",
+"url": "https://onlinetermine.friesland.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "akteneinsicht-bauakten",
+"lang": "de",
+"h1": "Termin Akteneinsicht Bauakten in {city}",
+"place": "Bauberatung der Stadt {city}",
+"service": "Akteneinsicht und Bauberatung",
+"release": "Termine für Bauberatung und Akteneinsicht werden online im offiziellen Terminkalender der Stadt gebucht.",
+"portal_url": "https://terminvergabe.muelheim-ruhr.de/",
+"ru_office": "Строительная консультация города",
+"ru_service": "Просмотр строительного дела и консультация",
+"ru_client": "Владельцы и покупатели домов, архитекторы",
+"ru_scarcity": "Дефицит не проверен, не искали.",
+"ru_blockers": "Видели только первый шаг, список дел и даты не открывали. Правила о третьих лицах не указаны. Для просмотра дела может понадобиться доверенность владельца, проверить.",
+"profit": 2,
+"cities": [
+{
+"name": "Mülheim an der Ruhr",
+"slug": "mulheim-an-der-ruhr",
+"country": "Германия",
+"url": "https://terminvergabe.muelheim-ruhr.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gewerbeanmeldung-termin",
+"lang": "de",
+"h1": "Termin Gewerbeanmeldung in {city}",
+"place": "Gewerbemeldestelle {city}",
+"service": "Gewerbeanmeldung",
+"release": "Termine bei der Gewerbemeldestelle werden online im offiziellen Serviceportal der Stadt gebucht.",
+"portal_url": "https://termine.serviceportal-neuss.de/",
+"ru_office": "Отдел регистрации предпринимателей",
+"ru_service": "Регистрация предпринимательства",
+"ru_client": "Открывающие своё дело",
+"ru_scarcity": "Дефицит не проверен, не искали.",
+"ru_blockers": "Видели только первый шаг, список дел и даты не открывали. Правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Neuss",
+"slug": "neuss",
+"country": "Германия",
+"url": "https://termine.serviceportal-neuss.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "sozialamt-termin",
+"lang": "de",
+"h1": "Termin Sozialamt {city}",
+"place": "Sozialamt {city}",
+"service": "Termin beim Sozialamt",
+"release": "Termine beim Sozialamt werden online im offiziellen Serviceportal der Stadt gebucht.",
+"portal_url": "https://termine.serviceportal-neuss.de/",
+"ru_office": "Социальное ведомство (Sozialamt)",
+"ru_service": "Приём в социальном ведомстве",
+"ru_client": "Получатели социальной помощи",
+"ru_scarcity": "Дефицит не проверен, не искали.",
+"ru_blockers": "Видели только первый шаг, список дел и даты не открывали. Правила о третьих лицах не указаны. Клиенты небогаты.",
+"profit": 2,
+"cities": [
+{
+"name": "Neuss",
+"slug": "neuss",
+"country": "Германия",
+"url": "https://termine.serviceportal-neuss.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "termin-ordnungsamt",
+"lang": "de",
+"h1": "Termin Ordnungsamt {city}",
+"place": "Ordnungsamt {city}",
+"service": "Termin beim Ordnungsamt",
+"release": "Termine für Ordnungsangelegenheiten werden online im offiziellen Terminkalender der Behörde gebucht.",
+"portal_url": "https://terminvergabe.saarbruecken.de/",
+"ru_office": "Ведомство общественного порядка (Ordnungsamt)",
+"ru_service": "Приём по делам общественного порядка",
+"ru_client": "Жители и предприниматели, которым нужны разрешения",
+"ru_scarcity": "Дефицит не проверен, не искали.",
+"ru_blockers": "Видели только первый шаг, список дел и даты не открывали; оружие и охота не подтверждены. Правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Saarbrücken",
+"slug": "saarbrucken",
+"country": "Германия",
+"url": "https://terminvergabe.saarbruecken.de/"
+},
+{
+"name": "Greifswald",
+"slug": "greifswald",
+"country": "Германия",
+"url": "https://tevis-online.mvnet.de/greifswald/"
+},
+{
+"name": "Märkischer Kreis",
+"slug": "markischer-kreis",
+"country": "Германия",
+"url": "https://terminvergabe.maerkischer-kreis.de/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "wohngeld-termin",
+"lang": "de",
+"h1": "Termin Wohngeld in {city}",
+"place": "BürgerServiceCenter {city}",
+"service": "Termin zum Wohngeld",
+"release": "Termine zum Wohngeld werden online im offiziellen Terminkalender der Stadt gebucht.",
+"portal_url": "https://tevis-online.mvnet.de/wismar/",
+"ru_office": "Центр обслуживания граждан в Stadthaus",
+"ru_service": "Жилищное пособие (Wohngeld)",
+"ru_client": "Жители с небольшим доходом",
+"ru_scarcity": "Дефицит не проверен, не искали.",
+"ru_blockers": "Видели только первый шаг: стол общий с налогами и взысканием, список дел не открывали. Правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Wismar",
+"slug": "wismar",
+"country": "Германия",
+"url": "https://tevis-online.mvnet.de/wismar/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "germany-national-visa",
+"lang": "en",
+"h1": "Germany national visa appointment in {city}",
+"place": "German Embassy in {city}",
+"service": "German national visa (D)",
+"release": "For the national visa categories it handles itself, the embassy gives out appointments online in the appointment system of the German Foreign Office. Appointments are booked by category, according to the purpose of the stay.",
+"portal_url": "https://service2.diplo.de/rktermin/extern/choose_locationList.do?request_locale=en",
+"ru_office": "Посольство Германии",
+"ru_service": "Национальная виза D (больше 90 дней)",
+"ru_client": "Едущие в Германию к семье, на работу, учёбу языка",
+"ru_scarcity": "Дефицит не проверен: сообщений 2026 года по Каиру и Белграду нет, календари не открывали.",
+"ru_blockers": "Учётная запись не упомянута. Правил о третьих лицах на страницах Каира и Белграда нет. Каир может закрыть запись на срок тому, кто не пришёл. В Белграде часть рабочих и студенческих виз идёт через VisaMetric, на ускоренную процедуру лист ожидания. Перед первым заказом открыть календарь нужной категории.",
+"profit": 2,
+"cities": [
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://service2.diplo.de/rktermin/extern/choose_categoryList.do?locationCode=kair&realmId=702"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://service2.diplo.de/rktermin/extern/choose_realmList.do?request_locale=en&locationCode=belg"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "auslaenderbehoerde",
+"lang": "de",
+"h1": "Termin Ausländerbehörde {city}",
+"place": "Ausländerbehörde {city}",
+"service": "Termin bei der Ausländerbehörde",
+"release": "Termine bei der Ausländerbehörde werden online auf der offiziellen Terminseite des Landkreises gebucht.",
+"portal_url": "https://termine-reservieren.de/termine/lra-fuerth/",
+"ru_office": "Ведомство по делам иностранцев округа",
+"ru_service": "Вид на жительство: выдача, продление",
+"ru_client": "Иностранцы, живущие в округе",
+"ru_scarcity": "Дефицит не проверен: источников 2026 года нет, свободные даты не открывали.",
+"ru_blockers": "Входа на первых страницах нет. В округе Фюрт запись действует после ссылки из письма, у прочих проверить. Правил о третьих лицах на первых страницах не видели.",
+"profit": 2,
+"cities": [
+{
+"name": "Landkreis Bautzen",
+"slug": "landkreis-bautzen",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/bautzen/"
+},
+{
+"name": "Westerwaldkreis",
+"slug": "westerwaldkreis",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/westerwaldkreis/"
+},
+{
+"name": "Landkreis Landsberg am Lech",
+"slug": "landkreis-landsberg-am-lech",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/landsbergamlech/"
+},
+{
+"name": "Landkreis Fürth",
+"slug": "landkreis-furth",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/lra-fuerth/"
+},
+{
+"name": "Landkreis Unterallgäu",
+"slug": "landkreis-unterallgau",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/unterallgaeu/auslaenderbehoerde/select2?md=1"
+},
+{
+"name": "Landkreis Cham",
+"slug": "landkreis-cham",
+"country": "Германия",
+"url": "https://www.terminland.de/lra.landkreis-cham/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "einbuergerung-termin",
+"lang": "de",
+"h1": "Termin Einbürgerung {city}",
+"place": "Einbürgerungsbehörde {city}",
+"service": "Termin zur Einbürgerung",
+"release": "Termine zur Einbürgerung werden online auf der offiziellen Terminseite der Behörde gebucht.",
+"portal_url": "https://termine-reservieren.de/termine/passau/",
+"ru_office": "Отдел натурализации",
+"ru_service": "Гражданство Германии: приём по натурализации",
+"ru_client": "Иностранцы, подающие на гражданство",
+"ru_scarcity": "Дефицит не проверен: отдельно не искали, свободные даты не смотрели.",
+"ru_blockers": "Входа на первых страницах нет. В Баутцене это консультация и донос документов, а не подача заявления. Правила о третьих лицах не указаны.",
+"profit": 2,
+"cities": [
+{
+"name": "Passau",
+"slug": "passau",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/passau/"
+},
+{
+"name": "Landkreis Fürth",
+"slug": "landkreis-furth",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/lra-fuerth/"
+},
+{
+"name": "Landkreis Cham",
+"slug": "landkreis-cham",
+"country": "Германия",
+"url": "https://www.terminland.de/lra.landkreis-cham/"
+},
+{
+"name": "Landkreis Bautzen",
+"slug": "landkreis-bautzen",
+"country": "Германия",
+"url": "https://www.terminland.de/lra-bautzen/online/Ordnungsrecht-Einbuergerung/",
+"fact": "Der Termin beim Landkreis Bautzen wird online gebucht und dient der Beratung und dem Nachreichen von Unterlagen, nicht der Antragstellung."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fuehrerscheinstelle",
+"lang": "de",
+"h1": "Termin bei der Führerscheinstelle {city} online buchen",
+"place": "Führerscheinstelle {city}",
+"service": "Führerschein beantragen oder umtauschen",
+"release": "Termine bei der Führerscheinstelle werden online über den offiziellen Terminkalender der Behörde vergeben.",
+"portal_url": "https://termine-reservieren.de/termine/westerwaldkreis/",
+"ru_office": "Ведомство водительских прав (Führerscheinstelle)",
+"ru_service": "Выдача, продление и обмен водительских прав",
+"ru_client": "Жители города или округа: первые права, обмен, продление",
+"ru_scarcity": "Дефицит не проверен: источников за 2026 год не нашли, свободные даты не открывали.",
+"ru_blockers": "Входа на первых шагах не видели. О записи другим человеком правил не нашли. У каждого города свой календарь: Хофхайм — tevis.ekom21.de/mtk, Фрайбург — termine.freiburg.de/form/22, Брауншвейг — tevis.itebo.de/braunschweig (у нас не открылся). Обмен иностранных прав подтверждён только в Хофхайме и Фрайбурге; в прочих проверить до первого заказа.",
+"profit": 2,
+"cities": [
+{
+"name": "Landkreis Bautzen",
+"slug": "landkreis-bautzen",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/bautzen/"
+},
+{
+"name": "Westerwaldkreis",
+"slug": "westerwaldkreis",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/westerwaldkreis/"
+},
+{
+"name": "Landkreis Landsberg am Lech",
+"slug": "landkreis-landsberg-am-lech",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/landsbergamlech/"
+},
+{
+"name": "Passau",
+"slug": "passau",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/passau/"
+},
+{
+"name": "Landkreis Fürth",
+"slug": "landkreis-furth",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/lra-fuerth/"
+},
+{
+"name": "Landkreis Cham",
+"slug": "landkreis-cham",
+"country": "Германия",
+"url": "https://www.terminland.de/lra.landkreis-cham/"
+},
+{
+"name": "Landkreis Deggendorf",
+"slug": "landkreis-deggendorf",
+"country": "Германия",
+"url": "https://www.terminland.de/Landratsamt-Deggendorf/"
+},
+{
+"name": "Landkreis Straubing-Bogen",
+"slug": "landkreis-straubing-bogen",
+"country": "Германия",
+"url": "https://www.terminland.de/Straubing-Bogen/"
+},
+{
+"name": "Hofheim am Taunus",
+"slug": "hofheim-am-taunus",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/mtk/"
+},
+{
+"name": "Braunschweig",
+"slug": "braunschweig",
+"country": "Германия",
+"url": "https://tevis.itebo.de/braunschweig/",
+"fact": "Nach Angaben der Stadt (Stand Dezember 2026) werden einige Termine noch für denselben Tag angeboten; am Telefon gibt es kein eigenes Kontingent."
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/22/?signup_new=1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fuehrerscheinumtausch-termin",
+"lang": "de",
+"h1": "Termin zum Führerscheinumtausch in {city}",
+"place": "Bürgerbüro {city}",
+"service": "Führerscheinantrag und Umtausch",
+"release": "Termine für den Führerscheinantrag und den Umtausch alter Führerscheine werden online über den offiziellen Terminkalender des Bürgerbüros vergeben.",
+"portal_url": "https://termine-reservieren.de/termine/melle/select2?md=1",
+"ru_office": "Бюргерамт (Bürgerbüro)",
+"ru_service": "Заявление на права и обмен старых прав",
+"ru_client": "Жители города, которым нужно подать на права или обменять старые",
+"ru_scarcity": "Дефицит не проверен: источников за 2026 год не нашли.",
+"ru_blockers": "Входа на первых шагах не видели, правил о третьих лицах не нашли. Обмен иностранных прав в списках не назван. Бойценбург — termine-reservieren.de/termine/stadt-boizenburg/select2?md=4.",
+"profit": 2,
+"cities": [
+{
+"name": "Melle",
+"slug": "melle",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/melle/select2?md=1"
+},
+{
+"name": "Boizenburg",
+"slug": "boizenburg",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/stadt-boizenburg/select2?md=4"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "fuehrerschein-umschreibung",
+"lang": "de",
+"h1": "Ausländischen Führerschein umschreiben in {city}",
+"place": "Führerscheinstelle {city}",
+"service": "Umschreibung ausländischer Führerscheine",
+"release": "Termine für die Umschreibung eines ausländischen Führerscheins werden online über den offiziellen Terminkalender der Behörde vergeben.",
+"portal_url": "https://tevis.ekom21.de/mtk/",
+"ru_office": "Ведомство водительских прав (Führerscheinstelle)",
+"ru_service": "Обмен иностранных водительских прав на немецкие",
+"ru_client": "Иностранцы, переехавшие в Германию со своими правами",
+"ru_scarcity": "Дефицит не проверен: источников за 2026 год не нашли, свободные даты не открывали.",
+"ru_blockers": "Входа на первых шагах не видели, правил о третьих лицах не нашли. Фрайбург — termine.freiburg.de/form/22/?signup_new=1. Хофхайм делит обмен по странам: ЕС, список приложения 11, остальные; до заказа узнать страну прав.",
+"profit": 2,
+"cities": [
+{
+"name": "Hofheim am Taunus",
+"slug": "hofheim-am-taunus",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/mtk/"
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/22/?signup_new=1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "kfz-zulassung",
+"lang": "de",
+"h1": "Termin zur Kfz-Zulassung online buchen: {city}",
+"place": "Kfz-Zulassungsstelle {city}",
+"service": "Fahrzeug an- und ummelden",
+"release": "Termine für die Kfz-Zulassung werden online über den offiziellen Terminkalender der Behörde vergeben.",
+"portal_url": "https://termine-reservieren.de/termine/landsbergamlech/",
+"ru_office": "Отдел регистрации автомобилей (Kfz-Zulassungsstelle)",
+"ru_service": "Регистрация и перерегистрация автомобиля",
+"ru_client": "Жители и фирмы города или округа, купившие или ввёзшие автомобиль",
+"ru_scarcity": "Дефицит не проверен: источников за 2026 год не нашли, свободные даты не открывали.",
+"ru_blockers": "Входа на первых шагах не видели. Штраубинг-Боген принимает только жителей и фирмы округа и просит не занимать лишнее время. В Хофхайме на приём пускают представителя с доверенностью. Фрайбург — termine.freiburg.de/form/19 (бюргерамт), Брауншвейг — tevis.itebo.de/braunschweig (у нас не открылся), Хофхайм — tevis.ekom21.de/mtk.",
+"profit": 2,
+"cities": [
+{
+"name": "Landkreis Bautzen",
+"slug": "landkreis-bautzen",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/bautzen/"
+},
+{
+"name": "Westerwaldkreis",
+"slug": "westerwaldkreis",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/westerwaldkreis/"
+},
+{
+"name": "Landkreis Landsberg am Lech",
+"slug": "landkreis-landsberg-am-lech",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/landsbergamlech/"
+},
+{
+"name": "Landkreis Fürth",
+"slug": "landkreis-furth",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/lra-fuerth/"
+},
+{
+"name": "Landkreis Cham",
+"slug": "landkreis-cham",
+"country": "Германия",
+"url": "https://www.terminland.de/lra.landkreis-cham/"
+},
+{
+"name": "Landkreis Deggendorf",
+"slug": "landkreis-deggendorf",
+"country": "Германия",
+"url": "https://www.terminland.de/Landratsamt-Deggendorf/"
+},
+{
+"name": "Landkreis Straubing-Bogen",
+"slug": "landkreis-straubing-bogen",
+"country": "Германия",
+"url": "https://www.terminland.de/Straubing-Bogen/"
+},
+{
+"name": "Hofheim am Taunus",
+"slug": "hofheim-am-taunus",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/mtk/"
+},
+{
+"name": "Braunschweig",
+"slug": "braunschweig",
+"country": "Германия",
+"url": "https://tevis.itebo.de/braunschweig/",
+"fact": "Nach Angaben der Stadt (Stand Dezember 2026) werden einige Termine noch für denselben Tag angeboten; am Telefon gibt es kein eigenes Kontingent."
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/19/?signup_new=1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "jagdschein-waffenbesitzkarte-termin",
+"lang": "de",
+"h1": "Jagdschein und Waffenbesitzkarte {city} Termin",
+"place": "Waffen- und Jagdbehörde {city}",
+"service": "Waffen- und Jagdangelegenheiten",
+"release": "Termine bei der Waffen- und Jagdbehörde werden online über den offiziellen Terminkalender des Landratsamts vergeben.",
+"portal_url": "https://termine-reservieren.de/termine/lra-fuerth/",
+"ru_office": "Ведомство по оружию и охоте (Waffen- und Jagdbehörde)",
+"ru_service": "Охотничий билет и разрешения на оружие",
+"ru_client": "Охотники и владельцы оружия, живущие в округе",
+"ru_scarcity": "Дефицит не проверен: отдельного поиска по этой услуге не делали.",
+"ru_blockers": "Входа на первых шагах не видели, правил о третьих лицах не нашли. До первого заказа прочитать список дел в календаре.",
+"profit": 2,
+"cities": [
+{
+"name": "Landkreis Fürth",
+"slug": "landkreis-furth",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/lra-fuerth/"
+},
+{
+"name": "Landkreis Cham",
+"slug": "landkreis-cham",
+"country": "Германия",
+"url": "https://www.terminland.de/lra.landkreis-cham/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "waffenbehoerde-termin",
+"lang": "de",
+"h1": "Waffenbehörde {city} Termin online buchen",
+"place": "Waffenbehörde {city}",
+"service": "Waffen- und Sprengstoffrecht",
+"release": "Termine zum Waffen- und Sprengstoffrecht werden online über den offiziellen Terminkalender des Landratsamts vergeben.",
+"portal_url": "https://www.terminland.de/loerrach-landkreis_eu/",
+"ru_office": "Ведомство по оружию (Waffenbehörde)",
+"ru_service": "Разрешения на оружие и взрывчатые вещества",
+"ru_client": "Владельцы оружия, живущие в округе",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первых шагах не видели, правил о третьих лицах не нашли. Охотничьих дел в календаре нет.",
+"profit": 1,
+"cities": [
+{
+"name": "Landkreis Lörrach",
+"slug": "landkreis-lorrach",
+"country": "Германия",
+"url": "https://www.terminland.de/loerrach-landkreis_eu/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "jagdschein-termin",
+"lang": "de",
+"h1": "Jagdschein {city} Termin online buchen",
+"place": "Bürgerbüro {city}",
+"service": "Jagdschein beantragen oder verlängern",
+"release": "Termine für die erste Ausstellung, Verlängerung und Änderung des Jagdscheins werden online über den offiziellen Terminkalender des Bürgerbüros vergeben.",
+"portal_url": "https://termine-reservieren.de/termine/melle/select2?md=1",
+"ru_office": "Бюргерамт (Bürgerbüro)",
+"ru_service": "Охотничий билет: выдача, продление, изменение",
+"ru_client": "Охотники, живущие в городе",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первых шагах не видели, правил о третьих лицах не нашли. Дел по оружию в календаре нет.",
+"profit": 1,
+"cities": [
+{
+"name": "Melle",
+"slug": "melle",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/melle/select2?md=1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gesundheitsamt-termin",
+"lang": "de",
+"h1": "Gesundheitsamt {city} Termin online buchen",
+"place": "Gesundheitsamt {city}",
+"service": "Termin beim Gesundheitsamt",
+"release": "Termine beim Gesundheitsamt werden online über den offiziellen Terminkalender der Kreisverwaltung vergeben.",
+"portal_url": "https://termine-reservieren.de/termine/westerwaldkreis/",
+"ru_office": "Окружное ведомство здравоохранения (Gesundheitsamt)",
+"ru_service": "Приём в ведомстве здравоохранения",
+"ru_client": "Жители округа",
+"ru_scarcity": "Дефицит не проверен: отдельного поиска по этой услуге не делали.",
+"ru_blockers": "Список дел внутри календарей не читали: до первого заказа узнать, что именно там записывают. Входа на первых шагах не видели, правил о третьих лицах не нашли.",
+"profit": 1,
+"cities": [
+{
+"name": "Westerwaldkreis",
+"slug": "westerwaldkreis",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/westerwaldkreis/"
+},
+{
+"name": "Landkreis Fürth",
+"slug": "landkreis-furth",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/lra-fuerth/"
+},
+{
+"name": "Landkreis Cham",
+"slug": "landkreis-cham",
+"country": "Германия",
+"url": "https://www.terminland.de/lra.landkreis-cham/"
+},
+{
+"name": "Landkreis Deggendorf",
+"slug": "landkreis-deggendorf",
+"country": "Германия",
+"url": "https://www.terminland.de/Landratsamt-Deggendorf/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gesundheitszeugnis-termin",
+"lang": "de",
+"h1": "Gesundheitszeugnis {city} Termin online buchen",
+"place": "Gesundheitsamt in {city}",
+"service": "Belehrung nach § 43 IfSG",
+"release": "Termine für die Belehrung nach § 43 Infektionsschutzgesetz werden online über den offiziellen Terminkalender des Main-Taunus-Kreises vergeben. Es gibt eigene Termine für Erstbelehrung, Schulpraktikum, Ehrenamt und Wiederholung.",
+"portal_url": "https://tevis.ekom21.de/mtk/",
+"ru_office": "Ведомство здравоохранения округа Майн-Таунус",
+"ru_service": "Инструктаж для работы с продуктами (§ 43 IfSG)",
+"ru_client": "Работники общепита и торговли продуктами, практиканты, волонтёры",
+"ru_scarcity": "Дефицит не проверен: источников за 2026 год не нашли.",
+"ru_blockers": "Входа на первом шаге не видели, правил о третьих лицах не нашли. Свободные даты не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "Hofheim am Taunus",
+"slug": "hofheim-am-taunus",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/mtk/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "gesundheitsberatung-prostschg-termin",
+"lang": "de",
+"h1": "Gesundheitsberatung ProstSchG {city} Termin",
+"place": "Gesundheitsamt {city}",
+"service": "Gesundheitsberatung nach ProstSchG",
+"release": "Termine für die gesundheitliche Beratung nach dem Prostituiertenschutzgesetz werden online über den offiziellen Terminkalender des Gesundheitsamts vergeben.",
+"portal_url": "https://www.termine-reservieren.de/termine/fulda/",
+"ru_office": "Ведомство здравоохранения (Gesundheitsamt)",
+"ru_service": "Обязательная консультация по закону о защите занятых в проституции",
+"ru_client": "Те, кому консультация нужна для регистрации деятельности",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первом шаге не видели, правил о третьих лицах не нашли. Чувствительные данные клиента. Округ Фюрт — termine-reservieren.de/termine/lra-fuerth.",
+"profit": 1,
+"cities": [
+{
+"name": "Fulda",
+"slug": "fulda",
+"country": "Германия",
+"url": "https://www.termine-reservieren.de/termine/fulda/"
+},
+{
+"name": "Landkreis Fürth",
+"slug": "landkreis-furth",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/lra-fuerth/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "wohngeld-termin",
+"lang": "de",
+"h1": "Wohngeld {city} Termin online buchen",
+"place": "Wohngeldstelle {city}",
+"service": "Wohngeld beantragen",
+"release": "Termine zum Wohngeld werden online über den offiziellen Terminkalender der Behörde vergeben.",
+"portal_url": "https://termine-reservieren.de/termine/landsbergamlech/",
+"ru_office": "Отдел жилищных пособий (Wohngeldstelle)",
+"ru_service": "Жилищное пособие Wohngeld",
+"ru_client": "Жильцы и владельцы жилья с небольшим доходом",
+"ru_scarcity": "Дефицит не проверен: отдельного поиска по этой услуге не делали.",
+"ru_blockers": "Клиенты с низким доходом, платить готовы вряд ли. Входа на первых шагах не видели, правил о третьих лицах не нашли. Баутцен — termine-reservieren.de/termine/bautzen/select2?md=12, Фрайбург — termine.freiburg.de/form/1.",
+"profit": 1,
+"cities": [
+{
+"name": "Landkreis Bautzen",
+"slug": "landkreis-bautzen",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/bautzen/select2?md=12"
+},
+{
+"name": "Landkreis Landsberg am Lech",
+"slug": "landkreis-landsberg-am-lech",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/landsbergamlech/"
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/1/?signup_new=1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "vorbeglaubigung-apostille-termin",
+"lang": "de",
+"h1": "Vorbeglaubigung und Apostille {city} Termin",
+"place": "Landratsamt {city}",
+"service": "Vorbeglaubigung und Apostille",
+"release": "Termine für Vorbeglaubigung und Apostille werden online über den offiziellen Terminkalender des Landratsamts vergeben.",
+"portal_url": "https://termine-reservieren.de/termine/lra-fuerth/",
+"ru_office": "Окружное управление (Landratsamt)",
+"ru_service": "Предварительное заверение документов и апостиль",
+"ru_client": "Те, кому нужны немецкие документы для другой страны",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первом шаге не видели, правил о третьих лицах не нашли. Проверить, какие документы принимает округ.",
+"profit": 2,
+"cities": [
+{
+"name": "Landkreis Fürth",
+"slug": "landkreis-furth",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/lra-fuerth/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "namensaenderung-termin",
+"lang": "de",
+"h1": "Namensänderung {city} Termin online buchen",
+"place": "Landratsamt {city}",
+"service": "Öffentlich-rechtliche Namensänderung",
+"release": "Termine für die öffentlich-rechtliche Namensänderung werden online über den offiziellen Terminkalender des Landratsamts vergeben.",
+"portal_url": "https://termine-reservieren.de/termine/lra-fuerth/",
+"ru_office": "Окружное управление (Landratsamt)",
+"ru_service": "Официальная смена имени или фамилии",
+"ru_client": "Жители округа, меняющие имя или фамилию",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первом шаге не видели, правил о третьих лицах не нашли.",
+"profit": 1,
+"cities": [
+{
+"name": "Landkreis Fürth",
+"slug": "landkreis-furth",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/lra-fuerth/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "termin-ordnungsamt",
+"lang": "de",
+"h1": "Ordnungsamt {city} Termin online buchen",
+"place": "Ordnungsamt {city}",
+"service": "Termin beim Ordnungsamt",
+"release": "Termine beim Ordnungsamt werden online über den offiziellen Terminkalender der Stadt vergeben.",
+"portal_url": "https://termine-reservieren.de/termine/passau/",
+"ru_office": "Ведомство общественного порядка (Ordnungsamt)",
+"ru_service": "Дела общественного порядка: торговля, рестораны, штрафы, рыболовный билет",
+"ru_client": "Жители города и предприниматели",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Набор дел разный: Пассау — порядок, рестораны и торговля; Фрайбург (termine.freiburg.de/form/22) — права, штрафы, рыболовный билет, а для торговли личный приём не нужен. Правил о третьих лицах не нашли.",
+"profit": 1,
+"cities": [
+{
+"name": "Passau",
+"slug": "passau",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/passau/"
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/22/?signup_new=1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "beurkundung-jugendamt-termin",
+"lang": "de",
+"h1": "Beurkundung beim Jugendamt {city} Termin",
+"place": "Jugendamt {city}",
+"service": "Beurkundung beim Jugendamt",
+"release": "Termine für Beurkundungen beim Jugendamt werden online über den offiziellen Terminkalender der Kreisverwaltung vergeben.",
+"portal_url": "https://tevis.ekom21.de/mtk/",
+"ru_office": "Ведомство по делам молодёжи (Jugendamt)",
+"ru_service": "Заверение семейных документов: отцовство, совместная опека, содержание",
+"ru_client": "Родители, не состоящие в браке",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первом шаге не видели, правил о третьих лицах не нашли. Список дел читали только в Хофхайме (Amt für Schulen, Jugend und Kultur); Кам — terminland.de/lra.landkreis-cham, список сверить.",
+"profit": 1,
+"cities": [
+{
+"name": "Landkreis Cham",
+"slug": "landkreis-cham",
+"country": "Германия",
+"url": "https://www.terminland.de/lra.landkreis-cham/"
+},
+{
+"name": "Hofheim am Taunus",
+"slug": "hofheim-am-taunus",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/mtk/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "bauberatung-termin",
+"lang": "de",
+"h1": "Bauberatung {city} Termin online buchen",
+"place": "Bauamt des Main-Taunus-Kreises in {city}",
+"service": "Bauberatung und Baulasten",
+"release": "Termine für Bauberatung, Nachbaranfragen, Baulasten und Denkmalschutz werden online über den offiziellen Terminkalender des Main-Taunus-Kreises vergeben. Die Bauberatung ist nach Gemeinden aufgeteilt.",
+"portal_url": "https://tevis.ekom21.de/mtk/",
+"ru_office": "Ведомство строительства и окружающей среды округа Майн-Таунус",
+"ru_service": "Консультация по строительству, обременения участка, памятники",
+"ru_client": "Владельцы участков, соседи стройки, архитекторы",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первом шаге не видели, правил о третьих лицах не нашли. До заказа узнать общину участка.",
+"profit": 1,
+"cities": [
+{
+"name": "Hofheim am Taunus",
+"slug": "hofheim-am-taunus",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/mtk/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "auslaenderbehoerde",
+"lang": "de",
+"h1": "Ausländerbehörde {city} Termin online buchen",
+"place": "Ausländerbehörde {city}",
+"service": "Aufenthaltstitel beantragen und verlängern",
+"release": "Termine bei der Ausländerbehörde, etwa für Aufenthaltstitel und die Ausgabe der Karte, werden online über den offiziellen Terminkalender der Behörde vergeben.",
+"portal_url": "https://termine.freiburg.de/form/2/?signup_new=1",
+"ru_office": "Ведомство по делам иностранцев (Ausländerbehörde)",
+"ru_service": "Вид на жительство: выдача, продление, карта",
+"ru_client": "Иностранцы, живущие в городе или округе",
+"ru_scarcity": "Дефицит не проверен: источников за 2026 год не нашли, свободные даты не открывали.",
+"ru_blockers": "Входа на первых шагах не видели, правил о третьих лицах не нашли. Фрайбург: общий календарь form/2 и календарь сотрудников form/4; не для приглашённых ли он — проверить до первого заказа. Хайде — ведомство округа Дитмаршен, termine-reservieren.de/termine/kreis-dithmarschen.",
+"profit": 2,
+"cities": [
+{
+"name": "Heide",
+"slug": "heide",
+"country": "Германия",
+"url": "https://www.termine-reservieren.de/termine/kreis-dithmarschen/"
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/2/?signup_new=1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "verpflichtungserklaerung-termin",
+"lang": "de",
+"h1": "Verpflichtungserklärung {city} Termin buchen",
+"place": "Ausländerbehörde {city}",
+"service": "Verpflichtungserklärung abgeben",
+"release": "Termine für die Verpflichtungserklärung werden online über den offiziellen Terminkalender der Ausländerbehörde vergeben.",
+"portal_url": "https://tevis.ekom21.de/mtk/",
+"ru_office": "Ведомство по делам иностранцев (Ausländerbehörde)",
+"ru_service": "Обязательство принимающей стороны для визы гостя",
+"ru_client": "Жители Германии, которые приглашают родных, гостей или студентов",
+"ru_scarcity": "Дефицит не проверен: источников за 2026 год не нашли.",
+"ru_blockers": "Входа на первых шагах не видели, правил о третьих лицах не нашли. Фрайбург — termine.freiburg.de/form/2, Хайде — termine-reservieren.de/termine/kreis-dithmarschen. В Хайде точное название дела сверить.",
+"profit": 2,
+"cities": [
+{
+"name": "Hofheim am Taunus",
+"slug": "hofheim-am-taunus",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/mtk/"
+},
+{
+"name": "Heide",
+"slug": "heide",
+"country": "Германия",
+"url": "https://www.termine-reservieren.de/termine/kreis-dithmarschen/"
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/2/?signup_new=1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "einbuergerung-termin",
+"lang": "de",
+"h1": "Einbürgerung {city} Termin online buchen",
+"place": "Einbürgerungsbehörde {city}",
+"service": "Einbürgerungsantrag abgeben",
+"release": "Termine für die Abgabe des Einbürgerungsantrags werden online über den offiziellen Terminkalender der Behörde vergeben.",
+"portal_url": "https://termine.freiburg.de/form/2/?signup_new=1",
+"ru_office": "Ведомство по гражданству (Einbürgerungsbehörde)",
+"ru_service": "Подача заявления на гражданство Германии",
+"ru_client": "Иностранцы, подающие на немецкое гражданство",
+"ru_scarcity": "Дефицит не проверен: источников за 2026 год не нашли.",
+"ru_blockers": "Входа на первых шагах не видели, правил о третьих лицах не нашли. Хайде — termine-reservieren.de/termine/kreis-dithmarschen; Хайгер — календарь загса tevis.ekom21.de/har, есть и первая консультация. Для Фрайбурга проверить, не только ли для приглашённых.",
+"profit": 2,
+"cities": [
+{
+"name": "Heide",
+"slug": "heide",
+"country": "Германия",
+"url": "https://www.termine-reservieren.de/termine/kreis-dithmarschen/"
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/2/?signup_new=1"
+},
+{
+"name": "Haiger",
+"slug": "haiger",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/har/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "buergeramt",
+"lang": "de",
+"h1": "Bürgeramt {city} Termin online buchen",
+"place": "Bürgeramt {city}",
+"service": "Termin im Bürgeramt",
+"release": "Termine im Bürgeramt werden online über den offiziellen Terminkalender der Stadt vergeben.",
+"portal_url": "https://termine.freiburg.de/form/19/?signup_new=1",
+"ru_office": "Бюргерамт (Bürgerbüro, Bürgerservice)",
+"ru_service": "Удостоверение, паспорт, прописка",
+"ru_client": "Жители города",
+"ru_scarcity": "Дефицит не проверен: источников за 2026 год не нашли, свободные даты не открывали.",
+"ru_blockers": "Входа на первых шагах не видели. Рёдермарк пишет, что запись нельзя передать другому человеку: записывать сразу на имя клиента. Во Фрайбурге можно записаться и по телефону. В Пассау список дел не читали — сверить. Айзенах — termine-reservieren.de/termine/eisenach, Рёдермарк — tevis.ekom21.de/rok, Хайгер — tevis.ekom21.de/har.",
+"profit": 2,
+"cities": [
+{
+"name": "Eisenach",
+"slug": "eisenach",
+"country": "Германия",
+"url": "https://www.termine-reservieren.de/termine/eisenach/"
+},
+{
+"name": "Rödermark",
+"slug": "rodermark",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/rok/",
+"fact": "Termine im Bürgeramt werden online über den offiziellen Terminkalender der Stadt vergeben. Die Stadt weist darauf hin, dass ein gebuchter Termin nicht auf eine andere Person übertragen werden kann."
+},
+{
+"name": "Haiger",
+"slug": "haiger",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/har/"
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/19/?signup_new=1"
+},
+{
+"name": "Passau",
+"slug": "passau",
+"country": "Германия",
+"url": "https://termine-reservieren.de/termine/passau/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "trautermin-standesamt",
+"lang": "de",
+"h1": "Trautermin Standesamt {city} online reservieren",
+"place": "Standesamt {city}",
+"service": "Trautermin reservieren",
+"release": "Trautermine werden online im offiziellen Traukalender des Standesamts reserviert, getrennt nach Trauorten. Doppelte Reservierungen werden storniert. Verbindlich wird der Termin erst, wenn die Eheschließung angemeldet und bezahlt ist.",
+"portal_url": "https://www.termine-reservieren.de/termine/eisenach/",
+"ru_office": "Загс (Standesamt)",
+"ru_service": "Бронь даты бракосочетания",
+"ru_client": "Пары, которым нужна определённая дата или зал",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первом шаге не видели. Залов четыре: Rokokosaal, Salon im Stadtschloss, Villa von Boyneburgk, Rathaussaal. Повторные брони снимают; без регистрации брака и оплаты дата не закреплена.",
+"profit": 2,
+"cities": [
+{
+"name": "Eisenach",
+"slug": "eisenach",
+"country": "Германия",
+"url": "https://www.termine-reservieren.de/termine/eisenach/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "termin-standesamt",
+"lang": "de",
+"h1": "Standesamt {city} Termin online buchen",
+"place": "Standesamt {city}",
+"service": "Geburt, Namen und Vaterschaft",
+"release": "Termine für Geburt, Namenserklärung, Vaterschaftsanerkennung und Kirchenaustritt werden online über den offiziellen Terminkalender des Standesamts vergeben.",
+"portal_url": "https://termine.freiburg.de/form/26/?signup_new=1",
+"ru_office": "Загс (Standesamt)",
+"ru_service": "Рождение, имя, признание отцовства, выход из церкви",
+"ru_client": "Жители города, прежде всего молодые родители",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первых шагах не видели, правил о третьих лицах не нашли. Во Фрайбурге регистрацию брака, справки и исправления онлайн не записывают, календарь свадеб только для просмотра. В Хайгере есть регистрация брака без иностранной составляющей — tevis.ekom21.de/har.",
+"profit": 2,
+"cities": [
+{
+"name": "Haiger",
+"slug": "haiger",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/har/"
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/26/?signup_new=1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "kirchenaustritt-termin",
+"lang": "de",
+"h1": "Kirchenaustritt {city} Termin online buchen",
+"place": "Standesamt {city}",
+"service": "Kirchenaustritt erklären",
+"release": "Termine für den Kirchenaustritt werden online über den offiziellen Terminkalender des Standesamts vergeben.",
+"portal_url": "https://termine.freiburg.de/form/25/?signup_new=1",
+"ru_office": "Загс (Standesamt)",
+"ru_service": "Заявление о выходе из церкви",
+"ru_client": "Жители города, которые больше не хотят платить церковный налог",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Во Фрайбурге на каждого человека нужна своя запись. Входа на первых шагах не видели, правил о третьих лицах не нашли. Хайгер — tevis.ekom21.de/har.",
+"profit": 2,
+"cities": [
+{
+"name": "Haiger",
+"slug": "haiger",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/har/"
+},
+{
+"name": "Freiburg im Breisgau",
+"slug": "freiburg-im-breisgau",
+"country": "Германия",
+"url": "https://termine.freiburg.de/form/25/?signup_new=1"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "geschlechtseintrag-aendern-termin",
+"lang": "de",
+"h1": "Geschlechtseintrag ändern in {city} Termin",
+"place": "Standesamt {city}",
+"service": "Änderung des Geschlechtseintrags",
+"release": "Termine für die Erklärung nach dem Selbstbestimmungsgesetz werden online über einen eigenen Terminkalender des Standesamts vergeben.",
+"portal_url": "https://tevis.ekom21.de/kas/",
+"ru_office": "Загс (Standesamt)",
+"ru_service": "Смена записи о поле по закону о самоопределении",
+"ru_client": "Те, кто меняет запись о поле и имя",
+"ru_scarcity": "Дефицит не проверен.",
+"ru_blockers": "Входа на первом шаге не видели, правил о третьих лицах не нашли. Чувствительные данные клиента. Сроки между заявлением и приёмом проверить до первого заказа.",
+"profit": 1,
+"cities": [
+{
+"name": "Kassel",
+"slug": "kassel",
+"country": "Германия",
+"url": "https://tevis.ekom21.de/kas/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "telc-pruefung",
+"lang": "de",
+"h1": "telc Deutsch Prüfung in {city} Anmeldung",
+"place": "telc Prüfungszentrum in {city}",
+"service": "telc Deutsch Prüfung",
+"release": "Die Anmeldung zur telc Deutsch Prüfung läuft online auf der Website des Prüfungszentrums. Die Prüfungstermine werden dort im Voraus veröffentlicht, und die Anmeldung schließt rund zwei Wochen vor der Prüfung.",
+"portal_url": "https://www.deutschakademie.de/en/muenchen/telc/",
+"ru_office": "Частные центры экзамена telc: DeutschAkademie и did deutsch-institut",
+"ru_service": "Экзамен telc по немецкому языку",
+"ru_client": "Иностранцы: для гражданства, работы, учёбы",
+"ru_scarcity": "Нехватка не доказана. DeutschAkademie пишет без даты, что мест очень мало из-за малых групп, но 27.12.2026 ни одна дата не была отмечена как занятая. did показывает только даты со свободными местами.",
+"ru_blockers": "DeutschAkademie (Мюнхен, Вена) требует бесплатную учётную запись; did (Мюнхен, Франкфурт) — форма на сайте did.de, 190 евро. Плату вносит клиент. Правил о третьих лицах не нашли. Уровни у центров разные: у did видели B2, в Мюнхене и B1.",
+"profit": 2,
+"cities": [
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://www.deutschakademie.de/en/muenchen/telc/"
+},
+{
+"name": "Wien",
+"slug": "wien",
+"country": "Австрия",
+"url": "https://www.deutschakademie.de/en/wien/telc/"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://www.did.de/en/frankfurt/telc-b2-exam"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "besuchstermin-jva",
+"lang": "de",
+"h1": "Besuchstermin JVA {city} online buchen",
+"place": "JVA {city}",
+"service": "Besuch bei Gefangenen",
+"release": "Besuchstermine werden online über das offizielle Portal der hessischen Justiz vergeben. Besuchen darf nur, wer von der Anstalt zugelassen ist. Die Besuche sind pro Gefangenem auf ein Kontingent begrenzt, und Buchungen darüber hinaus werden storniert.",
+"portal_url": "https://terminvereinbarung-justiz.hessen.de/",
+"ru_office": "Тюрьма (JVA), портал юстиции Гессена",
+"ru_service": "Свидание с заключённым",
+"ru_client": "Родные и близкие заключённых",
+"ru_scarcity": "Дефицит не проверен: жалоб за 2026 год не нашли. Гисен пишет, что свидания дают в пределах возможностей; там, во Франкфурте I и Вайтерштадте — около 2 часов в месяц на заключённого.",
+"ru_blockers": "Посетителя сперва допускает тюрьма (Роккенберг — 6–12 недель). Гисену нужен номер записи, который передаёт заключённый. Записи сверх нормы отменяют; во Франкфурте I отмена позже чем за 7 дней идёт в счёт нормы. Запрета на запись другим человеком не видели. Календари не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=0331#/court_and_service"
+},
+{
+"name": "Gießen",
+"slug": "giessen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=0328#/court_and_service"
+},
+{
+"name": "Kassel",
+"slug": "kassel",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=0609#/court_and_service"
+},
+{
+"name": "Rockenberg",
+"slug": "rockenberg",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=0341#/court_and_service"
+},
+{
+"name": "Weiterstadt",
+"slug": "weiterstadt",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=0345#/court_and_service"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "erbausschlagung-termin",
+"lang": "de",
+"h1": "Erbausschlagung Amtsgericht {city} Termin",
+"place": "Amtsgericht {city}",
+"service": "Erbausschlagung erklären",
+"release": "Termine für die Erbausschlagung werden online über das offizielle Portal der hessischen Justiz vergeben. Die Buchung hält die sechswöchige Frist nicht an. Ist online kein Termin innerhalb der Frist frei, soll man laut Portal beim Gericht anrufen.",
+"portal_url": "https://terminvereinbarung-justiz.hessen.de/",
+"ru_office": "Участковый суд (Amtsgericht), портал юстиции Гессена",
+"ru_service": "Отказ от наследства",
+"ru_client": "Наследники, которым нужно отказаться от долгов в шестинедельный срок",
+"ru_scarcity": "Дефицит не проверен: портал предусматривает случай, когда в срок нет места, но это не доказательство. Календари не открывали.",
+"ru_blockers": "Первый шаг открывается без входа, дальше не смотрели. Правил о третьих лицах не нашли. Есть дешёвая замена: нотариус или Ortsgericht в Гессене. Срок шесть недель запись не останавливает — спросить дату до заказа. В Бад-Хомбурге, Хюнфельде и Вайльбурге записывают и на свидетельство о наследстве.",
+"profit": 2,
+"cities": [
+{
+"name": "Alsfeld",
+"slug": "alsfeld",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1401#/court_and_service"
+},
+{
+"name": "Bad Homburg",
+"slug": "bad-homburg",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1202#/court_and_service"
+},
+{
+"name": "Büdingen",
+"slug": "budingen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1402#/court_and_service"
+},
+{
+"name": "Darmstadt",
+"slug": "darmstadt",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1103#/court_and_service"
+},
+{
+"name": "Fritzlar",
+"slug": "fritzlar",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1603#/court_and_service"
+},
+{
+"name": "Gießen",
+"slug": "giessen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1406#/court_and_service"
+},
+{
+"name": "Hanau",
+"slug": "hanau",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1502#/court_and_service"
+},
+{
+"name": "Hünfeld",
+"slug": "hunfeld",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1307#/court_and_service"
+},
+{
+"name": "Idstein",
+"slug": "idstein",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1903#/court_and_service"
+},
+{
+"name": "Kassel",
+"slug": "kassel",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1607#/court_and_service"
+},
+{
+"name": "Hofgeismar",
+"slug": "hofgeismar",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1605#/court_and_service"
+},
+{
+"name": "Korbach",
+"slug": "korbach",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1608#/court_and_service"
+},
+{
+"name": "Marburg",
+"slug": "marburg",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1809#/court_and_service"
+},
+{
+"name": "Rüdesheim am Rhein",
+"slug": "rudesheim-am-rhein",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1904#/court_and_service"
+},
+{
+"name": "Rüsselsheim",
+"slug": "russelsheim",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1107#/court_and_service"
+},
+{
+"name": "Weilburg",
+"slug": "weilburg",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1709#/court_and_service"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "testament-rueckgabe-termin",
+"lang": "de",
+"h1": "Testament zurückholen Amtsgericht {city} Termin",
+"place": "Amtsgericht {city}",
+"service": "Testament aus Verwahrung zurücknehmen",
+"release": "Termine für die Rückgabe eines Testaments aus der amtlichen Verwahrung werden online über das offizielle Portal der hessischen Justiz vergeben. Das Gericht gibt das Testament nur persönlich an den Verfasser heraus.",
+"portal_url": "https://terminvereinbarung-justiz.hessen.de/",
+"ru_office": "Участковый суд (Amtsgericht), портал юстиции Гессена",
+"ru_service": "Возврат завещания с хранения в суде",
+"ru_client": "Те, кто хочет забрать или изменить своё завещание",
+"ru_scarcity": "Дефицит не проверен, календари не открывали.",
+"ru_blockers": "Завещание отдают только завещателю лично; это о явке, а не о записи. Первый шаг без входа, дальше не смотрели. Правил о записи третьими лицами не нашли.",
+"profit": 1,
+"cities": [
+{
+"name": "Alsfeld",
+"slug": "alsfeld",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1401#/court_and_service"
+},
+{
+"name": "Bad Homburg",
+"slug": "bad-homburg",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1202#/court_and_service"
+},
+{
+"name": "Büdingen",
+"slug": "budingen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1402#/court_and_service"
+},
+{
+"name": "Darmstadt",
+"slug": "darmstadt",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1103#/court_and_service"
+},
+{
+"name": "Dieburg",
+"slug": "dieburg",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1104#/court_and_service"
+},
+{
+"name": "Eschwege",
+"slug": "eschwege",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1602#/court_and_service"
+},
+{
+"name": "Frankenberg",
+"slug": "frankenberg",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1803#/court_and_service"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1201#/court_and_service"
+},
+{
+"name": "Gelnhausen",
+"slug": "gelnhausen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1501#/court_and_service"
+},
+{
+"name": "Gießen",
+"slug": "giessen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1406#/court_and_service"
+},
+{
+"name": "Hanau",
+"slug": "hanau",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1502#/court_and_service"
+},
+{
+"name": "Hünfeld",
+"slug": "hunfeld",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1307#/court_and_service"
+},
+{
+"name": "Idstein",
+"slug": "idstein",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1903#/court_and_service"
+},
+{
+"name": "Kassel",
+"slug": "kassel",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1607#/court_and_service"
+},
+{
+"name": "Hofgeismar",
+"slug": "hofgeismar",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1605#/court_and_service"
+},
+{
+"name": "Korbach",
+"slug": "korbach",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1608#/court_and_service"
+},
+{
+"name": "Limburg an der Lahn",
+"slug": "limburg-an-der-lahn",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1706#/court_and_service"
+},
+{
+"name": "Marburg",
+"slug": "marburg",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1809#/court_and_service"
+},
+{
+"name": "Melsungen",
+"slug": "melsungen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1609#/court_and_service"
+},
+{
+"name": "Rüdesheim am Rhein",
+"slug": "rudesheim-am-rhein",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1904#/court_and_service"
+},
+{
+"name": "Rüsselsheim",
+"slug": "russelsheim",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1107#/court_and_service"
+},
+{
+"name": "Weilburg",
+"slug": "weilburg",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1709#/court_and_service"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "beratungshilfe-termin",
+"lang": "de",
+"h1": "Beratungshilfe Amtsgericht {city} Termin",
+"place": "Amtsgericht {city}",
+"service": "Antrag auf Beratungshilfe",
+"release": "Termine für den Antrag auf Beratungshilfe werden online über das offizielle Portal der hessischen Justiz vergeben. Das Angebot richtet sich an Menschen, die eine anwaltliche Beratung nicht selbst bezahlen können.",
+"portal_url": "https://terminvereinbarung-justiz.hessen.de/",
+"ru_office": "Участковый суд (Amtsgericht), портал юстиции Гессена",
+"ru_service": "Заявление на бесплатную помощь адвоката",
+"ru_client": "Люди с низким доходом, которым нужен адвокат",
+"ru_scarcity": "Дефицит не проверен, календари не открывали.",
+"ru_blockers": "Услуга только для тех, кому адвокат не по карману: платить за запись вряд ли станут. Первый шаг без входа, дальше не смотрели. Правил о третьих лицах не нашли.",
+"profit": 1,
+"cities": [
+{
+"name": "Darmstadt",
+"slug": "darmstadt",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1103#/court_and_service"
+},
+{
+"name": "Frankfurt am Main",
+"slug": "frankfurt-am-main",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1201#/court_and_service"
+},
+{
+"name": "Fritzlar",
+"slug": "fritzlar",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1603#/court_and_service"
+},
+{
+"name": "Gelnhausen",
+"slug": "gelnhausen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1501#/court_and_service"
+},
+{
+"name": "Gießen",
+"slug": "giessen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1406#/court_and_service"
+},
+{
+"name": "Groß-Gerau",
+"slug": "gross-gerau",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1106#/court_and_service"
+},
+{
+"name": "Hanau",
+"slug": "hanau",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1502#/court_and_service"
+},
+{
+"name": "Kassel",
+"slug": "kassel",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1607#/court_and_service"
+},
+{
+"name": "Langen",
+"slug": "langen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1112#/court_and_service"
+},
+{
+"name": "Melsungen",
+"slug": "melsungen",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1609#/court_and_service"
+},
+{
+"name": "Schwalmstadt",
+"slug": "schwalmstadt",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1812#/court_and_service"
+},
+{
+"name": "Wiesbaden",
+"slug": "wiesbaden",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1906#/court_and_service"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "apostille-legalisation-termin",
+"lang": "de",
+"h1": "Apostille Landgericht {city} Termin buchen",
+"place": "Landgericht {city}",
+"service": "Apostille und Legalisation",
+"release": "Termine für Apostillen und Legalisationen werden online über das offizielle Portal der hessischen Justiz vergeben, auf das das Landgericht verweist.",
+"portal_url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1500&service=6450",
+"ru_office": "Земельный суд (Landgericht), портал юстиции Гессена",
+"ru_service": "Апостиль и легализация документов",
+"ru_client": "Те, кому нужны немецкие судебные или нотариальные документы за границей",
+"ru_scarcity": "Дефицит не проверен, календарь не открывали.",
+"ru_blockers": "Первый шаг без входа, дальше не смотрели. Правил о третьих лицах не нашли. Проверить, какие документы заверяет этот суд.",
+"profit": 2,
+"cities": [
+{
+"name": "Hanau",
+"slug": "hanau",
+"country": "Германия",
+"url": "https://terminvereinbarung-justiz.hessen.de/?agency=M1500#/court_and_service"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "goethe-exam-new-zealand",
+"lang": "en",
+"h1": "Goethe-Zertifikat German exam in {city}",
+"place": "Goethe-Institut exam centre in {city}",
+"service": "Goethe-Zertifikat German exam",
+"release": "The Goethe-Institut publishes its exam dates for New Zealand on its website and takes registrations there through an online form. Each registration is then confirmed separately by the institute.",
+"portal_url": "https://www.goethe.de/ins/nz/en/spr/prf/anm.html",
+"ru_office": "Goethe-Institut в Новой Зеландии",
+"ru_service": "Экзамен Goethe-Zertifikat по немецкому языку",
+"ru_client": "Те, кому нужен сертификат немецкого для визы, учёбы или работы в Германии",
+"ru_scarcity": "Дефицит не подтверждён: на странице института было замечание «осталось мало мест» у дат 27 и 29 ноября 2026, к какому городу оно относится — неясно. По выдержкам поиска, в 2027 году в Окленде всего две даты: 13 июня и 28 ноября.",
+"ru_blockers": "Сайт goethe.de проверяющему не открылся (403), всё взято из выдержек поиска — открыть руками. В исходной строке Окленд и Веллингтон слиты в один город; страница сделана на Окленд, Веллингтон (даты с 18 января 2027) завести отдельно. Форма — заявка, её подтверждают вручную. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Auckland",
+"slug": "auckland",
+"country": "Новая Зеландия",
+"source": "https://www.goethe.de/ins/nz/de/spr/prf/anm.html",
+"url": "https://www.goethe.de/ins/nz/en/spr/prf/anm.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "aadhaar-appointment",
+"lang": "en",
+"h1": "Aadhaar appointment in {city}",
+"place": "Aadhaar Seva Kendra in {city}",
+"service": "Aadhaar enrolment or update",
+"release": "Appointments at the Aadhaar Seva Kendra are booked online on the UIDAI portal, with no more than two appointments per person a month. The centre also serves people without an appointment by token. UIDAI says a person can book for themselves or a family member.",
+"portal_url": "https://bookappointment.uidai.gov.in",
+"ru_office": "Aadhaar Seva Kendra (UIDAI)",
+"ru_service": "Оформление или обновление Aadhaar",
+"ru_client": "Жители Индии, которым нужно получить Aadhaar или исправить в нём данные",
+"ru_scarcity": "Дефицит не проверен, свидетельств 2026 года нет; центр в Импхале открыт в 2026 году и принимает также без записи.",
+"ru_blockers": "По словам UIDAI, записать можно себя или члена семьи, о прочих помощниках не сказано. Портал проверяющему не открылся; два источника дают разные адреса центра. Проверить шаги входа и живой календарь.",
+"profit": 1,
+"cities": [
+{
+"name": "Imphal",
+"slug": "imphal",
+"country": "Индия",
+"url": "https://bookappointment.uidai.gov.in"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "mawid-jawaz-iraqi",
+"lang": "ar",
+"h1": "حجز موعد الجواز الإلكتروني العراقي في {city}",
+"place": "مركز إصدار الجواز الإلكتروني في {city}",
+"service": "الجواز الإلكتروني العراقي",
+"release": "تُحجز مواعيد مراكز الجواز الإلكتروني عبر الموقع الرسمي التابع لوزارة الداخلية العراقية. وأعلنت الوزارة في أكتوبر 2023 أن الحجز يُفتح كل يوم خميس بعد الساعة التاسعة مساءً بتوقيت بغداد.",
+"portal_url": "https://epp.iq/centers",
+"ru_office": "Центр выдачи электронных паспортов МВД Ирака",
+"ru_service": "Иракский электронный паспорт внутри Ирака",
+"ru_client": "Граждане Ирака, которым нужен новый загранпаспорт",
+"ru_scarcity": "Дефицит в 2026 году не проверен. Есть только объявление министерства от 16.10.2023: запись открывается по четвергам после 21:00 по Багдаду.",
+"ru_blockers": "27.12.2026 страница записи открылась с сообщением об ошибке, последние новости сайта — январь 2024. До первого заказа проверить в четверг вечером, что места выдаются. Возможно, нужен иракский номер для СМС. Правила о третьих лицах не найдены. Для Майсана и Мутанны сайт называет только провинцию, не город.",
+"profit": 2,
+"cities": [
+{
+"name": "بغداد",
+"slug": "baghdad",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "المحمودية",
+"slug": "mahmudiyah",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "البصرة",
+"slug": "basra",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "القرنة",
+"slug": "al-qurna",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "الموصل",
+"slug": "mosul",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "أربيل",
+"slug": "erbil",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "سوران",
+"slug": "soran",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "دهوك",
+"slug": "dohuk",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "السليمانية",
+"slug": "sulaymaniyah",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "كلار",
+"slug": "kalar",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "رانية",
+"slug": "ranya",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "حلبجة",
+"slug": "halabja",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "كركوك",
+"slug": "kirkuk",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "الحويجة",
+"slug": "hawija",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "تكريت",
+"slug": "tikrit",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "سامراء",
+"slug": "samarra",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "بلد",
+"slug": "balad",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "بعقوبة",
+"slug": "baqubah",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "الرمادي",
+"slug": "ramadi",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "النجف",
+"slug": "najaf",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "كربلاء",
+"slug": "karbala",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "القاسم",
+"slug": "al-qasim",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "الديوانية",
+"slug": "diwaniyah",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "الكوت",
+"slug": "kut",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "الصويرة",
+"slug": "al-suwaira",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "الناصرية",
+"slug": "nasiriyah",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "الرفاعي",
+"slug": "al-rifai",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "سوق الشيوخ",
+"slug": "suq-al-shuyukh",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "ميسان",
+"slug": "maysan-centre",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+},
+{
+"name": "المثنى",
+"slug": "muthanna-centre",
+"country": "Ирак",
+"url": "https://appointment.epp.iq/p/p/reservation"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ndls-driving-licence-appointment",
+"lang": "en",
+"h1": "NDLS driving licence appointment in {city}",
+"place": "National Driver Licence Service (NDLS) centre in {city}",
+"service": "Driving licence or learner permit",
+"release": "NDLS centres see people by appointment only, with no walk-in service. Appointments are booked on the NDLS website with a Driver Number or PPSN, or by phone.",
+"portal_url": "https://www.ndls.ie/booking-service/appointment.html",
+"ru_office": "Национальная служба водительских удостоверений Ирландии (NDLS)",
+"ru_service": "Ирландские права или ученическое разрешение: выдача, продление, обмен иностранных",
+"ru_client": "Жители Ирландии, которым нужно получить, продлить или обменять права",
+"ru_scarcity": "Дефицит не проверен: свидетельств 2026 года нет, найден лишь срок 24 дня в Лимерике за 2022 год.",
+"ru_blockers": "Для записи нужен Driver Number или PPSN клиента. Правила о третьих лицах не найдены. Список городов на сайте поимённо не сверен (подтверждён Трали), календарь не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "Carlow",
+"slug": "carlow",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Cavan",
+"slug": "cavan",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Ennis",
+"slug": "ennis",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Mallow",
+"slug": "mallow",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Skibbereen",
+"slug": "skibbereen",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Cork",
+"slug": "cork",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Donegal",
+"slug": "donegal",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Letterkenny",
+"slug": "letterkenny",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Dublin",
+"slug": "dublin",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Galway",
+"slug": "galway",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Tralee",
+"slug": "tralee",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Clane",
+"slug": "clane",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Kilkenny",
+"slug": "kilkenny",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Portlaoise",
+"slug": "portlaoise",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Carrick-on-Shannon",
+"slug": "carrick-on-shannon",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Limerick",
+"slug": "limerick",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Longford",
+"slug": "longford",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Drogheda",
+"slug": "drogheda",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Castlebar",
+"slug": "castlebar",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Trim",
+"slug": "trim",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Monaghan",
+"slug": "monaghan",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Tullamore",
+"slug": "tullamore",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Roscommon",
+"slug": "roscommon",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Sligo",
+"slug": "sligo",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Clonmel",
+"slug": "clonmel",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Nenagh",
+"slug": "nenagh",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Waterford",
+"slug": "waterford",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Athlone",
+"slug": "athlone",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Mullingar",
+"slug": "mullingar",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Wexford",
+"slug": "wexford",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+},
+{
+"name": "Wicklow",
+"slug": "wicklow",
+"country": "Ирландия",
+"url": "https://www.ndls.ie/booking-service/appointment.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "japan-driving-licence-renewal",
+"lang": "en",
+"h1": "Driving licence renewal booking in {city}, Japan",
+"place": "Shizuoka Prefectural Police driving licence centre in {city}",
+"service": "Japanese driving licence renewal",
+"release": "Renewal at the licence centre is by prior booking only, online or through an automated phone line. Slots are shown up to 90 days ahead and can be booked only within the holder's own renewal period, one booking per person. The site's rules ban passing on or reselling a booking and commercial use without police permission, and the police can cancel a booking that breaks them.",
+"portal_url": "https://license-renew.shizuoka-madoguchi-yoyaku.com/police-pref-shizuoka/index.html",
+"ru_office": "Центр водительских удостоверений полиции префектуры Сидзуока",
+"ru_service": "Продление японских водительских прав",
+"ru_client": "Держатели японских прав, у которых подошёл срок продления, в том числе иностранцы",
+"ru_scarcity": "Дефицит не проверен, источников нет.",
+"ru_blockers": "Правила сайта (ст. 8) запрещают использование в коммерческих целях без разрешения полиции и запись ради передачи или перепродажи; полиция может аннулировать номер записи. Нужны номер с открытки о продлении и права клиента. Календарь не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "Shizuoka",
+"slug": "shizuoka",
+"country": "Япония",
+"url": "https://license-renew.shizuoka-madoguchi-yoyaku.com/police-pref-shizuoka/index.html"
+},
+{
+"name": "Numazu",
+"slug": "numazu",
+"country": "Япония",
+"url": "https://license-renew.shizuoka-madoguchi-yoyaku.com/police-pref-shizuoka/index.html"
+},
+{
+"name": "Hamamatsu",
+"slug": "hamamatsu",
+"country": "Япония",
+"url": "https://license-renew.shizuoka-madoguchi-yoyaku.com/police-pref-shizuoka/index.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "osd-exam",
+"lang": "en",
+"h1": "ÖSD German exam registration in {city}",
+"place": "AG German Institute ÖSD exam location in {city}",
+"service": "ÖSD German language exam",
+"release": "The institute takes ÖSD exam registrations on its website only during announced periods, and early or late registrations are not accepted. Payment is made when the form is submitted. A booking is personal and cannot be transferred to another person.",
+"portal_url": "https://germaninstitute.co.ke/osd/",
+"ru_office": "AG German Institute (экзамены ÖSD)",
+"ru_service": "Экзамен ÖSD по немецкому языку, уровни A1–C2",
+"ru_client": "Кенийцы, которым нужен сертификат немецкого для визы, работы или учёбы",
+"ru_scarcity": "Дефицит 2026 года не проверен. В статье ÖSD за июнь 2024 говорилось о перегрузке и длинных списках ожидания.",
+"ru_blockers": "Запись именная, передать другому нельзя; запрета заполнять форму за человека нет. Форма и даты периодов не видны — открыть в период регистрации. Момбаса и Элдорет подтверждены только страницей самого института. Оплата M-PESA или картой при отправке формы.",
+"profit": 2,
+"cities": [
+{
+"name": "Nairobi",
+"slug": "nairobi",
+"country": "Кения",
+"url": "https://germaninstitute.co.ke/osd/"
+},
+{
+"name": "Mombasa",
+"slug": "mombasa",
+"country": "Кения",
+"url": "https://germaninstitute.co.ke/osd/"
+},
+{
+"name": "Eldoret",
+"slug": "eldoret",
+"country": "Кения",
+"url": "https://germaninstitute.co.ke/osd/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "malta-eu-residence-document",
+"lang": "en",
+"h1": "Residence document appointment for EU nationals in {city}, Malta",
+"place": "Identità office in {city}",
+"service": "Residence document for EU nationals",
+"release": "Identità has a separate online calendar for EU nationals living in Malta. Appointments are booked there after choosing the office.",
+"portal_url": "https://identita.gov.mt/booking-system/",
+"ru_office": "Identità (Мальта), приём граждан ЕС",
+"ru_service": "Документ о проживании для граждан ЕС",
+"ru_client": "Граждане ЕС, переехавшие на Мальту",
+"ru_scarcity": "Дефицит не проверен, свободные даты не открывали.",
+"ru_blockers": "Календарь открывается без входа; дальнейшие шаги не видны. Первый шаг не называет дела, вид документа выведен из названия календаря — проверить. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Msida",
+"slug": "msida",
+"country": "Мальта",
+"url": "https://eubooking.identita.gov.mt/v2/#book"
+},
+{
+"name": "Victoria",
+"slug": "victoria",
+"country": "Мальта",
+"url": "https://eubooking.identita.gov.mt/v2/#book"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "maltese-id-card",
+"lang": "en",
+"h1": "Maltese ID card (eID) appointment in {city}",
+"place": "Identità ID card office in {city}",
+"service": "Maltese identity card (eID)",
+"release": "Identità books identity card visits for Maltese citizens in an online calendar. It has separate options for a new card, a renewal, a lost card, a change of name or address, and groups of two to four people.",
+"portal_url": "https://eidbooking.identita.gov.mt/v2/#book",
+"ru_office": "Identità (Мальта), удостоверения личности",
+"ru_service": "Мальтийское удостоверение личности (eID)",
+"ru_client": "Граждане Мальты: новая карта, продление, утеря, смена адреса или имени",
+"ru_scarcity": "Дефицит не проверен, свободные даты не открывали.",
+"ru_blockers": "Город офиса на первом шаге не назван, поэтому страница на страну. Список услуг открывается без входа, дальнейшие шаги не видны. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Malta",
+"slug": "malta",
+"country": "Мальта",
+"url": "https://eidbooking.identita.gov.mt/v2/#book"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "moxige-qianzheng-yuyue",
+"lang": "zh",
+"h1": "{city}墨西哥签证预约",
+"place": "墨西哥驻{city}总领事馆",
+"service": "墨西哥签证预约",
+"release": "签证预约通过墨西哥外交部的 MiConsulado 官方网站办理，网站上可以查看可预约的日期。如果平台上没有名额，领事馆每月会为符合条件的紧急情况开放一次邮件申请，并在外交部规定的名额内确认。领事馆不受理中介机构提出的请求，申请须由申请人本人提出，预约免费。",
+"portal_url": "https://citas.sre.gob.mx/",
+"ru_office": "Генеральное консульство Мексики",
+"ru_service": "Мексиканская виза",
+"ru_client": "Граждане и жители Китая, которым нужна виза в Мексику",
+"ru_scarcity": "Только косвенно: страница консульства (обновлена 20.05.2026) говорит о предельной квоте и о запасном пути по почте для тех, кому портал не дал записи. Что места кончаются, прямо не сказано.",
+"ru_blockers": "Консульство не рассматривает запросы от посреднических агентств, просить должен сам заявитель, запись бесплатна. Об отмене таких записей не сказано. Портал проверяющему не открылся (проверка на бота) — убедиться, что Гуанчжоу есть в списке, и какие виды виз доступны.",
+"profit": 2,
+"cities": [
+{
+"name": "广州",
+"slug": "guangzhou",
+"country": "Китай",
+"url": "https://citas.sre.gob.mx/",
+"fact": "签证预约通过墨西哥外交部的 MiConsulado 官方网站办理。领事馆2026年5月公布，针对平台上约不到名额的紧急情况，邮件申请于2026年5月26日10:00至14:00开放。领事馆不受理中介机构提出的请求，申请须由申请人本人提出，预约免费。",
+"source": "https://consulmex.sre.gob.mx/guangzhou/index.php/servicios-consulares/citas"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "brp-registration",
+"lang": "en",
+"h1": "BRP registration and BSN appointment in {city}",
+"place": "Municipal office in {city}",
+"service": "First BRP registration and BSN",
+"release": "People who move from abroad for more than four months register in person at the municipality and receive a citizen service number (BSN). The appointment for this first registration is booked online through the municipality's website.",
+"portal_url": "https://www.rotterdam.nl/eerste-inschrijving-in-nederland",
+"ru_office": "Муниципалитет (Нидерланды)",
+"ru_service": "Первая регистрация в реестре населения (BRP) и номер BSN",
+"ru_client": "Приехавшие в Нидерланды больше чем на 4 месяца",
+"ru_scarcity": "Дефицит не проверен: свидетельств 2026 года нет.",
+"ru_blockers": "У городов разные системы записи: Роттердам — rotterdam.nl, Весп — форма Амстердама. Сами календари не открыты, Весп в форме не виден. Амстердам пишет, что зарегистрировать можно только себя: это о визите, а не о записи. В других офисах Амстердама запись не нужна.",
+"profit": 2,
+"cities": [
+{
+"name": "Rotterdam",
+"slug": "rotterdam",
+"country": "Нидерланды",
+"url": "https://www.rotterdam.nl/eerste-inschrijving-in-nederland/start-inschrijven-in-nederland"
+},
+{
+"name": "Weesp",
+"slug": "weesp",
+"country": "Нидерланды",
+"url": "https://formulieren.amsterdam.nl/TriplEforms/DirectRegelen/formulier/nl-NL/evAmsterdam/afspraakimmigratieeng.aspx/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "nz-overseas-licence-conversion",
+"lang": "en",
+"h1": "Overseas licence conversion in {city}",
+"place": "AA driver licensing centre in {city}",
+"service": "Overseas driver licence conversion",
+"release": "AA centres book overseas licence conversions in an online calendar on behalf of NZ Transport Agency Waka Kotahi. At most centres slots open up to a month ahead. In December 2026 the agency's website said overseas conversion applications were in high demand.",
+"portal_url": "https://aadriverlicensingagent.simplybook.vip/v2/",
+"ru_office": "Центр AA (агент NZ Transport Agency)",
+"ru_service": "Обмен иностранных прав на новозеландские",
+"ru_client": "Приехавшие в Новую Зеландию с иностранными правами",
+"ru_scarcity": "Подтверждён в части городов: 27.12.2026 в Куинстауне и Керикери не было ни одного места, в Данидине по одному просмотру свободно только 25 января, при проверке места были. В большинстве центров места есть 11–21 день из четырёх недель. Часть может объясняться праздниками.",
+"ru_blockers": "Вход до выбора времени не нужен, последний шаг (данные клиента) не открывали. Правила о третьих лицах не найдены. Часть центров принимает и без записи. В Куинстауне места открываются на 3 недели вперёд, запись закрывается за 12 часов. Перепроверить календари после праздников.",
+"profit": 3,
+"cities": [
+{
+"name": "Queenstown",
+"slug": "queenstown",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/3",
+"fact": "In late December 2026 the AA booking calendar for Queenstown showed no free slot and no next available date."
+},
+{
+"name": "Dunedin",
+"slug": "dunedin",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/21"
+},
+{
+"name": "Kerikeri",
+"slug": "kerikeri",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/12",
+"fact": "In late December 2026 the AA booking calendar for Kerikeri showed no free slot and no next available date."
+},
+{
+"name": "Whanganui",
+"slug": "whanganui",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/32",
+"fact": "In late December 2026 the AA booking calendar for Whanganui had free slots on only three days between 28 December and 25 January 2027."
+},
+{
+"name": "Christchurch Riccarton",
+"slug": "christchurch-riccarton",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/15",
+"fact": "In late December 2026 the first free slots in the AA booking calendar for Riccarton were on 13 January 2027."
+},
+{
+"name": "Christchurch Sydenham",
+"slug": "christchurch-sydenham",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/19",
+"fact": "In late December 2026 the first free slots in the AA booking calendar for Sydenham were on 14 January 2027."
+},
+{
+"name": "Christchurch Shirley",
+"slug": "christchurch-shirley",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/20"
+},
+{
+"name": "Auckland Albert Street",
+"slug": "auckland-albert-street",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/48"
+},
+{
+"name": "Auckland Constellation Drive",
+"slug": "auckland-constellation-drive",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/45"
+},
+{
+"name": "Auckland LynnMall",
+"slug": "auckland-lynnmall",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/44"
+},
+{
+"name": "Auckland Manukau",
+"slug": "auckland-manukau",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/56"
+},
+{
+"name": "Auckland Meadowlands",
+"slug": "auckland-meadowlands",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/51"
+},
+{
+"name": "Auckland Penrose",
+"slug": "auckland-penrose",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/47"
+},
+{
+"name": "Auckland Takanini",
+"slug": "auckland-takanini",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/53"
+},
+{
+"name": "Auckland Takapuna",
+"slug": "auckland-takapuna",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/46"
+},
+{
+"name": "Auckland Westgate",
+"slug": "auckland-westgate",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/41"
+},
+{
+"name": "Orewa",
+"slug": "orewa",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/43",
+"fact": "In late December 2026 the first free slots in the AA booking calendar for Orewa were on 18 January 2027."
+},
+{
+"name": "Whangārei",
+"slug": "whangarei",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/40"
+},
+{
+"name": "Hamilton Barton Street",
+"slug": "hamilton-barton-street",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/49"
+},
+{
+"name": "Hamilton Rototuna",
+"slug": "hamilton-rototuna",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/50"
+},
+{
+"name": "Taupō",
+"slug": "taupo",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/33"
+},
+{
+"name": "Tauranga",
+"slug": "tauranga",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/6"
+},
+{
+"name": "Te Puke",
+"slug": "te-puke",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/61"
+},
+{
+"name": "Rotorua",
+"slug": "rotorua",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/13"
+},
+{
+"name": "Gisborne",
+"slug": "gisborne",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/5"
+},
+{
+"name": "New Plymouth",
+"slug": "new-plymouth",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/29"
+},
+{
+"name": "Napier",
+"slug": "napier",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/37"
+},
+{
+"name": "Hastings",
+"slug": "hastings",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/38"
+},
+{
+"name": "Feilding",
+"slug": "feilding",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/35"
+},
+{
+"name": "Palmerston North",
+"slug": "palmerston-north",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/34"
+},
+{
+"name": "Levin",
+"slug": "levin",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/17"
+},
+{
+"name": "Paraparaumu",
+"slug": "paraparaumu",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/39"
+},
+{
+"name": "Porirua",
+"slug": "porirua",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/26"
+},
+{
+"name": "Lower Hutt",
+"slug": "lower-hutt",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/7"
+},
+{
+"name": "Wellington",
+"slug": "wellington",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/14"
+},
+{
+"name": "Masterton",
+"slug": "masterton",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/36"
+},
+{
+"name": "Nelson",
+"slug": "nelson",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/24"
+},
+{
+"name": "Blenheim",
+"slug": "blenheim",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/25"
+},
+{
+"name": "Greymouth",
+"slug": "greymouth",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/9"
+},
+{
+"name": "Hokitika",
+"slug": "hokitika",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/102"
+},
+{
+"name": "Westport",
+"slug": "westport",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/114"
+},
+{
+"name": "Rangiora",
+"slug": "rangiora",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/18"
+},
+{
+"name": "Ashburton",
+"slug": "ashburton",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/4"
+},
+{
+"name": "Timaru",
+"slug": "timaru",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/23"
+},
+{
+"name": "Oamaru",
+"slug": "oamaru",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/22"
+},
+{
+"name": "Invercargill",
+"slug": "invercargill",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/16"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "practical-driving-test-nz",
+"lang": "en",
+"h1": "Practical driving test booking in {city}",
+"place": "Practical driving test site in {city}",
+"service": "Restricted or full licence test",
+"release": "Practical tests are booked online with NZ Transport Agency Waka Kotahi, which says its own website is the only one to use. New slots appear when capacity is added and when other people cancel or move their tests. From 25 January 2027 the car full licence test ends, except for overseas licence conversions, while the restricted test stays.",
+"portal_url": "https://transact.nzta.govt.nz/dlv2/practical-test",
+"ru_office": "Площадка практического экзамена NZ Transport Agency (VTNZ или агент AA)",
+"ru_service": "Практический экзамен по вождению: ограниченные и полные права",
+"ru_client": "Новозеландские водители с ученическими или ограниченными правами",
+"ru_scarcity": "По сети не подтверждён. Otago Daily Times 26.11.2026: ожидание больше 42 дней на севере и западе Окленда, 50 в Южном Окленде, 46 в Кентербери. Из наших городов это касается только Пукекохе, Силвердейла, Уоркуэрта и Рангиоры, и лишь по региону.",
+"ru_blockers": "Нужны новозеландские права клиента, точный вход не проверен (форма у проверяющего не загрузилась). NZTA называет свой сайт единственным для записи; запрета записывать другого не найдено. С 25.01.2027 экзамен на полные права на легковую отменяется. Большинство городов поимённо не сверено.",
+"profit": 2,
+"cities": [
+{
+"name": "Hamilton",
+"slug": "hamilton",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/hamilton-tawn-place"
+},
+{
+"name": "Whangārei",
+"slug": "whangarei",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/whangarei"
+},
+{
+"name": "Pukekohe",
+"slug": "pukekohe",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/pukekohe",
+"fact": "In November 2026 the Otago Daily Times reported waits of about 50 days for a restricted test in South Auckland, the area Pukekohe belongs to."
+},
+{
+"name": "Silverdale",
+"slug": "silverdale",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/silverdale",
+"fact": "In November 2026 the Otago Daily Times reported waits of more than 42 days for a restricted test in North and West Auckland, the area Silverdale belongs to."
+},
+{
+"name": "Warkworth",
+"slug": "warkworth",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/warkworth",
+"fact": "In November 2026 the Otago Daily Times reported waits of more than 42 days for a restricted test in North and West Auckland, the area Warkworth belongs to."
+},
+{
+"name": "Morrinsville",
+"slug": "morrinsville",
+"country": "Новая Зеландия",
+"url": "https://www.aa.co.nz/maps/?location=aa-driver-vehicle-licensing-agent-morrinsville"
+},
+{
+"name": "Te Awamutu",
+"slug": "te-awamutu",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/te-awamutu"
+},
+{
+"name": "Te Kūiti",
+"slug": "te-kuiti",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/te-kuiti"
+},
+{
+"name": "Thames",
+"slug": "thames",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/agents/waikato"
+},
+{
+"name": "Rotorua",
+"slug": "rotorua",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/rotorua"
+},
+{
+"name": "Whakatāne",
+"slug": "whakatane",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/whakatane"
+},
+{
+"name": "Ōpōtiki",
+"slug": "opotiki",
+"country": "Новая Зеландия",
+"url": "https://www.aa.co.nz/maps/?location=aa-driver-vehicle-licensing-agent-opotiki"
+},
+{
+"name": "Gisborne",
+"slug": "gisborne",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/gisborne-childers-road"
+},
+{
+"name": "Hastings",
+"slug": "hastings",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/hastings"
+},
+{
+"name": "Waipukurau",
+"slug": "waipukurau",
+"country": "Новая Зеландия",
+"url": "https://www.aa.co.nz/maps/?location=aa-driver-vehicle-licensing-agent-waipukurau"
+},
+{
+"name": "Wairoa",
+"slug": "wairoa",
+"country": "Новая Зеландия",
+"url": "https://www.aa.co.nz/maps/?location=aa-driver-vehicle-licensing-agent-wairoa"
+},
+{
+"name": "Taumarunui",
+"slug": "taumarunui",
+"country": "Новая Зеландия",
+"url": "https://www.aa.co.nz/maps/?location=aa-driver-vehicle-licensing-agent-taumarunui"
+},
+{
+"name": "Dannevirke",
+"slug": "dannevirke",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/agents/manawatu-whanganui"
+},
+{
+"name": "Feilding",
+"slug": "feilding",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/agents/manawatu-whanganui"
+},
+{
+"name": "Levin",
+"slug": "levin",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/agents/manawatu-whanganui"
+},
+{
+"name": "Palmerston North",
+"slug": "palmerston-north",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/palmerston-north-rangitikei-line"
+},
+{
+"name": "Kāpiti",
+"slug": "kapiti",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/agents/wellington-and-wairarapa"
+},
+{
+"name": "Lower Hutt",
+"slug": "lower-hutt",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/lower-hutt"
+},
+{
+"name": "Upper Hutt",
+"slug": "upper-hutt",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/upper-hutt"
+},
+{
+"name": "Porirua",
+"slug": "porirua",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/agents/wellington-and-wairarapa"
+},
+{
+"name": "Rangiora",
+"slug": "rangiora",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/rangiora",
+"fact": "In November 2026 the Otago Daily Times reported waits of about 46 days for a restricted test in Canterbury, the region Rangiora belongs to."
+},
+{
+"name": "Greymouth",
+"slug": "greymouth",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/agents/west-coast"
+},
+{
+"name": "Gore",
+"slug": "gore",
+"country": "Новая Зеландия",
+"url": "https://www.aa.co.nz/maps/?location=aa-driver-vehicle-licensing-agent-gore"
+},
+{
+"name": "Invercargill",
+"slug": "invercargill",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/invercargill"
+},
+{
+"name": "Oamaru",
+"slug": "oamaru",
+"country": "Новая Зеландия",
+"url": "https://www.nzta.govt.nz/driver-licences/agents/otago"
+},
+{
+"name": "Alexandra",
+"slug": "alexandra",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/alexandra"
+},
+{
+"name": "Dunedin",
+"slug": "dunedin",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/Dunedin-teviot-street"
+},
+{
+"name": "Queenstown",
+"slug": "queenstown",
+"country": "Новая Зеландия",
+"url": "https://branches.vtnz.co.nz/branches/queenstown"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "optometry-osce-exam",
+"lang": "en",
+"h1": "Optometry OSCE exam registration in {city}",
+"place": "Optometry Examining Board of Canada (OEBC) exam site in {city}",
+"service": "Optometry OSCE exam",
+"release": "OEBC opens online registration for each OSCE session at 12 noon Eastern Time on an announced date and keeps it open for about four weeks. Registrations are processed in the order received. If capacity is reached, candidates may be added to a waitlist.",
+"portal_url": "https://oebc.ca/taking-the-exam/exam-registration/",
+"ru_office": "Экзаменационный совет оптометристов Канады (OEBC)",
+"ru_service": "Практический экзамен OSCE для оптометристов",
+"ru_client": "Оптометристы, которым нужна канадская лицензия, в том числе с иностранным дипломом",
+"ru_scarcity": "Дефицит не подтверждён: лист ожидания предусмотрен правилом, но сообщений о заполненной сессии нет. Регистрация на 10–11 апреля 2027 открывается 04.01.2027 в 12:00 по восточному времени.",
+"ru_blockers": "Нужны учётная запись OEBC, документы о допуске и оплата кандидатом. Запрета на помощь не видно, связанные правила не открывали. После закрытия бывает ещё 5 дней дополнительной регистрации, если есть места.",
+"profit": 2,
+"cities": [
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://oebc.ca/taking-the-exam/exam-registration/",
+"fact": "OEBC has set registration for the Montreal session of 10-11 April 2027 to run from 4 January 2027 at 12 noon Eastern Time to 29 January 2027.",
+"source": "https://oebc.ca/taking-the-exam/exam-registration/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "youting-erji-caozuoren-kaoshi",
+"lang": "zh",
+"h1": "{city}遊樂船隻二級操作人證明書考試報名",
+"place": "{city} PEAK 高峰進修學院考試中心",
+"service": "遊樂船隻二級操作人考試",
+"release": "考生經 PEAK 考試中心網上或郵寄報名，每場考試於截止日期或額滿時停止報名。網上報名最遲須於考試前三個工作天完成，郵寄報名則為十個工作天。",
+"portal_url": "https://www.peak.edu.hk/exam/econline/md/zh/",
+"ru_office": "Экзаменационный центр PEAK (Совет профессионального обучения), по поручению Морского департамента",
+"ru_service": "Экзамен на права оператора прогулочного судна 2-го класса",
+"ru_client": "Жители Гонконга, которым нужны права на катер или яхту",
+"ru_scarcity": "Дефицит не проверен: регистрация закрывается «при заполнении», но заполненных сессий и жалоб 2026 года не найдено.",
+"ru_blockers": "Расписание у проверяющего загрузилось пустым — открыть руками и увидеть сессии. Запрета записывать других в правилах за сентябрь 2026 не найдено; изменения и отмены не принимаются. Вход не проверен.",
+"profit": 2,
+"cities": [
+{
+"name": "香港",
+"slug": "hong-kong",
+"country": "Гонконг",
+"url": "https://www.peak.edu.hk/exam/econline/md/zh/",
+"source": "https://www.peak.edu.hk/exam/tc/md"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "poland-vehicle-registration",
+"lang": "en",
+"h1": "Vehicle registration appointment in {city}, Poland",
+"place": "City hall vehicle registration office in {city}",
+"service": "Vehicle registration",
+"release": "The city hall offers appointments for vehicle registration matters in an online calendar on the city's official website.",
+"portal_url": "https://www.poznan.pl/rezerwacje",
+"ru_office": "Городское управление, отдел регистрации транспорта (Польша)",
+"ru_service": "Регистрация автомобиля",
+"ru_client": "Владельцы машин в Польше, в том числе иностранцы; те же календари ведут и водительские права, удостоверения, прописку",
+"ru_scarcity": "Дефицит не проверен: свидетельств 2026 года нет, свободные даты не открывали.",
+"ru_blockers": "У каждого города свой календарь: Познань — poznan.pl/rezerwacje, Гданьск — gdansk.pl/rezerwacja, Краков — umawianiewizyt.um.krakow.pl. Познань: автоматическая и массовая запись запрещена и может блокироваться, нужен польский номер с кодом из СМС, одна запись на услугу; запись другим человеком прямо не запрещена. Краков: календарь 27.12.2026 не открылся (ошибка 522), есть и очередь в день визита. Гданьск: проверить, не принимают ли по машинам без записи. Обмен иностранных прав в Познани — без записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Poznań",
+"slug": "poznan",
+"country": "Польша",
+"url": "https://www.poznan.pl/mim/rezerwacje/?type=temat&parent=55956",
+"fact": "The city hall offers appointments for vehicle registration matters in an online calendar on the city's official website. The city's rules forbid automated and mass bookings and allow only one booking per service, and such bookings can be blocked."
+},
+{
+"name": "Gdańsk",
+"slug": "gdansk",
+"country": "Польша",
+"url": "https://www.gdansk.pl/rezerwacja"
+},
+{
+"name": "Kraków",
+"slug": "krakow",
+"country": "Польша",
+"url": "https://umawianiewizyt.um.krakow.pl/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "poland-civil-registry-appointment",
+"lang": "en",
+"h1": "Civil registry office appointment in {city}, Poland",
+"place": "Civil registry office (Urząd Stanu Cywilnego) in {city}",
+"service": "Civil registry appointment",
+"release": "The civil registry office takes visits by appointment, booked on the city's official website. The calendar covers marriages, births, acknowledgment of paternity, changes of name, corrections and copies of records. The city's rules forbid automated and mass bookings and allow only one booking per service, and automated or mass bookings can be blocked.",
+"portal_url": "https://www.poznan.pl/mim/rezerwacje/?type=temat&parent=57736",
+"ru_office": "Отдел записи актов гражданского состояния (Urząd Stanu Cywilnego)",
+"ru_service": "Брак, рождение, отцовство, смена имени, копии актов",
+"ru_client": "Жители Познани, в том числе иностранцы, вступающие в брак или регистрирующие ребёнка",
+"ru_scarcity": "Дефицит не проверен: свидетельств 2026 года нет, свободные даты не открывали.",
+"ru_blockers": "Правила города: автоматическая и массовая запись запрещена и может блокироваться; нужен польский номер с кодом из СМС; одна запись на услугу. Запись другим человеком прямо не запрещена. Регистрация смерти — без записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Poznań",
+"slug": "poznan",
+"country": "Польша",
+"url": "https://www.poznan.pl/mim/rezerwacje/?type=temat&parent=57736"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "poland-business-registration-appointment",
+"lang": "en",
+"h1": "Business registration appointment in {city}, Poland",
+"place": "City hall business desk in {city}",
+"service": "Business registration and permits",
+"release": "The city hall takes business matters by appointment, booked on the city's official website. The calendar covers the business register, transport licences and alcohol sale permits. The city's rules forbid automated and mass bookings, and such bookings can be blocked.",
+"portal_url": "https://www.poznan.pl/mim/rezerwacje/?type=temat&parent=55982",
+"ru_office": "Городское управление, отдел предпринимательства (Польша)",
+"ru_service": "Регистрация предпринимателя, транспортные лицензии, разрешения на алкоголь",
+"ru_client": "Предприниматели в Познани, в том числе иностранцы",
+"ru_scarcity": "Дефицит не проверен: свидетельств 2026 года нет; спрос, по мнению проверяющего, очень слабый.",
+"ru_blockers": "Правила города: автоматическая и массовая запись запрещена и может блокироваться; нужен польский номер с кодом из СМС. Запись другим человеком прямо не запрещена. Свободные даты не открывали.",
+"profit": 1,
+"cities": [
+{
+"name": "Poznań",
+"slug": "poznan",
+"country": "Польша",
+"url": "https://www.poznan.pl/mim/rezerwacje/?type=temat&parent=55982"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "polish-city-hall-appointment",
+"lang": "en",
+"h1": "{city} City Hall Appointment Booking",
+"place": "{city} City Hall (Urząd Miejski)",
+"service": "City hall appointment",
+"release": "Visits to the city hall are booked on the city's own booking site. You choose the office, the matter, the date and the time.",
+"portal_url": "https://bez-kolejki.um.wroc.pl/#/",
+"ru_office": "Городская администрация (Urząd Miejski)",
+"ru_service": "Запись на визит в городскую администрацию",
+"ru_client": "Жители и иностранцы, которым нужен визит в ужонд города",
+"ru_scarcity": "Дефицит не проверен: свидетельств 2026 года нет.",
+"ru_blockers": "Сайт записи ответил 403, список дел и правила не прочитаны: открыть руками, проверить дела, вход и правила о третьих лицах (bez-kolejki.um.wroc.pl/#/rules). Срок записи до 14 дней вперёд не подтверждён.",
+"profit": 2,
+"cities": [
+{
+"name": "Wrocław",
+"slug": "wroclaw",
+"country": "Польша",
+"url": "https://bez-kolejki.um.wroc.pl/#/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "agendamento-seguranca-social",
+"lang": "pt",
+"h1": "Agendamento na Segurança Social – {city}",
+"place": "Segurança Social – {city}",
+"service": "Atendimento na Segurança Social",
+"release": "O atendimento presencial da Segurança Social pode ser marcado online no portal SIGA. A tesouraria, a entrega de documentos e as declarações ficam fora da marcação. Sem marcação, o atendimento depende do número de senhas de cada dia.",
+"portal_url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades",
+"ru_office": "Служба социального обеспечения Португалии (Segurança Social)",
+"ru_service": "Запись на приём: номер NISS, пенсии, пособия, взносы",
+"ru_client": "Приезжие без NISS, родители, пенсионеры, самозанятые",
+"ru_scarcity": "Лиссабон: в начале октября 2025 места в главном офисе были только на декабрь (Diário de Notícias, 14.10.2025); омбудсмен отметил нехватку мощностей в Лиссабоне и Порту. За 2026 год свидетельств нет.",
+"ru_blockers": "Портал просит вход: NISS с паролем Segurança Social Direta или цифровой мобильный ключ; без NISS, возможно, только телефон. Список офисов виден после входа и не проверен. Правила о третьих лицах не найдены. Часть людей принимают без записи.",
+"profit": 3,
+"cities": [
+{
+"name": "Lisboa",
+"slug": "lisboa",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades",
+"fact": "Em outubro de 2025, o Diário de Notícias noticiou que a sede da Segurança Social em Lisboa só tinha horários disponíveis para dezembro."
+},
+{
+"name": "Porto",
+"slug": "porto",
+"country": "Португалия",
+"url": "https://siga.marcacaodeatendimento.pt/Marcacao/Entidades"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ppcdl-theory-test",
+"lang": "en",
+"h1": "PPCDL Theory Test Booking in {city}",
+"place": "Singapore Polytechnic (PACE), {city}",
+"service": "PPCDL boat licence theory test",
+"release": "Singapore Polytechnic opens a separate registration period for each test date on its online booking system, usually for Tuesday or Thursday evenings. The schedule is updated at the start of each week. Registration closes early when a session reaches its maximum class size.",
+"portal_url": "https://www.sp.edu.sg/pace/courses/all-courses/course-details/powered-pleasure-craft-driving-licence-(ppcdl-english-theory-test)",
+"ru_office": "Политехникум Singapore Polytechnic (PACE)",
+"ru_service": "Теоретический экзамен на права на катер (PPCDL)",
+"ru_client": "Жители Сингапура, прошедшие курс управления катером",
+"ru_scarcity": "Доказан на 27.12.2026: оба сеанса 5 января 2027 заполнены, хотя запись шла до 29 декабря.",
+"ru_blockers": "Вход: Singpass, Student ID либо личная почта с одноразовым кодом. Нужны возраст от 16 лет, пройденный курс и медицинская форма. Правил о третьих лицах не найдено. Как быстро уходят места, не замерено.",
+"profit": 3,
+"cities": [
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://www.sp.edu.sg/pace/courses/all-courses/course-details/powered-pleasure-craft-driving-licence-(ppcdl-english-theory-test)",
+"fact": "In December 2026 the polytechnic's booking system showed both sessions of the 5 January 2027 test as full while the registration period was still running.",
+"source": "https://www.sp.edu.sg/pace/courses/all-courses/course-details/powered-pleasure-craft-driving-licence-(ppcdl-english-theory-test)"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "ppcdl-practical-test",
+"lang": "en",
+"h1": "PPCDL Practical Test Booking in {city}",
+"place": "Singapore Polytechnic (PACE), {city}",
+"service": "PPCDL boat licence practical test",
+"release": "Singapore Polytechnic opens a separate registration period of about 7 to 10 days for each test date on its online booking system. Tests are usually held on Saturdays, and the schedule is updated at the start of each week. A session stops taking bookings when it reaches its maximum class size.",
+"portal_url": "https://www.sp.edu.sg/pace/courses/all-courses/course-details/powered-pleasure-craft-driving-licence-(ppcdl-handling-assessment)",
+"ru_office": "Политехникум Singapore Polytechnic (PACE), экзамен в PolyMarina",
+"ru_service": "Практический экзамен на права на катер (PPCDL)",
+"ru_client": "Сдавшие теорию PPCDL жители Сингапура",
+"ru_scarcity": "Доказан на 27.12.2026: два из трёх сеансов 9 января 2027 заполнены, хотя запись шла до 31 декабря.",
+"ru_blockers": "Вход: Singpass, Student ID либо личная почта с одноразовым кодом. Сначала нужна сданная теория. Правил о третьих лицах не найдено; на экзамене сверяют документ.",
+"profit": 3,
+"cities": [
+{
+"name": "Singapore",
+"slug": "singapore",
+"country": "Сингапур",
+"url": "https://www.sp.edu.sg/pace/courses/all-courses/course-details/powered-pleasure-craft-driving-licence-(ppcdl-handling-assessment)",
+"fact": "In December 2026 the polytechnic's booking system showed two of the three sessions of the 9 January 2027 test as full while the registration period was still running.",
+"source": "https://www.sp.edu.sg/pace/courses/all-courses/course-details/powered-pleasure-craft-driving-licence-(ppcdl-handling-assessment)"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "detran-am-exame-pratico",
+"lang": "pt",
+"h1": "Agendamento do exame prático do Detran em {city}",
+"place": "Detran-AM em {city}",
+"service": "Exame prático de direção",
+"release": "O exame prático das categorias A e B é agendado no site do Detran-AM. O candidato consulta o seu processo pelo Renach ou pelo CPF e escolhe entre duas e quatro rodas.",
+"portal_url": "https://www.am.getran.com.br/sah/app?TRATADOR=MARCAEPINTERNET",
+"ru_office": "Detran-AM, центр экзаменов по вождению (CEDV)",
+"ru_service": "Практический экзамен по вождению, категории A и B",
+"ru_client": "Кандидаты на бразильские права в штате Амазонас",
+"ru_scarcity": "Ведомство в декабре 2026 само говорило о большом спросе и ожидании; о заполненном календаре сообщений нет.",
+"ru_blockers": "Поиск по Renach или CPF клиента, входа gov.br не видно. Правил о третьих лицах не найдено. Перед первым заказом проверить свободные даты в календаре.",
+"profit": 2,
+"cities": [
+{
+"name": "Manaus",
+"slug": "manaus",
+"country": "Бразилия",
+"url": "https://www.am.getran.com.br/sah/app?TRATADOR=MARCAEPINTERNET",
+"fact": "Em dezembro de 2026, o Detran-AM anunciou uma sessão extra de exames práticos no sábado, dia 19, para atender à grande procura e reduzir o tempo de espera.",
+"source": "https://www.detran.am.gov.br/detran-am-promove-mutirao-de-exames-praticos-para-categorias-a-e-b/"
+}
+],
+"since": "27.12.2026"
+}
+]

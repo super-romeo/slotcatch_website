@@ -1,0 +1,1462 @@
+[
+{
+"part": "mawid-iqama-slovakia",
+"lang": "ar",
+"h1": "حجز موعد الإقامة المؤقتة لسلوفاكيا في {city}",
+"place": "سفارة سلوفاكيا في {city}",
+"service": "موعد الإقامة المؤقتة لسلوفاكيا",
+"release": "تستقبل السفارة طلبات المواعيد بالبريد الإلكتروني خلال فترة تسجيل محددة، وتوزّع المواعيد حسب ترتيب وصول الطلبات حتى نفادها. يجب إرسال كل طلب على حدة من البريد الإلكتروني الخاص بمقدم الطلب. ولا تقبل السفارة طلبات وكالات التوظيف السلوفاكية ولا طلبات ممثل يطلب أكثر من موعد واحد.",
+"portal_url": "https://www.mzv.sk/en/web/kahira-en/visa-and/services/national-visa-d-residence-appointments",
+"ru_office": "Посольство Словакии, консульский отдел",
+"ru_service": "Запись на подачу на временный ВНЖ Словакии",
+"ru_client": "Египтяне, едущие в Словакию к семье, на учёбу или работу",
+"ru_scarcity": "Места раздают в порядке поступления писем до исчерпания; о том, что они кончились, сообщений 2026 года нет.",
+"ru_blockers": "Запись письмом на адрес посольства, а не в календаре. Письмо — отдельное, с собственной почты заявителя; запросы словацких кадровых агентств и представителей, просящих больше одного места, не принимают. Рабочие визы D письмом — последний раз на январь 2027; учебные визы D идут через RegVIS и визовый центр. Дата следующего окна не известна.",
+"profit": 2,
+"cities": [
+{
+"name": "القاهرة",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://www.mzv.sk/en/web/kahira-en/visa-and/services/national-visa-d-residence-appointments",
+"fact": "أعلنت السفارة أن التسجيل لمواعيد يناير وفبراير 2027 فُتح في 1 ديسمبر 2026 الساعة 10:00 وانتهى في 13 ديسمبر، أو قبل ذلك عند نفاد المواعيد. تُرسل الطلبات بالبريد الإلكتروني، كل طلب على حدة ومن البريد الخاص بمقدم الطلب. ولا تقبل السفارة طلبات وكالات التوظيف السلوفاكية ولا طلبات ممثل يطلب أكثر من موعد واحد.",
+"source": "https://www.mzv.sk/kahira-en"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "siluofake-juliu-yuyue",
+"lang": "zh",
+"h1": "{city}斯洛伐克居留许可预约",
+"place": "斯洛伐克驻{city}大使馆",
+"service": "斯洛伐克居留许可预约",
+"release": "大使馆只在规定的登记期内通过电子邮件接受临时居留、永久居留以及与居留相关的国家签证的预约申请。名额用完后，登记会提前结束。大使馆表示不与收费中介合作，也不建议申请人找中介。",
+"portal_url": "https://www.mzv.sk/en/web/peking/sluzby/uradne-hodiny-a-rezervacia-terminu",
+"ru_office": "Посольство Словакии",
+"ru_service": "Запись на подачу на ВНЖ или ПМЖ Словакии",
+"ru_client": "Жители Китая и Монголии, едущие в Словакию на работу, учёбу, к семье",
+"ru_scarcity": "Окно записи закрывают раньше срока, если места кончились; это правило, а не сообщение о нехватке. Дефицит не доказан.",
+"ru_blockers": "Запись письмом в окно регистрации, без учётной записи. Посольство не сотрудничает с платными посредниками и не советует к ним обращаться, но об отмене таких заявок не пишет. Принимают жителей перечисленных провинций, Гонконга, Макао и Монголии: сверить провинцию клиента.",
+"profit": 2,
+"cities": [
+{
+"name": "北京",
+"slug": "beijing",
+"country": "Китай",
+"url": "https://www.mzv.sk/en/web/peking/sluzby/uradne-hodiny-a-rezervacia-terminu",
+"fact": "据大使馆公布，2027年1月和2月的预约登记期为2026年12月2日9:00至12月31日16:00，名额用完则提前结束。预约申请只能通过电子邮件提交。大使馆表示不与收费中介合作，也不建议申请人找中介。",
+"source": "https://www.mzv.sk/en/web/peking/sluzby/uradne-hodiny-a-rezervacia-terminu"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "zapis-viza-d-vnzh-slovakiya",
+"lang": "ru",
+"h1": "Запись на визу D и ВНЖ Словакии — {city}",
+"place": "Посольство Словакии — {city}",
+"service": "Виза D и ВНЖ Словакии",
+"release": "Посольство принимает заявки на запись только по электронной почте, пять рабочих дней в месяц. На одного заявителя принимают одно письмо: за несколько писем его исключают из записи. Представителю заявителя нужна заверенная доверенность.",
+"portal_url": "https://www.mzv.sk/en/web/jerevan-en/registration",
+"ru_office": "Посольство Словакии",
+"ru_service": "Запись на подачу на визу D и ВНЖ Словакии",
+"ru_client": "Жители Армении, едущие в Словакию на работу, учёбу, к семье",
+"ru_scarcity": "Посольство в декабре 2026 сообщало о большом числе желающих; не получившим дату не отвечает.",
+"ru_blockers": "Запись письмом, а не в календаре: скорость решает не всё. Представителю нужна заверенная доверенность; второе письмо исключает заявителя. Проверить перед заказом даты следующего окна и форму письма.",
+"profit": 3,
+"cities": [
+{
+"name": "Ереван",
+"slug": "erevan",
+"country": "Армения",
+"url": "https://www.mzv.sk/en/web/jerevan-en/registration",
+"fact": "В декабре 2026 года посольство принимало заявки на февраль 2027 года только с 14 по 18 декабря и сообщало о большом числе желающих. Заявки принимают только по электронной почте, одно письмо на заявителя: за несколько писем его исключают из записи. Представителю заявителя нужна заверенная доверенность."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "zapis-vossoedinenie-semi-slovakiya",
+"lang": "ru",
+"h1": "Запись на воссоединение семьи в Словакии — {city}",
+"place": "Посольство Словакии — {city}",
+"service": "Воссоединение семьи в Словакии",
+"release": "Посольство принимает заявки на запись только по электронной почте в объявленное окно и не чаще одного раза в три месяца. Посольство предупреждает, что может отказать в записи, если мест не хватает. Заявку подаёт только принимающая сторона — родственник, который живёт в Словакии.",
+"portal_url": "https://www.mzv.sk/en/web/astana-en/visa-and-services/national-visa/family-reunion",
+"ru_office": "Посольство Словакии",
+"ru_service": "Запись на подачу документов на воссоединение семьи в Словакии",
+"ru_client": "Семьи тех, кто уже живёт и работает в Словакии",
+"ru_scarcity": "Окно на январь 2027 длилось два часа (23.11.2026, 9:00–11:00); посольство признаёт отказы из-за нехватки мест.",
+"ru_blockers": "Письмо подаёт приглашающий родственник из Словакии: заказ вести с ним, отправка с его почты. Одна заявка в три месяца — ошибка дорога. Проверить дату следующего окна и требования к письму.",
+"profit": 3,
+"cities": [
+{
+"name": "Астана",
+"slug": "astana",
+"country": "Казахстан",
+"url": "https://www.mzv.sk/en/web/astana-en/visa-and-services/national-visa/family-reunion",
+"fact": "В ноябре 2026 года посольство принимало заявки на январь 2027 года всего два часа — 23 ноября с 9:00 до 11:00. Заявку по электронной почте подаёт только принимающая сторона — родственник, который живёт в Словакии, и не чаще одного раза в три месяца."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "slovakia-vehicle-registration",
+"lang": "en",
+"h1": "Vehicle Registration Appointment in {city}, Slovakia",
+"place": "Traffic Police Inspectorate in {city}",
+"service": "Slovak vehicle registration",
+"release": "Visits to the vehicle registration desk are booked in the online reservation system of the Slovak Ministry of Interior. From 08:00 to 10:00 the desk also takes people without a booking, and from 10:00 booked visitors have priority. The booking is accepted only in the name of the vehicle's owner or holder, or of a person with their officially certified power of attorney.",
+"portal_url": "https://pes.minv.sk/wps/portal/domov/rezervacny-system/menu",
+"ru_office": "Дорожная полиция Словакии (dopravný inšpektorát)",
+"ru_service": "Регистрация автомобиля: новый, ввезённый, смена владельца",
+"ru_client": "Покупатели и владельцы машин, ввозящие авто",
+"ru_scarcity": "Дефицит не проверен: свидетельств 2026 года нет, утром принимают и без записи.",
+"ru_blockers": "Имя в записи — владелец, держатель или лицо с заверенной доверенностью. Нужен код на телефон клиента. Неиспользованную запись отменять за 12 часов, иначе возможна блокировка на 60 дней. Список офисов не открывали; Кошице подтверждены памяткой 2020 года.",
+"profit": 2,
+"cities": [
+{
+"name": "Košice",
+"slug": "kosice",
+"country": "Словакия",
+"url": "https://pes.minv.sk/wps/portal/domov/rezervacny-system/menu"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "slovenia-vehicle-registration",
+"lang": "en",
+"h1": "Vehicle Registration Appointment in {city}, Slovenia",
+"place": "Administrative Unit (upravna enota) {city}",
+"service": "Slovenian vehicle registration",
+"release": "Administrative units in Slovenia take appointments through the government's eSamonaročanje site, where you can sign in with SI-PASS or continue as a guest with an e-mail code. Booking is optional, and people without an appointment are served when there is room.",
+"portal_url": "https://esamonarocanje.gov.si/ue/sl",
+"ru_office": "Административная единица Словении (upravna enota)",
+"ru_service": "Регистрация автомобиля, свидетельство о регистрации",
+"ru_client": "Владельцы и покупатели машин в Словении",
+"ru_scarcity": "Дефицит не проверен; люблинский офис лишь советует записываться из-за нагрузки.",
+"ru_blockers": "Можно ли выбрать в системе регистрацию автомобиля, не проверено: список дел виден после кода из почты. Запись необязательна. Правила о третьих лицах не найдены.",
+"profit": 1,
+"cities": [
+{
+"name": "Ajdovščina",
+"slug": "ajdovscina",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Brežice",
+"slug": "brezice",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Celje",
+"slug": "celje",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Domžale",
+"slug": "domzale",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Grosuplje",
+"slug": "grosuplje",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Jesenice",
+"slug": "jesenice",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Kranj",
+"slug": "kranj",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Krško",
+"slug": "krsko",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Laško",
+"slug": "lasko",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Litija",
+"slug": "litija",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Ljubljana",
+"slug": "ljubljana",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Ljutomer",
+"slug": "ljutomer",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Logatec",
+"slug": "logatec",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Maribor",
+"slug": "maribor",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Murska Sobota",
+"slug": "murska-sobota",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Nova Gorica",
+"slug": "nova-gorica",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Novo mesto",
+"slug": "novo-mesto",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Postojna",
+"slug": "postojna",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Radovljica",
+"slug": "radovljica",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Ribnica",
+"slug": "ribnica",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Sevnica",
+"slug": "sevnica",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Slovenska Bistrica",
+"slug": "slovenska-bistrica",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Slovenske Konjice",
+"slug": "slovenske-konjice",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Škofja Loka",
+"slug": "skofja-loka",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Šmarje pri Jelšah",
+"slug": "smarje-pri-jelsah",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Trebnje",
+"slug": "trebnje",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Tržič",
+"slug": "trzic",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Vrhnika",
+"slug": "vrhnika",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+},
+{
+"name": "Žalec",
+"slug": "zalec",
+"country": "Словения",
+"url": "https://esamonarocanje.gov.si/ue/sl"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "south-africa-visa-renewal",
+"lang": "en",
+"h1": "South African Visa Renewal Appointment in {city}",
+"place": "VFS Global Home Affairs centre in {city}",
+"service": "South African temporary residence visa",
+"release": "Applications to extend, renew or change a temporary residence visa inside South Africa are submitted at VFS Global centres for the Department of Home Affairs. The appointment is chosen online after the application is completed and paid for.",
+"portal_url": "https://visa.vfsglobal.com/zaf/en/dha/apply-visa",
+"ru_office": "Визовый центр VFS Global для МВД ЮАР (DHA)",
+"ru_service": "Продление или смена временной визы внутри ЮАР",
+"ru_client": "Иностранные студенты, работники и члены семей в ЮАР",
+"ru_scarcity": "Дефицит не проверен: сообщения 2026 года — о долгом рассмотрении, а не о записи.",
+"ru_blockers": "Запись после оплаты заявления, календарь не видели. Вход не проверен. Запрета на запись другими не видно, VFS предостерегает от посредников, обещающих ранние даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Johannesburg",
+"slug": "johannesburg",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/one-pager/dha/southafrica/english/"
+},
+{
+"name": "Pretoria",
+"slug": "pretoria",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/one-pager/dha/southafrica/english/"
+},
+{
+"name": "Durban",
+"slug": "durban",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/one-pager/dha/southafrica/english/"
+},
+{
+"name": "Gqeberha",
+"slug": "gqeberha",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/one-pager/dha/southafrica/english/"
+},
+{
+"name": "Bloemfontein",
+"slug": "bloemfontein",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/one-pager/dha/southafrica/english/"
+},
+{
+"name": "George",
+"slug": "george",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/one-pager/dha/southafrica/english/"
+},
+{
+"name": "Kimberley",
+"slug": "kimberley",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/one-pager/dha/southafrica/english/"
+},
+{
+"name": "Mbombela",
+"slug": "mbombela",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/one-pager/dha/southafrica/english/"
+},
+{
+"name": "Polokwane",
+"slug": "polokwane",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/one-pager/dha/southafrica/english/"
+},
+{
+"name": "Rustenburg",
+"slug": "rustenburg",
+"country": "ЮАР",
+"url": "https://visa.vfsglobal.com/one-pager/dha/southafrica/english/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "south-africa-driving-licence-test",
+"lang": "en",
+"h1": "Driving Licence Test Booking in {city}",
+"place": "Driving Licence Testing Centre, {city}",
+"service": "Learner's and driving licence test",
+"release": "Learner's licence tests and driving licence tests are booked online on the national NaTIS site, where you choose the testing centre.",
+"portal_url": "https://online.natis.gov.za/",
+"ru_office": "Центр экзаменов на права (DLTC)",
+"ru_service": "Экзамен на ученические и водительские права ЮАР",
+"ru_client": "Кандидаты на права в провинции Гаутенг",
+"ru_scarcity": "Единственное сообщение о пустых календарях в этих центрах — ITWeb, февраль 2019 (места были в 9 из 43 центров). За 2026 год не проверен.",
+"ru_blockers": "Сайт NaTIS не открылся: вход, список центров и правила о третьих лицах не проверены. Рудепорт, Рандбург и Сандтон — части Йоханнесбурга, возможно пересечение с его страницей.",
+"profit": 2,
+"cities": [
+{
+"name": "Centurion",
+"slug": "centurion",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/"
+},
+{
+"name": "Roodepoort",
+"slug": "roodepoort",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/"
+},
+{
+"name": "Randburg",
+"slug": "randburg",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/"
+},
+{
+"name": "Sandton",
+"slug": "sandton",
+"country": "ЮАР",
+"url": "https://online.natis.gov.za/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "korea-visa",
+"lang": "en",
+"h1": "Korean Visa Appointment in {city}",
+"place": "Korean consular office in {city}",
+"service": "Korean visa application",
+"release": "Visits to the consular office are reserved online through the 365 Overseas Korean Portal, and you can sign in as a member or a non-member. Same-day reservations are not possible.",
+"portal_url": "https://overseas.mofa.go.kr/",
+"ru_office": "Консульский отдел Республики Корея",
+"ru_service": "Подача на корейскую визу",
+"ru_client": "Жители США и Гуама, которым нужна корейская виза",
+"ru_scarcity": "Дефицит не проверен, календарь не открывали.",
+"ru_blockers": "Вход возможен без учётной записи. В Вашингтоне со вторника по четверг 13:00–15:00 принимают без записи, что снижает спрос. В Хагатне запись обязательна с 3.11.2025, кроме людей от 65 лет и выдачи. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Washington",
+"slug": "washington",
+"country": "США",
+"url": "https://overseas.mofa.go.kr/us-en/brd/m_27803/view.do?seq=1"
+},
+{
+"name": "Hagåtña",
+"slug": "hagatna",
+"country": "США",
+"url": "https://overseas.mofa.go.kr/us-hagatna-en/brd/m_5521/view.do?seq=761687"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "dele-exam",
+"lang": "en",
+"h1": "DELE Exam Registration in {city}",
+"place": "Instituto Cervantes in {city}",
+"service": "DELE Spanish exam",
+"release": "DELE exams are held on fixed dates, and Instituto Cervantes sells the exam in its online store. Registration for the 2027 sessions opened on 18 November 2026. Registration for each session closes several weeks before the exam.",
+"portal_url": "https://tienda.cervantes.org/",
+"ru_office": "Институт Сервантеса",
+"ru_service": "Экзамен DELE по испанскому",
+"ru_client": "Изучающие испанский, кандидаты на испанское гражданство, студенты",
+"ru_scarcity": "Дефицит не проверен: сообщений 2026 года о заполненных сессиях нет.",
+"ru_blockers": "Вероятно, нужен личный кабинет клиента. Какие сессии проводит центр, проверить на его странице; города по одному не открывали. Бейрут не даёт сведений о записи, у Варшавы виден только пункт меню. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Seoul",
+"slug": "seoul",
+"country": "Южная Корея",
+"url": "https://seul.cervantes.es"
+},
+{
+"name": "Zagreb",
+"slug": "zagreb",
+"country": "Хорватия",
+"url": "https://zagreb.cervantes.es/"
+},
+{
+"name": "Cairo",
+"slug": "cairo",
+"country": "Египет",
+"url": "https://elcairo.cervantes.es/"
+},
+{
+"name": "Chicago",
+"slug": "chicago",
+"country": "США",
+"url": "https://chicago.cervantes.es/"
+},
+{
+"name": "Manila",
+"slug": "manila",
+"country": "Филиппины",
+"url": "https://manila.cervantes.es/"
+},
+{
+"name": "Budapest",
+"slug": "budapest",
+"country": "Венгрия",
+"url": "https://budapest.cervantes.es/"
+},
+{
+"name": "Amman",
+"slug": "amman",
+"country": "Иордания",
+"url": "https://aman.cervantes.es/"
+},
+{
+"name": "Beirut",
+"slug": "beirut",
+"country": "Ливан",
+"url": "https://beirut.cervantes.es/"
+},
+{
+"name": "Utrecht",
+"slug": "utrecht",
+"country": "Нидерланды",
+"url": "https://utrecht.cervantes.es/"
+},
+{
+"name": "Warsaw",
+"slug": "warsaw",
+"country": "Польша",
+"url": "https://varsovia.cervantes.es/"
+},
+{
+"name": "Kraków",
+"slug": "krakow",
+"country": "Польша",
+"url": "https://cracovia.cervantes.es/"
+},
+{
+"name": "Manchester",
+"slug": "manchester",
+"country": "Великобритания",
+"url": "https://manchester.cervantes.es/"
+},
+{
+"name": "Bucharest",
+"slug": "bucharest",
+"country": "Румыния",
+"url": "https://bucarest.cervantes.es/"
+},
+{
+"name": "Belgrade",
+"slug": "belgrade",
+"country": "Сербия",
+"url": "https://belgrado.cervantes.es/"
+},
+{
+"name": "Stockholm",
+"slug": "stockholm",
+"country": "Швеция",
+"url": "https://estocolmo.cervantes.es/"
+},
+{
+"name": "Hanoi",
+"slug": "hanoi",
+"country": "Вьетнам",
+"url": "https://hanoi.cervantes.es/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "dele-pruefung",
+"lang": "de",
+"h1": "DELE-Prüfung in {city}: Anmeldung",
+"place": "Instituto Cervantes in {city}",
+"service": "DELE-Spanischprüfung",
+"release": "Die DELE-Prüfungen finden an festen Terminen statt, und das Instituto Cervantes verkauft sie in seinem Online-Shop. Die Anmeldung für die Termine 2027 ist seit dem 18. November 2026 geöffnet. Anmeldeschluss ist jeweils mehrere Wochen vor der Prüfung.",
+"portal_url": "https://tienda.cervantes.org/",
+"ru_office": "Институт Сервантеса",
+"ru_service": "Экзамен DELE по испанскому",
+"ru_client": "Изучающие испанский, студенты, кандидаты на испанское гражданство",
+"ru_scarcity": "Дефицит не проверен: сообщений 2026 года о заполненных сессиях нет.",
+"ru_blockers": "Вероятно, нужен личный кабинет клиента. Какие сессии проводит центр, проверить на его странице; Гамбург прямо отсылает в онлайн-магазин. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Frankfurt",
+"slug": "frankfurt",
+"country": "Германия",
+"url": "https://frankfurt.cervantes.es/"
+},
+{
+"name": "Hamburg",
+"slug": "hamburg",
+"country": "Германия",
+"url": "https://hamburgo.cervantes.es/"
+},
+{
+"name": "Berlin",
+"slug": "berlin",
+"country": "Германия",
+"url": "https://berlin.cervantes.es/"
+},
+{
+"name": "München",
+"slug": "munchen",
+"country": "Германия",
+"url": "https://munich.cervantes.es/"
+},
+{
+"name": "Wien",
+"slug": "wien",
+"country": "Австрия",
+"url": "https://viena.cervantes.es/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "exame-dele",
+"lang": "pt",
+"h1": "Inscrição no exame DELE em {city}",
+"place": "Instituto Cervantes em {city}",
+"service": "Exame DELE de espanhol",
+"release": "Os exames DELE realizam-se em datas fixas e o Instituto Cervantes vende-os na sua loja online. As inscrições para as sessões de 2027 abriram em 18 de novembro de 2026. O prazo de cada sessão termina várias semanas antes do exame.",
+"portal_url": "https://tienda.cervantes.org/",
+"ru_office": "Институт Сервантеса",
+"ru_service": "Экзамен DELE по испанскому",
+"ru_client": "Изучающие испанский, студенты, кандидаты на испанское гражданство",
+"ru_scarcity": "Дефицит не проверен: сообщений 2026 года о заполненных сессиях нет.",
+"ru_blockers": "Вероятно, нужен личный кабинет клиента. Какие сессии проводит центр, проверить на его странице; города по одному не открывали. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Belo Horizonte",
+"slug": "belo-horizonte",
+"country": "Бразилия",
+"url": "https://belohorizonte.cervantes.es/"
+},
+{
+"name": "Porto Alegre",
+"slug": "porto-alegre",
+"country": "Бразилия",
+"url": "https://portoalegre.cervantes.es/"
+},
+{
+"name": "Salvador",
+"slug": "salvador",
+"country": "Бразилия",
+"url": "https://salvador.cervantes.es/"
+},
+{
+"name": "Lisboa",
+"slug": "lisboa",
+"country": "Португалия",
+"url": "https://lisboa.cervantes.es/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "inscription-dele",
+"lang": "fr",
+"h1": "Inscription à l'examen DELE à {city}",
+"place": "Instituto Cervantes à {city}",
+"service": "Examen d'espagnol DELE",
+"release": "Les examens DELE ont lieu à dates fixes et l'Instituto Cervantes les vend dans sa boutique en ligne. Les inscriptions aux sessions de 2027 ont ouvert le 18 novembre 2026. Elles se terminent plusieurs semaines avant chaque examen.",
+"portal_url": "https://tienda.cervantes.org/",
+"ru_office": "Институт Сервантеса",
+"ru_service": "Экзамен DELE по испанскому",
+"ru_client": "Изучающие испанский, студенты, кандидаты на испанское гражданство",
+"ru_scarcity": "Дефицит не проверен: сообщений 2026 года о заполненных сессиях нет.",
+"ru_blockers": "Вероятно, нужен личный кабинет клиента. Какие сессии проводит центр, проверить на его странице; города по одному не открывали. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Paris",
+"slug": "paris",
+"country": "Франция",
+"url": "https://paris.cervantes.es/"
+},
+{
+"name": "Tunis",
+"slug": "tunis",
+"country": "Тунис",
+"url": "https://tunez.cervantes.es/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "iscrizione-esame-dele",
+"lang": "it",
+"h1": "Iscrizione all'esame DELE a {city}",
+"place": "Instituto Cervantes a {city}",
+"service": "Esame di spagnolo DELE",
+"release": "Gli esami DELE si svolgono in date fisse e l'Instituto Cervantes li vende nel suo negozio online. Le iscrizioni alle sessioni del 2027 si sono aperte il 18 novembre 2026. Per ogni sessione si chiudono diverse settimane prima dell'esame.",
+"portal_url": "https://tienda.cervantes.org/",
+"ru_office": "Институт Сервантеса",
+"ru_service": "Экзамен DELE по испанскому",
+"ru_client": "Изучающие испанский, студенты, учителя, кандидаты на испанское гражданство",
+"ru_scarcity": "Дефицит не проверен: сообщений 2026 года о заполненных сессиях нет.",
+"ru_blockers": "Вероятно, нужен личный кабинет клиента. Какие сессии проводит центр, проверить на его странице; города по одному не открывали. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Milano",
+"slug": "milano",
+"country": "Италия",
+"url": "https://milan.cervantes.es/"
+},
+{
+"name": "Roma",
+"slug": "roma",
+"country": "Италия",
+"url": "https://roma.cervantes.es/"
+},
+{
+"name": "Napoli",
+"slug": "napoli",
+"country": "Италия",
+"url": "https://napoles.cervantes.es/"
+},
+{
+"name": "Palermo",
+"slug": "palermo",
+"country": "Италия",
+"url": "https://palermo.cervantes.es/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "cita-visado-nacional-espana",
+"lang": "es",
+"h1": "Cita para visado nacional de España en {city}",
+"place": "Centro de visados de España (BLS) en {city}",
+"service": "Visado nacional de España",
+"release": "El consulado de España da todas las citas de visado a través del sitio de BLS International. Allí se reserva la cita para los visados nacionales, como estudios, nómada digital, residencia no lucrativa, trabajo o reagrupación familiar.",
+"portal_url": "https://mexico.blsspainvisa.com/",
+"ru_office": "Визовый центр Испании BLS International",
+"ru_service": "Национальная виза Испании (D)",
+"ru_client": "Жители Мексики: студенты, цифровые кочевники, семьи, рантье",
+"ru_scarcity": "Дефицит не проверен: свидетельств 2026 года нет.",
+"ru_blockers": "Консульство (26.02.2024) разрешает записывать за других на тех же бесплатных условиях, но не советует платить непрофессиональным посредникам. Форму записи не открывали: проверить вход и свободные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Ciudad de México",
+"slug": "ciudad-de-mexico",
+"country": "Мексика",
+"url": "https://mexico.blsspainvisa.com/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "examen-pratique-de-conduite",
+"lang": "fr",
+"h1": "Inscription à l'examen pratique de conduite à {city}",
+"place": "Office cantonal des véhicules à {city}",
+"service": "Examen pratique de conduite",
+"release": "L'inscription à l'examen pratique se fait en ligne auprès de l'office cantonal des véhicules. Elle est possible une fois que le moniteur agréé a validé le cours de sensibilisation. Le canton indique que le délai d'attente varie beaucoup avec la demande et la saison.",
+"portal_url": "https://www.ge.ch/passer-son-permis-conduire/inscrire-examen-theorique-pratique",
+"ru_office": "Кантональное управление транспорта",
+"ru_service": "Практический экзамен по вождению",
+"ru_client": "Кандидаты на швейцарские права в кантоне Женева",
+"ru_scarcity": "Кантон пишет, что ожидание сильно зависит от спроса и сезона; датированных сообщений 2026 года нет.",
+"ru_blockers": "Сайты ge.ch и vehicules.ge.ch у нас не открылись, сведения — из поисковых выдержек: прочитать руками. Вход и правила о третьих лицах не проверены.",
+"profit": 2,
+"cities": [
+{
+"name": "Genève",
+"slug": "geneve",
+"country": "Швейцария",
+"url": "https://www.ge.ch/passer-son-permis-conduire/inscrire-examen-theorique-pratique"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "switzerland-national-visa",
+"lang": "en",
+"h1": "Switzerland National Visa Appointment in {city}",
+"place": "Swiss Regional Consular Center in {city}",
+"service": "Swiss national visa (D)",
+"release": "An appointment is required to submit a national visa D application at the Regional Consular Center. It is booked in the online calendar linked from the embassy's website.",
+"portal_url": "https://www.schweiz-thailand.eda.admin.ch/en/where-to-apply-for-a-national-visa",
+"ru_office": "Региональный консульский центр Швейцарии",
+"ru_service": "Национальная виза Швейцарии (D, больше 90 дней)",
+"ru_client": "Едущие в Швейцарию на работу, учёбу, к семье",
+"ru_scarcity": "Дефицит не проверен; известен лишь срок рассмотрения 8–12 недель.",
+"ru_blockers": "Календарь просит номер телефона клиента; список услуг и свободные даты не видели. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Bangkok",
+"slug": "bangkok",
+"country": "Таиланд",
+"url": "https://swissembassybkk.online-booking.me/#/en/home"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "inscription-tcf-tout-public",
+"lang": "fr",
+"h1": "Inscription au TCF Tout Public à {city}",
+"place": "Centre de langues de l'Université de {city}",
+"service": "Test TCF Tout Public",
+"release": "Le centre de langues organise le TCF Tout Public à dates fixes. L'inscription se fait par formulaire en ligne, avec une copie d'une pièce d'identité, et se termine environ 8 à 14 jours avant chaque examen.",
+"portal_url": "https://www.unifr.ch/centredelangues/fr/tests/tcf/inscription.html",
+"ru_office": "Языковой центр университета",
+"ru_service": "Экзамен по французскому TCF Tout Public",
+"ru_client": "Студенты и иностранцы, которым нужен сертификат французского",
+"ru_scarcity": "Дефицит не проверен: ни одна сессия 2027 года не отмечена заполненной.",
+"ru_blockers": "Нужна копия документа клиента. Даты 2027: 12 января, 4 марта, 29 апреля, 6 июля, 31 августа. Город аудитории на странице не назван. Правила о третьих лицах не найдены.",
+"profit": 2,
+"cities": [
+{
+"name": "Fribourg",
+"slug": "fribourg",
+"country": "Швейцария",
+"url": "https://www.unifr.ch/centredelangues/fr/tests/tcf/inscription.html"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "thailand-immigration-queue",
+"lang": "en",
+"h1": "{city} Immigration online queue booking",
+"place": "{city} Immigration Office",
+"service": "immigration office visit",
+"release": "Phuket Immigration takes online queue bookings through the QueueQ phone app. In the app, choose Service Center and then Phuketimmigration. The office lists this queue for business matters.",
+"portal_url": "https://phuketimmigration.go.th/queue.php",
+"ru_office": "Иммиграционное бюро Таиланда",
+"ru_service": "Запись в онлайн-очередь иммиграционного бюро (Business)",
+"ru_client": "Иностранцы, живущие на Пхукете; вероятно, продлевающие визы",
+"ru_scarcity": "Дефицит не проверен: свидетельств за 2026 год не найдено.",
+"ru_blockers": "Запись только в телефонном приложении QueueQ, его никто не открывал. До первого заказа проверить: какие визы входят в Business, нужна ли учётная запись и тайский номер, можно ли записать другого человека.",
+"profit": 1,
+"cities": [
+{
+"name": "Phuket",
+"slug": "phuket",
+"country": "Таиланд",
+"url": "https://phuketimmigration.go.th/queue.php"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "topik-exam",
+"lang": "en",
+"h1": "TOPIK exam registration in {city}",
+"place": "TOPIK test site in {city}, Korean Education Centre in India",
+"service": "TOPIK exam registration",
+"release": "The Korean Education Centre in India announces the opening day and hour of registration in advance and takes applications first come, first served through online forms. TOPIK I and TOPIK II have separate forms. For the November 2026 exam its notice set registration from 12 August at 10:00 to 14 August 2026.",
+"portal_url": "https://kecindia.org/notices/42",
+"ru_office": "Корейский образовательный центр в Индии (KEC)",
+"ru_service": "Регистрация на экзамен TOPIK I и II",
+"ru_client": "Индийцы, которым корейский нужен для учёбы, работы или визы в Корею",
+"ru_scarcity": "Частный учебный сайт 05.08.2026 писал, что места в Индии разбирают за несколько минут; это об Индии в целом, не об этих городах. По нему же: 150 мест на уровень в Бангалоре и 50 в Манипуре. Официально — только порядок «кто первый».",
+"ru_blockers": "Запись закрыта, новые формы появятся к набору 2027 года (дат для Индии ещё нет, следить за kecindia.org). Google Form: нужен ли вход, не проверено. Правил о записи другим человеком в объявлении нет. По Манипуру сроки расходятся: в объявлении 12–14 августа, на частном сайте ещё 31 августа — 2 сентября. Что площадка именно в Импхале — наше знание, в источниках назван только Манипур.",
+"profit": 4,
+"cities": [
+{
+"name": "Bengaluru",
+"slug": "bengaluru",
+"country": "Индия",
+"url": "https://kecindia.org/notices/42",
+"source": "https://learnkorean.in/?p=3487"
+},
+{
+"name": "Imphal",
+"slug": "imphal",
+"country": "Индия",
+"url": "https://kecindia.org/notices/42",
+"source": "https://learnkorean.in/?p=3487"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "topik-exam",
+"lang": "en",
+"h1": "TOPIK exam registration in {city}",
+"place": "TOPIK test site in {city}, Korean Education Center in San Francisco",
+"service": "TOPIK exam registration",
+"release": "The Korean Education Center in San Francisco opens a registration window for each TOPIK session and takes applications through an online form. One form covers the San Francisco, Sacramento and Boulder test sites. For the October 2026 exam, registration ran from 22 June to 24 July 2026.",
+"portal_url": "https://www.kecsf.org/topik/",
+"ru_office": "Корейский образовательный центр в Сан-Франциско",
+"ru_service": "Регистрация на бумажный экзамен TOPIK I и II",
+"ru_client": "Изучающие корейский в Калифорнии и Колорадо, студенты",
+"ru_scarcity": "Дефицит не найден; площадку, где меньше 20 заявок, могут закрыть.",
+"ru_blockers": "Форма прошлого набора закрыта, дат на 2027 год нет — брать новую ссылку на kecsf.org/topik. Нужен ли вход и можно ли записать другого, не указано. Оплата в срок регистрации.",
+"profit": 1,
+"cities": [
+{
+"name": "San Francisco",
+"slug": "san-francisco",
+"country": "США",
+"url": "https://www.kecsf.org/topik/"
+},
+{
+"name": "Sacramento",
+"slug": "sacramento",
+"country": "США",
+"url": "https://www.kecsf.org/topik/"
+},
+{
+"name": "Boulder",
+"slug": "boulder",
+"country": "США",
+"url": "https://www.kecsf.org/topik/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "trinidad-licensing-appointment",
+"lang": "en",
+"h1": "Licensing Office appointment in {city}, Trinidad",
+"place": "Licensing Office in {city}, Trinidad and Tobago",
+"service": "licensing and driving test appointment",
+"release": "Regulations exams, driving tests, driving permit and vehicle transactions are booked on the ministry's licensing appointment website. Its calendar marks days as available, limited, booked or blocked. The site's terms say that people should make bookings only for themselves.",
+"portal_url": "https://licensingappointment.mowt.gov.tt",
+"ru_office": "Управление лицензирования Тринидада и Тобаго (Licensing Division)",
+"ru_service": "Запись на теорию, вождение, водительские права и дела по автомобилю",
+"ru_client": "Жители Тринидада: сдающие на права, владельцы машин, водители маршруток",
+"ru_scarcity": "Дефицит не проверен. В январе 2026 газета Guardian писала о ночных живых очередях в Сан-Фернандо на переоформление и осмотр машин, но не об онлайн-записи.",
+"ru_blockers": "FAQ сайта: записывать следует только себя, нарушение — против условий; при этом памятка министерства 2020 года разрешает другу или родственнику закончить запись. Учётная запись, судя по памятке 2020 года, не нужна: почта, номер удостоверения, дата рождения. Проверить список офисов в форме (упоминаются ещё Порт-оф-Спейн и Сан-Фернандо), сам календарь и для каких дел запись ещё нужна. Вождение — только после сданной теории.",
+"profit": 2,
+"cities": [
+{
+"name": "Caroni",
+"slug": "caroni",
+"country": "Тринидад и Тобаго",
+"url": "https://licensingappointment.mowt.gov.tt"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "oahu-road-test",
+"lang": "en",
+"h1": "Hawaii road test appointment in {city}",
+"place": "City and County of Honolulu road test site, {city}",
+"service": "driving road test",
+"release": "Road tests on Oahu are given by appointment only, through the city's online Road Test Appointment System. Cancelled slots come back during the day, and the city advises applicants to check often. An applicant who does not show up loses the prepaid fee and cannot book again for 60 days.",
+"portal_url": "https://www.honolulu.gov/csd/?p=8530",
+"ru_office": "Департамент обслуживания клиентов города и округа Гонолулу",
+"ru_service": "Практический экзамен по вождению (road test)",
+"ru_client": "Жители острова Оаху, сдающие на права",
+"ru_scarcity": "За 2026 год не доказан. В июле 2024 года газета Star-Advertiser называла среднее ожидание в четыре месяца; город советует чаще смотреть отменённые места.",
+"ru_blockers": "Форма записи не открылась (возможно, нужен американский адрес). Нужна предоплата экзамена; неявка — потеря денег и запрет на 60 дней. Есть список ожидания на завтра, открывается к 16:30. Вход и правила о третьих лицах не указаны; проверить, идут ли там же мотоциклы и грузовики. Вайанае — только вторник и четверг.",
+"profit": 2,
+"cities": [
+{
+"name": "Honolulu",
+"slug": "honolulu",
+"country": "США",
+"url": "https://www12.honolulu.gov/csdarts/frmApptInt.aspx"
+},
+{
+"name": "Kapolei",
+"slug": "kapolei",
+"country": "США",
+"url": "https://www12.honolulu.gov/csdarts/frmApptInt.aspx"
+},
+{
+"name": "Kaneohe",
+"slug": "kaneohe",
+"country": "США",
+"url": "https://www12.honolulu.gov/csdarts/frmApptInt.aspx"
+},
+{
+"name": "Wahiawa",
+"slug": "wahiawa",
+"country": "США",
+"url": "https://www12.honolulu.gov/csdarts/frmApptInt.aspx"
+},
+{
+"name": "Waianae",
+"slug": "waianae",
+"country": "США",
+"url": "https://www12.honolulu.gov/csdarts/frmApptInt.aspx"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "virginia-dmv-road-test",
+"lang": "en",
+"h1": "Virginia DMV road test appointment in {city}",
+"place": "Virginia DMV customer service center, {city}",
+"service": "road skills test",
+"release": "Road skills test appointments are booked on the Virginia DMV website and are held Monday to Friday. The DMV also accepts applicants without an appointment.",
+"portal_url": "https://www.dmv.virginia.gov/locations",
+"ru_office": "Управление транспорта Вирджинии (Virginia DMV)",
+"ru_service": "Практический экзамен по вождению (road skills test)",
+"ru_client": "Жители Вирджинии, сдающие на права",
+"ru_scarcity": "Дефицит не доказан и сомнителен: в сентябре 2026 года Virginia Mercury писала о рекордно коротком ожидании в офисах. Неофициальный сайт называет 3–6 недель на экзамен в больших городах.",
+"ru_blockers": "Принимают и без записи, поэтому услуга нужна не всем. Календарь записи не открывали: проверить свободные даты, вход и правила о третьих лицах до рекламы и первого заказа.",
+"profit": 1,
+"cities": [
+{
+"name": "Abingdon",
+"slug": "abingdon",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/abingdon"
+},
+{
+"name": "Alexandria",
+"slug": "alexandria",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/alexandria"
+},
+{
+"name": "Altavista",
+"slug": "altavista",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/altavista"
+},
+{
+"name": "Arlington",
+"slug": "arlington",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/arlington"
+},
+{
+"name": "Ashland",
+"slug": "ashland",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/ashland"
+},
+{
+"name": "Bedford",
+"slug": "bedford",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/bedford"
+},
+{
+"name": "Charlottesville",
+"slug": "charlottesville",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/charlottesville"
+},
+{
+"name": "Chesapeake",
+"slug": "chesapeake",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/chesapeake"
+},
+{
+"name": "Chester",
+"slug": "chester",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/chester"
+},
+{
+"name": "Chesterfield",
+"slug": "chesterfield",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/chesterfield"
+},
+{
+"name": "Christiansburg",
+"slug": "christiansburg",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/christiansburg"
+},
+{
+"name": "Clintwood",
+"slug": "clintwood",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/clintwood"
+},
+{
+"name": "Courtland",
+"slug": "courtland",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/courtland"
+},
+{
+"name": "Covington",
+"slug": "covington",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/covington"
+},
+{
+"name": "Culpeper",
+"slug": "culpeper",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/culpeper"
+},
+{
+"name": "Danville",
+"slug": "danville",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/danville"
+},
+{
+"name": "East Henrico",
+"slug": "east-henrico",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/east-henrico"
+},
+{
+"name": "Emporia",
+"slug": "emporia",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/emporia"
+},
+{
+"name": "Fairfax Westfields",
+"slug": "fairfax-westfields",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/fairfax-westfields"
+},
+{
+"name": "Fairfax Braddock Road",
+"slug": "fairfax-braddock-road",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/fairfax-braddock-road"
+},
+{
+"name": "Farmville",
+"slug": "farmville",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/farmville"
+},
+{
+"name": "Fort Lee",
+"slug": "fort-lee",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/fort-lee"
+},
+{
+"name": "Franconia",
+"slug": "franconia",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/franconia"
+},
+{
+"name": "Fredericksburg",
+"slug": "fredericksburg",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/fredericksburg"
+},
+{
+"name": "Front Royal",
+"slug": "front-royal",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/front-royal"
+},
+{
+"name": "Galax",
+"slug": "galax",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/galax"
+},
+{
+"name": "Gate City",
+"slug": "gate-city",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/gate-city"
+},
+{
+"name": "Gloucester",
+"slug": "gloucester",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/gloucester"
+},
+{
+"name": "Hampton",
+"slug": "hampton",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/hampton"
+},
+{
+"name": "Harrisonburg",
+"slug": "harrisonburg",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/harrisonburg"
+},
+{
+"name": "Hopewell",
+"slug": "hopewell",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/hopewell"
+},
+{
+"name": "Jonesville",
+"slug": "jonesville",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/jonesville"
+},
+{
+"name": "Kilmarnock",
+"slug": "kilmarnock",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/kilmarnock"
+},
+{
+"name": "Lebanon",
+"slug": "lebanon",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/lebanon"
+},
+{
+"name": "Leesburg",
+"slug": "leesburg",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/leesburg"
+},
+{
+"name": "Lexington",
+"slug": "lexington",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/lexington"
+},
+{
+"name": "Lorton",
+"slug": "lorton",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/lorton"
+},
+{
+"name": "Lynchburg",
+"slug": "lynchburg",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/lynchburg"
+},
+{
+"name": "Marion",
+"slug": "marion",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/marion"
+},
+{
+"name": "Martinsville",
+"slug": "martinsville",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/martinsville"
+},
+{
+"name": "Newport News",
+"slug": "newport-news",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/newport-news"
+},
+{
+"name": "Norfolk Military Circle",
+"slug": "norfolk-military-circle",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/norfolk-military-circle"
+},
+{
+"name": "Norfolk Widgeon Road",
+"slug": "norfolk-widgeon-road",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/norfolk-widgeon-road"
+},
+{
+"name": "Norton",
+"slug": "norton",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/norton"
+},
+{
+"name": "Onancock",
+"slug": "onancock",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/onancock"
+},
+{
+"name": "Petersburg",
+"slug": "petersburg",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/petersburg"
+},
+{
+"name": "Portsmouth",
+"slug": "portsmouth",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/portsmouth"
+},
+{
+"name": "Manassas",
+"slug": "manassas",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/prince-william-manassas"
+},
+{
+"name": "Pulaski",
+"slug": "pulaski",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/pulaski"
+},
+{
+"name": "Richmond",
+"slug": "richmond",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/richmond-central"
+},
+{
+"name": "Roanoke",
+"slug": "roanoke",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/roanoke"
+},
+{
+"name": "Rocky Mount",
+"slug": "rocky-mount",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/rocky-mount"
+},
+{
+"name": "Smithfield",
+"slug": "smithfield",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/smithfield"
+},
+{
+"name": "South Boston",
+"slug": "south-boston",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/south-boston"
+},
+{
+"name": "South Hill",
+"slug": "south-hill",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/south-hill"
+},
+{
+"name": "Stafford",
+"slug": "stafford",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/stafford"
+},
+{
+"name": "Staunton",
+"slug": "staunton",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/staunton"
+},
+{
+"name": "Sterling",
+"slug": "sterling",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/sterling-sterling-blvd"
+},
+{
+"name": "Suffolk",
+"slug": "suffolk",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/suffolk"
+},
+{
+"name": "Tappahannock",
+"slug": "tappahannock",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/tappahannock"
+},
+{
+"name": "Tazewell",
+"slug": "tazewell",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/tazewell"
+},
+{
+"name": "Tysons Corner",
+"slug": "tysons-corner",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/tysons-corner"
+},
+{
+"name": "Vansant",
+"slug": "vansant",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/vansant"
+},
+{
+"name": "Virginia Beach Buckner",
+"slug": "virginia-beach-buckner",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/virginia-beach-buckner"
+},
+{
+"name": "Virginia Beach Hilltop",
+"slug": "virginia-beach-hilltop",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/virginia-beach-hilltop"
+},
+{
+"name": "Warrenton",
+"slug": "warrenton",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/warrenton"
+},
+{
+"name": "Waynesboro",
+"slug": "waynesboro",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/waynesboro"
+},
+{
+"name": "West Henrico",
+"slug": "west-henrico",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/west-henrico"
+},
+{
+"name": "Williamsburg",
+"slug": "williamsburg",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/williamsburg"
+},
+{
+"name": "Winchester",
+"slug": "winchester",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/winchester"
+},
+{
+"name": "Woodbridge",
+"slug": "woodbridge",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/woodbridge"
+},
+{
+"name": "Woodstock",
+"slug": "woodstock",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/woodstock"
+},
+{
+"name": "Wytheville",
+"slug": "wytheville",
+"country": "США",
+"url": "https://www.dmv.virginia.gov/locations/wytheville"
+}
+],
+"since": "27.12.2026"
+}
+]

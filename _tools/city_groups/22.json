@@ -1004,5 +1004,3838 @@
 }
 ],
 "since": "27.12.2026"
+},
+{
+"part": "physiotherapy-council-written-assessment",
+"lang": "en",
+"h1": "Physiotherapy written assessment in {city}",
+"place": "Australian Physiotherapy Council, {city}",
+"service": "Physiotherapy Council written assessment",
+"release": "The Australian Physiotherapy Council opens a fixed booking window for each sitting of the Written Assessment. In-person sittings in 2027 are on 8 April (bookings 12 January to 8 March), 10 June (9 March to 10 May), 12 August (11 May to 12 July) and 2 December (14 September to 9 November). The sittings of 11 February and 14 October 2027 are remote only.",
+"portal_url": "https://physiocouncil.com.au/insights/extra-written-assessment-dates-in-2027",
+"ru_office": "Австралийский совет по физиотерапии (Australian Physiotherapy Council)",
+"ru_service": "Очный письменный экзамен для физиотерапевтов с зарубежным дипломом",
+"ru_client": "Физиотерапевты, получившие диплом за границей и подтверждающие его в Австралии",
+"ru_scarcity": "Дефицит не подтверждён: о нехватке мест совет не пишет, на 2027 год число дат выросло с четырёх до шести, есть дистанционная сдача (страница от 21.10.2026).",
+"ru_blockers": "Нужна личная учётная запись кандидата; сам портал не открывали. Правила о записи третьими лицами не найдены. До первого заказа проверить, ограничено ли число мест в городе и можно ли выбрать город при записи.",
+"profit": 2,
+"cities": [
+{
+"name": "Melbourne",
+"slug": "melbourne",
+"country": "Австралия",
+"url": "https://physiocouncil.com.au/insights/extra-written-assessment-dates-in-2027"
+},
+{
+"name": "Sydney",
+"slug": "sydney",
+"country": "Австралия",
+"url": "https://physiocouncil.com.au/insights/extra-written-assessment-dates-in-2027"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "bangladeshi-passport-in-bangladesh",
+"lang": "en",
+"h1": "E-passport appointment in {city}, Bangladesh",
+"place": "Passport Office, {city}",
+"service": "Bangladeshi e-passport enrolment",
+"release": "The application is submitted on the official e-Passport portal of the Department of Immigration & Passports. According to the portal, once the fee is paid the applicant picks a date and an available slot in the calendar, then attends the passport office.",
+"portal_url": "https://www.epassport.gov.bd/landing",
+"ru_office": "Паспортный офис Бангладеш (Department of Immigration & Passports)",
+"ru_service": "Биометрия на электронный паспорт Бангладеш внутри страны (новый или замена)",
+"ru_client": "Граждане Бангладеш, живущие в стране",
+"ru_scarcity": "Дефицит внутри страны не проверен: сообщений 2026 года о нехватке мест не найдено.",
+"ru_blockers": "Нужна учётная запись на портале с подтверждением почты; запись открывается после подачи заявления и оплаты пошлины. Запрета на запись третьими лицами не найдено, но портал 08.07.2026 предупредил не платить посредникам за исправление данных и решение проблем. До первого заказа проверить, есть ли календарь именно в этом офисе: по старой статье он был только в Агаргаоне, Уттаре и Кераниганже, а список офисов датирован 20.09.2023; форму заявления не открывали.",
+"profit": 2,
+"cities": [
+{
+"name": "Dhaka Agargaon",
+"slug": "dhaka-agargaon",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Dhaka Jatrabari",
+"slug": "dhaka-jatrabari",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Dhaka Uttara",
+"slug": "dhaka-uttara",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Dhaka Cantonment",
+"slug": "dhaka-cantonment",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Dhaka Aftab Nagar",
+"slug": "dhaka-aftab-nagar",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Dhaka Mohammadpur",
+"slug": "dhaka-mohammadpur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Gazipur",
+"slug": "gazipur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Chattogram Mansurabad",
+"slug": "chattogram-mansurabad",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Chattogram Chandgaon",
+"slug": "chattogram-chandgaon",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Mymensingh",
+"slug": "mymensingh",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Gaibandha",
+"slug": "gaibandha",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Gopalganj",
+"slug": "gopalganj",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Manikganj",
+"slug": "manikganj",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Narsingdi",
+"slug": "narsingdi",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Noakhali",
+"slug": "noakhali",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Feni",
+"slug": "feni",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Comilla",
+"slug": "comilla",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Munshiganj",
+"slug": "munshiganj",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Sylhet",
+"slug": "sylhet",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Moulvibazar",
+"slug": "moulvibazar",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Sunamganj",
+"slug": "sunamganj",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Habiganj",
+"slug": "habiganj",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Jashore",
+"slug": "jashore",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Khulna",
+"slug": "khulna",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Kushtia",
+"slug": "kushtia",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Brahmanbaria",
+"slug": "brahmanbaria",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Rajshahi",
+"slug": "rajshahi",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Chapainawabganj",
+"slug": "chapainawabganj",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Bogura",
+"slug": "bogura",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Rangpur",
+"slug": "rangpur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Dinajpur",
+"slug": "dinajpur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Naogaon",
+"slug": "naogaon",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Joypurhat",
+"slug": "joypurhat",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Barishal",
+"slug": "barishal",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Patuakhali",
+"slug": "patuakhali",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Pabna",
+"slug": "pabna",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Sirajganj",
+"slug": "sirajganj",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Kishoreganj",
+"slug": "kishoreganj",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Natore",
+"slug": "natore",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Magura",
+"slug": "magura",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Narail",
+"slug": "narail",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Lakshmipur",
+"slug": "lakshmipur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Tangail",
+"slug": "tangail",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Jamalpur",
+"slug": "jamalpur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Sherpur",
+"slug": "sherpur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Netrokona",
+"slug": "netrokona",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Madaripur",
+"slug": "madaripur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Faridpur",
+"slug": "faridpur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Rajbari",
+"slug": "rajbari",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Jhenaidah",
+"slug": "jhenaidah",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Satkhira",
+"slug": "satkhira",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Bagerhat",
+"slug": "bagerhat",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Bhola",
+"slug": "bhola",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Barguna",
+"slug": "barguna",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Chuadanga",
+"slug": "chuadanga",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Jhalokathi",
+"slug": "jhalokathi",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Kurigram",
+"slug": "kurigram",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Lalmonirhat",
+"slug": "lalmonirhat",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Meherpur",
+"slug": "meherpur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Nilphamari",
+"slug": "nilphamari",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Panchagarh",
+"slug": "panchagarh",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Pirojpur",
+"slug": "pirojpur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Shariatpur",
+"slug": "shariatpur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Thakurgaon",
+"slug": "thakurgaon",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Bandarban",
+"slug": "bandarban",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Chandpur",
+"slug": "chandpur",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Cox's Bazar",
+"slug": "coxs-bazar",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Khagrachhari",
+"slug": "khagrachhari",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Narayanganj",
+"slug": "narayanganj",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+},
+{
+"name": "Rangamati",
+"slug": "rangamati",
+"country": "Бангладеш",
+"url": "https://www.epassport.gov.bd/landing"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "barbados-driving-test",
+"lang": "en",
+"h1": "Driving test appointment in {city}, Barbados",
+"place": "Barbados Licensing Authority, {city}",
+"service": "Barbados driving test",
+"release": "The Barbados Licensing Authority takes payment and schedules its regulation (theory), driving and PSV exams through its online client portal. Booking needs an account on the portal, and the driving exam also needs a valid learner permit.",
+"portal_url": "https://bla.gov.bb/client",
+"ru_office": "Управление лицензирования Барбадоса (Barbados Licensing Authority)",
+"ru_service": "Экзамены на права: теория, вождение, общественный транспорт (PSV)",
+"ru_client": "Жители Барбадоса с ученическим разрешением, от 16 лет",
+"ru_scarcity": "Дефицит не проверен: сообщения о завале в январе 2026 года касаются регистрации и осмотра машин, а не экзаменов; о нехватке экзаменаторов писали в 2024–2025 годах.",
+"ru_blockers": "Нужна учётная запись на портале (имя, фамилия, почта); за действия в ней отвечает владелец. Запрета на запись третьими лицами не найдено. До первого заказа посмотреть календарь после входа и уточнить место экзамена: на странице дан только адрес офиса в Pine.",
+"profit": 2,
+"cities": [
+{
+"name": "Bridgetown",
+"slug": "bridgetown",
+"country": "Барбадос",
+"url": "https://bla.gov.bb/client"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "afspraak-dienst-migratie",
+"lang": "nl",
+"h1": "Afspraak vreemdelingenkaart verlengen in {city}",
+"place": "Loket Migratie, stad {city}",
+"service": "Elektronische vreemdelingenkaart verlengen",
+"release": "Loket Migratie in Deurne werkt alleen op afspraak. De afspraak voor de elektronische vreemdelingenkaart wordt online gemaakt via het afsprakensysteem van de stad. De stad meldt dat de behandeling van een dossier een tijd kan duren.",
+"portal_url": "https://afspraken.antwerpen.be/elektronische-vreemdelingenkaart-d-of-l-verlengen",
+"ru_office": "Миграционное окно города (Loket Migratie, Дёрне)",
+"ru_service": "Продление электронной карты иностранца (D, L и другие)",
+"ru_client": "Иностранцы, живущие в Антверпене",
+"ru_scarcity": "Дефицит не проверен: город пишет о долгом рассмотрении дел, а не о заполненном календаре.",
+"ru_blockers": "Форма для карт D и L открывается без входа, дальше первого шага не смотрели. Карта A начинается с онлайн-заявления. Правил о третьих лицах не найдено. До первого заказа посмотреть свободные даты.",
+"profit": 2,
+"cities": [
+{
+"name": "Antwerpen",
+"slug": "antwerpen",
+"country": "Бельгия",
+"url": "https://afspraken.antwerpen.be/elektronische-vreemdelingenkaart-d-of-l-verlengen"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "afspraak-rijbewijs-omwisselen",
+"lang": "nl",
+"h1": "Afspraak buitenlands rijbewijs omwisselen in {city}",
+"place": "Stadsloket {city}",
+"service": "Niet-Europees rijbewijs omwisselen",
+"release": "De omwisseling van een niet-Europees rijbewijs begint met een onlineaanvraag, waarop de stad binnen 6 weken antwoordt. Voor de echtheidscontrole van het rijbewijs, of als u geen computer hebt, is een afspraak nodig. Dat kan alleen in de loketten Deurne, Antwerpen-Harmonie, Merksem en Wilrijk.",
+"portal_url": "https://afspraken.antwerpen.be/rijbewijs-aanvraag",
+"ru_office": "Городские окна (stadsloketten)",
+"ru_service": "Обмен неевропейских водительских прав на бельгийские",
+"ru_client": "Иностранцы в Антверпене с правами, выданными вне Европы",
+"ru_scarcity": "Дефицит не проверен: сведений за 2026 год нет, свободные даты не видели.",
+"ru_blockers": "Форма открывается без входа, но она общая для прав; дальше первого шага не смотрели. Обмен начинается с онлайн-заявления. Правил о третьих лицах не найдено. До первого заказа проверить свободные даты в четырёх окнах.",
+"profit": 2,
+"cities": [
+{
+"name": "Antwerpen",
+"slug": "antwerpen",
+"country": "Бельгия",
+"url": "https://afspraken.antwerpen.be/rijbewijs-aanvraag"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "afspraak-dienst-migratie",
+"lang": "nl",
+"h1": "Afspraak verblijfsdocument in {city}",
+"place": "Huis van de Bruggeling, {city}",
+"service": "Verblijfsdocument en inschrijving niet-Belgen",
+"release": "Afspraken bij het Huis van de Bruggeling worden online gemaakt op de website van de stad, in vijf stappen. In de lijst staan onder meer de inschrijving van niet-Belgen, de aanvraag van een verblijfsdocument en de aanvraag van de Belgische nationaliteit.",
+"portal_url": "https://www.brugge.be/afspraak-maken",
+"ru_office": "Мэрия (Huis van de Bruggeling)",
+"ru_service": "Регистрация иностранцев, вид на жительство, бельгийское гражданство",
+"ru_client": "Иностранцы, живущие в Брюгге",
+"ru_scarcity": "Дефицит не проверен: сведений о нехватке мест или сроках ожидания за 2026 год не найдено.",
+"ru_blockers": "На первом шаге вход не нужен, дальнейшие шаги не открывали. Правил о третьих лицах не найдено. До первого заказа пройти форму и посмотреть свободные даты. В том же календаре — обмен прав, брак, удостоверение и паспорт.",
+"profit": 2,
+"cities": [
+{
+"name": "Brugge",
+"slug": "brugge",
+"country": "Бельгия",
+"url": "https://www.brugge.be/afspraak-maken"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "agendamento-policia-federal-migracao",
+"lang": "pt",
+"h1": "Agendamento CRNM na Polícia Federal em {city}",
+"place": "Polícia Federal em {city}",
+"service": "Registro de migrante e CRNM",
+"release": "O solicitante preenche o formulário da Polícia Federal, recebe um protocolo e só então pode escolher a data do atendimento no sistema de agendamento. O atendimento é feito apenas na unidade responsável pelo endereço de residência. Quem comparece deve ser a pessoa indicada no formulário.",
+"portal_url": "https://servicos.pf.gov.br/agenda-web/acessar",
+"ru_office": "Федеральная полиция Бразилии (Polícia Federal), миграционный отдел",
+"ru_service": "Регистрация мигранта, вид на жительство, карта CRNM (первая или замена)",
+"ru_client": "Иностранцы, живущие в Бразилии",
+"ru_scarcity": "Дефицит доказан для Куритибы: решение полиции от 23.01.2026 признаёт отсутствие мест (запись от 09.09.2025 дали на 13.04.2026). Решение Гуарульюса от 27.03.2026 говорит о трудностях с записью, в Сорокабе 66 мест в неделю на 46 муниципалитетов (19.02.2026). По городам этого списка дефицит не проверен.",
+"ru_blockers": "Для заявления нужен вход: gov.br при наличии CPF, без него — SISMIGRA со своей почтой на каждого заявителя. Запрета на запись другими не найдено, но прийти должен тот, кто указан в заявлении. Обслуживают только по адресу проживания; часть отделений принимает запись письмом. До первого заказа посмотреть календарь нужного отделения.",
+"profit": 3,
+"cities": [
+{
+"name": "Rio Branco",
+"slug": "rio-branco",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Cruzeiro do Sul",
+"slug": "cruzeiro-do-sul",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Epitaciolândia",
+"slug": "epitaciolandia",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Maceió",
+"slug": "maceio",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Manaus",
+"slug": "manaus",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Tabatinga",
+"slug": "tabatinga",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Macapá",
+"slug": "macapa",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Oiapoque",
+"slug": "oiapoque",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Salvador",
+"slug": "salvador",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Barreiras",
+"slug": "barreiras",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Ilhéus",
+"slug": "ilheus",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Juazeiro",
+"slug": "juazeiro",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Porto Seguro",
+"slug": "porto-seguro",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Vitória da Conquista",
+"slug": "vitoria-da-conquista",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Fortaleza",
+"slug": "fortaleza",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Juazeiro do Norte",
+"slug": "juazeiro-do-norte",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Brasília",
+"slug": "brasilia",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Vila Velha",
+"slug": "vila-velha",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Cachoeiro de Itapemirim",
+"slug": "cachoeiro-de-itapemirim",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "São Mateus",
+"slug": "sao-mateus",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Goiânia",
+"slug": "goiania",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Anápolis",
+"slug": "anapolis",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Jataí",
+"slug": "jatai",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "São Luís",
+"slug": "sao-luis",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Caxias",
+"slug": "caxias",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Imperatriz",
+"slug": "imperatriz",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Divinópolis",
+"slug": "divinopolis",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Governador Valadares",
+"slug": "governador-valadares",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Juiz de Fora",
+"slug": "juiz-de-fora",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Montes Claros",
+"slug": "montes-claros",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Uberaba",
+"slug": "uberaba",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Varginha",
+"slug": "varginha",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Campo Grande",
+"slug": "campo-grande",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Corumbá",
+"slug": "corumba",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Dourados",
+"slug": "dourados",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Naviraí",
+"slug": "navirai",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Ponta Porã",
+"slug": "ponta-pora",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Três Lagoas",
+"slug": "tres-lagoas",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Cuiabá",
+"slug": "cuiaba",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Barra do Garças",
+"slug": "barra-do-garcas",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Rondonópolis",
+"slug": "rondonopolis",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Sinop",
+"slug": "sinop",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Altamira",
+"slug": "altamira",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Belém",
+"slug": "belem",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Marabá",
+"slug": "maraba",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Redenção",
+"slug": "redencao",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Santarém",
+"slug": "santarem",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "João Pessoa",
+"slug": "joao-pessoa",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Campina Grande",
+"slug": "campina-grande",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Patos",
+"slug": "patos",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Recife",
+"slug": "recife",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Caruaru",
+"slug": "caruaru",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Salgueiro",
+"slug": "salgueiro",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Teresina",
+"slug": "teresina",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Parnaíba",
+"slug": "parnaiba",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Guaíra",
+"slug": "guaira",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Guarapuava",
+"slug": "guarapuava",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Maringá",
+"slug": "maringa",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Paranaguá",
+"slug": "paranagua",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Ponta Grossa",
+"slug": "ponta-grossa",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Angra dos Reis",
+"slug": "angra-dos-reis",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Campos dos Goytacazes",
+"slug": "campos-dos-goytacazes",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Macaé",
+"slug": "macae",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Niterói",
+"slug": "niteroi",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Nova Iguaçu",
+"slug": "nova-iguacu",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Volta Redonda",
+"slug": "volta-redonda",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Natal",
+"slug": "natal",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Mossoró",
+"slug": "mossoro",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Porto Velho",
+"slug": "porto-velho",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Guajará-Mirim",
+"slug": "guajara-mirim",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Ji-Paraná",
+"slug": "ji-parana",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Vilhena",
+"slug": "vilhena",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Boa Vista",
+"slug": "boa-vista",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Pacaraima",
+"slug": "pacaraima",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Bagé",
+"slug": "bage",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Jaguarão",
+"slug": "jaguarao",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Santa Vitória do Palmar",
+"slug": "santa-vitoria-do-palmar",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Santana do Livramento",
+"slug": "santana-do-livramento",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Passo Fundo",
+"slug": "passo-fundo",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Pelotas",
+"slug": "pelotas",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Rio Grande",
+"slug": "rio-grande",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "São Borja",
+"slug": "sao-borja",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Santa Cruz do Sul",
+"slug": "santa-cruz-do-sul",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Santa Maria",
+"slug": "santa-maria",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Uruguaiana",
+"slug": "uruguaiana",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Florianópolis",
+"slug": "florianopolis",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Criciúma",
+"slug": "criciuma",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Dionísio Cerqueira",
+"slug": "dionisio-cerqueira",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Itajaí",
+"slug": "itajai",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Joinville",
+"slug": "joinville",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Lages",
+"slug": "lages",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Chapecó",
+"slug": "chapeco",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Aracaju",
+"slug": "aracaju",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Araraquara",
+"slug": "araraquara",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Araçatuba",
+"slug": "aracatuba",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Cruzeiro",
+"slug": "cruzeiro",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Jales",
+"slug": "jales",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Marília",
+"slug": "marilia",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Piracicaba",
+"slug": "piracicaba",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Presidente Prudente",
+"slug": "presidente-prudente",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Ribeirão Preto",
+"slug": "ribeirao-preto",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "São José do Rio Preto",
+"slug": "sao-jose-do-rio-preto",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "São Sebastião",
+"slug": "sao-sebastiao",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Palmas",
+"slug": "palmas",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+},
+{
+"name": "Araguaína",
+"slug": "araguaina",
+"country": "Бразилия",
+"url": "https://servicos.pf.gov.br/agenda-web/acessar"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "agendamento-detran-es",
+"lang": "pt",
+"h1": "Agendamento Detran-ES em {city}",
+"place": "Detran-ES em {city}",
+"service": "Atendimento Detran-ES",
+"release": "As unidades do Detran-ES atendem de segunda a sexta-feira, das 8h às 17h, com agendamento prévio. No sistema online escolhem-se a unidade, o serviço, a data e o horário, com login pelo Acesso Cidadão.",
+"portal_url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/",
+"ru_office": "Дорожное управление штата Эспириту-Санту (Detran-ES: CIRETRAN, PAV)",
+"ru_service": "Приём по водительским правам и регистрации машин",
+"ru_client": "Водители и владельцы машин в штате Эспириту-Санту",
+"ru_scarcity": "Дефицит не проверен: сведений о нехватке мест за 2026 год не найдено.",
+"ru_blockers": "Нужен вход через Acesso Cidadão (учётная запись гражданина штата), запись привязана к его данным. Правил о третьих лицах не найдено. До первого заказа после входа проверить, есть ли город и услуга в календаре: список городов взят со страницы отделений. Кариасика — через отделение Faça Fácil.",
+"profit": 2,
+"cities": [
+{
+"name": "Vitória",
+"slug": "vitoria",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Vila Velha",
+"slug": "vila-velha",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Serra",
+"slug": "serra",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Cariacica",
+"slug": "cariacica",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Viana",
+"slug": "viana",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Guarapari",
+"slug": "guarapari",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Cachoeiro de Itapemirim",
+"slug": "cachoeiro-de-itapemirim",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Linhares",
+"slug": "linhares",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Colatina",
+"slug": "colatina",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "São Mateus",
+"slug": "sao-mateus",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Aracruz",
+"slug": "aracruz",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Afonso Cláudio",
+"slug": "afonso-claudio",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Água Doce do Norte",
+"slug": "agua-doce-do-norte",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Águia Branca",
+"slug": "aguia-branca",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Alegre",
+"slug": "alegre",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Alfredo Chaves",
+"slug": "alfredo-chaves",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Alto Rio Novo",
+"slug": "alto-rio-novo",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Anchieta",
+"slug": "anchieta",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Apiacá",
+"slug": "apiaca",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Atílio Vivacqua",
+"slug": "atilio-vivacqua",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Baixo Guandu",
+"slug": "baixo-guandu",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Barra de São Francisco",
+"slug": "barra-de-sao-francisco",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Boa Esperança",
+"slug": "boa-esperanca",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Bom Jesus do Norte",
+"slug": "bom-jesus-do-norte",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Brejetuba",
+"slug": "brejetuba",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Castelo",
+"slug": "castelo",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Conceição da Barra",
+"slug": "conceicao-da-barra",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Conceição do Castelo",
+"slug": "conceicao-do-castelo",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Divino de São Lourenço",
+"slug": "divino-de-sao-lourenco",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Domingos Martins",
+"slug": "domingos-martins",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Dores do Rio Preto",
+"slug": "dores-do-rio-preto",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Ecoporanga",
+"slug": "ecoporanga",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Fundão",
+"slug": "fundao",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Governador Lindenberg",
+"slug": "governador-lindenberg",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Guaçuí",
+"slug": "guacui",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Ibatiba",
+"slug": "ibatiba",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Ibiraçu",
+"slug": "ibiracu",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Ibitirama",
+"slug": "ibitirama",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Iconha",
+"slug": "iconha",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Irupi",
+"slug": "irupi",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Itaguaçu",
+"slug": "itaguacu",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Itapemirim",
+"slug": "itapemirim",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Itarana",
+"slug": "itarana",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Iúna",
+"slug": "iuna",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Jaguaré",
+"slug": "jaguare",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Jerônimo Monteiro",
+"slug": "jeronimo-monteiro",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "João Neiva",
+"slug": "joao-neiva",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Laranja da Terra",
+"slug": "laranja-da-terra",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Mantenópolis",
+"slug": "mantenopolis",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Marechal Floriano",
+"slug": "marechal-floriano",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Marilândia",
+"slug": "marilandia",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Mimoso do Sul",
+"slug": "mimoso-do-sul",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Montanha",
+"slug": "montanha",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Mucurici",
+"slug": "mucurici",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Muniz Freire",
+"slug": "muniz-freire",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Muqui",
+"slug": "muqui",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Nova Venécia",
+"slug": "nova-venecia",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Pancas",
+"slug": "pancas",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Pedro Canário",
+"slug": "pedro-canario",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Pinheiros",
+"slug": "pinheiros",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Piúma",
+"slug": "piuma",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Ponto Belo",
+"slug": "ponto-belo",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Presidente Kennedy",
+"slug": "presidente-kennedy",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Rio Bananal",
+"slug": "rio-bananal",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Rio Novo do Sul",
+"slug": "rio-novo-do-sul",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Santa Leopoldina",
+"slug": "santa-leopoldina",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Santa Maria de Jetibá",
+"slug": "santa-maria-de-jetiba",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Santa Teresa",
+"slug": "santa-teresa",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "São Domingos do Norte",
+"slug": "sao-domingos-do-norte",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "São Gabriel da Palha",
+"slug": "sao-gabriel-da-palha",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "São José do Calçado",
+"slug": "sao-jose-do-calcado",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "São Roque do Canaã",
+"slug": "sao-roque-do-canaa",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Sooretama",
+"slug": "sooretama",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Vargem Alta",
+"slug": "vargem-alta",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Venda Nova do Imigrante",
+"slug": "venda-nova-do-imigrante",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Vila Pavão",
+"slug": "vila-pavao",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+},
+{
+"name": "Vila Valério",
+"slug": "vila-valerio",
+"country": "Бразилия",
+"url": "https://conteudo.detran.es.gov.br/AgendamentoOnline/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "agendamento-visita-presidio",
+"lang": "pt",
+"h1": "Agendamento de visita a presídio em {city}",
+"place": "Complexo prisional de {city}",
+"service": "Visita a preso em Goiás",
+"release": "Desde 22 de dezembro de 2026, as visitas às unidades prisionais do estado de Goiás são agendadas online no sistema Senha On-line / Agenda Online da Polícia Penal. Antes de agendar, o familiar faz o cadastro e a unidade prisional precisa aprovar os dados e a prova de parentesco.",
+"portal_url": "https://senhaonline.ssp.go.gov.br/login",
+"ru_office": "Тюремный комплекс, полиция исполнения наказаний штата Гояс (Polícia Penal)",
+"ru_service": "Свидание с заключённым в тюрьме штата",
+"ru_client": "Родственники заключённых",
+"ru_scarcity": "Дефицит не проверен: запись открыта с 22.12.2026, о нехватке мест никто не пишет.",
+"ru_blockers": "Нужна своя учётная запись родственника: личные данные, подтверждение почты, имя матери и дата рождения заключённого, доказательство родства; тюрьма сперва одобряет регистрацию. Правил о третьих лицах не найдено. Страница входа при проверке не открылась. До первого заказа проверить, что комплекс Апаресида-ди-Гояния есть в системе: официальные страницы его не называют.",
+"profit": 2,
+"cities": [
+{
+"name": "Aparecida de Goiânia",
+"slug": "aparecida-de-goiania",
+"country": "Бразилия",
+"url": "https://senhaonline.ssp.go.gov.br/login"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "agendamento-detran-mt",
+"lang": "pt",
+"h1": "Agendamento Detran-MT em {city}",
+"place": "CIRETRAN do Detran-MT em {city}",
+"service": "Atendimento Detran-MT",
+"release": "O atendimento presencial nas CIRETRANs do Detran-MT é feito somente com agendamento. O horário é marcado online no site oficial de agendamento do Detran-MT.",
+"portal_url": "https://agendamento.detran.mt.gov.br",
+"ru_office": "Дорожное управление штата Мату-Гросу (Detran-MT, CIRETRAN)",
+"ru_service": "Приём по водительским правам и регистрации машин",
+"ru_client": "Водители и владельцы машин в штате Мату-Гросу",
+"ru_scarcity": "Дефицит не проверен: в мае 2026 года в ассамблее штата жаловались на жёсткую систему записи в Комодоро, но о нехватке мест там не сказано.",
+"ru_blockers": "Календарь при проверке не открылся: вход, список услуг и городов не видели. С 31.12.2026 запись идёт по другой ссылке с той же стартовой страницы. Правил о третьих лицах не найдено. До первого заказа открыть календарь и проверить город.",
+"profit": 2,
+"cities": [
+{
+"name": "Rondonópolis",
+"slug": "rondonopolis",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Várzea Grande",
+"slug": "varzea-grande",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Sinop",
+"slug": "sinop",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Sorriso",
+"slug": "sorriso",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Tangará da Serra",
+"slug": "tangara-da-serra",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Primavera do Leste",
+"slug": "primavera-do-leste",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Lucas do Rio Verde",
+"slug": "lucas-do-rio-verde",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Cáceres",
+"slug": "caceres",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Barra do Garças",
+"slug": "barra-do-garcas",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Rosário Oeste",
+"slug": "rosario-oeste",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Alto Araguaia",
+"slug": "alto-araguaia",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Barra do Bugres",
+"slug": "barra-do-bugres",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Diamantino",
+"slug": "diamantino",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Chapada dos Guimarães",
+"slug": "chapada-dos-guimaraes",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Guiratinga",
+"slug": "guiratinga",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Poxoréu",
+"slug": "poxoreu",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Dom Aquino",
+"slug": "dom-aquino",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Arenápolis",
+"slug": "arenapolis",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Poconé",
+"slug": "pocone",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Alto Garças",
+"slug": "alto-garcas",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Nortelândia",
+"slug": "nortelandia",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Jaciara",
+"slug": "jaciara",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Alta Floresta",
+"slug": "alta-floresta",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "São Félix do Araguaia",
+"slug": "sao-felix-do-araguaia",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Juara",
+"slug": "juara",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Água Boa",
+"slug": "agua-boa",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Juína",
+"slug": "juina",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Mirassol d'Oeste",
+"slug": "mirassol-doeste",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Pontes e Lacerda",
+"slug": "pontes-e-lacerda",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "São José dos Quatro Marcos",
+"slug": "sao-jose-dos-quatro-marcos",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Nova Xavantina",
+"slug": "nova-xavantina",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Paranatinga",
+"slug": "paranatinga",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Canarana",
+"slug": "canarana",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Peixoto de Azevedo",
+"slug": "peixoto-de-azevedo",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Porto dos Gaúchos",
+"slug": "porto-dos-gauchos",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Colíder",
+"slug": "colider",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "São José do Rio Claro",
+"slug": "sao-jose-do-rio-claro",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Torixoréu",
+"slug": "torixoreu",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Santo Antônio de Leverger",
+"slug": "santo-antonio-de-leverger",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Araputanga",
+"slug": "araputanga",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Pedra Preta",
+"slug": "pedra-preta",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Comodoro",
+"slug": "comodoro",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Jauru",
+"slug": "jauru",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Nova Mutum",
+"slug": "nova-mutum",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Cláudia",
+"slug": "claudia",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Guarantã do Norte",
+"slug": "guaranta-do-norte",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Vila Rica",
+"slug": "vila-rica",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Rio Branco",
+"slug": "rio-branco",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Campo Novo do Parecis",
+"slug": "campo-novo-do-parecis",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Campo Verde",
+"slug": "campo-verde",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Terra Nova do Norte",
+"slug": "terra-nova-do-norte",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Nova Olímpia",
+"slug": "nova-olimpia",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Nobres",
+"slug": "nobres",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Vera",
+"slug": "vera",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Marcelândia",
+"slug": "marcelandia",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Sapezal",
+"slug": "sapezal",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Tapurah",
+"slug": "tapurah",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Vila Bela da Santíssima Trindade",
+"slug": "vila-bela-da-santissima-trindade",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Brasnorte",
+"slug": "brasnorte",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Confresa",
+"slug": "confresa",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Aripuanã",
+"slug": "aripuana",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+},
+{
+"name": "Colniza",
+"slug": "colniza",
+"country": "Бразилия",
+"url": "https://agendamento.detran.mt.gov.br"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "agendamento-detran-pr",
+"lang": "pt",
+"h1": "Agendamento Detran-PR em {city}",
+"place": "Detran-PR em {city}",
+"service": "Atendimento Detran-PR",
+"release": "As unidades do Detran-PR atendem somente com agendamento prévio. O horário é marcado no portal oficial de agendamento, que reúne serviços de habilitação, veículos e exames, incluindo o registro de habilitação estrangeira.",
+"portal_url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal",
+"ru_office": "Дорожное управление штата Парана (Detran-PR, CIRETRAN)",
+"ru_service": "Приём по правам (в том числе регистрация иностранных), машинам и экзаменам",
+"ru_client": "Водители, владельцы машин и иностранцы в штате Парана",
+"ru_scarcity": "Дефицит не подтверждён: управление 30.11.2026 сообщило о росте заявлений на первые права на 16,5 % за 2026 год, но о нехватке мест не пишет.",
+"ru_blockers": "Календарь и список отделений в нём не видели; нужен ли вход для визита, не указано. Практический экзамен — на отдельной странице и только после входа по CPF: записываются сам кандидат без автошколы или независимый инструктор, ученикам автошкол нельзя; места дают в порядке заявок, отмена более чем за 48 часов сразу освобождает место. В малых городах экзамен может принимать выездная комиссия. Коломбу — пункт PATRAN.",
+"profit": 2,
+"cities": [
+{
+"name": "Curitiba",
+"slug": "curitiba",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Ponta Grossa",
+"slug": "ponta-grossa",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Paranaguá",
+"slug": "paranagua",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "União da Vitória",
+"slug": "uniao-da-vitoria",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Pato Branco",
+"slug": "pato-branco",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Guarapuava",
+"slug": "guarapuava",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Cascavel",
+"slug": "cascavel",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Campo Mourão",
+"slug": "campo-mourao",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Cruzeiro do Oeste",
+"slug": "cruzeiro-do-oeste",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Jacarezinho",
+"slug": "jacarezinho",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Cornélio Procópio",
+"slug": "cornelio-procopio",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Londrina",
+"slug": "londrina",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Maringá",
+"slug": "maringa",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Paranavaí",
+"slug": "paranavai",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Apucarana",
+"slug": "apucarana",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Foz do Iguaçu",
+"slug": "foz-do-iguacu",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Arapongas",
+"slug": "arapongas",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Nova Esperança",
+"slug": "nova-esperanca",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Assaí",
+"slug": "assai",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Umuarama",
+"slug": "umuarama",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Irati",
+"slug": "irati",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Bandeirantes",
+"slug": "bandeirantes",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Porecatu",
+"slug": "porecatu",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Telêmaco Borba",
+"slug": "telemaco-borba",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Goioerê",
+"slug": "goioere",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Cianorte",
+"slug": "cianorte",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Ibaiti",
+"slug": "ibaiti",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Loanda",
+"slug": "loanda",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Rio Negro",
+"slug": "rio-negro",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Francisco Beltrão",
+"slug": "francisco-beltrao",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Dois Vizinhos",
+"slug": "dois-vizinhos",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Santa Izabel do Oeste",
+"slug": "santa-izabel-do-oeste",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Medianeira",
+"slug": "medianeira",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Toledo",
+"slug": "toledo",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Marechal Cândido Rondon",
+"slug": "marechal-candido-rondon",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Guaíra",
+"slug": "guaira",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Ubiratã",
+"slug": "ubirata",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Ivaiporã",
+"slug": "ivaipora",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Arapoti",
+"slug": "arapoti",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Cambará",
+"slug": "cambara",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Assis Chateaubriand",
+"slug": "assis-chateaubriand",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Palotina",
+"slug": "palotina",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Rolândia",
+"slug": "rolandia",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Santo Antônio da Platina",
+"slug": "santo-antonio-da-platina",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Nova Londrina",
+"slug": "nova-londrina",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Cidade Gaúcha",
+"slug": "cidade-gaucha",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Jandaia do Sul",
+"slug": "jandaia-do-sul",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Pitanga",
+"slug": "pitanga",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Iporã",
+"slug": "ipora",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Faxinal",
+"slug": "faxinal",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Campo Largo",
+"slug": "campo-largo",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Lapa",
+"slug": "lapa",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Imbituva",
+"slug": "imbituva",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Palmas",
+"slug": "palmas",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Castro",
+"slug": "castro",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Laranjeiras do Sul",
+"slug": "laranjeiras-do-sul",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Rondon",
+"slug": "rondon",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Santa Isabel do Ivaí",
+"slug": "santa-isabel-do-ivai",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Colorado",
+"slug": "colorado",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Matelândia",
+"slug": "matelandia",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Coronel Vivida",
+"slug": "coronel-vivida",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Capanema",
+"slug": "capanema",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Barracão",
+"slug": "barracao",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Altônia",
+"slug": "altonia",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Ibiporã",
+"slug": "ibipora",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Santo Antônio do Sudoeste",
+"slug": "santo-antonio-do-sudoeste",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Astorga",
+"slug": "astorga",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Sertanópolis",
+"slug": "sertanopolis",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Bela Vista do Paraíso",
+"slug": "bela-vista-do-paraiso",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Barbosa Ferraz",
+"slug": "barbosa-ferraz",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Joaquim Távora",
+"slug": "joaquim-tavora",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Araucária",
+"slug": "araucaria",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Guaraniaçu",
+"slug": "guaraniacu",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Jaguariaíva",
+"slug": "jaguariaiva",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Cambé",
+"slug": "cambe",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Centenário do Sul",
+"slug": "centenario-do-sul",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Wenceslau Braz",
+"slug": "wenceslau-braz",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "São Mateus do Sul",
+"slug": "sao-mateus-do-sul",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Carambeí",
+"slug": "carambei",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Mandaguari",
+"slug": "mandaguari",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Terra Boa",
+"slug": "terra-boa",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Santa Helena",
+"slug": "santa-helena",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Chopinzinho",
+"slug": "chopinzinho",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Quedas do Iguaçu",
+"slug": "quedas-do-iguacu",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Sarandi",
+"slug": "sarandi",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Sertaneja",
+"slug": "sertaneja",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Siqueira Campos",
+"slug": "siqueira-campos",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "São José dos Pinhais",
+"slug": "sao-jose-dos-pinhais",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Nova Aurora",
+"slug": "nova-aurora",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Icaraíma",
+"slug": "icaraima",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Realeza",
+"slug": "realeza",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Mangueirinha",
+"slug": "mangueirinha",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Marilândia do Sul",
+"slug": "marilandia-do-sul",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Engenheiro Beltrão",
+"slug": "engenheiro-beltrao",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Clevelândia",
+"slug": "clevelandia",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Prudentópolis",
+"slug": "prudentopolis",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Catanduvas",
+"slug": "catanduvas",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Guaratuba",
+"slug": "guaratuba",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Ribeirão Claro",
+"slug": "ribeirao-claro",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Reserva",
+"slug": "reserva",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+},
+{
+"name": "Colombo",
+"slug": "colombo",
+"country": "Бразилия",
+"url": "https://www.agendamento.detran.pr.gov.br/detran-agendamento/portal"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "agendamento-detran-rj-veiculos",
+"lang": "pt",
+"h1": "Agendamento Detran-RJ veículos: {city}",
+"place": "Posto de veículos do Detran-RJ, {city}",
+"service": "Transferência e registro de veículo",
+"release": "O Detran-RJ agenda pela internet os serviços de veículos, como transferência de propriedade, primeira licença, mudança de município, segunda via de documentos e placa Mercosul. Na transferência, o comprador tem prazo de 30 dias para fazer o agendamento.",
+"portal_url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv",
+"ru_office": "Дорожное управление штата Рио-де-Жанейро (Detran-RJ), пост по машинам",
+"ru_service": "Переоформление и регистрация машины, дубликаты документов, номера Mercosul",
+"ru_client": "Покупатели и владельцы машин в штате Рио-де-Жанейро",
+"ru_scarcity": "Дефицит не проверен: сообщения 2026 года о нехватке мест касаются удостоверений личности, а не машин.",
+"ru_blockers": "Форма переоформления открывается без входа, дальнейшие шаги не смотрели. Управление советует не платить посредникам за места, но запрета или отмены чужих записей не найдено. До первого заказа проверить, предлагает ли календарь пост в этом городе: города взяты из официального списка постов.",
+"profit": 2,
+"cities": [
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Niterói",
+"slug": "niteroi",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "São Gonçalo",
+"slug": "sao-goncalo",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Duque de Caxias",
+"slug": "duque-de-caxias",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Nova Iguaçu",
+"slug": "nova-iguacu",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Campos dos Goytacazes",
+"slug": "campos-dos-goytacazes",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Petrópolis",
+"slug": "petropolis",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Volta Redonda",
+"slug": "volta-redonda",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Macaé",
+"slug": "macae",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Cabo Frio",
+"slug": "cabo-frio",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Angra dos Reis",
+"slug": "angra-dos-reis",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Araruama",
+"slug": "araruama",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Barra do Piraí",
+"slug": "barra-do-pirai",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Barra Mansa",
+"slug": "barra-mansa",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Belford Roxo",
+"slug": "belford-roxo",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Bom Jesus do Itabapoana",
+"slug": "bom-jesus-do-itabapoana",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Armação dos Búzios",
+"slug": "armacao-dos-buzios",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Cachoeiras de Macacu",
+"slug": "cachoeiras-de-macacu",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Casimiro de Abreu",
+"slug": "casimiro-de-abreu",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Cordeiro",
+"slug": "cordeiro",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Itaboraí",
+"slug": "itaborai",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Itaguaí",
+"slug": "itaguai",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Itaperuna",
+"slug": "itaperuna",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Macuco",
+"slug": "macuco",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Magé",
+"slug": "mage",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Maricá",
+"slug": "marica",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Mesquita",
+"slug": "mesquita",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Miguel Pereira",
+"slug": "miguel-pereira",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Miracema",
+"slug": "miracema",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Nilópolis",
+"slug": "nilopolis",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Nova Friburgo",
+"slug": "nova-friburgo",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Paracambi",
+"slug": "paracambi",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Paraíba do Sul",
+"slug": "paraiba-do-sul",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Paraty",
+"slug": "paraty",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Paty do Alferes",
+"slug": "paty-do-alferes",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Queimados",
+"slug": "queimados",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Resende",
+"slug": "resende",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Santo Antônio de Pádua",
+"slug": "santo-antonio-de-padua",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "São João de Meriti",
+"slug": "sao-joao-de-meriti",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "São Pedro da Aldeia",
+"slug": "sao-pedro-da-aldeia",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Teresópolis",
+"slug": "teresopolis",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Valença",
+"slug": "valenca",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+},
+{
+"name": "Vassouras",
+"slug": "vassouras",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-drv"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "agendamento-detran-rj-habilitacao",
+"lang": "pt",
+"h1": "Agendamento CNH Detran-RJ: {city}",
+"place": "Posto de habilitação do Detran-RJ, {city}",
+"service": "Serviços de CNH",
+"release": "O Detran-RJ agenda pela internet os serviços de habilitação, como primeira habilitação, renovação, mudança de categoria, prova teórica e provas de reciclagem. A renovação também pode ser feita pelo Posto Digital, sem agendamento.",
+"portal_url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab",
+"ru_office": "Дорожное управление штата Рио-де-Жанейро (Detran-RJ), пост по водительским правам",
+"ru_service": "Первые права, замена, смена категории, теоретический экзамен",
+"ru_client": "Водители и кандидаты на права в штате Рио-де-Жанейро",
+"ru_scarcity": "Дефицит не проверен: в октябре 2026 года писали об очередях на практический экзамен после забастовки, но его в этом списке услуг нет.",
+"ru_blockers": "Форма замены прав открывается без входа, просит CPF, номер оплаченной пошлины DUDA, данные прав и код с картинки. Замену можно сделать и без записи через Posto Digital, поэтому полезнее первые права, смена категории и теория. Управление советует не платить посредникам за места, запрета на чужую запись не найдено. До первого заказа проверить, предлагает ли календарь пост в этом городе.",
+"profit": 2,
+"cities": [
+{
+"name": "Rio de Janeiro",
+"slug": "rio-de-janeiro",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Niterói",
+"slug": "niteroi",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "São Gonçalo",
+"slug": "sao-goncalo",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Duque de Caxias",
+"slug": "duque-de-caxias",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Nova Iguaçu",
+"slug": "nova-iguacu",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Campos dos Goytacazes",
+"slug": "campos-dos-goytacazes",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Petrópolis",
+"slug": "petropolis",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Volta Redonda",
+"slug": "volta-redonda",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Macaé",
+"slug": "macae",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Cabo Frio",
+"slug": "cabo-frio",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Angra dos Reis",
+"slug": "angra-dos-reis",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Araruama",
+"slug": "araruama",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Areal",
+"slug": "areal",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Armação dos Búzios",
+"slug": "armacao-dos-buzios",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Barra do Piraí",
+"slug": "barra-do-pirai",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Barra Mansa",
+"slug": "barra-mansa",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Belford Roxo",
+"slug": "belford-roxo",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Bom Jardim",
+"slug": "bom-jardim",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Bom Jesus do Itabapoana",
+"slug": "bom-jesus-do-itabapoana",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Cachoeiras de Macacu",
+"slug": "cachoeiras-de-macacu",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Cantagalo",
+"slug": "cantagalo",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Cardoso Moreira",
+"slug": "cardoso-moreira",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Carmo",
+"slug": "carmo",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Cordeiro",
+"slug": "cordeiro",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Duas Barras",
+"slug": "duas-barras",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Guapimirim",
+"slug": "guapimirim",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Itaboraí",
+"slug": "itaborai",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Itaguaí",
+"slug": "itaguai",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Itaocara",
+"slug": "itaocara",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Itaperuna",
+"slug": "itaperuna",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Japeri",
+"slug": "japeri",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Macuco",
+"slug": "macuco",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Magé",
+"slug": "mage",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Maricá",
+"slug": "marica",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Mendes",
+"slug": "mendes",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Mesquita",
+"slug": "mesquita",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Miguel Pereira",
+"slug": "miguel-pereira",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Miracema",
+"slug": "miracema",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Natividade",
+"slug": "natividade",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Nilópolis",
+"slug": "nilopolis",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Nova Friburgo",
+"slug": "nova-friburgo",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Paracambi",
+"slug": "paracambi",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Paraíba do Sul",
+"slug": "paraiba-do-sul",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Paraty",
+"slug": "paraty",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Paty do Alferes",
+"slug": "paty-do-alferes",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Pinheiral",
+"slug": "pinheiral",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Piraí",
+"slug": "pirai",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Queimados",
+"slug": "queimados",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Resende",
+"slug": "resende",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Rio Bonito",
+"slug": "rio-bonito",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Rio das Ostras",
+"slug": "rio-das-ostras",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Santo Antônio de Pádua",
+"slug": "santo-antonio-de-padua",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "São Fidélis",
+"slug": "sao-fidelis",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "São Francisco de Itabapoana",
+"slug": "sao-francisco-de-itabapoana",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "São João de Meriti",
+"slug": "sao-joao-de-meriti",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "São José do Vale do Rio Preto",
+"slug": "sao-jose-do-vale-do-rio-preto",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "São Pedro da Aldeia",
+"slug": "sao-pedro-da-aldeia",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Seropédica",
+"slug": "seropedica",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Teresópolis",
+"slug": "teresopolis",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Trajano de Moraes",
+"slug": "trajano-de-moraes",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Três Rios",
+"slug": "tres-rios",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Valença",
+"slug": "valenca",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+},
+{
+"name": "Vassouras",
+"slug": "vassouras",
+"country": "Бразилия",
+"url": "https://www.detran.rj.gov.br/todos-os-agendamentos/agendamento-hab"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "carteira-de-identidade",
+"lang": "pt",
+"h1": "Agendamento da carteira de identidade (CIN) em {city}",
+"place": "Posto de identificação da Polícia Científica de Santa Catarina em {city}",
+"service": "Carteira de Identidade Nacional (CIN)",
+"release": "A primeira via da carteira de identidade é feita com hora marcada, e o agendamento é feito pela internet no site oficial da Polícia Científica de Santa Catarina. A Polícia Científica informa que também podem surgir vagas quando alguém cancela ou não comparece.",
+"portal_url": "https://www.policiacientifica.sc.gov.br/carteira-de-identidade/",
+"ru_office": "Научная полиция штата Санта-Катарина, пункт выдачи удостоверений",
+"ru_service": "Национальное удостоверение личности Бразилии (CIN)",
+"ru_client": "Жители штата Санта-Катарина, получающие первое удостоверение или новую копию",
+"ru_scarcity": "Дефицит не проверен: сообщений 2026 года о заполненном календаре нет. В марте 2026 полиция запустила новый сайт записи, рассчитанный на периоды высокого спроса.",
+"ru_blockers": "Сайт записи cidadaosc.griaule.com ответил 403, вход не видели: если нужен только личный gov.br, линию снять. Правила о третьих лицах на прочитанных страницах нет; полиция в марте 2025 предупреждала о поддельных сайтах записи с оплатой по PIX. Из 17 новых городов открыта только страница Marechal Bormann (возможно, это название пункта, а не отдельный муниципалитет). Для второй копии запись не обязательна.",
+"profit": 2,
+"cities": [
+{
+"name": "Antônio Carlos",
+"slug": "antonio-carlos",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/antonio-carlos/"
+},
+{
+"name": "Rancho Queimado",
+"slug": "rancho-queimado",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/rancho-queimado/"
+},
+{
+"name": "São Pedro de Alcântara",
+"slug": "sao-pedro-de-alcantara",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/sao-pedro-de-alcantara/"
+},
+{
+"name": "Bom Jardim da Serra",
+"slug": "bom-jardim-da-serra",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/bom-jardim-da-serra/"
+},
+{
+"name": "São João do Sul",
+"slug": "sao-joao-do-sul",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/sao-joao-do-sul/"
+},
+{
+"name": "Santa Rosa do Sul",
+"slug": "santa-rosa-do-sul",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/santa-rosa-do-sul/"
+},
+{
+"name": "Marechal Bormann",
+"slug": "marechal-bormann",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/marechal-bormann/"
+},
+{
+"name": "Vidal Ramos",
+"slug": "vidal-ramos",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/vidal-ramos/"
+},
+{
+"name": "Lacerdópolis",
+"slug": "lacerdopolis",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/lacerdopolis/"
+},
+{
+"name": "Ibicaré",
+"slug": "ibicare",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/ibicare/"
+},
+{
+"name": "Jaborá",
+"slug": "jabora",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/jabora/"
+},
+{
+"name": "Siderópolis",
+"slug": "sideropolis",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/sideropolis/"
+},
+{
+"name": "Seara",
+"slug": "seara",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/seara/"
+},
+{
+"name": "São Miguel da Boa Vista",
+"slug": "sao-miguel-da-boa-vista",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/sao-miguel-da-boa-vista/"
+},
+{
+"name": "São Martinho",
+"slug": "sao-martinho",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/sao-martinho/"
+},
+{
+"name": "São Ludgero",
+"slug": "sao-ludgero",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/sao-ludgero/"
+},
+{
+"name": "São José do Cerrito",
+"slug": "sao-jose-do-cerrito",
+"country": "Бразилия",
+"url": "https://www.policiacientifica.sc.gov.br/postos-de-identificacao/sao-jose-do-cerrito/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "tef-canada-exam",
+"lang": "en",
+"h1": "TEF Canada exam registration in {city}",
+"place": "ILSC language school test centre in {city}",
+"service": "TEF Canada and TEFAQ exam",
+"release": "Registration is online on the ILSC Exams Hub. Each exam session has its own date and is booked separately.",
+"portal_url": "https://examshub.ilsc.com/tef-exam-montreal",
+"ru_office": "Языковая школа ILSC, центр экзамена TEF",
+"ru_service": "Экзамен по французскому TEF Canada и TEFAQ",
+"ru_client": "Иммигранты в Канаду и Квебек, которым нужен результат по французскому",
+"ru_scarcity": "Дефицит не проверен: 27.12.2026 ни одна январская дата ILSC не помечена занятой; школа лишь советует записываться раньше из-за высокого спроса. Косвенно: в Alliance Française Эдмонтона все 12 сессий января 2027 распроданы.",
+"ru_blockers": "Вход и правила о третьих лицах не указаны. Экзамен оплачивается при записи: до первого заказа решить, кто платит сбор. Страница Торонто: https://examshub.ilsc.com/?p=46186.",
+"profit": 2,
+"cities": [
+{
+"name": "Toronto",
+"slug": "toronto",
+"country": "Канада",
+"url": "https://examshub.ilsc.com/?p=46186"
+},
+{
+"name": "Montreal",
+"slug": "montreal",
+"country": "Канада",
+"url": "https://examshub.ilsc.com/tef-exam-montreal"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "dental-assistant-cpe-exam",
+"lang": "en",
+"h1": "Dental assistant CPE exam registration in {city}",
+"place": "NDAEB Clinical Practice Evaluation site in {city}",
+"service": "Clinical Practice Evaluation (CPE)",
+"release": "Applications are made online through the form of the National Dental Assisting Examining Board. The Board's website, as read in December 2026, says that capacity is limited and advises candidates to register early. A site stops taking candidates when its maximum is reached.",
+"portal_url": "https://ndaeb.ca/clinical-practice-evaluation/cpe-application-form/",
+"ru_office": "Национальный экзаменационный совет ассистентов стоматолога (NDAEB), площадка CPE",
+"ru_service": "Практический экзамен ассистента стоматолога (CPE)",
+"ru_client": "Ассистенты стоматолога, которым нужен сертификат NDAEB для работы в Канаде",
+"ru_scarcity": "NDAEB на действующей странице (декабрь 2026) пишет об ограниченных местах, приёме в порядке очереди и листе ожидания для тех, кому места не хватило. Какие площадки заполнялись и как быстро — неизвестно.",
+"ru_blockers": "Ближайшее окно: 4.01.2027 10:00 — 8.01.2027 16:30 по восточному времени. Оттава принимает заявки круглый год с выбором даты и времени. Возможно, нужен номер NDAEB ID. Правил о третьих лицах на страницах нет, справочник кандидата не читали — прочитать до первого заказа. Решить, кто платит сбор.",
+"profit": 3,
+"cities": [
+{
+"name": "Calgary",
+"slug": "calgary",
+"country": "Канада",
+"url": "https://ndaeb.ca/clinical-practice-evaluation/cpe-application-form/",
+"fact": "The Board set registration for the February and March 2027 weekends in Calgary to open on 4 January 2027 at 10:00 Eastern Time, first come, first served."
+},
+{
+"name": "Edmonton",
+"slug": "edmonton",
+"country": "Канада",
+"url": "https://ndaeb.ca/clinical-practice-evaluation/cpe-application-form/",
+"fact": "The Board set registration for the February and March 2027 weekends in Edmonton to open on 4 January 2027 at 10:00 Eastern Time, first come, first served."
+},
+{
+"name": "Regina",
+"slug": "regina",
+"country": "Канада",
+"url": "https://ndaeb.ca/clinical-practice-evaluation/cpe-application-form/",
+"fact": "The Board set registration for the February 2027 weekend in Regina to open on 4 January 2027 at 10:00 Eastern Time, first come, first served."
+},
+{
+"name": "Winnipeg",
+"slug": "winnipeg",
+"country": "Канада",
+"url": "https://ndaeb.ca/clinical-practice-evaluation/cpe-application-form/",
+"fact": "The Board set registration for the March 2027 weekend in Winnipeg to open on 4 January 2027 at 10:00 Eastern Time, first come, first served."
+},
+{
+"name": "Vancouver",
+"slug": "vancouver",
+"country": "Канада",
+"url": "https://ndaeb.ca/clinical-practice-evaluation/cpe-application-form/",
+"fact": "The Board set registration for the February 2027 weekend in Vancouver to open on 4 January 2027 at 10:00 Eastern Time, first come, first served."
+},
+{
+"name": "Surrey",
+"slug": "surrey",
+"country": "Канада",
+"url": "https://ndaeb.ca/clinical-practice-evaluation/cpe-application-form/",
+"fact": "The Board set registration for the February 2027 weekend in Surrey to open on 4 January 2027 at 10:00 Eastern Time, first come, first served."
+},
+{
+"name": "Halifax",
+"slug": "halifax",
+"country": "Канада",
+"url": "https://ndaeb.ca/clinical-practice-evaluation/cpe-application-form/",
+"fact": "The Board set registration for the February and March 2027 weekends in Halifax to open on 4 January 2027 at 10:00 Eastern Time, first come, first served."
+},
+{
+"name": "Ottawa",
+"slug": "ottawa",
+"country": "Канада",
+"url": "https://ndaeb.ca/clinical-practice-evaluation/cpe-application-form/",
+"fact": "In December 2026 the Board's website said that its Ottawa centre takes registrations throughout the year, with a choice of date and time."
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "hora-licencia-de-conducir",
+"lang": "es",
+"h1": "Hora para licencia de conducir en {city}",
+"place": "Dirección de Tránsito de la Municipalidad de {city}",
+"service": "Licencia de conducir",
+"release": "La hora para la licencia de conducir se solicita en línea, en el sitio de la municipalidad o en su sistema de reservas. Cada municipalidad abre sus propios cupos y fija sus requisitos.",
+"portal_url": "https://www.chileatiende.gob.cl/fichas/20592-licencias-de-conducir",
+"ru_office": "Муниципалитет, дорожный отдел (Dirección de Tránsito)",
+"ru_service": "Водительские права Чили: первые, продление, новая категория",
+"ru_client": "Жители коммун, которым нужны первые права или продление",
+"ru_scarcity": "Emol 17.01.2026: часы в муниципалитетах Чили часто уходят за минуты — это о стране, не о каждой коммуне. На месте подтверждено (декабрь 2026): Сан-Мигель — нет мест на первые права; Ло-Барнечеа — запись закрывается, когда часы кончились; Буин — предупреждение о высоком спросе. В остальных коммунах дефицит не проверен.",
+"ru_blockers": "Адрес записи у каждой коммуны свой (SMC, E-COM, STonline, ReservandoTuHora, свои сайты). Обычно вход по RUT, местами с датой рождения. Многие требуют проживания в коммуне. Ло-Барнечеа: прийти может только сам записанный по RUT; запись за другого не запрещена. Кильпуэ: онлайн — продление только прав, выданных там же. Кончали: онлайн — только продление своих прав и новая категория. Лампа: первые права — только жителям. Сан-Мигель: дефицит только на первые права. Кальдера: возможно, заявка, которую подтверждает сотрудник. Овалье: оплата при записи. E-COM и STonline у нас не открылись; ссылку Пукона подтвердить до первого заказа.",
+"profit": 4,
+"cities": [
+{
+"name": "La Cisterna",
+"slug": "la-cisterna",
+"country": "Чили",
+"url": "https://appl.smc.cl/LC/SolicitaHorasV3/muni/la_cisterna.aspx"
+},
+{
+"name": "Lo Espejo",
+"slug": "lo-espejo",
+"country": "Чили",
+"url": "https://appl.smc.cl/lc/SolicitaHorasV3/muni/lo_espejo.aspx"
+},
+{
+"name": "Tomé",
+"slug": "tome",
+"country": "Чили",
+"url": "https://appl.smc.cl/lc/solicitahoras/muni/tome.aspx"
+},
+{
+"name": "Buin",
+"slug": "buin",
+"country": "Чили",
+"url": "https://appl.smc.cl/LC/SolicitaHoras/muni/BUIN.aspx",
+"fact": "En diciembre de 2026 la página de reservas de Buin advertía de una alta demanda y pedía volver a intentarlo otro día."
+},
+{
+"name": "Quilpué",
+"slug": "quilpue",
+"country": "Чили",
+"url": "https://appl.smc.cl/LC/SolicitaHoras/muni/QUILPUE.aspx",
+"fact": "En Quilpué la reserva en línea es solo para renovar licencias otorgadas por la misma municipalidad."
+},
+{
+"name": "San Bernardo",
+"slug": "san-bernardo",
+"country": "Чили",
+"url": "https://appl.smc.cl/LC/SolicitaHoras/muni/SAN_BERNARDO.aspx"
+},
+{
+"name": "Osorno",
+"slug": "osorno",
+"country": "Чили",
+"url": "https://appl.smc.cl/LC/SolicitaHoras/muni/OSORNO.aspx"
+},
+{
+"name": "Peñaflor",
+"slug": "penaflor",
+"country": "Чили",
+"url": "https://ww16.e-com.cl/Pagos/LicenciasWeb_v4/?id=70"
+},
+{
+"name": "Pedro Aguirre Cerda",
+"slug": "pedro-aguirre-cerda",
+"country": "Чили",
+"url": "https://ww16.e-com.cl/Pagos/LicenciasWeb_v5/index.asp?id=55"
+},
+{
+"name": "Independencia",
+"slug": "independencia",
+"country": "Чили",
+"url": "https://ww6.e-com.cl/Pagos/LicenciasWeb_v4/?id=71"
+},
+{
+"name": "Pucón",
+"slug": "pucon",
+"country": "Чили",
+"url": "https://ww10.e-com.cl/Pagos/LicenciasWeb_v4/index.asp?id=24"
+},
+{
+"name": "La Pintana",
+"slug": "la-pintana",
+"country": "Чили",
+"url": "https://lapintana.reservandotuhora.cl/"
+},
+{
+"name": "Puerto Montt",
+"slug": "puerto-montt",
+"country": "Чили",
+"url": "https://sertex1.stonline.cl/Puerto_Montt/CuposAtencion/Formularios/usuario.aspx"
+},
+{
+"name": "Colina",
+"slug": "colina",
+"country": "Чили",
+"url": "https://www.colina.cl/agenda-tu-cita/",
+"fact": "En diciembre de 2026 la Municipalidad de Colina informaba que cada día abre nuevos cupos para fechas de entre 5 y 25 días más adelante y que las horas anuladas vuelven al calendario."
+},
+{
+"name": "Caldera",
+"slug": "caldera",
+"country": "Чили",
+"url": "https://caldera.cl/static/inicio-ditran",
+"source": "https://www.emol.com/noticias/Nacional/2026/01/17/1188829/licencia-conducir-chile-otros-paises.html"
+},
+{
+"name": "Huechuraba",
+"slug": "huechuraba",
+"country": "Чили",
+"url": "https://atencionalvecino.huechuraba.cl/transito/agendamiento",
+"fact": "En diciembre de 2026 el calendario de renovación de licencias de la Municipalidad de Huechuraba proyectaba cupos para los 14 días siguientes, que se pueden reservar una vez publicados.",
+"source": "https://atencionalvecino.huechuraba.cl/transito/agendamiento/renovacion-licencia"
+},
+{
+"name": "Ovalle",
+"slug": "ovalle",
+"country": "Чили",
+"url": "https://ww3.e-com.cl/Pagos/LicenciasWeb_v4/index.asp?id=89",
+"source": "https://www.emol.com/noticias/Nacional/2026/01/17/1188829/licencia-conducir-chile-otros-paises.html"
+},
+{
+"name": "Lo Barnechea",
+"slug": "lo-barnechea",
+"country": "Чили",
+"url": "https://lobarnechea.saltala.com/#/servicios/unit-277",
+"fact": "En diciembre de 2026 la Municipalidad de Lo Barnechea informaba que abre las horas cada semana, los martes a las 16:00 para primera licencia y los miércoles a las 16:00 para renovación, y que la agenda se cierra cuando se agotan.",
+"source": "https://lobarnechea.cl/vecinos/atencion-al-vecino/agenda-tu-hora/"
+},
+{
+"name": "Lampa",
+"slug": "lampa",
+"country": "Чили",
+"url": "https://transito.lampadigital.cl/",
+"fact": "En diciembre de 2026 la Municipalidad de Lampa informaba que abre las horas cada viernes a las 13:00 para la semana siguiente. La primera licencia se otorga solo a residentes de la comuna.",
+"source": "https://transito.lampadigital.cl/"
+},
+{
+"name": "San Miguel",
+"slug": "san-miguel",
+"country": "Чили",
+"url": "https://turnosanmiguel.ubq.cl/local/19",
+"fact": "A fines de diciembre de 2026 el calendario de la Municipalidad de San Miguel no mostraba cupos para la primera licencia e indicaba revisar los nuevos cupos de lunes a viernes a las 8:30.",
+"source": "https://www.emol.com/noticias/Nacional/2026/01/17/1188829/licencia-conducir-chile-otros-paises.html"
+},
+{
+"name": "Conchalí",
+"slug": "conchali",
+"country": "Чили",
+"url": "https://appl.smc.cl/LC/SolicitaHoras/muni/conchali.aspx",
+"fact": "En diciembre de 2026 la Municipalidad de Conchalí informaba que la reserva en línea, para renovar licencias de la comuna o agregar una clase, abre el primer miércoles de cada mes para el mes subsiguiente.",
+"source": "https://conchali.cl/licencias-de-conducir/"
+}
+],
+"since": "27.12.2026"
+},
+{
+"part": "overseas-licence-conversion-nz",
+"lang": "en",
+"h1": "Overseas driver licence conversion in {city}",
+"place": "AA driver licensing agent in {city}",
+"service": "Overseas driver licence conversion",
+"release": "Appointments to convert an overseas driver licence are booked online on the AA website. The NZ Transport Agency's page, as read in December 2026, says that booking is needed because of high demand.",
+"portal_url": "https://aadriverlicensingagent.simplybook.vip/v2/",
+"ru_office": "Агент по водительским правам AA (Новая Зеландия)",
+"ru_service": "Обмен иностранных водительских прав на новозеландские",
+"ru_client": "Приезжие в Новой Зеландии с иностранными правами",
+"ru_scarcity": "Живой календарь 27.12.2026: Куинстаун — ни одного свободного времени до 25.01.2027; Данидин — первая дата 25.01.2027; Керикери — свободных нет до 25.01.2027 (праздничное закрытие не исключено). Дорожное агентство NZTA пишет о высоком спросе.",
+"ru_blockers": "До выбора времени вход не нужен, последний шаг и условия записи не открывали. Правил о третьих лицах не видели. Окно записи — около 3–4 недель вперёд. Перечитать календарь после праздников.",
+"profit": 3,
+"cities": [
+{
+"name": "Queenstown",
+"slug": "queenstown",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/3",
+"fact": "In late December 2026 the AA booking calendar for Queenstown showed no free conversion appointment up to 25 January 2027.",
+"source": "https://www.nzta.govt.nz/driver-licences/agents/otago"
+},
+{
+"name": "Dunedin",
+"slug": "dunedin",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/21",
+"fact": "In late December 2026 the first free conversion appointment in the AA booking calendar for Dunedin was on 25 January 2027.",
+"source": "https://www.nzta.govt.nz/driver-licences/agents/otago"
+},
+{
+"name": "Kerikeri",
+"slug": "kerikeri",
+"country": "Новая Зеландия",
+"url": "https://aadriverlicensingagent.simplybook.vip/v2/#book/service/12",
+"fact": "In late December 2026 the AA booking calendar for Kerikeri showed no free conversion appointment up to 25 January 2027.",
+"source": "https://www.nzta.govt.nz/driver-licences/agents/northland"
+}
+],
+"since": "27.12.2026"
 }
 ]
