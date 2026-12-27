@@ -7305,6 +7305,186 @@
 "url": "/fr/toronto/visa-espagne/"
 }
 ],
+"tr_austria_ankara": [
+{
+"lang": "en",
+"url": "/en/ankara/austria-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/ankara/avusturya-vizesi/"
+}
+],
+"tr_austria_istanbul": [
+{
+"lang": "en",
+"url": "/en/istanbul/austria-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/istanbul/avusturya-vizesi/"
+}
+],
+"tr_austria_izmir": [
+{
+"lang": "en",
+"url": "/en/izmir/austria-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/izmir/avusturya-vizesi/"
+}
+],
+"tr_czech_ankara": [
+{
+"lang": "en",
+"url": "/en/ankara/czech-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/ankara/cekya-vizesi/"
+}
+],
+"tr_czech_istanbul": [
+{
+"lang": "en",
+"url": "/en/istanbul/czech-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/istanbul/cekya-vizesi/"
+}
+],
+"tr_czech_izmir": [
+{
+"lang": "en",
+"url": "/en/izmir/czech-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/izmir/cekya-vizesi/"
+}
+],
+"tr_greece_ankara": [
+{
+"lang": "en",
+"url": "/en/ankara/greece-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/ankara/yunanistan-vizesi/"
+}
+],
+"tr_greece_istanbul": [
+{
+"lang": "en",
+"url": "/en/istanbul/greece-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/istanbul/yunanistan-vizesi/"
+}
+],
+"tr_greece_izmir": [
+{
+"lang": "en",
+"url": "/en/izmir/greece-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/izmir/yunanistan-vizesi/"
+}
+],
+"tr_italy_ankara": [
+{
+"lang": "en",
+"url": "/en/ankara/italy-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/ankara/italya-vizesi/"
+}
+],
+"tr_italy_istanbul": [
+{
+"lang": "en",
+"url": "/en/istanbul/italy-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/istanbul/italya-vizesi/"
+}
+],
+"tr_italy_izmir": [
+{
+"lang": "en",
+"url": "/en/izmir/italy-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/izmir/italya-vizesi/"
+}
+],
+"tr_netherlands_ankara": [
+{
+"lang": "en",
+"url": "/en/ankara/netherlands-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/ankara/hollanda-vizesi/"
+}
+],
+"tr_netherlands_istanbul": [
+{
+"lang": "en",
+"url": "/en/istanbul/netherlands-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/istanbul/hollanda-vizesi/"
+}
+],
+"tr_netherlands_izmir": [
+{
+"lang": "en",
+"url": "/en/izmir/netherlands-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/izmir/hollanda-vizesi/"
+}
+],
+"tr_spain_ankara": [
+{
+"lang": "en",
+"url": "/en/ankara/spain-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/ankara/ispanya-vizesi/"
+}
+],
+"tr_spain_istanbul": [
+{
+"lang": "en",
+"url": "/en/istanbul/spain-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/istanbul/ispanya-vizesi/"
+}
+],
+"tr_spain_izmir": [
+{
+"lang": "en",
+"url": "/en/izmir/spain-visa/"
+},
+{
+"lang": "tr",
+"url": "/tr/izmir/ispanya-vizesi/"
+}
+],
 "usa_nomad": [
 {
 "lang": "en",
