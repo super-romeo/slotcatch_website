@@ -1,4 +1,4 @@
-"""lastmod.py: даты последней правки страниц из git — в _data/lastmod.json для sitemap.xml; языковые версии (одинаковый group) — в _data/versions.json.
+"""lastmod.py: даты последней правки страниц из git — в _data/lastmod/ для sitemap.xml; языковые версии (одинаковый group) — в _data/versions.json.
 
 Запускать после коммита страниц, перед публикацией. Страница без записи в git даты не получает.
 """
@@ -18,8 +18,14 @@ for line in log.splitlines():
     elif line and (W / line).exists():
         dates.setdefault("/" + line.removesuffix("index.html"), day)
 common = max(set(dates.values()), key=list(dates.values()).count)
-short = {"all": common, **{u: d for u, d in dates.items() if d != common}}  # all — день большинства страниц, остальные поимённо
-(W / "_data" / "lastmod.json").write_text(json.dumps(short, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
+PARTS = 8  # файл больше 200 КБ не проходит тест visa_bot_italy; часть — остаток от длины адреса, шаблон считает так же
+D = W / "_data" / "lastmod"
+D.mkdir(exist_ok=True)
+(W / "_data" / "lastmod.json").unlink(missing_ok=True)
+(D / "all.json").write_text(json.dumps({"day": common}) + "\n", encoding="utf-8", newline="\n")  # день большинства страниц, остальные поимённо
+for k in range(PARTS):
+    part = {u: d for u, d in dates.items() if d != common and len(u) % PARTS == k}
+    (D / f"d{k}.json").write_text(json.dumps(part, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8", newline="\n")
 groups = defaultdict(list)
 for f in sorted(W.rglob("index.html")):
     head = f.read_text(encoding="utf-8").split("\n---\n")[0]

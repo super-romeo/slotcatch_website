@@ -5,6 +5,6 @@ layout: null
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 {%- assign pages = site.html_pages | where_exp: "p", "p.mass" | sort: "url" %}
 {%- for p in pages %}{% if site.data.google_open contains p.group or site.data.google_open contains "all" %}{% continue %}{% endif %}
-  {% assign day = site.data.lastmod[p.url] | default: site.data.lastmod.all %}<url><loc>{{ site.url }}{{ p.url }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
+  {% assign k = p.url | size | modulo: 8 | prepend: "d" %}{% assign day = site.data.lastmod[k][p.url] | default: site.data.lastmod.all.day %}<url><loc>{{ site.url }}{{ p.url }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
 {%- endfor %}
 </urlset>
