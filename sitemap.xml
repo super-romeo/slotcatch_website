@@ -3,9 +3,10 @@ layout: null
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>{{ site.url }}/</loc></url>
-  <url><loc>{{ site.url }}/it/</loc></url>
-  <url><loc>{{ site.url }}/en/schengen-visa-appointments/</loc></url>
+{%- assign tops = "/,/it/,/en/schengen-visa-appointments/" | split: "," %}
+{%- for u in tops %}
+  {% assign k = u | size | modulo: 8 | prepend: "d" %}{% assign day = site.data.lastmod[k][u] | default: site.data.lastmod.all.day %}<url><loc>{{ site.url }}{{ u }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
+{%- endfor %}
 {%- assign directions = site.html_pages | where: "layout", "direction" | sort: "url" %}
 {%- for p in directions %}
 {%- if p.mass %}{% unless site.data.google_open contains p.group or site.data.google_open contains "all" %}{% continue %}{% endunless %}{% endif %}
