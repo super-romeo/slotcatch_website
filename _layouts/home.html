@@ -20,6 +20,19 @@ layout: base
 {%- endif %}{% endfor %}
 </ul>
 <p><a href="/en/schengen-visa-appointments/">Schengen visa appointments by city →</a></p>
+{%- comment %} Списки всех услуг по языкам — _tools/lists.py; best.yml — лучшие направления, страницами на английском {% endcomment %}
+<h2>{{ page.h_all }}</h2>
+<ul class="directions">
+{%- for l in site.data.languages %}{% assign code = l[0] %}{% assign a = site.data.lists.all[code] %}{% if a %}
+<li><a href="{{ a.url }}" lang="{{ l[0] }}">{{ a.title }}</a></li>
+{%- endif %}{% endfor %}
+</ul>
+<h2>{{ page.h_best }}</h2>
+<ul class="directions">
+{%- for b in site.data.best %}
+<li><a href="{{ b.url }}" lang="{{ b.lang }}">{{ b.h1 }}</a></li>
+{%- endfor %}
+</ul>
 <h2>{{ page.h_languages }}</h2>
 {%- for l in site.data.languages %}{% unless l[0] == page.lang %}
 {%- assign code = l[0] %}

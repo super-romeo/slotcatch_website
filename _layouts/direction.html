@@ -28,6 +28,12 @@ layout: base
 {% if page.law %}<p>{{ t.law }}</p>
 {% endif %}
 {{ content }}
+{%- comment %} Дорога к спискам: _data/lists.json пишет _tools/lists.py {% endcomment %}
+{%- assign way = page.url | split: "/" %}{% assign key = way[1] | append: "/" | append: way[3] %}
+{%- assign list = site.data.lists.services[key] %}{% assign code = way[1] %}{% assign every = site.data.lists.all[code] %}
+{%- if every %}
+<p>{% if list %}<a href="{{ list.url }}">{{ list.name }}</a><br>{% endif %}<a href="{{ every.url }}">{{ every.name }}</a></p>
+{%- endif %}
 <h2>{{ t.h_price }}</h2>
 <div class="card">{{ page.price | default: v.price | default: t.price }}</div>
 

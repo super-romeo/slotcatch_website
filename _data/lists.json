@@ -1,0 +1,2886 @@
+{
+"services": {
+"ar/austria-visa": {
+"url": "/ar/austria-visa/",
+"name": "موعد تأشيرة النمسا: جميع المدن"
+},
+"ar/belgium-visa": {
+"url": "/ar/belgium-visa/",
+"name": "موعد تأشيرة بلجيكا: جميع المدن"
+},
+"ar/bulgaria-visa": {
+"url": "/ar/bulgaria-visa/",
+"name": "موعد تأشيرة بلغاريا: جميع المدن"
+},
+"ar/croatia-visa": {
+"url": "/ar/croatia-visa/",
+"name": "موعد تأشيرة كرواتيا: جميع المدن"
+},
+"ar/czech-republic-visa": {
+"url": "/ar/czech-republic-visa/",
+"name": "موعد تأشيرة التشيك: جميع المدن"
+},
+"ar/denmark-visa": {
+"url": "/ar/denmark-visa/",
+"name": "موعد تأشيرة الدنمارك: جميع المدن"
+},
+"ar/finland-visa": {
+"url": "/ar/finland-visa/",
+"name": "موعد تأشيرة فنلندا: جميع المدن"
+},
+"ar/france-visa": {
+"url": "/ar/france-visa/",
+"name": "موعد تأشيرة فرنسا: جميع المدن"
+},
+"ar/germany-visa": {
+"url": "/ar/germany-visa/",
+"name": "موعد تأشيرة ألمانيا: جميع المدن"
+},
+"ar/greece-visa": {
+"url": "/ar/greece-visa/",
+"name": "موعد تأشيرة اليونان: جميع المدن"
+},
+"ar/hungary-visa": {
+"url": "/ar/hungary-visa/",
+"name": "موعد تأشيرة المجر: جميع المدن"
+},
+"ar/italy-visa": {
+"url": "/ar/italy-visa/",
+"name": "موعد تأشيرة إيطاليا: جميع المدن"
+},
+"ar/lithuania-visa": {
+"url": "/ar/lithuania-visa/",
+"name": "موعد تأشيرة ليتوانيا: جميع المدن"
+},
+"ar/malta-visa": {
+"url": "/ar/malta-visa/",
+"name": "موعد تأشيرة مالطا: جميع المدن"
+},
+"ar/mawid-jawaz-iraqi": {
+"url": "/ar/mawid-jawaz-iraqi/",
+"name": "حجز موعد الجواز الإلكتروني العراقي: جميع المدن"
+},
+"ar/mawid-jawaz-safar-masri": {
+"url": "/ar/mawid-jawaz-safar-masri/",
+"name": "حجز موعد جواز السفر المصري: جميع المدن"
+},
+"ar/mawid-jawaz-safar-suri": {
+"url": "/ar/mawid-jawaz-safar-suri/",
+"name": "موعد جواز السفر السوري: جميع المدن"
+},
+"ar/mawid-jawaz-sudani": {
+"url": "/ar/mawid-jawaz-sudani/",
+"name": "حجز موعد الجواز السوداني: جميع المدن"
+},
+"ar/mawid-jawaz-yamani": {
+"url": "/ar/mawid-jawaz-yamani/",
+"name": "حجز موعد جواز السفر اليمني: جميع المدن"
+},
+"ar/mawid-qunsuliya-iraqiya": {
+"url": "/ar/mawid-qunsuliya-iraqiya/",
+"name": "حجز موعد القنصلية العراقية: جميع المدن"
+},
+"ar/mawid-tashira-schengen": {
+"url": "/ar/mawid-tashira-schengen/",
+"name": "حجز موعد تأشيرة شنغن: جميع المدن"
+},
+"ar/netherlands-visa": {
+"url": "/ar/netherlands-visa/",
+"name": "موعد تأشيرة هولندا: جميع المدن"
+},
+"ar/norway-visa": {
+"url": "/ar/norway-visa/",
+"name": "موعد تأشيرة النرويج: جميع المدن"
+},
+"ar/passport": {
+"url": "/ar/passport/",
+"name": "موعد جواز السفر الإيطالي: جميع المدن"
+},
+"ar/poland-visa": {
+"url": "/ar/poland-visa/",
+"name": "موعد تأشيرة بولندا: جميع المدن"
+},
+"ar/portugal-visa": {
+"url": "/ar/portugal-visa/",
+"name": "موعد تأشيرة البرتغال: جميع المدن"
+},
+"ar/romania-visa": {
+"url": "/ar/romania-visa/",
+"name": "موعد تأشيرة رومانيا: جميع المدن"
+},
+"ar/slovenia-visa": {
+"url": "/ar/slovenia-visa/",
+"name": "موعد تأشيرة سلوفينيا: جميع المدن"
+},
+"ar/spain-visa": {
+"url": "/ar/spain-visa/",
+"name": "موعد تأشيرة إسبانيا: جميع المدن"
+},
+"ar/sweden-visa": {
+"url": "/ar/sweden-visa/",
+"name": "موعد تأشيرة السويد: جميع المدن"
+},
+"ar/switzerland-visa": {
+"url": "/ar/switzerland-visa/",
+"name": "موعد تأشيرة سويسرا: جميع المدن"
+},
+"ar/us-visa-interview": {
+"url": "/ar/us-visa-interview/",
+"name": "موعد مقابلة التأشيرة الأمريكية: جميع المدن"
+},
+"de/akteneinsicht-bauakten": {
+"url": "/de/akteneinsicht-bauakten/",
+"name": "Einsicht in Bauakten: alle Städte"
+},
+"de/anmeldung-eheschliessung-termin": {
+"url": "/de/anmeldung-eheschliessung-termin/",
+"name": "Termin zur Anmeldung der Eheschließung: alle Städte"
+},
+"de/aufenthaltstitel-abholen": {
+"url": "/de/aufenthaltstitel-abholen/",
+"name": "Aufenthaltstitel abholen: alle Städte"
+},
+"de/aufenthaltstitel-oesterreich-termin": {
+"url": "/de/aufenthaltstitel-oesterreich-termin/",
+"name": "Termin für den Aufenthaltstitel in Österreich: alle Städte"
+},
+"de/ausbildereignungspruefung": {
+"url": "/de/ausbildereignungspruefung/",
+"name": "Ausbildereignungsprüfung (AEVO): alle Städte"
+},
+"de/auslaenderbehoerde": {
+"url": "/de/auslaenderbehoerde/",
+"name": "Termin bei der Ausländerbehörde: alle Städte"
+},
+"de/bafoeg-termin": {
+"url": "/de/bafoeg-termin/",
+"name": "Termin beim BAföG-Amt: alle Städte"
+},
+"de/beratungshilfe-termin": {
+"url": "/de/beratungshilfe-termin/",
+"name": "Beratungshilfe Amtsgericht: alle Städte"
+},
+"de/besuchstermin-jva": {
+"url": "/de/besuchstermin-jva/",
+"name": "Besuchstermin JVA: alle Städte"
+},
+"de/betriebsanlagensprechtag-termin": {
+"url": "/de/betriebsanlagensprechtag-termin/",
+"name": "Termin zum Betriebsanlagensprechtag: alle Städte"
+},
+"de/beurkundung-jugendamt-termin": {
+"url": "/de/beurkundung-jugendamt-termin/",
+"name": "Beurkundung beim Jugendamt: alle Städte"
+},
+"de/bezirkshauptmannschaft-termin": {
+"url": "/de/bezirkshauptmannschaft-termin/",
+"name": "Termin bei der Bezirkshauptmannschaft: alle Städte"
+},
+"de/buergeramt": {
+"url": "/de/buergeramt/",
+"name": "Termin beim Bürgeramt: alle Städte"
+},
+"de/dele-pruefung": {
+"url": "/de/dele-pruefung/",
+"name": "DELE-Spanischprüfung: alle Städte"
+},
+"de/dermatologist-first-appointment": {
+"url": "/de/dermatologist-first-appointment/",
+"name": "Hautarzt-Termin für gesetzlich Versicherte: alle Städte"
+},
+"de/deutscher-reisepass": {
+"url": "/de/deutscher-reisepass-im-ausland/",
+"name": "Termin für den deutschen Reisepass im Ausland: alle Städte"
+},
+"de/einbuergerung": {
+"url": "/de/einbuergerung/",
+"name": "Termin zur Einbürgerung: alle Städte"
+},
+"de/einbuergerung-termin": {
+"url": "/de/einbuergerung-termin/",
+"name": "Termin für Einbürgerung und Staatsbürgerschaft: alle Städte"
+},
+"de/einbuergerungstest": {
+"url": "/de/einbuergerungstest/",
+"name": "Einbürgerungstest: alle Städte"
+},
+"de/einbuergerungstest-termin": {
+"url": "/de/einbuergerungstest-termin/",
+"name": "Termin zur Anmeldung zum Einbürgerungstest: alle Städte"
+},
+"de/elterngeldstelle-termin": {
+"url": "/de/elterngeldstelle-termin/",
+"name": "Termin bei der Elterngeldstelle: alle Städte"
+},
+"de/endocrinologist-first-appointment": {
+"url": "/de/endocrinologist-first-appointment/",
+"name": "Endokrinologen-Termin für gesetzlich Versicherte: alle Städte"
+},
+"de/erbausschlagung-termin": {
+"url": "/de/erbausschlagung-termin/",
+"name": "Erbausschlagung beim Amtsgericht: alle Städte"
+},
+"de/fachkundepruefung-gueterkraftverkehr": {
+"url": "/de/fachkundepruefung-gueterkraftverkehr/",
+"name": "Fachkundeprüfung Güterkraftverkehr: alle Städte"
+},
+"de/fachkundepruefung-omnibusverkehr": {
+"url": "/de/fachkundepruefung-omnibusverkehr/",
+"name": "Fachkundeprüfung Omnibusverkehr: alle Städte"
+},
+"de/fachkundepruefung-taxi-mietwagen": {
+"url": "/de/fachkundepruefung-taxi-mietwagen/",
+"name": "Fachkundeprüfung Taxi und Mietwagen: alle Städte"
+},
+"de/fide-test-anmeldung": {
+"url": "/de/fide-test-anmeldung/",
+"name": "Anmeldung zum fide-Test: alle Städte"
+},
+"de/fuehrerschein-umschreibung": {
+"url": "/de/fuehrerschein-umschreibung/",
+"name": "Ausländischen Führerschein umschreiben: alle Städte"
+},
+"de/fuehrerscheinstelle": {
+"url": "/de/fuehrerscheinstelle/",
+"name": "Termin bei der Führerscheinstelle: alle Städte"
+},
+"de/fuehrerscheinumtausch-termin": {
+"url": "/de/fuehrerscheinumtausch-termin/",
+"name": "Termin zum Führerscheinumtausch: alle Städte"
+},
+"de/gefahrgutbeauftragtenpruefung": {
+"url": "/de/gefahrgutbeauftragtenpruefung/",
+"name": "Gefahrgutbeauftragtenprüfung: alle Städte"
+},
+"de/gesundheitsamt-termin": {
+"url": "/de/gesundheitsamt-termin/",
+"name": "Termin beim Gesundheitsamt: alle Städte"
+},
+"de/gesundheitsberatung-prostschg-termin": {
+"url": "/de/gesundheitsberatung-prostschg-termin/",
+"name": "Gesundheitsberatung nach ProstSchG: alle Städte"
+},
+"de/gesundheitszeugnis-termin": {
+"url": "/de/gesundheitszeugnis-termin/",
+"name": "Gesundheitszeugnis: alle Städte"
+},
+"de/gewerbeanmeldung-termin": {
+"url": "/de/gewerbeanmeldung-termin/",
+"name": "Gewerbeanmeldung: alle Städte"
+},
+"de/goethe-zertifikat-pruefung": {
+"url": "/de/goethe-zertifikat-pruefung/",
+"name": "Prüfung zum Goethe-Zertifikat: alle Städte"
+},
+"de/gynaecologist-first-appointment": {
+"url": "/de/gynaecologist-first-appointment/",
+"name": "Frauenarzt-Termin für gesetzlich Versicherte: alle Städte"
+},
+"de/id-austria-finanzamt": {
+"url": "/de/id-austria-finanzamt/",
+"name": "ID Austria Termin beim Finanzamt: alle Städte"
+},
+"de/id-austria-polizei": {
+"url": "/de/id-austria-polizei/",
+"name": "ID Austria Termin bei der Polizei: alle Städte"
+},
+"de/impftermin-gesundheitsamt": {
+"url": "/de/impftermin-gesundheitsamt/",
+"name": "Impftermin bei der Bezirkshauptmannschaft: alle Städte"
+},
+"de/jagdschein-waffenbesitzkarte-termin": {
+"url": "/de/jagdschein-waffenbesitzkarte-termin/",
+"name": "Termin für Jagdschein und Waffenbesitzkarte: alle Städte"
+},
+"de/jobcenter-termin": {
+"url": "/de/jobcenter-termin/",
+"name": "Termin beim Jobcenter: alle Städte"
+},
+"de/kfz-zulassung": {
+"url": "/de/kfz-zulassung/",
+"name": "Termin bei der Kfz-Zulassungsstelle: alle Städte"
+},
+"de/kfz-zulassung-termin": {
+"url": "/de/kfz-zulassung-termin/",
+"name": "Termin zur Kfz-Zulassung: alle Städte"
+},
+"de/kirchenaustritt-termin": {
+"url": "/de/kirchenaustritt-termin/",
+"name": "Termin für den Kirchenaustritt: alle Städte"
+},
+"de/konventionsreisepass-fremdenpass-termin": {
+"url": "/de/konventionsreisepass-fremdenpass-termin/",
+"name": "Termin für Konventionsreisepass und Fremdenpass: alle Städte"
+},
+"de/oeif-integrationspruefung-b1": {
+"url": "/de/oeif-integrationspruefung-b1/",
+"name": "ÖIF Integrationsprüfung B1: alle Städte"
+},
+"de/oesterreichischer-reisepass": {
+"url": "/de/oesterreichischer-reisepass/",
+"name": "Termin für den österreichischen Reisepass: alle Städte"
+},
+"de/praktische-fuehrerpruefung": {
+"url": "/de/praktische-fuehrerpruefung/",
+"name": "Praktische Führerprüfung: alle Städte"
+},
+"de/pruefung-zertifizierter-verwalter": {
+"url": "/de/pruefung-zertifizierter-verwalter/",
+"name": "Prüfung zertifizierter Verwalter: alle Städte"
+},
+"de/psychiatrist-first-appointment": {
+"url": "/de/psychiatrist-first-appointment/",
+"name": "Psychiater-Termin für gesetzlich Versicherte: alle Städte"
+},
+"de/reisepass": {
+"url": "/de/reisepass/",
+"name": "Termin für den italienischen Pass: alle Städte"
+},
+"de/reisepass-personalausweis-oesterreich": {
+"url": "/de/reisepass-personalausweis-oesterreich/",
+"name": "Termin für Reisepass und Personalausweis in Österreich: alle Städte"
+},
+"de/rentenantrag-termin": {
+"url": "/de/rentenantrag-termin/",
+"name": "Termin für den Rentenantrag: alle Städte"
+},
+"de/sachkenntnispruefung-freiverkaeufliche-arzneimittel": {
+"url": "/de/sachkenntnispruefung-freiverkaeufliche-arzneimittel/",
+"name": "Prüfung freiverkäufliche Arzneimittel: alle Städte"
+},
+"de/sachkundepruefung-34a": {
+"url": "/de/sachkundepruefung-34a/",
+"name": "Sachkundeprüfung § 34a: alle Städte"
+},
+"de/sachkundepruefung-34d": {
+"url": "/de/sachkundepruefung-34d/",
+"name": "Sachkundeprüfung § 34d Versicherung: alle Städte"
+},
+"de/sachkundepruefung-34f": {
+"url": "/de/sachkundepruefung-34f/",
+"name": "Sachkundeprüfung § 34f Finanzanlagen: alle Städte"
+},
+"de/sachkundepruefung-34i": {
+"url": "/de/sachkundepruefung-34i/",
+"name": "Sachkundeprüfung § 34i Immobiliardarlehen: alle Städte"
+},
+"de/schweizer-pass": {
+"url": "/de/schweizer-pass/",
+"name": "Termin für den Schweizer Pass: alle Städte"
+},
+"de/sozialamt-termin": {
+"url": "/de/sozialamt-termin/",
+"name": "Termin beim Sozialamt: alle Städte"
+},
+"de/staatliche-fischerpruefung-bayern": {
+"url": "/de/staatliche-fischerpruefung-bayern/",
+"name": "Staatliche Fischerprüfung in Bayern: alle Städte"
+},
+"de/taxilenkerpruefung": {
+"url": "/de/taxilenkerpruefung/",
+"name": "Anmeldung zur Taxilenkerprüfung: alle Städte"
+},
+"de/telc-pruefung": {
+"url": "/de/telc-pruefung/",
+"name": "Telc Deutsch Prüfung: alle Städte"
+},
+"de/termin-ordnungsamt": {
+"url": "/de/termin-ordnungsamt/",
+"name": "Termin beim Ordnungsamt: alle Städte"
+},
+"de/termin-standesamt": {
+"url": "/de/termin-standesamt/",
+"name": "Termin beim Standesamt: alle Städte"
+},
+"de/test-leben-in-deutschland": {
+"url": "/de/test-leben-in-deutschland/",
+"name": "Test Leben in Deutschland: alle Städte"
+},
+"de/testament-rueckgabe-termin": {
+"url": "/de/testament-rueckgabe-termin/",
+"name": "Testament beim Amtsgericht zurückholen: alle Städte"
+},
+"de/theoriepruefung-fuehrerausweis": {
+"url": "/de/theoriepruefung-fuehrerausweis/",
+"name": "Theorieprüfung Führerausweis: alle Städte"
+},
+"de/trautermin-standesamt": {
+"url": "/de/trautermin-standesamt/",
+"name": "Trautermin im Standesamt reservieren: alle Städte"
+},
+"de/trauung-standesamt": {
+"url": "/de/trauung-standesamt/",
+"name": "Standesamtliche Trauung: alle Städte"
+},
+"de/unterrichtung-34a": {
+"url": "/de/unterrichtung-34a/",
+"name": "Unterrichtung § 34a Bewachungsgewerbe: alle Städte"
+},
+"de/unterrichtung-34a-bewachungsgewerbe": {
+"url": "/de/unterrichtung-34a-bewachungsgewerbe/",
+"name": "Unterrichtung im Bewachungsgewerbe nach § 34a: alle Städte"
+},
+"de/vaterschaftsanerkennung-termin": {
+"url": "/de/vaterschaftsanerkennung-termin/",
+"name": "Termin zur Vaterschaftsanerkennung: alle Städte"
+},
+"de/verpflichtungserklaerung-termin": {
+"url": "/de/verpflichtungserklaerung-termin/",
+"name": "Verpflichtungserklärung: alle Städte"
+},
+"de/wohngeld-termin": {
+"url": "/de/wohngeld-termin/",
+"name": "Wohngeld beantragen: alle Städte"
+},
+"en/aadhaar-appointment": {
+"url": "/en/aadhaar-appointment/",
+"name": "Aadhaar appointment: all cities"
+},
+"en/alabama-driver-license": {
+"url": "/en/alabama-driver-license/",
+"name": "Alabama driver license appointment: all cities"
+},
+"en/albanian-passport": {
+"url": "/en/albanian-passport/",
+"name": "Albanian passport appointment: all cities"
+},
+"en/armenian-passport": {
+"url": "/en/armenian-passport-abroad/",
+"name": "Armenian passport appointments abroad: all cities"
+},
+"en/australian-passport": {
+"url": "/en/australian-passport/",
+"name": "Australian passport appointment: all cities"
+},
+"en/austria-residence-permit": {
+"url": "/en/austria-residence-permit/",
+"name": "Austria residence permit appointment: all cities"
+},
+"en/austria-settlement-permit-without-employment": {
+"url": "/en/austria-settlement-permit-without-employment/",
+"name": "Austria settlement permit appointment: all cities"
+},
+"en/austria-visa": {
+"url": "/en/austria-visa/",
+"name": "Austria visa appointment: all cities"
+},
+"en/azerbaijani-passport": {
+"url": "/en/azerbaijani-passport/",
+"name": "Azerbaijani passport appointment: all cities"
+},
+"en/bangladeshi-passport": {
+"url": "/en/bangladeshi-passport/",
+"name": "Bangladeshi e-passport appointment: all cities"
+},
+"en/bangladeshi-passport-in-bangladesh": {
+"url": "/en/bangladeshi-passport-in-bangladesh/",
+"name": "E-passport appointment in Bangladesh: all cities"
+},
+"en/belgian-passport": {
+"url": "/en/belgian-passport/",
+"name": "Belgian passport appointment: all cities"
+},
+"en/belgium-visa": {
+"url": "/en/belgium-visa/",
+"name": "Belgium visa appointment: all cities"
+},
+"en/birth-death-registration-appointment": {
+"url": "/en/birth-death-registration-appointment/",
+"name": "Birth or death registration appointment: all cities"
+},
+"en/birth-registration-appointment": {
+"url": "/en/birth-registration-appointment/",
+"name": "Birth registration appointment: all cities"
+},
+"en/borgerservice-appointment": {
+"url": "/en/borgerservice-appointment/",
+"name": "Borgerservice appointment in Denmark: all cities"
+},
+"en/brazil-migrant-card-crnm": {
+"url": "/en/brazil-migrant-card-crnm/",
+"name": "CRNM appointment at the Federal Police: all cities"
+},
+"en/brazilian-passport": {
+"url": "/en/brazilian-passport/",
+"name": "Brazilian passport appointment: all cities"
+},
+"en/british-marriage-affirmation": {
+"url": "/en/british-marriage-affirmation/",
+"name": "British marriage affirmation appointment: all cities"
+},
+"en/brp-registration": {
+"url": "/en/brp-registration/",
+"name": "BRP registration and BSN appointment: all cities"
+},
+"en/bulgaria-long-stay-visa": {
+"url": "/en/bulgaria-long-stay-visa/",
+"name": "Bulgaria long-stay D visa appointment: all cities"
+},
+"en/bulgaria-visa": {
+"url": "/en/bulgaria-visa/",
+"name": "Bulgaria visa appointment: all cities"
+},
+"en/bulgarian-passport": {
+"url": "/en/bulgarian-passport/",
+"name": "Bulgarian passport appointment: all cities"
+},
+"en/bupa-visa-medical": {
+"url": "/en/bupa-visa-medical/",
+"name": "Bupa visa medical appointment: all cities"
+},
+"en/canada-visa-biometrics": {
+"url": "/en/canada-visa-biometrics/",
+"name": "Canada visa biometrics appointment: all cities"
+},
+"en/canadian-consular-appointment": {
+"url": "/en/canadian-consular-appointment/",
+"name": "Canadian consular appointment: all cities"
+},
+"en/canadian-notarial-services": {
+"url": "/en/canadian-notarial-services/",
+"name": "Canadian notarial services appointment: all cities"
+},
+"en/canadian-passport": {
+"url": "/en/canadian-passport/",
+"name": "Canadian passport appointment: all cities"
+},
+"en/celpip-test": {
+"url": "/en/celpip-test/",
+"name": "CELPIP test date: all cities"
+},
+"en/cent-s-test": {
+"url": "/en/cent-s-test/",
+"name": "CEnT-S admission test booking: all cities"
+},
+"en/ciple-exam": {
+"url": "/en/ciple-exam/",
+"name": "CIPLE and CAPLE Portuguese exam registration: all cities"
+},
+"en/citizenship": {
+"url": "/en/citizenship/",
+"name": "Italian citizenship appointment: all cities"
+},
+"en/citizenship-children": {
+"url": "/en/citizenship-children/",
+"name": "Italian citizenship for children appointment: all cities"
+},
+"en/civil-marriage-ceremony-appointment": {
+"url": "/en/civil-marriage-ceremony-appointment/",
+"name": "Civil wedding ceremony appointment: all cities"
+},
+"en/colombia-visa-registration": {
+"url": "/en/colombia-visa-registration/",
+"name": "Colombian visa registration appointment: all cities"
+},
+"en/colorado-dmv-appointment": {
+"url": "/en/colorado-dmv-appointment/",
+"name": "Colorado DMV appointment: all cities"
+},
+"en/croatia-residence-permit": {
+"url": "/en/croatia-residence-permit/",
+"name": "Croatia residence and work permit appointment: all cities"
+},
+"en/croatia-visa": {
+"url": "/en/croatia-visa/",
+"name": "Croatia visa appointment: all cities"
+},
+"en/croatian-passport": {
+"url": "/en/croatian-passport/",
+"name": "Croatian passport appointment: all cities"
+},
+"en/cyprus-visa": {
+"url": "/en/cyprus-visa/",
+"name": "Cyprus visa appointment: all cities"
+},
+"en/czech-building-office": {
+"url": "/en/czech-building-office/",
+"name": "Czech building office appointment: all cities"
+},
+"en/czech-driving-licence": {
+"url": "/en/czech-driving-licence/",
+"name": "Czech driving licence appointment: all cities"
+},
+"en/czech-id-card": {
+"url": "/en/czech-id-card/",
+"name": "Czech ID card appointment: all cities"
+},
+"en/czech-language-exam": {
+"url": "/en/czech-language-exam/",
+"name": "Czech language exam (CCE): all cities"
+},
+"en/czech-long-term-visa": {
+"url": "/en/czech-long-term-visa/",
+"name": "Czech Long-Term Visa Appointment: all cities"
+},
+"en/czech-passport-in-czechia": {
+"url": "/en/czech-passport-in-czechia/",
+"name": "Czech passport appointment: all cities"
+},
+"en/czech-republic-visa": {
+"url": "/en/czech-republic-visa/",
+"name": "Czech Republic visa appointment: all cities"
+},
+"en/czech-residence-permit-office": {
+"url": "/en/czech-residence-permit-office/",
+"name": "Czech residence permit appointment: all cities"
+},
+"en/czech-trade-licence": {
+"url": "/en/czech-trade-licence/",
+"name": "Czech trade licence appointment: all cities"
+},
+"en/czech-vehicle-registration": {
+"url": "/en/czech-vehicle-registration/",
+"name": "Czech vehicle registration appointment: all cities"
+},
+"en/czech-visa": {
+"url": "/en/czech-visa/",
+"name": "Czech visa appointment: all cities"
+},
+"en/danish-language-citizenship-test": {
+"url": "/en/danish-language-citizenship-test/",
+"name": "Danish language or citizenship test: all cities"
+},
+"en/danish-passport": {
+"url": "/en/danish-passport/",
+"name": "Danish passport appointment: all cities"
+},
+"en/declaration-of-value": {
+"url": "/en/declaration-of-value/",
+"name": "Italian declaration of value (DoV) appointment: all cities"
+},
+"en/deed-registration-slot-odisha": {
+"url": "/en/deed-registration-slot-odisha/",
+"name": "Deed registration slot booking in Odisha: all cities"
+},
+"en/delaware-dmv-road-test": {
+"url": "/en/delaware-dmv-road-test/",
+"name": "Delaware DMV road test: all cities"
+},
+"en/dele-exam": {
+"url": "/en/dele-exam/",
+"name": "DELE Spanish exam: all cities"
+},
+"en/delf-dalf-exam": {
+"url": "/en/delf-dalf-exam/",
+"name": "DELF and DALF exam registration: all cities"
+},
+"en/delf-exam": {
+"url": "/en/delf-exam/",
+"name": "DELF exam registration: all cities"
+},
+"en/denmark-residence-permit": {
+"url": "/en/denmark-residence-permit/",
+"name": "Danish residence permit appointment: all cities"
+},
+"en/denmark-visa": {
+"url": "/en/denmark-visa/",
+"name": "Denmark visa appointment: all cities"
+},
+"en/dental-assistant-cpe-exam": {
+"url": "/en/dental-assistant-cpe-exam/",
+"name": "Dental assistant CPE exam registration: all cities"
+},
+"en/dmv-appointment": {
+"url": "/en/dmv-appointment/",
+"name": "DMV and MVC appointment (Hawaii, New Jersey): all cities"
+},
+"en/document-legalization": {
+"url": "/en/document-legalization/",
+"name": "Document legalization appointment: all cities"
+},
+"en/dol-appointment": {
+"url": "/en/dol-appointment/",
+"name": "Washington DOL appointment: all cities"
+},
+"en/driver-theory-test": {
+"url": "/en/driver-theory-test/",
+"name": "Driver theory test booking: all cities"
+},
+"en/drivetest-booking": {
+"url": "/en/drivetest-booking/",
+"name": "G2 and G road test booking: all cities"
+},
+"en/drivetest-g2-g-road-test": {
+"url": "/en/drivetest-g2-g-road-test/",
+"name": "G2 and G road test appointment: all cities"
+},
+"en/driving-licence-booking": {
+"url": "/en/driving-licence-booking/",
+"name": "Driving test booking in Australia: all cities"
+},
+"en/driving-licence-test-slot": {
+"url": "/en/driving-licence-test-slot/",
+"name": "Driving licence test slot in India: all cities"
+},
+"en/dutch-mvv-visa": {
+"url": "/en/dutch-mvv-visa/",
+"name": "Dutch MVV visa appointment: all cities"
+},
+"en/dutch-passport": {
+"url": "/en/dutch-passport/",
+"name": "Dutch passport appointment: all cities"
+},
+"en/empadronamiento-registration": {
+"url": "/en/empadronamiento-registration/",
+"name": "Empadronamiento appointment: all cities"
+},
+"en/estonia-d-visa": {
+"url": "/en/estonia-d-visa/",
+"name": "Estonian long-stay D visa appointment: all cities"
+},
+"en/estonia-driving-licence-appointment": {
+"url": "/en/estonia-driving-licence-appointment/",
+"name": "Estonian driving licence appointment: all cities"
+},
+"en/estonia-vehicle-inspection": {
+"url": "/en/estonia-vehicle-inspection/",
+"name": "Estonian vehicle pre-registration inspection: all cities"
+},
+"en/estonia-visa": {
+"url": "/en/estonia-visa/",
+"name": "Estonia visa appointment: all cities"
+},
+"en/estonian-id-card": {
+"url": "/en/estonian-id-card/",
+"name": "Estonian ID card and passport appointment: all cities"
+},
+"en/estonian-passport": {
+"url": "/en/estonian-passport/",
+"name": "Estonian passport appointment: all cities"
+},
+"en/estonian-residence-permit": {
+"url": "/en/estonian-residence-permit/",
+"name": "Estonian residence permit appointment: all cities"
+},
+"en/ethiopian-passport": {
+"url": "/en/ethiopian-passport/",
+"name": "Ethiopian passport appointment: all cities"
+},
+"en/family-visa": {
+"url": "/en/family-visa/",
+"name": "Italian family visa appointment: all cities"
+},
+"en/finland-residence-permit": {
+"url": "/en/finland-residence-permit/",
+"name": "Finland residence permit appointment: all cities"
+},
+"en/finland-visa": {
+"url": "/en/finland-visa/",
+"name": "Finland visa appointment: all cities"
+},
+"en/finnish-passport": {
+"url": "/en/finnish-passport/",
+"name": "Finnish passport appointment: all cities"
+},
+"en/foreign-licence-conversion-japan": {
+"url": "/en/foreign-licence-conversion-japan/",
+"name": "Foreign driving licence conversion: all cities"
+},
+"en/foreigners-office-residence-permit": {
+"url": "/en/foreigners-office-residence-permit/",
+"name": "Ausländerbehörde residence permit appointment: all cities"
+},
+"en/france-visa": {
+"url": "/en/france-visa/",
+"name": "France visa appointment: all cities"
+},
+"en/georgian-passport": {
+"url": "/en/georgian-passport/",
+"name": "Georgian passport appointment: all cities"
+},
+"en/german-citizenship-test": {
+"url": "/en/german-citizenship-test/",
+"name": "German citizenship test: all cities"
+},
+"en/germany-national-visa": {
+"url": "/en/germany-national-visa/",
+"name": "Germany national visa appointment: all cities"
+},
+"en/germany-visa": {
+"url": "/en/germany-visa/",
+"name": "Germany visa appointment: all cities"
+},
+"en/global-entry-interview": {
+"url": "/en/global-entry-interview/",
+"name": "Global Entry interview appointment: all cities"
+},
+"en/goethe-exam-india": {
+"url": "/en/goethe-exam-india/",
+"name": "Goethe exam registration: all cities"
+},
+"en/greece-visa": {
+"url": "/en/greece-visa/",
+"name": "Greece visa appointment: all cities"
+},
+"en/greek-language-certificate-exam": {
+"url": "/en/greek-language-certificate-exam/",
+"name": "Greek language certificate exam: all cities"
+},
+"en/greek-passport": {
+"url": "/en/greek-passport/",
+"name": "Greek passport appointment: all cities"
+},
+"en/hawaii-county-road-test": {
+"url": "/en/hawaii-county-road-test/",
+"name": "Hawaii County road test: all cities"
+},
+"en/home-affairs-smart-id-passport": {
+"url": "/en/home-affairs-smart-id-passport/",
+"name": "Home Affairs ID and passport appointment: all cities"
+},
+"en/hsk-exam": {
+"url": "/en/hsk-exam/",
+"name": "HSK exam registration: all cities"
+},
+"en/hungarian-passport": {
+"url": "/en/hungarian-passport-abroad/",
+"name": "Hungarian passport appointments abroad: all cities"
+},
+"en/hungary-long-stay-visa": {
+"url": "/en/hungary-long-stay-visa/",
+"name": "Hungary long-stay visa appointment: all cities"
+},
+"en/hungary-residence-permit": {
+"url": "/en/hungary-residence-permit/",
+"name": "Hungarian residence permit appointment: all cities"
+},
+"en/hungary-visa": {
+"url": "/en/hungary-visa/",
+"name": "Hungary visa appointment: all cities"
+},
+"en/icbc-road-test": {
+"url": "/en/icbc-road-test/",
+"name": "ICBC road test appointment: all cities"
+},
+"en/iceland-notary-appointment": {
+"url": "/en/iceland-notary-appointment/",
+"name": "Notary appointment in Iceland: all cities"
+},
+"en/iceland-visa": {
+"url": "/en/iceland-visa/",
+"name": "Iceland visa appointment: all cities"
+},
+"en/icelandic-passport": {
+"url": "/en/icelandic-passport/",
+"name": "Icelandic passport appointment: all cities"
+},
+"en/id-card": {
+"url": "/en/id-card/",
+"name": "Italian ID card (CIE) appointment: all cities"
+},
+"en/illinois-dmv-appointment": {
+"url": "/en/illinois-dmv-appointment/",
+"name": "Illinois DMV appointment: all cities"
+},
+"en/indian-consular-services": {
+"url": "/en/indian-consular-services/",
+"name": "Indian consular services appointment: all cities"
+},
+"en/indian-passport": {
+"url": "/en/indian-passport/",
+"name": "Indian passport appointment: all cities"
+},
+"en/indian-visa": {
+"url": "/en/indian-visa/",
+"name": "Indian visa appointment: all cities"
+},
+"en/indonesian-passport": {
+"url": "/en/indonesian-passport/",
+"name": "Indonesian passport appointment: all cities"
+},
+"en/inm-residence-card-appointment": {
+"url": "/en/inm-residence-card-appointment/",
+"name": "INM residence card appointment: all cities"
+},
+"en/iom-visa-medical": {
+"url": "/en/iom-visa-medical/",
+"name": "IOM visa medical and TB test: all cities"
+},
+"en/iranian-consular-services": {
+"url": "/en/iranian-consular-services/",
+"name": "Iranian consulate appointment: all cities"
+},
+"en/iraqi-passport": {
+"url": "/en/iraqi-passport/",
+"name": "Iraqi passport and ID card appointment: all cities"
+},
+"en/ireland-visa": {
+"url": "/en/ireland-visa/",
+"name": "Ireland visa appointment: all cities"
+},
+"en/irish-passport": {
+"url": "/en/irish-passport/",
+"name": "Urgent Irish passport appointment: all cities"
+},
+"en/israeli-passport": {
+"url": "/en/israeli-passport/",
+"name": "Israeli passport appointment: all cities"
+},
+"en/italian-b1-citizenship-exam": {
+"url": "/en/italian-b1-citizenship-exam/",
+"name": "Italian B1 citizenship exam registration: all cities"
+},
+"en/italy-visa": {
+"url": "/en/italy-visa/",
+"name": "Italy visa appointment: all cities"
+},
+"en/jamaican-passport": {
+"url": "/en/jamaican-passport/",
+"name": "Jamaican passport appointment: all cities"
+},
+"en/japan-driving-licence-renewal": {
+"url": "/en/japan-driving-licence-renewal/",
+"name": "Japanese driving licence renewal booking: all cities"
+},
+"en/japan-practical-driving-test": {
+"url": "/en/japan-practical-driving-test/",
+"name": "Japanese practical driving test booking: all cities"
+},
+"en/japan-visa": {
+"url": "/en/japan-visa/",
+"name": "Japan visa appointment: all cities"
+},
+"en/japan-visa-appointment-philippines": {
+"url": "/en/japan-visa-appointment-philippines/",
+"name": "Japan visa appointment in the Philippines: all cities"
+},
+"en/japan-written-driving-test": {
+"url": "/en/japan-written-driving-test/",
+"name": "Japanese driving licence written test booking: all cities"
+},
+"en/japanese-driving-licence-written-test": {
+"url": "/en/japanese-driving-licence-written-test/",
+"name": "Japanese driving licence written test: all cities"
+},
+"en/japanese-licence-conversion": {
+"url": "/en/japanese-licence-conversion/",
+"name": "Foreign driving licence conversion appointment: all cities"
+},
+"en/japanese-passport": {
+"url": "/en/japanese-passport/",
+"name": "Japanese passport appointment: all cities"
+},
+"en/jft-basic-test": {
+"url": "/en/jft-basic-test/",
+"name": "JFT-Basic test booking: all cities"
+},
+"en/jlpt-exam": {
+"url": "/en/jlpt-exam/",
+"name": "JLPT exam registration: all cities"
+},
+"en/jlpt-registration-australia": {
+"url": "/en/jlpt-registration-australia/",
+"name": "JLPT registration in Australia: all cities"
+},
+"en/jlpt-registration-usa": {
+"url": "/en/jlpt-registration-usa/",
+"name": "JLPT registration in the USA: all cities"
+},
+"en/jpn-malaysia-appointment": {
+"url": "/en/jpn-malaysia-appointment/",
+"name": "JPN appointment for MyKad: all cities"
+},
+"en/kedarnath-helicopter-booking": {
+"url": "/en/kedarnath-helicopter-booking/",
+"name": "Kedarnath helicopter booking: all cities"
+},
+"en/kentucky-driving-test": {
+"url": "/en/kentucky-driving-test/",
+"name": "Kentucky driving test appointment: all cities"
+},
+"en/kenyan-consular-services": {
+"url": "/en/kenyan-consular-services/",
+"name": "Kenyan consular appointment: all cities"
+},
+"en/kenyan-passport": {
+"url": "/en/kenyan-passport/",
+"name": "Kenyan passport appointment: all cities"
+},
+"en/kenyan-passport-in-kenya": {
+"url": "/en/kenyan-passport-in-kenya/",
+"name": "Kenyan passport biometrics appointment: all cities"
+},
+"en/kiip-test-korea": {
+"url": "/en/kiip-test-korea/",
+"name": "KIIP test registration: all cities"
+},
+"en/korea-immigration-office": {
+"url": "/en/korea-immigration-office/",
+"name": "Korea immigration office appointment: all cities"
+},
+"en/korea-visa": {
+"url": "/en/korea-visa/",
+"name": "South Korea visa appointment: all cities"
+},
+"en/korean-consulate-visiting-day": {
+"url": "/en/korean-consulate-visiting-day/",
+"name": "Korean consulate visiting day: all cities"
+},
+"en/korean-passport": {
+"url": "/en/korean-passport/",
+"name": "Korean passport appointment: all cities"
+},
+"en/kosovo-passport": {
+"url": "/en/kosovo-passport/",
+"name": "Kosovo passport and ID card appointment: all cities"
+},
+"en/latvia-driving-test": {
+"url": "/en/latvia-driving-test/",
+"name": "Latvian driving test appointment: all cities"
+},
+"en/latvia-vehicle-registration": {
+"url": "/en/latvia-vehicle-registration/",
+"name": "Latvian vehicle registration appointment: all cities"
+},
+"en/latvia-visa": {
+"url": "/en/latvia-visa/",
+"name": "Latvia visa appointment: all cities"
+},
+"en/latvian-passport": {
+"url": "/en/latvian-passport/",
+"name": "Latvian passport appointment: all cities"
+},
+"en/latvian-passport-in-latvia": {
+"url": "/en/latvian-passport-in-latvia/",
+"name": "Latvian passport and eID card appointment: all cities"
+},
+"en/lebanese-passport": {
+"url": "/en/lebanese-passport/",
+"name": "Lebanese passport appointment: all cities"
+},
+"en/lithuania-migration-department-foreigners": {
+"url": "/en/lithuania-migration-department-foreigners/",
+"name": "Lithuanian Migration Department appointment: all cities"
+},
+"en/lithuania-visa": {
+"url": "/en/lithuania-visa/",
+"name": "Lithuania visa appointment: all cities"
+},
+"en/lithuanian-passport": {
+"url": "/en/lithuanian-passport/",
+"name": "Lithuanian passport appointment: all cities"
+},
+"en/lithuanian-passport-in-lithuania": {
+"url": "/en/lithuanian-passport-in-lithuania/",
+"name": "Lithuanian passport and ID card appointment: all cities"
+},
+"en/lithuanian-residence-permit": {
+"url": "/en/lithuanian-residence-permit/",
+"name": "Lithuanian residence permit and D visa appointment: all cities"
+},
+"en/lorry-bus-driving-test-northern-ireland": {
+"url": "/en/lorry-bus-driving-test-northern-ireland/",
+"name": "Lorry and bus driving test booking: all cities"
+},
+"en/luxembourg-visa": {
+"url": "/en/luxembourg-visa/",
+"name": "Luxembourg visa appointment: all cities"
+},
+"en/m-paspor-passport-appointment": {
+"url": "/en/m-paspor-passport-appointment/",
+"name": "M-Paspor passport appointment: all cities"
+},
+"en/malaysian-passport": {
+"url": "/en/malaysian-passport/",
+"name": "Malaysian passport appointment: all cities"
+},
+"en/malta-eu-residence-document": {
+"url": "/en/malta-eu-residence-document/",
+"name": "Residence document appointment for EU nationals: all cities"
+},
+"en/malta-residence-permit": {
+"url": "/en/malta-residence-permit/",
+"name": "Malta residence permit appointment: all cities"
+},
+"en/malta-visa": {
+"url": "/en/malta-visa/",
+"name": "Malta visa appointment: all cities"
+},
+"en/maltese-passport": {
+"url": "/en/maltese-passport/",
+"name": "Maltese passport appointment: all cities"
+},
+"en/marriage-license-appointment": {
+"url": "/en/marriage-license-appointment/",
+"name": "Marriage license appointment: all cities"
+},
+"en/massachusetts-road-test": {
+"url": "/en/massachusetts-road-test/",
+"name": "Massachusetts road test appointment: all cities"
+},
+"en/mexico-visa": {
+"url": "/en/mexico-visa/",
+"name": "Mexican visa appointment: all cities"
+},
+"en/migri-residence-permit": {
+"url": "/en/migri-residence-permit/",
+"name": "Migri residence permit appointment: all cities"
+},
+"en/mofa-pakistan-attestation": {
+"url": "/en/mofa-pakistan-attestation/",
+"name": "MOFA attestation and apostille appointment: all cities"
+},
+"en/moldovan-passport": {
+"url": "/en/moldovan-passport-abroad/",
+"name": "Moldovan passport appointments abroad: all cities"
+},
+"en/mot-test-northern-ireland": {
+"url": "/en/mot-test-northern-ireland/",
+"name": "MOT test appointment: all cities"
+},
+"en/motorcycle-module-1-test": {
+"url": "/en/motorcycle-module-1-test/",
+"name": "Motorcycle Module 1 test booking: all cities"
+},
+"en/motorcycle-test-northern-ireland": {
+"url": "/en/motorcycle-test-northern-ireland/",
+"name": "Practical motorcycle test: all cities"
+},
+"en/mrcs-part-b-osce": {
+"url": "/en/mrcs-part-b-osce/",
+"name": "MRCS Part B OSCE: all cities"
+},
+"en/mup-id-card-appointment": {
+"url": "/en/mup-id-card-appointment/",
+"name": "MUP ID card and passport appointment: all cities"
+},
+"en/my-number-card-appointment": {
+"url": "/en/my-number-card-appointment/",
+"name": "My Number card appointment: all cities"
+},
+"en/naati-certified-provisional-interpreter-test": {
+"url": "/en/naati-certified-provisional-interpreter-test/",
+"name": "NAATI Certified Provisional Interpreter test: all cities"
+},
+"en/nadra-nicop-appointment": {
+"url": "/en/nadra-nicop-appointment/",
+"name": "NADRA card and NICOP appointment: all cities"
+},
+"en/national-visa": {
+"url": "/en/national-visa/",
+"name": "Italian national visa (D) appointment: all cities"
+},
+"en/nc-dmv-appointment": {
+"url": "/en/nc-dmv-appointment/",
+"name": "NC DMV appointment: all cities"
+},
+"en/nclex-exam": {
+"url": "/en/nclex-exam/",
+"name": "NCLEX exam appointment: all cities"
+},
+"en/nct-test": {
+"url": "/en/nct-test/",
+"name": "NCT test appointment: all cities"
+},
+"en/ndls-driving-licence-appointment": {
+"url": "/en/ndls-driving-licence-appointment/",
+"name": "NDLS driving licence appointment: all cities"
+},
+"en/nepal-driving-licence": {
+"url": "/en/nepal-driving-licence/",
+"name": "Nepal driving licence appointment: all cities"
+},
+"en/nepali-passport": {
+"url": "/en/nepali-passport/",
+"name": "Nepali passport appointment: all cities"
+},
+"en/netherlands-residence-endorsement-sticker": {
+"url": "/en/netherlands-residence-endorsement-sticker/",
+"name": "IND residence endorsement sticker appointment: all cities"
+},
+"en/netherlands-return-visa": {
+"url": "/en/netherlands-return-visa/",
+"name": "Netherlands return visa appointment: all cities"
+},
+"en/netherlands-visa": {
+"url": "/en/netherlands-visa/",
+"name": "Netherlands visa appointment: all cities"
+},
+"en/new-rupiah-banknotes-exchange": {
+"url": "/en/new-rupiah-banknotes-exchange/",
+"name": "New rupiah banknote exchange booking: all cities"
+},
+"en/new-zealand-visa": {
+"url": "/en/new-zealand-visa/",
+"name": "New Zealand visa appointment: all cities"
+},
+"en/nmc-osce-exam": {
+"url": "/en/nmc-osce-exam/",
+"name": "NMC OSCE exam booking: all cities"
+},
+"en/norskproven-exam": {
+"url": "/en/norskproven-exam/",
+"name": "Norskprøven registration: all cities"
+},
+"en/norway-residence-permit": {
+"url": "/en/norway-residence-permit/",
+"name": "Norway residence permit appointment: all cities"
+},
+"en/norway-residence-permit-police": {
+"url": "/en/norway-residence-permit-police/",
+"name": "Norwegian residence permit police appointment: all cities"
+},
+"en/norway-tax-office-id-check": {
+"url": "/en/norway-tax-office-id-check/",
+"name": "Norway tax office ID check appointment: all cities"
+},
+"en/norway-visa": {
+"url": "/en/norway-visa/",
+"name": "Norway visa appointment: all cities"
+},
+"en/norwegian-citizenship-test": {
+"url": "/en/norwegian-citizenship-test/",
+"name": "Norwegian citizenship test: all cities"
+},
+"en/norwegian-passport": {
+"url": "/en/norwegian-passport/",
+"name": "Norwegian passport appointment: all cities"
+},
+"en/norwegian-passport-in-norway": {
+"url": "/en/norwegian-passport-in-norway/",
+"name": "Norwegian passport and ID card appointment: all cities"
+},
+"en/notice-of-marriage": {
+"url": "/en/notice-of-marriage/",
+"name": "Marriage notification appointment: all cities"
+},
+"en/nz-overseas-licence-conversion": {
+"url": "/en/nz-overseas-licence-conversion/",
+"name": "Overseas licence conversion: all cities"
+},
+"en/oahu-road-test": {
+"url": "/en/oahu-road-test/",
+"name": "Oahu road test appointment: all cities"
+},
+"en/oci-card": {
+"url": "/en/oci-card/",
+"name": "OCI card appointment: all cities"
+},
+"en/oregon-dmv-appointment": {
+"url": "/en/oregon-dmv-appointment/",
+"name": "Oregon DMV appointment: all cities"
+},
+"en/oregon-dmv-drive-test": {
+"url": "/en/oregon-dmv-drive-test/",
+"name": "Oregon DMV drive test appointment: all cities"
+},
+"en/osd-exam": {
+"url": "/en/osd-exam/",
+"name": "ÖSD German exam registration: all cities"
+},
+"en/overseas-driver-licence-transfer": {
+"url": "/en/overseas-driver-licence-transfer/",
+"name": "Overseas driver licence transfer appointment: all cities"
+},
+"en/overseas-licence-conversion-nz": {
+"url": "/en/overseas-licence-conversion-nz/",
+"name": "Overseas driver licence conversion: all cities"
+},
+"en/pakistani-consular-appointment": {
+"url": "/en/pakistani-consular-appointment/",
+"name": "Pakistani consular appointment: all cities"
+},
+"en/pakistani-passport": {
+"url": "/en/pakistani-passport/",
+"name": "Pakistani passport appointment: all cities"
+},
+"en/pakistani-passport-nicop-appointment": {
+"url": "/en/pakistani-passport-nicop-appointment/",
+"name": "Pakistani passport and NICOP appointment (Jeddah, Houston, Bradford): all cities"
+},
+"en/passport": {
+"url": "/en/passport/",
+"name": "Italian passport appointment: all cities"
+},
+"en/passport-appointment-psk": {
+"url": "/en/passport-appointment-psk/",
+"name": "Passport Seva Kendra appointment: all cities"
+},
+"en/passport-service-canada": {
+"url": "/en/passport-service-canada/",
+"name": "Passport appointment at Service Canada: all cities"
+},
+"en/pet-quarantine-space": {
+"url": "/en/pet-quarantine-space/",
+"name": "Dog and cat quarantine space booking: all cities"
+},
+"en/physiotherapy-council-written-assessment": {
+"url": "/en/physiotherapy-council-written-assessment/",
+"name": "Physiotherapy written assessment: all cities"
+},
+"en/pica-appointment": {
+"url": "/en/pica-appointment/",
+"name": "PICA appointment: all cities"
+},
+"en/poland-national-visa": {
+"url": "/en/poland-national-visa/",
+"name": "Poland national visa (type D) appointment: all cities"
+},
+"en/poland-tax-office-appointment": {
+"url": "/en/poland-tax-office-appointment/",
+"name": "Polish tax office appointment: all cities"
+},
+"en/poland-vehicle-registration": {
+"url": "/en/poland-vehicle-registration/",
+"name": "Polish vehicle registration appointment: all cities"
+},
+"en/poland-visa": {
+"url": "/en/poland-visa/",
+"name": "Poland visa appointment: all cities"
+},
+"en/poland-zus-appointment": {
+"url": "/en/poland-zus-appointment/",
+"name": "ZUS appointment: all cities"
+},
+"en/polish-b1-state-exam": {
+"url": "/en/polish-b1-state-exam/",
+"name": "Polish B1 state exam registration: all cities"
+},
+"en/polish-passport": {
+"url": "/en/polish-passport-abroad/",
+"name": "Polish passport appointments abroad: all cities"
+},
+"en/polish-passport-in-poland": {
+"url": "/en/polish-passport-in-poland/",
+"name": "Polish passport appointment in Poland: all cities"
+},
+"en/portugal-visa": {
+"url": "/en/portugal-visa/",
+"name": "Portugal visa appointment: all cities"
+},
+"en/practical-driving-assessment-wa": {
+"url": "/en/practical-driving-assessment-wa/",
+"name": "Practical driving assessment booking: all cities"
+},
+"en/practical-driving-test": {
+"url": "/en/practical-driving-test/",
+"name": "Practical driving test appointment: all cities"
+},
+"en/practical-driving-test-nz": {
+"url": "/en/practical-driving-test-nz/",
+"name": "Practical driving test booking: all cities"
+},
+"en/practical-driving-test-qld": {
+"url": "/en/practical-driving-test-qld/",
+"name": "Q-SAFE practical driving test booking: all cities"
+},
+"en/prison-visit": {
+"url": "/en/prison-visit/",
+"name": "Prison visit booking: all cities"
+},
+"en/prison-visit-california": {
+"url": "/en/prison-visit-california/",
+"name": "California prison visit appointment: all cities"
+},
+"en/prison-visit-massachusetts": {
+"url": "/en/prison-visit-massachusetts/",
+"name": "Massachusetts prison visit appointment: all cities"
+},
+"en/prison-visit-northern-ireland": {
+"url": "/en/prison-visit-northern-ireland/",
+"name": "Northern Ireland prison visit booking: all cities"
+},
+"en/prison-visit-pennsylvania": {
+"url": "/en/prison-visit-pennsylvania/",
+"name": "Pennsylvania state prison (SCI) visit appointment: all cities"
+},
+"en/prison-visit-texas": {
+"url": "/en/prison-visit-texas/",
+"name": "TDCJ prison visit appointment: all cities"
+},
+"en/prison-visit-virginia": {
+"url": "/en/prison-visit-virginia/",
+"name": "Virginia prison visit appointment: all cities"
+},
+"en/prison-visit-western-australia": {
+"url": "/en/prison-visit-western-australia/",
+"name": "Western Australia prison visit booking: all cities"
+},
+"en/property-registration-slot": {
+"url": "/en/property-registration-slot/",
+"name": "Property registration appointment: all cities"
+},
+"en/property-registration-slot-telangana": {
+"url": "/en/property-registration-slot-telangana/",
+"name": "Property registration slot: all cities"
+},
+"en/property-registration-token-tamil-nadu": {
+"url": "/en/property-registration-token-tamil-nadu/",
+"name": "Property registration token: all cities"
+},
+"en/puspakom-inspection-appointment": {
+"url": "/en/puspakom-inspection-appointment/",
+"name": "PUSPAKOM inspection appointment: all cities"
+},
+"en/rni-registration-bsn": {
+"url": "/en/rni-registration-bsn/",
+"name": "RNI registration appointment for a BSN: all cities"
+},
+"en/road-test-alberta": {
+"url": "/en/road-test-alberta/",
+"name": "Alberta Class 5 road test: all cities"
+},
+"en/road-test-manitoba": {
+"url": "/en/road-test-manitoba/",
+"name": "Manitoba Class 5 road test: all cities"
+},
+"en/road-test-newfoundland-labrador": {
+"url": "/en/road-test-newfoundland-labrador/",
+"name": "Newfoundland and Labrador road test appointment: all cities"
+},
+"en/road-test-nova-scotia": {
+"url": "/en/road-test-nova-scotia/",
+"name": "Nova Scotia road test appointment: all cities"
+},
+"en/road-test-saskatchewan": {
+"url": "/en/road-test-saskatchewan/",
+"name": "SGI road test in Saskatchewan: all cities"
+},
+"en/romania-rar-appointment": {
+"url": "/en/romania-rar-appointment/",
+"name": "RAR vehicle appointment: all cities"
+},
+"en/romania-visa": {
+"url": "/en/romania-visa/",
+"name": "Romania visa appointment: all cities"
+},
+"en/romanian-driving-licence": {
+"url": "/en/romanian-driving-licence/",
+"name": "Romanian driving licence appointment: all cities"
+},
+"en/romanian-id-card": {
+"url": "/en/romanian-id-card/",
+"name": "Romanian electronic ID card appointment: all cities"
+},
+"en/romanian-passport": {
+"url": "/en/romanian-passport/",
+"name": "Romanian passport appointment abroad: all cities"
+},
+"en/romanian-passport-in-romania": {
+"url": "/en/romanian-passport-in-romania/",
+"name": "Romanian passport appointment in Romania: all cities"
+},
+"en/russian-passport": {
+"url": "/en/russian-passport/",
+"name": "Russian passport appointment: all cities"
+},
+"en/rwanda-driving-test": {
+"url": "/en/rwanda-driving-test/",
+"name": "Rwanda driving test booking: all cities"
+},
+"en/sc-dmv-road-test": {
+"url": "/en/sc-dmv-road-test/",
+"name": "SC DMV road test appointment: all cities"
+},
+"en/schengen-visa": {
+"url": "/en/schengen-visa/",
+"name": "Italian Schengen visa appointment: all cities"
+},
+"en/schengen-visa-appointment": {
+"url": "/en/schengen-visa-appointment/",
+"name": "Schengen visa appointment: all cities"
+},
+"en/schengen-visa-appointment-nigeria": {
+"url": "/en/schengen-visa-appointment-nigeria/",
+"name": "Schengen visa appointment in Nigeria: all cities"
+},
+"en/serbian-passport": {
+"url": "/en/serbian-passport-abroad/",
+"name": "Serbian passport appointments abroad: all cities"
+},
+"en/sexual-health-clinic": {
+"url": "/en/sexual-health-clinic/",
+"name": "Sexual health clinic appointment: all cities"
+},
+"en/singapore-visa": {
+"url": "/en/singapore-visa/",
+"name": "Singapore visa appointment: all cities"
+},
+"en/siri-biometrics-appointment": {
+"url": "/en/siri-biometrics-appointment/",
+"name": "SIRI biometrics appointment: all cities"
+},
+"en/slovak-driving-licence": {
+"url": "/en/slovak-driving-licence/",
+"name": "Slovak driving licence appointment: all cities"
+},
+"en/slovak-id-card-passport": {
+"url": "/en/slovak-id-card-passport/",
+"name": "Slovak ID card and passport appointment: all cities"
+},
+"en/slovakia-foreign-police-residence": {
+"url": "/en/slovakia-foreign-police-residence/",
+"name": "Slovak Foreign Police appointment: all cities"
+},
+"en/slovakia-visa": {
+"url": "/en/slovakia-visa/",
+"name": "Slovakia visa appointment: all cities"
+},
+"en/slovene-language-exam": {
+"url": "/en/slovene-language-exam/",
+"name": "Slovene language exam A2-B1: all cities"
+},
+"en/slovenia-administrative-unit": {
+"url": "/en/slovenia-administrative-unit/",
+"name": "Slovenian administrative unit appointment: all cities"
+},
+"en/slovenia-residence-permit": {
+"url": "/en/slovenia-residence-permit/",
+"name": "Slovenia residence permit appointment: all cities"
+},
+"en/slovenia-vehicle-registration": {
+"url": "/en/slovenia-vehicle-registration/",
+"name": "Slovenian vehicle registration appointment: all cities"
+},
+"en/slovenia-visa": {
+"url": "/en/slovenia-visa/",
+"name": "Slovenia visa appointment: all cities"
+},
+"en/slovenian-passport": {
+"url": "/en/slovenian-passport/",
+"name": "Slovenian passport appointment: all cities"
+},
+"en/south-africa-driving-licence-renewal": {
+"url": "/en/south-africa-driving-licence-renewal/",
+"name": "South African driving licence renewal booking: all cities"
+},
+"en/south-africa-driving-licence-test": {
+"url": "/en/south-africa-driving-licence-test/",
+"name": "South African driving licence test booking: all cities"
+},
+"en/south-africa-visa": {
+"url": "/en/south-africa-visa/",
+"name": "South Africa visa appointment: all cities"
+},
+"en/south-africa-visa-renewal": {
+"url": "/en/south-africa-visa-renewal/",
+"name": "South African Visa Renewal Appointment: all cities"
+},
+"en/south-african-passport": {
+"url": "/en/south-african-passport/",
+"name": "South African passport appointment: all cities"
+},
+"en/south-dakota-driver-license": {
+"url": "/en/south-dakota-driver-license/",
+"name": "South Dakota driver license appointment: all cities"
+},
+"en/spain-national-visa": {
+"url": "/en/spain-national-visa/",
+"name": "Spain national visa appointment: all cities"
+},
+"en/spain-visa": {
+"url": "/en/spain-visa/",
+"name": "Spain visa appointment: all cities"
+},
+"en/spanish-citizenship-oath": {
+"url": "/en/spanish-citizenship-oath/",
+"name": "Spanish citizenship oath: all cities"
+},
+"en/sqe2-oral-assessment": {
+"url": "/en/sqe2-oral-assessment/",
+"name": "SQE2 oral assessment booking: all cities"
+},
+"en/sri-lanka-document-attestation": {
+"url": "/en/sri-lanka-document-attestation/",
+"name": "Document attestation appointment in Sri Lanka: all cities"
+},
+"en/sri-lanka-motor-traffic-appointment": {
+"url": "/en/sri-lanka-motor-traffic-appointment/",
+"name": "Department of Motor Traffic appointment: all cities"
+},
+"en/sri-lankan-passport": {
+"url": "/en/sri-lankan-passport/",
+"name": "Sri Lankan passport appointment: all cities"
+},
+"en/sri-lankan-passport-in-sri-lanka": {
+"url": "/en/sri-lankan-passport-in-sri-lanka/",
+"name": "Sri Lankan passport appointment in Sri Lanka: all cities"
+},
+"en/ssw-agriculture-test": {
+"url": "/en/ssw-agriculture-test/",
+"name": "SSW agriculture test: all cities"
+},
+"en/ssw-automobile-repair-test": {
+"url": "/en/ssw-automobile-repair-test/",
+"name": "SSW automobile repair test: all cities"
+},
+"en/ssw-construction-test": {
+"url": "/en/ssw-construction-test/",
+"name": "SSW construction test: all cities"
+},
+"en/ssw-fishery-aquaculture-test": {
+"url": "/en/ssw-fishery-aquaculture-test/",
+"name": "SSW fishery and aquaculture test: all cities"
+},
+"en/ssw-food-manufacturing-test": {
+"url": "/en/ssw-food-manufacturing-test/",
+"name": "SSW food and beverage manufacturing test: all cities"
+},
+"en/ssw-hotel-accommodation-test": {
+"url": "/en/ssw-hotel-accommodation-test/",
+"name": "SSW hotel and accommodation test: all cities"
+},
+"en/ssw-nursing-care-test": {
+"url": "/en/ssw-nursing-care-test/",
+"name": "SSW nursing care test (Kaigo) booking: all cities"
+},
+"en/study-visa": {
+"url": "/en/study-visa/",
+"name": "Italian study visa appointment: all cities"
+},
+"en/sweden-identity-check-appointment": {
+"url": "/en/sweden-identity-check-appointment/",
+"name": "Identity check appointment for Sweden: all cities"
+},
+"en/sweden-nurse-knowledge-test": {
+"url": "/en/sweden-nurse-knowledge-test/",
+"name": "Swedish knowledge test for nurses: all cities"
+},
+"en/sweden-residence-permit": {
+"url": "/en/sweden-residence-permit/",
+"name": "Sweden residence permit appointment: all cities"
+},
+"en/sweden-visa": {
+"url": "/en/sweden-visa/",
+"name": "Sweden visa appointment: all cities"
+},
+"en/swedish-passport": {
+"url": "/en/swedish-passport/",
+"name": "Swedish passport appointment: all cities"
+},
+"en/switzerland-visa": {
+"url": "/en/switzerland-visa/",
+"name": "Switzerland visa appointment: all cities"
+},
+"en/tcf-canada-exam": {
+"url": "/en/tcf-canada-exam/",
+"name": "TCF Canada exam registration: all cities"
+},
+"en/tcf-french-exam": {
+"url": "/en/tcf-french-exam/",
+"name": "TCF French exam registration: all cities"
+},
+"en/tef-canada-exam": {
+"url": "/en/tef-canada-exam/",
+"name": "TEF Canada exam registration: all cities"
+},
+"en/telc-b2-exam": {
+"url": "/en/telc-b2-exam/",
+"name": "telc Deutsch exam registration: all cities"
+},
+"en/testas-exam": {
+"url": "/en/testas-exam/",
+"name": "TestAS exam registration: all cities"
+},
+"en/testdaf-exam": {
+"url": "/en/testdaf-exam/",
+"name": "TestDaF exam registration: all cities"
+},
+"en/texas-dps-driving-test": {
+"url": "/en/texas-dps-driving-test/",
+"name": "Texas DPS driving test appointment: all cities"
+},
+"en/texas-driver-license": {
+"url": "/en/texas-driver-license/",
+"name": "Texas DPS driver license appointment: all cities"
+},
+"en/thai-passport": {
+"url": "/en/thai-passport/",
+"name": "Thai passport appointment: all cities"
+},
+"en/thai-passport-in-thailand": {
+"url": "/en/thai-passport-in-thailand/",
+"name": "Thai passport appointment in Thailand: all cities"
+},
+"en/tisus-test": {
+"url": "/en/tisus-test/",
+"name": "Tisus Swedish language test: all cities"
+},
+"en/topik-exam": {
+"url": "/en/topik-exam/",
+"name": "TOPIK exam registration: all cities"
+},
+"en/trinidad-passport": {
+"url": "/en/trinidad-passport/",
+"name": "Trinidad and Tobago passport appointment: all cities"
+},
+"en/truck-driving-test-georgia": {
+"url": "/en/truck-driving-test-georgia/",
+"name": "Truck driving test in Georgia (country): all cities"
+},
+"en/turkish-consulate-appointment": {
+"url": "/en/turkish-consulate-appointment/",
+"name": "Turkish consular appointment: all cities"
+},
+"en/ugandan-passport": {
+"url": "/en/ugandan-passport/",
+"name": "Ugandan passport appointment: all cities"
+},
+"en/uk-visa": {
+"url": "/en/uk-visa/",
+"name": "UK visa appointment: all cities"
+},
+"en/uk-visa-tb-test": {
+"url": "/en/uk-visa-tb-test/",
+"name": "TB test for a UK visa: all cities"
+},
+"en/ukrainian-passport-in-ukraine": {
+"url": "/en/ukrainian-passport-in-ukraine/",
+"name": "Ukrainian passport appointment: all cities"
+},
+"en/us-notary": {
+"url": "/en/us-notary/",
+"name": "US embassy notary appointment: all cities"
+},
+"en/us-passport": {
+"url": "/en/us-passport/",
+"name": "US passport appointment: all cities"
+},
+"en/us-passport-agency": {
+"url": "/en/us-passport-agency/",
+"name": "Urgent US passport appointment: all cities"
+},
+"en/us-visa-interview": {
+"url": "/en/us-visa-interview/",
+"name": "US visa interview appointment: all cities"
+},
+"en/vietnamese-passport": {
+"url": "/en/vietnamese-passport/",
+"name": "Vietnamese passport appointment: all cities"
+},
+"en/virginia-dmv-road-test": {
+"url": "/en/virginia-dmv-road-test/",
+"name": "Virginia DMV road test appointment: all cities"
+},
+"en/visa": {
+"url": "/en/visa/",
+"name": "Italian visa appointment: all cities"
+},
+"en/washington-dol-driving-test": {
+"url": "/en/washington-dol-driving-test/",
+"name": "Washington DOL driving test appointment: all cities"
+},
+"en/wi-dmv-road-test": {
+"url": "/en/wi-dmv-road-test/",
+"name": "Wisconsin DMV road test appointment: all cities"
+},
+"en/yaelnet-test": {
+"url": "/en/yaelnet-test/",
+"name": "YAELNET Hebrew test registration: all cities"
+},
+"en/yellow-fever-vaccination": {
+"url": "/en/yellow-fever-vaccination/",
+"name": "Yellow fever vaccination appointment: all cities"
+},
+"en/yki-foreign-language-test": {
+"url": "/en/yki-foreign-language-test/",
+"name": "YKI foreign language test: all cities"
+},
+"en/yki-swedish-test": {
+"url": "/en/yki-swedish-test/",
+"name": "YKI Swedish language test: all cities"
+},
+"en/yki-test": {
+"url": "/en/yki-test/",
+"name": "YKI Finnish test registration: all cities"
+},
+"en/yki-test-advanced-level": {
+"url": "/en/yki-test-advanced-level/",
+"name": "YKI Finnish test, advanced level: all cities"
+},
+"en/yki-test-basic-level": {
+"url": "/en/yki-test-basic-level/",
+"name": "YKI Finnish test, basic level: all cities"
+},
+"en/zimbabwean-passport": {
+"url": "/en/zimbabwean-passport/",
+"name": "Zimbabwean passport appointment: all cities"
+},
+"es/agenda-cedula-identidad-uruguaya": {
+"url": "/es/agenda-cedula-identidad-uruguaya/",
+"name": "Agenda para la cédula de identidad uruguaya: todas las ciudades"
+},
+"es/agenda-licencia-de-conducir-uruguay": {
+"url": "/es/agenda-licencia-de-conducir-uruguay/",
+"name": "Agenda para licencia de conducir en Uruguay: todas las ciudades"
+},
+"es/cita-agencia-tributaria": {
+"url": "/es/cita-agencia-tributaria/",
+"name": "Cita previa en la Agencia Tributaria: todas las ciudades"
+},
+"es/cita-apostilla-justicia": {
+"url": "/es/cita-apostilla-justicia/",
+"name": "Cita para la apostilla de La Haya: todas las ciudades"
+},
+"es/cita-cedula-dominicana": {
+"url": "/es/cita-cedula-dominicana/",
+"name": "Cita para la nueva cédula dominicana: todas las ciudades"
+},
+"es/cita-certificado-movimientos-migratorios": {
+"url": "/es/cita-certificado-movimientos-migratorios/",
+"name": "Cita para certificado de movimientos migratorios: todas las ciudades"
+},
+"es/cita-cesco": {
+"url": "/es/cita-cesco/",
+"name": "Cita en el CESCO: todas las ciudades"
+},
+"es/cita-credencial-ine": {
+"url": "/es/cita-credencial-ine/",
+"name": "Cita para la credencial del INE: todas las ciudades"
+},
+"es/cita-crnm-policia-federal": {
+"url": "/es/cita-crnm-policia-federal/",
+"name": "Cita en la Policía Federal para CRNM: todas las ciudades"
+},
+"es/cita-curp-biometrica": {
+"url": "/es/cita-curp-biometrica/",
+"name": "Cita para la CURP biométrica: todas las ciudades"
+},
+"es/cita-dimex": {
+"url": "/es/cita-dimex/",
+"name": "Cita para DIMEX: todas las ciudades"
+},
+"es/cita-duplicado-ppt": {
+"url": "/es/cita-duplicado-ppt/",
+"name": "Cita para duplicado del PPT: todas las ciudades"
+},
+"es/cita-empadronamiento": {
+"url": "/es/cita-empadronamiento/",
+"name": "Cita para el empadronamiento: todas las ciudades"
+},
+"es/cita-licencia-de-conducir-panama": {
+"url": "/es/cita-licencia-de-conducir-panama/",
+"name": "Cita para licencia de conducir en Panamá: todas las ciudades"
+},
+"es/cita-pasaporte-dominicano": {
+"url": "/es/cita-pasaporte-dominicano/",
+"name": "Cita para el pasaporte dominicano: todas las ciudades"
+},
+"es/cita-pasaporte-guatemalteco": {
+"url": "/es/cita-pasaporte-guatemalteco/",
+"name": "Cita para pasaporte guatemalteco: todas las ciudades"
+},
+"es/cita-pasaporte-mexicano": {
+"url": "/es/cita-pasaporte-mexicano/",
+"name": "Cita para pasaporte mexicano en México: todas las ciudades"
+},
+"es/cita-pasaporte-salvadoreno": {
+"url": "/es/cita-pasaporte-salvadoreno/",
+"name": "Cita para pasaporte salvadoreño: todas las ciudades"
+},
+"es/cita-previa-dni-pasaporte": {
+"url": "/es/cita-previa-dni-pasaporte/",
+"name": "Cita previa DNI y pasaporte: todas las ciudades"
+},
+"es/cita-previa-extranjeria": {
+"url": "/es/cita-previa-extranjeria/",
+"name": "Cita previa de extranjería: todas las ciudades"
+},
+"es/cita-previa-itv": {
+"url": "/es/cita-previa-itv/",
+"name": "Cita previa ITV: todas las ciudades"
+},
+"es/cita-registro-civil": {
+"url": "/es/cita-registro-civil/",
+"name": "Cita previa Registro Civil: todas las ciudades"
+},
+"es/cita-registro-civil-nacionalidad": {
+"url": "/es/cita-registro-civil-nacionalidad/",
+"name": "Cita previa de nacionalidad en el Registro Civil: todas las ciudades"
+},
+"es/cita-registro-visa-migracion-colombia": {
+"url": "/es/cita-registro-visa-migracion-colombia/",
+"name": "Cita para registro de visa en Migración Colombia: todas las ciudades"
+},
+"es/cita-reniec-dni": {
+"url": "/es/cita-reniec-dni/",
+"name": "Cita RENIEC para DNI: todas las ciudades"
+},
+"es/cita-salvoconducto-migracion-colombia": {
+"url": "/es/cita-salvoconducto-migracion-colombia/",
+"name": "Cita para salvoconducto en Migración Colombia: todas las ciudades"
+},
+"es/cita-sat": {
+"url": "/es/cita-sat/",
+"name": "Cita en el SAT para e.firma y RFC: todas las ciudades"
+},
+"es/cita-seguridad-social": {
+"url": "/es/cita-seguridad-social/",
+"name": "Cita previa INSS Seguridad Social: todas las ciudades"
+},
+"es/cita-sepe": {
+"url": "/es/cita-sepe/",
+"name": "Cita previa SEPE para el paro: todas las ciudades"
+},
+"es/cita-soc": {
+"url": "/es/cita-soc/",
+"name": "Cita previa SOC: todas las ciudades"
+},
+"es/cita-tarjeta-residente-inm": {
+"url": "/es/cita-tarjeta-residente-inm/",
+"name": "Cita INM para tarjeta de residente: todas las ciudades"
+},
+"es/cita-trafico-dgt": {
+"url": "/es/cita-trafico-dgt/",
+"name": "Cita previa en Tráfico (DGT): todas las ciudades"
+},
+"es/cita-vacuna-fiebre-amarilla": {
+"url": "/es/cita-vacuna-fiebre-amarilla/",
+"name": "Cita para la vacuna de fiebre amarilla: todas las ciudades"
+},
+"es/cita-vacunacion-internacional": {
+"url": "/es/cita-vacunacion-internacional/",
+"name": "Cita de vacunación internacional: todas las ciudades"
+},
+"es/cita-visado-nacional-espana": {
+"url": "/es/cita-visado-nacional-espana/",
+"name": "Cita para visado nacional de España: todas las ciudades"
+},
+"es/ciudadania": {
+"url": "/es/ciudadania/",
+"name": "Turno de ciudadanía italiana: todas las ciudades"
+},
+"es/examen-ccse": {
+"url": "/es/examen-ccse/",
+"name": "Inscripción en el examen CCSE: todas las ciudades"
+},
+"es/examen-de-manejo-texas": {
+"url": "/es/examen-de-manejo-texas/",
+"name": "Cita para el examen de manejo de Texas (DPS): todas las ciudades"
+},
+"es/examen-dele": {
+"url": "/es/examen-dele/",
+"name": "Inscripción en el examen DELE: todas las ciudades"
+},
+"es/examen-delf-dalf": {
+"url": "/es/examen-delf-dalf/",
+"name": "Examen DELF y DALF: todas las ciudades"
+},
+"es/honduras-pasaporte-cita": {
+"url": "/es/honduras-pasaporte-cita/",
+"name": "Cita para pasaporte hondureño: todas las ciudades"
+},
+"es/hora-licencia-de-conducir": {
+"url": "/es/hora-licencia-de-conducir/",
+"name": "Hora para licencia de conducir en Chile: todas las ciudades"
+},
+"es/hora-servicio-nacional-migraciones": {
+"url": "/es/hora-servicio-nacional-migraciones/",
+"name": "Hora en Migraciones de Chile: todas las ciudades"
+},
+"es/jura-de-nacionalidad": {
+"url": "/es/jura-de-nacionalidad/",
+"name": "Cita para la jura de nacionalidad: todas las ciudades"
+},
+"es/licencia-de-conducir-texas": {
+"url": "/es/licencia-de-conducir-texas/",
+"name": "Cita para licencia de conducir de Texas: todas las ciudades"
+},
+"es/pasaporte": {
+"url": "/es/pasaporte/",
+"name": "Turno de pasaporte italiano: todas las ciudades"
+},
+"es/pasaporte-argentino": {
+"url": "/es/pasaporte-argentino-en-el-exterior/",
+"name": "Turno para pasaporte y DNI argentino en el exterior: todas las ciudades"
+},
+"es/pasaporte-chileno": {
+"url": "/es/pasaporte-chileno-en-el-exterior/",
+"name": "Hora para pasaporte y cédula chilena en el exterior: todas las ciudades"
+},
+"es/pasaporte-colombia-gobernacion": {
+"url": "/es/pasaporte-colombia-gobernacion/",
+"name": "Cita para pasaporte en Colombia: todas las ciudades"
+},
+"es/pasaporte-colombiano": {
+"url": "/es/pasaporte-colombiano/",
+"name": "Cita para pasaporte colombiano: todas las ciudades"
+},
+"es/pasaporte-costarricense": {
+"url": "/es/pasaporte-costarricense/",
+"name": "Cita para pasaporte costarricense en el exterior: todas las ciudades"
+},
+"es/pasaporte-costarricense-en-costa-rica": {
+"url": "/es/pasaporte-costarricense-en-costa-rica/",
+"name": "Cita para pasaporte costarricense en Costa Rica: todas las ciudades"
+},
+"es/pasaporte-ecuatoriano": {
+"url": "/es/pasaporte-ecuatoriano-en-el-exterior/",
+"name": "Cita para el pasaporte ecuatoriano en el exterior: todas las ciudades"
+},
+"es/pasaporte-espanol": {
+"url": "/es/pasaporte-espanol-en-el-extranjero/",
+"name": "Cita para el pasaporte español en el extranjero: todas las ciudades"
+},
+"es/pasaporte-marroqui": {
+"url": "/es/pasaporte-marroqui-en-espana/",
+"name": "Cita para el pasaporte marroquí en España: todas las ciudades"
+},
+"es/pasaporte-mexicano": {
+"url": "/es/pasaporte-mexicano-en-el-exterior/",
+"name": "Cita para el pasaporte mexicano en el exterior: todas las ciudades"
+},
+"es/pasaporte-peruano": {
+"url": "/es/pasaporte-peruano-en-el-exterior/",
+"name": "Cita para el pasaporte peruano en el exterior: todas las ciudades"
+},
+"es/pasaporte-uruguayo": {
+"url": "/es/pasaporte-uruguayo/",
+"name": "Cita para el pasaporte uruguayo: todas las ciudades"
+},
+"es/pasaporte-uruguayo-en-uruguay": {
+"url": "/es/pasaporte-uruguayo-en-uruguay/",
+"name": "Agenda para el pasaporte uruguayo: todas las ciudades"
+},
+"es/prueba-practica-de-manejo": {
+"url": "/es/prueba-practica-de-manejo/",
+"name": "Cita para la prueba práctica de manejo en Costa Rica: todas las ciudades"
+},
+"es/turno-licencia-de-conducir": {
+"url": "/es/turno-licencia-de-conducir/",
+"name": "Turno para la licencia de conducir en Argentina: todas las ciudades"
+},
+"es/turno-matrimonio-civil": {
+"url": "/es/turno-matrimonio-civil/",
+"name": "Turno para matrimonio civil: todas las ciudades"
+},
+"es/turno-revision-tecnica-vehicular": {
+"url": "/es/turno-revision-tecnica-vehicular/",
+"name": "Turno para la revisión técnica vehicular: todas las ciudades"
+},
+"es/turno-vtv": {
+"url": "/es/turno-vtv/",
+"name": "Turno para la VTV: todas las ciudades"
+},
+"es/us-visa-interview": {
+"url": "/es/us-visa-interview/",
+"name": "Cita para la visa de Estados Unidos: todas las ciudades"
+},
+"es/visa-alemania": {
+"url": "/es/visa-alemania/",
+"name": "Cita para la visa de Alemania: todas las ciudades"
+},
+"es/visa-espana": {
+"url": "/es/visa-espana/",
+"name": "Cita para la visa de España: todas las ciudades"
+},
+"es/visa-francia": {
+"url": "/es/visa-francia/",
+"name": "Cita para la visa de Francia: todas las ciudades"
+},
+"es/visa-italia": {
+"url": "/es/visa-italia/",
+"name": "Cita para la visa de Italia: todas las ciudades"
+},
+"es/visa-mexico": {
+"url": "/es/visa-mexico/",
+"name": "Cita para visa de México: todas las ciudades"
+},
+"es/visa-paises-bajos": {
+"url": "/es/visa-paises-bajos/",
+"name": "Cita para la visa de los Países Bajos: todas las ciudades"
+},
+"es/visa-suiza": {
+"url": "/es/visa-suiza/",
+"name": "Cita para la visa de Suiza: todas las ciudades"
+},
+"fr/controle-technique-snct": {
+"url": "/fr/controle-technique-snct/",
+"name": "Rendez-vous contrôle technique: toutes les villes"
+},
+"fr/entretien-visa-etats-unis": {
+"url": "/fr/entretien-visa-etats-unis/",
+"name": "Rendez-vous pour un visa américain: toutes les villes"
+},
+"fr/examen-cats-drone": {
+"url": "/fr/examen-cats-drone/",
+"name": "Examen théorique drone CATS: toutes les villes"
+},
+"fr/examen-civique-naturalisation": {
+"url": "/fr/examen-civique-naturalisation/",
+"name": "Examen civique naturalisation: toutes les villes"
+},
+"fr/examen-pratique-de-conduite": {
+"url": "/fr/examen-pratique-de-conduite/",
+"name": "Examen pratique de conduite (Genève et Fribourg): toutes les villes"
+},
+"fr/examen-pratique-permis-de-conduire": {
+"url": "/fr/examen-pratique-permis-de-conduire/",
+"name": "Rendez-vous examen pratique de conduite: toutes les villes"
+},
+"fr/examen-taxi-vtc": {
+"url": "/fr/examen-taxi-vtc/",
+"name": "Examen taxi et VTC: toutes les villes"
+},
+"fr/examen-theorique-de-conduite": {
+"url": "/fr/examen-theorique-de-conduite/",
+"name": "Examen théorique de conduite: toutes les villes"
+},
+"fr/immatriculation-vehicule-snca": {
+"url": "/fr/immatriculation-vehicule-snca/",
+"name": "Rendez-vous immatriculation de véhicule: toutes les villes"
+},
+"fr/inscription-dele": {
+"url": "/fr/inscription-dele/",
+"name": "Inscription à l'examen DELE: toutes les villes"
+},
+"fr/inscription-delf-dalf": {
+"url": "/fr/inscription-delf-dalf/",
+"name": "Inscription au DELF et au DALF: toutes les villes"
+},
+"fr/inscription-tcf-canada": {
+"url": "/fr/inscription-tcf-canada/",
+"name": "Inscription au TCF Canada: toutes les villes"
+},
+"fr/inscription-tcf-irn": {
+"url": "/fr/inscription-tcf-irn/",
+"name": "Inscription au TCF IRN: toutes les villes"
+},
+"fr/inscription-tef-canada": {
+"url": "/fr/inscription-tef-canada/",
+"name": "Inscription au TEF Canada: toutes les villes"
+},
+"fr/inscription-test-fide": {
+"url": "/fr/inscription-test-fide/",
+"name": "Inscription au test fide: toutes les villes"
+},
+"fr/passeport": {
+"url": "/fr/passeport/",
+"name": "Rendez-vous pour le passeport italien: toutes les villes"
+},
+"fr/passeport-algerien": {
+"url": "/fr/passeport-algerien-a-l-etranger/",
+"name": "Rendez-vous passeport algérien à l'étranger: toutes les villes"
+},
+"fr/passeport-camerounais": {
+"url": "/fr/passeport-camerounais/",
+"name": "Rendez-vous passeport camerounais: toutes les villes"
+},
+"fr/passeport-francais": {
+"url": "/fr/passeport-francais-a-l-etranger/",
+"name": "Rendez-vous passeport français à l'étranger: toutes les villes"
+},
+"fr/passeport-ivoirien": {
+"url": "/fr/passeport-ivoirien/",
+"name": "Rendez-vous passeport ivoirien: toutes les villes"
+},
+"fr/passeport-marocain": {
+"url": "/fr/passeport-marocain-a-l-etranger/",
+"name": "Rendez-vous passeport marocain à l'étranger: toutes les villes"
+},
+"fr/passeport-senegalais": {
+"url": "/fr/passeport-senegalais/",
+"name": "Rendez-vous passeport sénégalais: toutes les villes"
+},
+"fr/passeport-service-canada": {
+"url": "/fr/passeport-service-canada/",
+"name": "Rendez-vous passeport avec Service Canada: toutes les villes"
+},
+"fr/passeport-suisse": {
+"url": "/fr/passeport-suisse/",
+"name": "Rendez-vous pour le passeport suisse: toutes les villes"
+},
+"fr/passeport-tunisien": {
+"url": "/fr/passeport-tunisien-a-l-etranger/",
+"name": "Rendez-vous passeport tunisien à l'étranger: toutes les villes"
+},
+"fr/rendez-vous-carte-de-sejour-commune": {
+"url": "/fr/rendez-vous-carte-de-sejour-commune/",
+"name": "Rendez-vous carte de séjour à la commune (Belgique): toutes les villes"
+},
+"fr/rendez-vous-commission-medicale-permis": {
+"url": "/fr/rendez-vous-commission-medicale-permis/",
+"name": "Rendez-vous commission médicale permis: toutes les villes"
+},
+"fr/rendez-vous-passeport-carte-identite": {
+"url": "/fr/rendez-vous-passeport-carte-identite/",
+"name": "Rendez-vous passeport et carte d'identité: toutes les villes"
+},
+"fr/rendez-vous-prise-de-sang": {
+"url": "/fr/rendez-vous-prise-de-sang/",
+"name": "Rendez-vous pour une prise de sang: toutes les villes"
+},
+"fr/rendez-vous-retrait-titre-de-sejour": {
+"url": "/fr/rendez-vous-retrait-titre-de-sejour/",
+"name": "Rendez-vous retrait titre de séjour: toutes les villes"
+},
+"fr/rendez-vous-retraite": {
+"url": "/fr/rendez-vous-retraite/",
+"name": "Rendez-vous retraite avec un conseiller: toutes les villes"
+},
+"fr/rendez-vous-titre-de-sejour": {
+"url": "/fr/rendez-vous-titre-de-sejour/",
+"name": "Rendez-vous titre de séjour: toutes les villes"
+},
+"fr/tcf-canada": {
+"url": "/fr/tcf-canada/",
+"name": "Inscription au TCF Canada au Canada: toutes les villes"
+},
+"fr/tef-canada": {
+"url": "/fr/tef-canada/",
+"name": "Inscription au TEF Canada au Canada: toutes les villes"
+},
+"fr/visa-allemagne": {
+"url": "/fr/visa-allemagne/",
+"name": "Rendez-vous visa Allemagne: toutes les villes"
+},
+"fr/visa-autriche": {
+"url": "/fr/visa-autriche/",
+"name": "Rendez-vous visa Autriche: toutes les villes"
+},
+"fr/visa-belgique": {
+"url": "/fr/visa-belgique/",
+"name": "Rendez-vous visa Belgique: toutes les villes"
+},
+"fr/visa-espagne": {
+"url": "/fr/visa-espagne/",
+"name": "Rendez-vous visa Espagne: toutes les villes"
+},
+"fr/visa-france": {
+"url": "/fr/visa-france/",
+"name": "Rendez-vous visa France: toutes les villes"
+},
+"fr/visa-grece": {
+"url": "/fr/visa-grece/",
+"name": "Rendez-vous visa Grèce: toutes les villes"
+},
+"fr/visa-italie": {
+"url": "/fr/visa-italie/",
+"name": "Rendez-vous visa Italie: toutes les villes"
+},
+"fr/visa-pays-bas": {
+"url": "/fr/visa-pays-bas/",
+"name": "Rendez-vous visa Pays-Bas: toutes les villes"
+},
+"fr/visa-portugal": {
+"url": "/fr/visa-portugal/",
+"name": "Rendez-vous visa Portugal: toutes les villes"
+},
+"fr/visa-suisse": {
+"url": "/fr/visa-suisse/",
+"name": "Rendez-vous visa Suisse: toutes les villes"
+},
+"he/israeli-passport": {
+"url": "/he/israeli-passport/",
+"name": "תור לדרכון ישראלי: כל הערים"
+},
+"he/visa": {
+"url": "/he/visa/",
+"name": "תור לוויזה לאיטליה: כל הערים"
+},
+"it/appuntamento-agenzia-entrate": {
+"url": "/it/appuntamento-agenzia-entrate/",
+"name": "Appuntamento Agenzia delle Entrate: tutte le città"
+},
+"it/asseverazione-traduzioni-perizie": {
+"url": "/it/asseverazione-traduzioni-perizie/",
+"name": "Asseverazione di traduzioni e perizie: tutte le città"
+},
+"it/carta-identita": {
+"url": "/it/carta-identita/",
+"name": "Appuntamento per la CIE all'estero: tutte le città"
+},
+"it/carta-identita-elettronica": {
+"url": "/it/carta-identita-elettronica/",
+"name": "Appuntamento per la carta d'identità in Comune: tutte le città"
+},
+"it/cittadinanza": {
+"url": "/it/cittadinanza/",
+"name": "Appuntamento per la cittadinanza italiana: tutte le città"
+},
+"it/cittadinanza-figli": {
+"url": "/it/cittadinanza-figli/",
+"name": "Appuntamento per la cittadinanza dei figli minori: tutte le città"
+},
+"it/colloquio-visto-usa": {
+"url": "/it/colloquio-visto-usa/",
+"name": "Appuntamento per il colloquio del visto USA: tutte le città"
+},
+"it/dichiarazione-valore": {
+"url": "/it/dichiarazione-valore/",
+"name": "Appuntamento per la dichiarazione di valore (DoV): tutte le città"
+},
+"it/esame-b1-cittadinanza": {
+"url": "/it/esame-b1-cittadinanza/",
+"name": "Esame CILS B1 cittadinanza: tutte le città"
+},
+"it/iscrizione-esame-dele": {
+"url": "/it/iscrizione-esame-dele/",
+"name": "Iscrizione all'esame DELE: tutte le città"
+},
+"it/iscrizione-test-fide": {
+"url": "/it/iscrizione-test-fide/",
+"name": "Iscrizione al test fide: tutte le città"
+},
+"it/passaporto": {
+"url": "/it/passaporto/",
+"name": "Appuntamento per il passaporto italiano: tutte le città"
+},
+"it/passaporto-svizzero": {
+"url": "/it/passaporto-svizzero/",
+"name": "Appuntamento per il passaporto svizzero: tutte le città"
+},
+"it/visto": {
+"url": "/it/visto/",
+"name": "Appuntamento per il visto per l'Italia: tutte le città"
+},
+"it/visto-famiglia": {
+"url": "/it/visto-famiglia/",
+"name": "Appuntamento per il visto per motivi familiari: tutte le città"
+},
+"it/visto-nazionale": {
+"url": "/it/visto-nazionale/",
+"name": "Appuntamento per il visto nazionale (D): tutte le città"
+},
+"it/visto-schengen": {
+"url": "/it/visto-schengen/",
+"name": "Appuntamento per il visto Schengen per l'Italia: tutte le città"
+},
+"it/visto-studio": {
+"url": "/it/visto-studio/",
+"name": "Appuntamento per il visto per studio: tutte le città"
+},
+"nl/afspraak-dienst-migratie": {
+"url": "/nl/afspraak-dienst-migratie/",
+"name": "Afspraak bij de dienst Migratie (verblijfskaart): alle steden"
+},
+"nl/afspraak-keuring-tweedehandswagen": {
+"url": "/nl/afspraak-keuring-tweedehandswagen/",
+"name": "Afspraak keuring tweedehandswagen: alle steden"
+},
+"nl/afspraak-paspoort-buitenland": {
+"url": "/nl/afspraak-paspoort-buitenland/",
+"name": "Afspraak voor een paspoort als u in het buitenland woont: alle steden"
+},
+"nl/paspoort": {
+"url": "/nl/paspoort/",
+"name": "Afspraak voor het Italiaanse paspoort: alle steden"
+},
+"nl/paspoort-buitenland-documenten-vooraf": {
+"url": "/nl/paspoort-buitenland-documenten-vooraf/",
+"name": "Paspoort voor Nederlanders in het buitenland (balie): alle steden"
+},
+"nl/staatsexamen-nt2": {
+"url": "/nl/staatsexamen-nt2/",
+"name": "Aanmelden voor het Staatsexamen NT2: alle steden"
+},
+"pt/agendamento-camara-municipal": {
+"url": "/pt/agendamento-camara-municipal/",
+"name": "Agendamento na Câmara Municipal: todas as cidades"
+},
+"pt/agendamento-capitania-dos-portos": {
+"url": "/pt/agendamento-capitania-dos-portos/",
+"name": "Agendamento na Marinha (Capitania ou Delegacia): todas as cidades"
+},
+"pt/agendamento-consulado-angola": {
+"url": "/pt/agendamento-consulado-angola/",
+"name": "Agendamento no Consulado de Angola: todas as cidades"
+},
+"pt/agendamento-detran-es": {
+"url": "/pt/agendamento-detran-es/",
+"name": "Agendamento Detran-ES: todas as cidades"
+},
+"pt/agendamento-detran-mt": {
+"url": "/pt/agendamento-detran-mt/",
+"name": "Agendamento Detran-MT: todas as cidades"
+},
+"pt/agendamento-detran-pr": {
+"url": "/pt/agendamento-detran-pr/",
+"name": "Agendamento Detran-PR: todas as cidades"
+},
+"pt/agendamento-detran-rj-habilitacao": {
+"url": "/pt/agendamento-detran-rj-habilitacao/",
+"name": "Agendamento CNH Detran-RJ: todas as cidades"
+},
+"pt/agendamento-detran-rj-veiculos": {
+"url": "/pt/agendamento-detran-rj-veiculos/",
+"name": "Agendamento Detran-RJ veículos: todas as cidades"
+},
+"pt/agendamento-policia-federal-migracao": {
+"url": "/pt/agendamento-policia-federal-migracao/",
+"name": "Agendamento CRNM na Polícia Federal: todas as cidades"
+},
+"pt/agendamento-seguranca-social": {
+"url": "/pt/agendamento-seguranca-social/",
+"name": "Agendamento na Segurança Social: todas as cidades"
+},
+"pt/carta-de-conducao-irn": {
+"url": "/pt/carta-de-conducao-irn/",
+"name": "Marcação da carta de condução no IRN: todas as cidades"
+},
+"pt/cartao-de-cidadao": {
+"url": "/pt/cartao-de-cidadao/",
+"name": "Marcação do Cartão de Cidadão: todas as cidades"
+},
+"pt/carteira-de-identidade": {
+"url": "/pt/carteira-de-identidade/",
+"name": "Carteira de Identidade Nacional (CIN): todas as cidades"
+},
+"pt/cidadania": {
+"url": "/pt/cidadania/",
+"name": "Agendamento da cidadania italiana para adultos: todas as cidades"
+},
+"pt/detran-sp-exame-pratico": {
+"url": "/pt/detran-sp-exame-pratico/",
+"name": "Agendar exame prático do Detran-SP: todas as cidades"
+},
+"pt/exame-dele": {
+"url": "/pt/exame-dele/",
+"name": "Inscrição no exame DELE: todas as cidades"
+},
+"pt/inscricao-celpe-bras": {
+"url": "/pt/inscricao-celpe-bras/",
+"name": "Inscrição no exame Celpe-Bras: todas as cidades"
+},
+"pt/passaporte": {
+"url": "/pt/passaporte/",
+"name": "Agendamento do passaporte italiano: todas as cidades"
+},
+"pt/passaporte-brasileiro": {
+"url": "/pt/passaporte-brasileiro-no-exterior/",
+"name": "Agendamento de passaporte brasileiro no exterior: todas as cidades"
+},
+"pt/passaporte-cabo-verdiano": {
+"url": "/pt/passaporte-cabo-verdiano/",
+"name": "Agendamento do passaporte cabo-verdiano: todas as cidades"
+},
+"pt/passaporte-policia-federal": {
+"url": "/pt/passaporte-policia-federal/",
+"name": "Agendamento de passaporte na Polícia Federal: todas as cidades"
+},
+"pt/passaporte-portugues": {
+"url": "/pt/passaporte-portugues-no-estrangeiro/",
+"name": "Agendamento de passaporte português no estrangeiro: todas as cidades"
+},
+"pt/pedido-nacionalidade-portuguesa": {
+"url": "/pt/pedido-nacionalidade-portuguesa/",
+"name": "Marcação do pedido de nacionalidade portuguesa: todas as cidades"
+},
+"pt/processo-de-casamento": {
+"url": "/pt/processo-de-casamento/",
+"name": "Marcação do processo de casamento civil: todas as cidades"
+},
+"pt/prova-pratica-moto": {
+"url": "/pt/prova-pratica-moto/",
+"name": "Agendamento da prova prática de moto: todas as cidades"
+},
+"pt/troca-carta-de-conducao-estrangeira": {
+"url": "/pt/troca-carta-de-conducao-estrangeira/",
+"name": "Marcação no IMT para troca de carta estrangeira: todas as cidades"
+},
+"pt/us-visa-interview": {
+"url": "/pt/us-visa-interview/",
+"name": "Agendamento do visto americano: todas as cidades"
+},
+"pt/visto-alemanha": {
+"url": "/pt/visto-alemanha/",
+"name": "Agendamento de visto para a Alemanha: todas as cidades"
+},
+"pt/visto-espanha": {
+"url": "/pt/visto-espanha/",
+"name": "Agendamento de visto para a Espanha: todas as cidades"
+},
+"pt/visto-franca": {
+"url": "/pt/visto-franca/",
+"name": "Agendamento de visto para a França: todas as cidades"
+},
+"pt/visto-italia": {
+"url": "/pt/visto-italia/",
+"name": "Agendamento de visto para a Itália: todas as cidades"
+},
+"pt/visto-nacional-portugal": {
+"url": "/pt/visto-nacional-portugal/",
+"name": "Agendamento de visto nacional para Portugal: todas as cidades"
+},
+"pt/visto-paises-baixos": {
+"url": "/pt/visto-paises-baixos/",
+"name": "Agendamento de visto para os Países Baixos: todas as cidades"
+},
+"pt/visto-portugal": {
+"url": "/pt/visto-portugal/",
+"name": "Agendamento de visto para Portugal: todas as cidades"
+},
+"ru/bron-vremeni-fura-granitsa": {
+"url": "/ru/bron-vremeni-fura-granitsa/",
+"name": "Электронная очередь для фур на границе России: все города"
+},
+"ru/bron-vremeni-granica-latvii": {
+"url": "/ru/bron-vremeni-granica-latvii/",
+"name": "Бронь времени на границе Латвии: все города"
+},
+"ru/ekzamen-estonskiy-yazyk": {
+"url": "/ru/ekzamen-estonskiy-yazyk/",
+"name": "Экзамен на знание эстонского языка: все города"
+},
+"ru/elektronnaya-ochered-gruzovik-granica-kazakhstan": {
+"url": "/ru/elektronnaya-ochered-gruzovik-granica-kazakhstan/",
+"name": "Электронная очередь для грузовиков на границе Казахстана: все города"
+},
+"ru/gosekzamen-polskiy-b1": {
+"url": "/ru/gosekzamen-polskiy-b1/",
+"name": "Запись на экзамен по польскому B1: все города"
+},
+"ru/izrailskiy-pasport": {
+"url": "/ru/izrailskiy-pasport/",
+"name": "Запись на израильский паспорт: все города"
+},
+"ru/nacionalnaya-viza": {
+"url": "/ru/nacionalnaya-viza/",
+"name": "Запись на национальную визу (D) в посольство Италии: все города"
+},
+"ru/poluchenie-karty-pobytu": {
+"url": "/ru/poluchenie-karty-pobytu/",
+"name": "Запись на получение карты побыту: все города"
+},
+"ru/shengen": {
+"url": "/ru/shengen/",
+"name": "Запись на шенгенскую визу в посольство Италии: все города"
+},
+"ru/viza": {
+"url": "/ru/viza/",
+"name": "Запись на визу в посольство Италии: все города"
+},
+"ru/viza-avstriya": {
+"url": "/ru/viza-avstriya/",
+"name": "Запись на визу в Австрию: все города"
+},
+"ru/viza-bolgariya": {
+"url": "/ru/viza-bolgariya/",
+"name": "Запись на визу в Болгарию: все города"
+},
+"ru/viza-chehiya": {
+"url": "/ru/viza-chehiya/",
+"name": "Запись на визу в Чехию: все города"
+},
+"ru/viza-estoniya": {
+"url": "/ru/viza-estoniya/",
+"name": "Запись на визу в Эстонию: все города"
+},
+"ru/viza-finlyandiya": {
+"url": "/ru/viza-finlyandiya/",
+"name": "Запись на визу в Финляндию: все города"
+},
+"ru/viza-franciya": {
+"url": "/ru/viza-franciya/",
+"name": "Запись на визу во Францию: все города"
+},
+"ru/viza-germaniya": {
+"url": "/ru/viza-germaniya/",
+"name": "Запись на визу в Германию: все города"
+},
+"ru/viza-greciya": {
+"url": "/ru/viza-greciya/",
+"name": "Запись на визу в Грецию: все города"
+},
+"ru/viza-horvatiya": {
+"url": "/ru/viza-horvatiya/",
+"name": "Запись на визу в Хорватию: все города"
+},
+"ru/viza-ispaniya": {
+"url": "/ru/viza-ispaniya/",
+"name": "Запись на визу в Испанию: все города"
+},
+"ru/viza-italiya": {
+"url": "/ru/viza-italiya/",
+"name": "Запись на визу в Италию: все города"
+},
+"ru/viza-kipr": {
+"url": "/ru/viza-kipr/",
+"name": "Запись на визу на Кипр: все города"
+},
+"ru/viza-latviya": {
+"url": "/ru/viza-latviya/",
+"name": "Запись на визу в Латвию: все города"
+},
+"ru/viza-litva": {
+"url": "/ru/viza-litva/",
+"name": "Запись на визу в Литву: все города"
+},
+"ru/viza-niderlandy": {
+"url": "/ru/viza-niderlandy/",
+"name": "Запись на визу в Нидерланды: все города"
+},
+"ru/viza-polsha": {
+"url": "/ru/viza-polsha/",
+"name": "Запись на визу в Польшу: все города"
+},
+"ru/viza-polsha-tip-d": {
+"url": "/ru/viza-polsha-tip-d/",
+"name": "Запись на национальную визу в Польшу (тип D): все города"
+},
+"ru/viza-rumyniya": {
+"url": "/ru/viza-rumyniya/",
+"name": "Запись на визу в Румынию: все города"
+},
+"ru/viza-shveycariya": {
+"url": "/ru/viza-shveycariya/",
+"name": "Запись на визу в Швейцарию: все города"
+},
+"ru/viza-slovakiya": {
+"url": "/ru/viza-slovakiya/",
+"name": "Запись на визу в Словакию: все города"
+},
+"ru/viza-velikobritaniya": {
+"url": "/ru/viza-velikobritaniya/",
+"name": "Запись на визу в Великобританию: все города"
+},
+"ru/viza-vengriya": {
+"url": "/ru/viza-vengriya/",
+"name": "Запись на визу в Венгрию: все города"
+},
+"ru/viza-yaponiya": {
+"url": "/ru/viza-yaponiya/",
+"name": "Запись на визу в Японию: все города"
+},
+"ru/vnzh-finlyandiya-migri": {
+"url": "/ru/vnzh-finlyandiya-migri/",
+"name": "Запись в Migri на ВНЖ Финляндии: все города"
+},
+"ru/vnzh-germaniya": {
+"url": "/ru/vnzh-germaniya/",
+"name": "Запись на ВНЖ в Ausländerbehörde: все города"
+},
+"ru/zagranpasport-rf": {
+"url": "/ru/zagranpasport-rf-za-granicey/",
+"name": "Запись на загранпаспорт РФ за границей: все города"
+},
+"ru/zapis-asp-moldova": {
+"url": "/ru/zapis-asp-moldova/",
+"name": "Запись в ASP Молдовы: все города"
+},
+"ru/zapis-ekzamen-prava-teoriya": {
+"url": "/ru/zapis-ekzamen-prava-teoriya/",
+"name": "Теоретический экзамен на права в Грузии: все города"
+},
+"ru/zapis-grazhdanstvo-estonii": {
+"url": "/ru/zapis-grazhdanstvo-estonii/",
+"name": "Запись на гражданство Эстонии: все города"
+},
+"ru/zapis-konsulstvo-kazahstana": {
+"url": "/ru/zapis-konsulstvo-kazahstana/",
+"name": "Запись в консульство Казахстана: все города"
+},
+"ru/zapis-konsulstvo-kyrgyzstana": {
+"url": "/ru/zapis-konsulstvo-kyrgyzstana/",
+"name": "Запись в консульство Кыргызстана: все города"
+},
+"ru/zapis-peredacha-sizo": {
+"url": "/ru/zapis-peredacha-sizo/",
+"name": "Запись на передачу в СИЗО: все города"
+},
+"ru/zapis-politsiya-inostrancev-vnzh": {
+"url": "/ru/zapis-politsiya-inostrancev-vnzh/",
+"name": "Запись в полицию по делам иностранцев Словакии: все города"
+},
+"ru/zapis-shengenskaya-viza-kazakhstan": {
+"url": "/ru/zapis-shengenskaya-viza-kazakhstan/",
+"name": "Запись на шенгенскую визу в Казахстане: все города"
+},
+"tr/avusturya-vizesi": {
+"url": "/tr/avusturya-vizesi/",
+"name": "Avusturya vizesi randevusu: tüm şehirler"
+},
+"tr/cekya-vizesi": {
+"url": "/tr/cekya-vizesi/",
+"name": "Çekya vizesi randevusu: tüm şehirler"
+},
+"tr/hollanda-vizesi": {
+"url": "/tr/hollanda-vizesi/",
+"name": "Hollanda vizesi randevusu: tüm şehirler"
+},
+"tr/ispanya-vizesi": {
+"url": "/tr/ispanya-vizesi/",
+"name": "İspanya vizesi randevusu: tüm şehirler"
+},
+"tr/italya-vizesi": {
+"url": "/tr/italya-vizesi/",
+"name": "İtalya vizesi randevusu: tüm şehirler"
+},
+"tr/yunanistan-vizesi": {
+"url": "/tr/yunanistan-vizesi/",
+"name": "Yunanistan vizesi randevusu: tüm şehirler"
+},
+"zh/austria-visa": {
+"url": "/zh/austria-visa/",
+"name": "奥地利签证预约: 全部城市"
+},
+"zh/belgium-visa": {
+"url": "/zh/belgium-visa/",
+"name": "比利时签证预约: 全部城市"
+},
+"zh/bulgaria-visa": {
+"url": "/zh/bulgaria-visa/",
+"name": "保加利亚签证预约: 全部城市"
+},
+"zh/czech-republic-visa": {
+"url": "/zh/czech-republic-visa/",
+"name": "捷克签证预约: 全部城市"
+},
+"zh/dele-kaoshi-baoming": {
+"url": "/zh/dele-kaoshi-baoming/",
+"name": "DELE西班牙语考试: 全部城市"
+},
+"zh/denmark-visa": {
+"url": "/zh/denmark-visa/",
+"name": "丹麦签证预约: 全部城市"
+},
+"zh/finland-visa": {
+"url": "/zh/finland-visa/",
+"name": "芬兰签证预约: 全部城市"
+},
+"zh/france-visa": {
+"url": "/zh/france-visa/",
+"name": "法国签证预约: 全部城市"
+},
+"zh/germany-visa": {
+"url": "/zh/germany-visa/",
+"name": "德国签证预约: 全部城市"
+},
+"zh/greece-visa": {
+"url": "/zh/greece-visa/",
+"name": "希腊签证预约: 全部城市"
+},
+"zh/hungary-visa": {
+"url": "/zh/hungary-visa/",
+"name": "匈牙利签证预约: 全部城市"
+},
+"zh/italy-visa": {
+"url": "/zh/italy-visa/",
+"name": "意大利签证预约: 全部城市"
+},
+"zh/jiche-jiazhao-kaoshi-yuyue": {
+"url": "/zh/jiche-jiazhao-kaoshi-yuyue/",
+"name": "機車駕照考試預約: 全部城市"
+},
+"zh/jiche-kaoshi-yuyue": {
+"url": "/zh/jiche-kaoshi-yuyue/",
+"name": "機車考照預約(士林、雲林): 全部城市"
+},
+"zh/luxembourg-visa": {
+"url": "/zh/luxembourg-visa/",
+"name": "卢森堡签证预约: 全部城市"
+},
+"zh/malta-visa": {
+"url": "/zh/malta-visa/",
+"name": "马耳他签证预约: 全部城市"
+},
+"zh/netherlands-visa": {
+"url": "/zh/netherlands-visa/",
+"name": "荷兰签证预约: 全部城市"
+},
+"zh/norway-visa": {
+"url": "/zh/norway-visa/",
+"name": "挪威签证预约: 全部城市"
+},
+"zh/poland-visa": {
+"url": "/zh/poland-visa/",
+"name": "波兰签证预约: 全部城市"
+},
+"zh/portugal-visa": {
+"url": "/zh/portugal-visa/",
+"name": "葡萄牙签证预约: 全部城市"
+},
+"zh/romania-visa": {
+"url": "/zh/romania-visa/",
+"name": "罗马尼亚签证预约: 全部城市"
+},
+"zh/shengen-qianzheng-yuyue": {
+"url": "/zh/shengen-qianzheng-yuyue/",
+"name": "申根签证预约: 全部城市"
+},
+"zh/slovakia-visa": {
+"url": "/zh/slovakia-visa/",
+"name": "斯洛伐克签证预约: 全部城市"
+},
+"zh/spain-visa": {
+"url": "/zh/spain-visa/",
+"name": "西班牙签证预约: 全部城市"
+},
+"zh/sweden-visa": {
+"url": "/zh/sweden-visa/",
+"name": "瑞典签证预约: 全部城市"
+},
+"zh/switzerland-visa": {
+"url": "/zh/switzerland-visa/",
+"name": "瑞士签证预约: 全部城市"
+},
+"zh/taiwan-huzhao-guonei-yuyue": {
+"url": "/zh/taiwan-huzhao-guonei-yuyue/",
+"name": "國內申辦護照: 全部城市"
+},
+"zh/taiwan-huzhao-yuyue": {
+"url": "/zh/taiwan-huzhao-yuyue/",
+"name": "台灣護照與領務預約: 全部城市"
+},
+"zh/yiselie-qianzheng-yuyue": {
+"url": "/zh/yiselie-qianzheng-yuyue/",
+"name": "以色列签证申请: 全部城市"
+},
+"zh/zhongguo-huzhao-yuyue": {
+"url": "/zh/zhongguo-huzhao-yuyue/",
+"name": "中国护照申请与换发: 全部城市"
+}
+},
+"all": {
+"ar": {
+"url": "/ar/all/",
+"name": "جميع الخدمات",
+"title": "جميع المواعيد والامتحانات التي نساعد فيها"
+},
+"de": {
+"url": "/de/all/",
+"name": "Alle Leistungen",
+"title": "Alle Termine und Prüfungen, bei denen wir helfen"
+},
+"en": {
+"url": "/en/all/",
+"name": "All services",
+"title": "All appointments and exams we help with"
+},
+"es": {
+"url": "/es/all/",
+"name": "Todos los servicios",
+"title": "Todas las citas y los exámenes con los que ayudamos"
+},
+"fr": {
+"url": "/fr/all/",
+"name": "Tous les services",
+"title": "Tous les rendez-vous et examens que nous suivons"
+},
+"he": {
+"url": "/he/all/",
+"name": "כל השירותים",
+"title": "כל התורים והבחינות שאנו מסייעים בהם"
+},
+"it": {
+"url": "/it/all/",
+"name": "Tutti i servizi",
+"title": "Tutti gli appuntamenti e gli esami che seguiamo"
+},
+"nl": {
+"url": "/nl/all/",
+"name": "Alle diensten",
+"title": "Alle afspraken en examens waarbij wij helpen"
+},
+"pt": {
+"url": "/pt/all/",
+"name": "Todos os serviços",
+"title": "Todos os agendamentos e exames em que ajudamos"
+},
+"ru": {
+"url": "/ru/all/",
+"name": "Все услуги",
+"title": "Все записи и экзамены, с которыми мы помогаем"
+},
+"tr": {
+"url": "/tr/all/",
+"name": "Tüm hizmetler",
+"title": "Yardımcı olduğumuz tüm randevular ve sınavlar"
+},
+"zh": {
+"url": "/zh/all/",
+"name": "全部服务",
+"title": "我们协助预约的全部服务和考试"
+}
+}
+}

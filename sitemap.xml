@@ -11,7 +11,7 @@ layout: null
 {%- if p.mass %}{% unless site.data.google_open contains p.group or site.data.google_open contains "all" %}{% continue %}{% endunless %}{% endif %}
   {% assign k = p.url | size | modulo: 8 | prepend: "d" %}{% assign day = site.data.lastmod[k][p.url] | default: site.data.lastmod.all.day %}<url><loc>{{ site.url }}{{ p.url }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
 {%- endfor %}
-{%- assign hubs = site.html_pages | where: "layout", "base" | where: "tool", "passport" | sort: "url" %}
+{%- assign hubs = site.html_pages | where: "layout", "base" | where_exp: "p", "p.tool" | sort: "url" %}
 {%- for p in hubs %}
 {%- if p.mass %}{% unless site.data.google_open contains p.group or site.data.google_open contains "all" %}{% continue %}{% endunless %}{% endif %}
   {% assign k = p.url | size | modulo: 8 | prepend: "d" %}{% assign day = site.data.lastmod[k][p.url] | default: site.data.lastmod.all.day %}<url><loc>{{ site.url }}{{ p.url }}</loc>{% if day %}<lastmod>{{ day }}</lastmod>{% endif %}</url>
