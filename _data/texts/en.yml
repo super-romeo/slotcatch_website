@@ -20,3 +20,8 @@ law: "Who can still apply as an adult (Law 74/2025): people whose parent or gran
 unpublished:
   consulate: "The consulate does not publish when it opens appointments. They open, and come back after cancellations, at different times, so our software checks the portal all day. "
   embassy: "The embassy does not publish when it opens appointments. They open, and come back after cancellations, at different times, so our software checks the portal all day. "
+partners: "We and our booking partners handle the booking. A partner receives only the details needed for your booking."
+reference:
+  sub: "Information page: we do not book or sell appointments at this centre. Here is how to book it yourself."
+  private_title: "Information page."
+  private_text: "Not affiliated with any embassy, consulate, visa centre or government. Book the appointment yourself at [portal]."

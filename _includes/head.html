@@ -27,7 +27,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/style.css?v=12">
 {%- capture org %}{"@type": "Organization", "name": {{ site.title | jsonify }}, "url": "{{ site.url }}/", "logo": "{{ site.url }}/apple-touch-icon.png"}{% endcapture %}
-{%- if page.layout == "direction" %}
+{%- if page.reference %}
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": {{ og_title | jsonify }}, "description": {{ page.description | jsonify }}, "url": "{{ address }}", "inLanguage": "{{ page.lang }}", "publisher": {{ org }}}</script>
+{%- elsif page.layout == "direction" %}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": {{ og_title | jsonify }}, "description": {{ page.description | jsonify }}, "url": "{{ address }}", "inLanguage": "{{ page.lang }}", "provider": {{ org }}}</script>
 {%- else %}
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{{ org }}, {"@type": "WebSite", "name": {{ site.title | jsonify }}, "url": "{{ site.url }}/", "inLanguage": "{{ page.lang }}", "description": {{ page.description | jsonify }}}]}</script>

@@ -17,3 +17,8 @@ label_tg: "Telegram'dan yazın"
 label_fb: "Facebook'tan yazın"
 unpublished:
   embassy: "Büyükelçilik randevuları ne zaman açtığını yayımlamaz; randevular farklı saatlerde çıkar ve iptallerden sonra geri gelir, bu yüzden programımız portalı bütün gün kontrol eder. "
+partners: "Randevu işlemini biz ve randevu ortaklarımız yürütürüz. Ortağımıza yalnızca randevunuz için gereken bilgiler verilir."
+reference:
+  sub: "Bilgilendirme sayfası: bu merkez için randevu almıyoruz ve satmıyoruz. Randevuyu kendiniz nasıl alacağınızı anlatıyoruz."
+  private_title: "Bilgilendirme sayfası."
+  private_text: "Hiçbir büyükelçilik, konsolosluk, vize merkezi veya devlet kurumuyla bağlantımız yoktur. Randevunuzu kendiniz alın: [portal]."
