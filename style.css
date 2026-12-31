@@ -128,3 +128,7 @@ footer a{color:#fff}
 .stat{width:100%;border-collapse:collapse;margin:14px 0}
 .stat th,.stat td{padding:8px;border-bottom:1px solid var(--border);text-align:start;font-size:15px}
 .stat th{color:var(--muted-fg);font-weight:500;font-size:13px}
+
+/* Логотип перед именем сайта (слово Владельца 31.12.2026); исходник — src/img/logo/light/logo.svg проекта visa_bot_italy */
+.logo::before{content:"";display:inline-block;width:1.35em;height:1.35em;margin-inline-end:.3em;vertical-align:-.32em;
+  background:url(/logo.svg?v=1) center/contain no-repeat}
