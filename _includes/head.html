@@ -22,10 +22,10 @@
 <meta property="og:title" content="{{ og_title | escape }}">
 <meta property="og:description" content="{{ page.description | escape }}">
 <meta property="og:url" content="{{ address }}">
-<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
-<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/style.css?v=13">
+<link rel="icon" href="/favicon.svg?v=4" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=4" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=4">
+<link rel="stylesheet" href="/style.css?v=14">
 {%- capture org %}{"@type": "Organization", "name": {{ site.title | jsonify }}, "url": "{{ site.url }}/", "logo": "{{ site.url }}/apple-touch-icon.png"}{% endcapture %}
 {%- if page.reference %}
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": {{ og_title | jsonify }}, "description": {{ page.description | jsonify }}, "url": "{{ address }}", "inLanguage": "{{ page.lang }}", "publisher": {{ org }}}</script>
