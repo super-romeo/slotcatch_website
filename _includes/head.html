@@ -6,6 +6,9 @@
 <title>{{ full_title | escape }}</title>
 <meta name="description" content="{{ page.description | escape }}">
 <link rel="canonical" href="{{ address }}">
+{%- if page.url == "/" %}
+<meta name="trustpilot-one-time-domain-verification-id" content="10e9dec5-bb3d-4d54-ae81-338b0d2ef20a"/>
+{%- endif %}
 {%- if page.mass %}{% unless site.data.google_open contains page.group or site.data.google_open contains "all" %}
 <meta name="googlebot" content="noindex">
 {%- endunless %}{% endif %}
