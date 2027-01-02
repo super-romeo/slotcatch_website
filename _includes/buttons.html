@@ -1,10 +1,12 @@
 {%- comment %} Кнопки связи и подпись под ними; position — top или bottom {% endcomment -%}
 <div class="cta-pair">
-{%- for id in page.buttons %}
+{%- comment %} Почта — последней на каждой странице (слово Владельца 02.01.2027); её нажатия считает автоцель Метрики «клик по email» {% endcomment %}
+{%- assign ids = page.buttons | push: "mail" %}
+{%- for id in ids %}
 {%- assign m = site.data.messengers[id] %}
 {%- assign label_key = "label_" | append: id %}
 {%- capture message %}{{ site.title }} — {{ page.h1 }} ({{ page.url | absolute_url }}){% endcapture %}
-<a class="cta" id="{{ id }}-{{ include.position }}" href="{{ m.href }}{% if id == "tg" %}?text={{ message | cgi_escape | replace: "+", "%20" }}{% endif %}" rel="noopener" onclick="try{track('{{ id }}_{{ page.goal }}')}catch(e){}" aria-label="{{ include.texts[label_key] | escape }}" title="{{ include.texts[label_key] | escape }}"><span>{{ m.name }}</span></a>
+<a class="cta" id="{{ id }}-{{ include.position }}" href="{{ m.href }}{% if id == "tg" %}?text={{ message | cgi_escape | replace: "+", "%20" }}{% endif %}" rel="noopener"{% unless id == "mail" %} onclick="try{track('{{ id }}_{{ page.goal }}')}catch(e){}" aria-label="{{ include.texts[label_key] | escape }}" title="{{ include.texts[label_key] | escape }}"{% endunless %}><span>{{ m.name }}</span></a>
 {%- endfor %}
 </div>
 <p class="cta-note">{{ include.note }}</p>
